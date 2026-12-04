@@ -1,5 +1,5 @@
-/* Tap Count (tap-count.html). Uses the site tokens from style.css. */
-#tapcount{display:flex;flex-direction:column;gap:1rem;margin:1.5rem 0}
+/* Yaanstep Tally (tally.html). Uses the site tokens from style.css. */
+#tally-app{display:flex;flex-direction:column;gap:1rem;margin:1.5rem 0}
 #tc-head{display:flex;justify-content:flex-end}
 #status{font-size:.9rem;color:var(--muted);display:flex;align-items:center;gap:.4rem}
 #status::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--muted)}

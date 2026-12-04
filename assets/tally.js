@@ -1,9 +1,9 @@
-/* Tap Count: counts objects in a photo or video, in the browser. Nothing is uploaded.
-   Detector: YOLOv8n (Ultralytics) run with TensorFlow.js. See assets/tap-count/README.md for licences. */
+/* Yaanstep Tally: counts objects in a photo or video, in the browser. Nothing is uploaded.
+   Detector: YOLOv8n (Ultralytics) run with TensorFlow.js. See assets/tally/README.md for licences. */
 (function(){
 "use strict";
-if(!document.getElementById("tapcount")||!window.tf) return;
-document.getElementById("tapcount").hidden=false;
+if(!document.getElementById("tally-app")||!window.tf) return;
+document.getElementById("tally-app").hidden=false;
 const NAMES=["person","bicycle","car","motorcycle","airplane","bus","train","truck","boat","traffic light","fire hydrant","stop sign","parking meter","bench","bird","cat","dog","horse","sheep","cow","elephant","bear","zebra","giraffe","backpack","umbrella","handbag","tie","suitcase","frisbee","skis","snowboard","sports ball","kite","baseball bat","baseball glove","skateboard","surfboard","tennis racket","bottle","wine glass","cup","fork","knife","spoon","bowl","banana","apple","sandwich","orange","broccoli","carrot","hot dog","pizza","donut","cake","chair","couch","potted plant","bed","dining table","toilet","tv","laptop","mouse","remote","keyboard","cell phone","microwave","oven","toaster","sink","refrigerator","book","clock","vase","scissors","teddy bear","hair drier","toothbrush"];
 const PLURAL={person:"people",knife:"knives",bench:"benches",sandwich:"sandwiches",couch:"couches",bus:"buses",skis:"skis",scissors:"scissors",sheep:"sheep","wine glass":"wine glasses",mouse:"mice",toothbrush:"toothbrushes",broccoli:"broccoli","sports ball":"sports balls"};
 const label=(c,n)=>n===1?NAMES[c]:(PLURAL[NAMES[c]]||NAMES[c]+"s");
@@ -17,7 +17,7 @@ const S={model:null,kind:null,src:null,dets:[],frames:[],tracks:[],fi:0,sel:null
 async function loadModel(){
   try{
     await tf.ready();
-    S.model=await tf.loadGraphModel("assets/tap-count/model/model.json");
+    S.model=await tf.loadGraphModel("assets/tally/model/model.json");
     const z=tf.zeros([1,SIZE,SIZE,3]); const o=S.model.execute(z); await (Array.isArray(o)?o[0]:o).data(); tf.dispose([z,o]);
     $("status").textContent="Detector ready"; $("status").className="ok";
   }catch(e){
