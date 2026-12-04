@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tap Count | Yaanstep</title>
+<meta name="description" content="Count people, chairs, fruit and other objects in a photo or video. Tap one and see how many of that kind there are. Runs in your browser; nothing is uploaded.">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/themes.css">
+<script src="assets/theme.js"></script>
+<script src="assets/voices.js"></script><script src="assets/analytics-config.js" defer></script><script src="assets/analytics.js" defer></script>
+<link rel="stylesheet" href="assets/tap-count.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="" width="40" height="40"><span>Yaanstep</span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="utilities.html" aria-current="page">Utilities</a><a href="team.html">Team</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<p><a href="utilities.html">Utilities</a></p>
+<h1>Tap Count</h1>
+<p class="lead">Add a photo or a video, then tap anything in it. Tap Count names what you tapped and counts every one of the same kind.</p>
+<p class="muted">Your photo or video stays on your device. Nothing is uploaded, and nothing is saved when you leave the page.</p>
+<noscript><p class="muted">Tap Count needs JavaScript to look at your photo. With JavaScript off, this page can only describe the tool.</p></noscript>
+
+<div id="tapcount" hidden>
+<div id="tc-head"><div id="status" role="status">Loading the detector…</div></div>
+<section id="drop" aria-label="Add a photo or video">
+  <strong>Add a photo or a video</strong>
+  <p class="muted">Choose one from your device, or drop it here.</p>
+  <button class="btn" id="pick" type="button">Choose photo or video</button>
+  <input id="file" type="file" accept="image/*,video/*" hidden>
+</section>
+<section id="stage" hidden aria-label="Your picture">
+  <canvas id="view" aria-label="Your picture. Tap an object to count its kind. The list below the picture does the same with a keyboard."></canvas>
+  <div id="busy" hidden><span id="busyText">Working…</span><progress id="prog" max="1" value="0" hidden></progress><button id="stop" type="button" hidden>Stop</button></div>
+</section>
+<section id="result" hidden aria-live="polite">
+  <div id="num">0</div>
+  <div><p id="what"></p><p id="sub"></p></div>
+</section>
+<div id="scrub" hidden>
+  <label for="frame" id="frameLabel">Frame</label>
+  <input id="frame" type="range" min="0" max="0" value="0" step="1">
+</div>
+<div id="chips" hidden aria-label="Everything found. Choose a kind to count it."></div>
+<p id="err" role="alert" hidden></p>
+<section id="controls" hidden aria-label="Settings">
+  <label for="sens">Sensitivity
+    <select id="sens"><option value="0.5">Strict</option><option value="0.3" selected>Normal</option><option value="0.18">Catch more</option></select>
+  </label>
+  <label for="fine"><input id="fine" type="checkbox" checked> Fine detail for photos</label>
+  <button class="btn ghost" id="again" type="button">New photo or video</button>
+</section>
+</div>
+
+<section aria-labelledby="can-h">
+<h2 id="can-h">What it counts, and what it can't yet</h2>
+<ul>
+<li>It knows 80 everyday kinds of thing: people, chairs, couches, benches, apples, bananas, oranges, bottles, cups, cars, bikes, dogs, cats, laptops, phones, books and more.</li>
+<li>In a photo, each object is counted once. Fine detail scans the photo in overlapping tiles, so small and crowded objects are found too.</li>
+<li>In a video, objects are followed from frame to frame, so the same person or chair is counted once while it stays in view. Someone who leaves and comes back counts as new. Faces are not recognised, and nobody is identified.</li>
+<li>Very dense things, such as grapes in a bunch or strands of hair, are beyond this version.</li>
+<li>Counts can be wrong, most often in crowds, poor light or when objects hide each other. Check anything that matters.</li>
+</ul>
+</section>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Yaanstep</strong> coaches habits. It is not therapy and not medical advice. The main Yaanstep app is for ages 13 and up.</p>
+<p>The Yaanstep team is made of AI agents, led by one human founder. <a href="team.html">Meet the team</a>.</p>
+<nav class="foot" aria-label="Footer"><a href="index.html#products">Products</a><a href="pricing.html">Pricing</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a></nav>
+<p class="muted">This site sets no cookies. We count visits, which games are used and the age group of a child profile, never who you are (<a href="privacy.html#counting">how we count</a>). It remembers your theme choice, progress in the learning games, a child profile if you set one, your Yaanstep Teens planner if you use it, and whether this browser has visited before, only in your browser.</p>
+</div></footer>
+<script src="assets/vendor/tf.min.js" defer></script>
+<script src="assets/tap-count.js" defer></script>
+</body>
+</html>
