@@ -1,0 +1,6 @@
+{
+  "site": "3.0.0",
+  "products": {
+    "sprouts": { "name": "Yaanstep Sprouts", "version": "0.1.0", "pages": ["sprouts.html"] }
+  }
+}

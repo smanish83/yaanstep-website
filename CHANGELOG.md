@@ -1,0 +1,21 @@
+# Versions
+
+Two numbers are kept in `src/version.json` and shown in page footers by `node build.mjs`:
+- **Website version**: shown in the footer of every site page.
+- **Product version** (Yaanstep Sprouts): shown in the footer of the product's page.
+
+How the numbers change (major.minor.patch):
+- **Major**: pages or a product removed, or the site restructured.
+- **Minor**: a new page, game, story set or feature.
+- **Patch**: fixes and wording changes.
+A product version below 1.0.0 means early: designed by AI agents and not yet tested with children.
+
+Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
+
+## Website
+- **3.0.0** (18 Dec 2026): Yaanstep Sprouts only. Removed the Habits and Teens pages, pricing, how-it-works and testers. Version numbers added to footers.
+- **2.x** (22 Nov 2026): shared menu, products on the home page, four themes. Not tracked in detail.
+- **1.x** (Nov 2026): first site. Not tracked in detail.
+
+## Yaanstep Sprouts
+- **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.
