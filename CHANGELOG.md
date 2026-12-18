@@ -13,6 +13,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **3.1.0** (18 Dec 2026): home page shows two products that are coming later: Yaanstep Diya (story books) and a reading app for Marathi, Gujarati, Hindi and Nepali.
 - **3.0.0** (18 Dec 2026): Yaanstep Sprouts only. Removed the Habits and Teens pages, pricing, how-it-works and testers. Version numbers added to footers.
 - **2.x** (22 Nov 2026): shared menu, products on the home page, four themes. Not tracked in detail.
 - **1.x** (Nov 2026): first site. Not tracked in detail.
