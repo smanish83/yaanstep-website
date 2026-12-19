@@ -105,7 +105,36 @@
    "h": 3060
   }
  ],
- "banana": [],
+ "banana": [
+  {
+   "title": "File:Bunch of bananas on sale.jpg",
+   "lic": "CC0",
+   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bunch_of_bananas_on_sale.jpg/960px-Bunch_of_bananas_on_sale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg"
+  },
+  {
+   "title": "File:MAL-M7c-Malaya-Japanese Occupation-10 Dollars ND (1944).jpg",
+   "lic": "Public domain",
+   "artist": "National Museum of American History\n",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/MAL-M7c-Malaya-Japanese_Occupation-10_Dollars_ND_%281944%29.jpg/960px-MAL-M7c-Malaya-Japanese_Occupation-10_Dollars_ND_%281944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MAL-M7c-Malaya-Japanese_Occupation-10_Dollars_ND_(1944).jpg"
+  },
+  {
+   "title": "File:Two bananas and a can of Sprite.jpg",
+   "lic": "CC0",
+   "artist": "Mx. Granger",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Two_bananas_and_a_can_of_Sprite.jpg/960px-Two_bananas_and_a_can_of_Sprite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_bananas_and_a_can_of_Sprite.jpg"
+  },
+  {
+   "title": "File:Bananas being brought by Children into Banzyville, 1906.png",
+   "lic": "Public domain",
+   "artist": "National Geographic",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Bananas_being_brought_by_Children_into_Banzyville%2C_1906.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bananas_being_brought_by_Children_into_Banzyville,_1906.png"
+  }
+ ],
  "egg": [
   {
    "title": "File:Eggs Chicken.jpg",
@@ -144,8 +173,66 @@
    "h": 2469
   }
  ],
- "house": [],
- "book": [],
+ "house": [
+  {
+   "title": "File:Latrobe White House cropa2.jpg",
+   "lic": "Public domain",
+   "artist": "Benjamin Henry Latrobe",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Latrobe_White_House_cropa2.jpg/960px-Latrobe_White_House_cropa2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Latrobe_White_House_cropa2.jpg"
+  },
+  {
+   "title": "File:Brazil Nordest House interior.jpg",
+   "lic": "CC0",
+   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Brazil_Nordest_House_interior.jpg/960px-Brazil_Nordest_House_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Brazil_Nordest_House_interior.jpg"
+  },
+  {
+   "title": "File:Old house typical of the island of Margarita.jpg",
+   "lic": "CC0",
+   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Old_house_typical_of_the_island_of_Margarita.jpg/960px-Old_house_typical_of_the_island_of_Margarita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_house_typical_of_the_island_of_Margarita.jpg"
+  },
+  {
+   "title": "File:Living room of a typical rural house in northeast Brazil.jpg",
+   "lic": "CC0",
+   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg/960px-Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg"
+  }
+ ],
+ "book": [
+  {
+   "title": "File:Margaret Hamilton - restoration.jpg",
+   "lic": "Public domain",
+   "artist": "Adam Cuerden",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Margaret_Hamilton_-_restoration.jpg/960px-Margaret_Hamilton_-_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg"
+  },
+  {
+   "title": "File:Grandes Heures Anne de Bretagne Saint Marc.jpg",
+   "lic": "Public domain",
+   "artist": "Jean Bourdichon",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Grandes_Heures_Anne_de_Bretagne_Saint_Marc.jpg/960px-Grandes_Heures_Anne_de_Bretagne_Saint_Marc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Marc.jpg"
+  },
+  {
+   "title": "File:Swing into books, Book week, November 1-7, 1964.jpg",
+   "lic": "Public domain",
+   "artist": "\nBruno Munari, artist",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Swing_into_books%2C_Book_week%2C_November_1-7%2C_1964.jpg/960px-Swing_into_books%2C_Book_week%2C_November_1-7%2C_1964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swing_into_books,_Book_week,_November_1-7,_1964.jpg"
+  },
+  {
+   "title": "File:Assamese books collection.jpg",
+   "lic": "CC0",
+   "artist": "\u09ac\u09a8\u09b6\u09cd\u09f0\u09c0 \u09b6\u09f0\u09cd\u09ae\u09be",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Assamese_books_collection.jpg/960px-Assamese_books_collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Assamese_books_collection.jpg"
+  }
+ ],
  "chair": [],
  "spoon": [],
  "ball": [],
