@@ -264,7 +264,36 @@
    "page": "https://commons.wikimedia.org/wiki/File:Old_English_narrow_spoon_of_silver_(Good_Housekeeping,_April_1907).png"
   }
  ],
- "ball": [],
+ "ball": [
+  {
+   "title": "File:1936 Orange Bowl Classic Ball.jpg",
+   "lic": "CC0",
+   "artist": "Eoghanacht",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1936_Orange_Bowl_Classic_Ball.jpg/960px-1936_Orange_Bowl_Classic_Ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1936_Orange_Bowl_Classic_Ball.jpg"
+  },
+  {
+   "title": "File:Betty Ford's \"Monday Night Football\" game ball, 1975.jpg",
+   "lic": "Public domain",
+   "artist": "",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Betty_Ford%27s_%22Monday_Night_Football%22_game_ball%2C_1975.jpg/960px-Betty_Ford%27s_%22Monday_Night_Football%22_game_ball%2C_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Betty_Ford%27s_%22Monday_Night_Football%22_game_ball,_1975.jpg"
+  },
+  {
+   "title": "File:1909-12-15, Actualidades, El deporte de actualidad, Una jugada interesante en un partido de foot-ball, Rivero (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Ricardo del Rivero",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/1909-12-15%2C_Actualidades%2C_El_deporte_de_actualidad%2C_Una_jugada_interesante_en_un_partido_de_foot-ball%2C_Rivero_%28cropped%29.jpg/960px-1909-12-15%2C_Actualidades%2C_El_deporte_de_actualidad%2C_Una_jugada_interesante_en_un_partido_de_foot-ball%2C_Rivero_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1909-12-15,_Actualidades,_El_deporte_de_actualidad,_Una_jugada_interesante_en_un_partido_de_foot-ball,_Rivero_(cropped).jpg"
+  },
+  {
+   "title": "File:Inerzia di quiete e di moto.png",
+   "lic": "CC0",
+   "artist": "Salnitrum",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Inerzia_di_quiete_e_di_moto.png/960px-Inerzia_di_quiete_e_di_moto.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Inerzia_di_quiete_e_di_moto.png"
+  }
+ ],
  "car": [
   {
    "title": "File:A Brouhot car in Paris, 1910.jpg",
