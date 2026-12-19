@@ -1,34 +1,36 @@
 /* Yaanstep Akshar draft: word cards and a hear-and-tap game. Nothing is sent anywhere; only the chosen language is kept in this browser. */
 (function () {
   'use strict';
-  var VERSION='0.1.1';
+  var VERSION='0.2.0';
   var $ = function (id) { return document.getElementById(id); };
   var LANGS = window.YA_LANGS, WORDS = window.YA_WORDS, GROUPS = window.YA_GROUPS;
   var PICS = Object.assign({}, window.YS_PICTURES || {}, window.YA_PICTURES || {});
-  var lang = 'mr', cur = 0, voices = [];
+  var lang = 'mr', cur = 0, voices = [], grp = 0;
   try { var s = localStorage.getItem('akshar-lang'); if (s && LANGS.some(function (l) { return l.id === s; })) lang = s; } catch (e) {}
-  $('ver').textContent = 'Yaanstep Akshar draft version ' + VERSION;
+  $('ver').textContent = 'Yaanstep Akshar version ' + VERSION;
 
   function pic(w) { return w.pic && PICS[w.pic] ? '<svg viewBox="0 0 64 64" role="img" aria-label="' + w.en + '">' + PICS[w.pic] + '</svg>' : '<div class="nopic" aria-hidden="true">' + w.en + '</div>'; }
   function L() { return LANGS.filter(function (l) { return l.id === lang; })[0]; }
   function voiceFor() { var code = L().voice; return voices.filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf(code) === 0; })[0] || null; }
   function loadVoices() { try { voices = speechSynthesis.getVoices() || []; } catch (e) { voices = []; } voiceNote(); }
-  function voiceNote() { $('voicenote').textContent = voiceFor() ? '' : 'This device has no ' + L().name + ' voice. Read the word aloud from the English letters.'; }
+  function voiceNote() { var ok = !!voiceFor(); $('voicenote').textContent = ok ? '' : 'This device has no ' + L().name + ' voice yet.'; $('fix').hidden = ok; if (ok) $('fixbox').hidden = true; else $('fixlang').textContent = L().name; }
   function say(w) { var v = voiceFor(); if (!v) return; try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w[lang][0]); u.voice = v; u.lang = v.lang; u.rate = 0.8; speechSynthesis.speak(u); } catch (e) {} }
 
   function show(id) { ['home', 'card', 'game'].forEach(function (x) { $(x).hidden = x !== id; }); }
   function renderHome() {
-    var html = '';
-    GROUPS.forEach(function (g, gi) {
-      html += '<h2>' + g + '</h2><div class="grid">';
-      WORDS.forEach(function (w, i) { if (w.g === gi) html += '<button class="tile" data-i="' + i + '">' + pic(w) + '<span class="w" lang="' + lang + '">' + w[lang][0] + '</span><span class="p">' + w[lang][1] + '</span><span class="e">' + w.en + '</span></button>'; });
-      html += '</div>';
-    });
-    $('groups').innerHTML = html;
+    var tabs = '';
+    GROUPS.forEach(function (g, gi) { var n = WORDS.filter(function (w) { return w.g === gi; }).length; tabs += '<button data-g="' + gi + '" aria-pressed="' + (gi === grp) + '">' + g + ' <span class="e">' + n + '</span></button>'; });
+    $('gtabs').innerHTML = tabs;
+    Array.prototype.forEach.call($('gtabs').children, function (b) { b.onclick = function () { grp = +b.dataset.g; renderHome(); }; });
+    var html = '<div class="grid">';
+    WORDS.forEach(function (w, i) { if (w.g === grp) html += '<button class="tile" data-i="' + i + '">' + pic(w) + '<span class="w" lang="' + lang + '">' + w[lang][0] + '</span><span class="p">' + w[lang][1] + '</span><span class="e">' + w.en + '</span></button>'; });
+    $('groups').innerHTML = html + '</div>';
     Array.prototype.forEach.call(document.querySelectorAll('.tile'), function (b) { b.onclick = function () { openCard(+b.dataset.i); }; });
   }
+  $('fix').onclick = function () { $('fixbox').hidden = !$('fixbox').hidden; };
+  $('surprise').onclick = function () { openCard(Math.floor(Math.random() * WORDS.length)); };
   function openCard(i) {
-    cur = (i + WORDS.length) % WORDS.length; var w = WORDS[cur];
+    cur = (i + WORDS.length) % WORDS.length; var w = WORDS[cur]; grp = w.g;
     $('cpic').innerHTML = pic(w); $('cw').textContent = w[lang][0]; $('cw').lang = lang; $('cp').textContent = w[lang][1]; $('ce').textContent = w.en;
     show('card'); say(w);
   }

@@ -27,6 +27,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.
 
 ## Yaanstep Akshar
+- **0.2.0** (19 Dec 2026): 73 words (47 new) in eight groups, including body, colours and numbers. Home page shows one group at a time with tabs, so there is far less scrolling. "Surprise me" opens a random word. When the device has no voice for the language, a "How to fix the sound" button shows steps for Windows, Android and iPhone.
 - **0.1.1** (18 Dec 2026): now a public early preview at `akshar.html` (the old draft link forwards to it).
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
