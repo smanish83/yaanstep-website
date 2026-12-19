@@ -13,6 +13,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **3.1.3** (18 Dec 2026): Team page now shows two co-founders: Manish Sandbhor and Rusha Shrestha (Co-founder and Project Manager).
 - **3.1.2** (18 Dec 2026): a small hidden thank-you note in the footer.
 - **3.1.1** (18 Dec 2026): the reading app card now carries its working name, Yaanstep Akshar.
 - **3.1.0** (18 Dec 2026): home page shows two products that are coming later: Yaanstep Diya (story books) and a reading app for Marathi, Gujarati, Hindi and Nepali.
