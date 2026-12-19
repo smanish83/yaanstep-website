@@ -32,6 +32,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.8.1** (19 Dec 2026): the app can now hold more than one story; each story remembers its own last page. No visible change yet.
 - **0.8.0** (19 Dec 2026): the Datta story is complete: chapters 8 (The Child and the Girl with Bangles), 9 (The Arrow Maker, the Spider and the Wasp) and 10 (Everything Can Teach), fifteen new pictures, four languages. Ten chapters, fifty pictures in the story.
 - **0.7.0** (19 Dec 2026): chapters 6 (The Bee and the Honey Gatherer) and 7 (The Moth, the Deer and the Fish) of the Datta story, ten new pictures, four languages.
 - **0.6.0** (19 Dec 2026): chapters 4 (Water, Fire, Moon and Sun) and 5 (The Python and the Ocean) of the Datta story, ten new pictures, four languages.
