@@ -1,5 +1,5 @@
 {
-  "site": "3.1.4",
+  "site": "3.2.0",
   "products": {
     "sprouts": {
       "name": "Yaanstep Sprouts",
@@ -10,12 +10,12 @@
     },
     "akshar": {
       "name": "Yaanstep Akshar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "pages": []
     },
     "diya": {
       "name": "Yaanstep Diya",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "pages": []
     }
   }

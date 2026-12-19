@@ -13,6 +13,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **3.2.0** (18 Dec 2026): Yaanstep Diya and Yaanstep Akshar are open from the home page and the menu as early previews.
 - **3.1.4** (18 Dec 2026): Team page: fuller introduction for Rusha Shrestha; the AI agent Lucas Bennett is now Project Coordinator.
 - **3.1.3** (18 Dec 2026): Team page now shows two co-founders: Manish Sandbhor and Rusha Shrestha (Co-founder and Project Manager).
 - **3.1.2** (18 Dec 2026): a small hidden thank-you note in the footer.
@@ -26,9 +27,11 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.
 
 ## Yaanstep Akshar
+- **0.1.1** (18 Dec 2026): now a public early preview at `akshar.html` (the old draft link forwards to it).
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.3.0** (18 Dec 2026): now a public early preview at `diya.html`. Chapter 2 (The King's Question) added. Gujarati and Nepali added. Language is chosen once on first visit and changed in Settings. Chapter list; remembers the last chapter and page.
 - **0.2.1** (18 Dec 2026): fix: the language box could show empty when a browser kept the older script; scripts now load fresh with each version.
 - **0.2.0** (18 Dec 2026): the draft can be read in Marathi as well as English (language choice is remembered); read-aloud now picks a softer voice where the device has one and reads a little slower. Marathi text not yet checked by a Marathi reader.
 - **0.1.0** (18 Dec 2026): first hidden draft, `diya-draft.html` (not linked, not indexed): chapter 1 of the Datta story, five AI-generated pictures, read-aloud in English, back and next, remembers the last page, with "What we learn" and "The living wonder" pages. Not source-checked, not reviewed, not tested with children.

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yaanstep Diya: story books (early preview)</title>
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<style>
+:root{--teal:#1F7A6D;--ink:#17312D;--muted:#4F615E;--bg:#F7F5F0;--card:#fff;--line:#DAD6CB;--tint:#EAF4F1}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+main{max-width:640px;margin:0 auto;padding:16px}
+h1{font-size:1.4rem;margin:.2rem 0}h2{font-size:1.1rem;margin:.2rem 0 .6rem;color:var(--muted);font-weight:600}
+.note{background:#FFF8E6;border:2px solid #E3CF7D;border-radius:12px;padding:8px 12px;font-size:.95rem}
+.page{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:12px;margin:12px 0}
+.page img{display:block;width:100%;height:auto;border-radius:12px}
+.page h3{font-size:1.4rem;margin:.6rem 0 0;color:var(--teal)}
+#text{font-size:1.25rem;margin:.7rem .2rem .3rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:10px 0}
+button,select{font:inherit;min-height:48px;border-radius:12px;border:2px solid var(--teal);background:#fff;color:var(--ink);padding:8px 16px;cursor:pointer}
+button.primary{background:var(--teal);color:#fff;font-weight:700}button[disabled]{opacity:.4;cursor:default}
+button[aria-pressed="true"]{background:var(--tint);font-weight:700}
+button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offset:2px}
+#count,#msg{color:var(--muted);font-size:.95rem}.ys-version{font-size:.8rem;color:var(--muted);text-align:center;margin:28px 0 8px;user-select:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.top a{color:var(--teal);font-weight:700;text-decoration:none}
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.langs button{font-size:1.3rem;min-height:64px}
+#chs{display:flex;flex-wrap:wrap;gap:8px}#chs button{min-height:44px;font-size:.95rem}
+dialog{border:2px solid var(--line);border-radius:16px;padding:16px;max-width:92vw;width:420px;color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.4)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><a href="index.html">&larr; Yaanstep</a><button id="opens">Settings</button></div>
+<section id="choose" hidden>
+<h1>Yaanstep Diya</h1>
+<h2>Choose your language · तुमची भाषा निवडा · તમારી ભાષા પસંદ કરો · आफ्नो भाषा छान्नुहोस्</h2>
+<div class="langs" id="chooselangs"></div>
+<p id="count2" style="color:var(--muted)">You can change this later in Settings.</p>
+</section>
+<section id="app" hidden>
+<h1 id="stitle"></h1>
+<h2 id="ctitle"></h2>
+<div class="page">
+<img id="pic" alt="" width="800" height="993">
+<h3 id="ptitle" hidden></h3>
+<p id="text" aria-live="polite"></p>
+</div>
+<div class="row"><button id="read" aria-pressed="false">Read to me</button><span id="count"></span></div>
+<div class="row"><button id="back">Back</button><button id="first">Start again</button><button id="next" class="primary">Next</button></div>
+<p id="msg"></p>
+<h2 id="chlabel">Chapters</h2>
+<div id="chs"></div>
+</section>
+<p class="note"><strong>Early preview.</strong> Story, translations and pictures were made by AI agents; the pictures are AI-generated. The story has not yet been checked against its source texts, and the Gujarati and Nepali text has not been checked by a reader of each language. Please read it with your child.</p>
+<p class="ys-version" id="ver"></p>
+</main>
+<dialog id="settings" aria-labelledby="settitle"><h2 id="settitle" style="color:var(--ink)">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><div class="row" style="justify-content:flex-end"><button id="setdone" class="primary">Done</button></div></dialog>
+<script src="assets/diya-stories.js?v=0.3.0"></script>
+<script src="assets/diya.js?v=0.3.0"></script>
+<script src="assets/thanks.js" defer></script>
+</body>
+</html>
