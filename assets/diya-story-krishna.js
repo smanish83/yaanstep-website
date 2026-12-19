@@ -153,6 +153,150 @@
     "gu": "જન્માષ્ટમીના બીજા દિવસે ઘણાં ગામોમાં યુવાનો ઊંચા માનવ મિનારા બનાવીને રસ્તામાં ઊંચે લટકાવેલી મટકી ફોડે છે. આ ઉત્સવને દહીં હાંડી કહે છે.",
     "ne": "कृष्ण जन्माष्टमीको भोलिपल्ट भारतका धेरै सहरमा युवाहरू अग्लो मानव धरहरा बनाएर बाटोमा माथि झुन्ड्याइएको घैँटो फुटाउँछन्। यस उत्सवलाई दही हाँडी भनिन्छ।"
    }
+  },
+  {
+   "title": {
+    "en": "The World in a Small Mouth",
+    "mr": "छोट्या तोंडातले विश्व",
+    "gu": "નાનકડા મોંમાં આખું વિશ્વ",
+    "ne": "सानो मुखभित्रको संसार"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "Little Krishna sits in the yard with muddy hands while his friends point and one runs to the house.",
+     "text": {
+      "en": "One day Krishna was playing in the yard. His friends ran to Mother Yashoda. \"Krishna is eating mud!\" they laughed.",
+      "mr": "एके दिवशी कृष्ण अंगणात खेळत होता. त्याचे मित्र धावत यशोदा मातेकडे गेले. ते हसत म्हणाले, \"कृष्ण माती खातोय!\"",
+      "gu": "એક દિવસ કૃષ્ણ આંગણામાં રમતો હતો. તેના મિત્રો દોડતા યશોદા મા પાસે ગયા. તેઓ હસતાં બોલ્યા, \"કૃષ્ણ માટી ખાય છે!\"",
+      "ne": "एक दिन कृष्ण आँगनमा खेल्दै थिए। उनका साथीहरू दौडेर यशोदा आमाकहाँ गए। उनीहरूले हाँस्दै भने, \"कृष्णले माटो खाँदैछ!\""
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "Yashoda kneels and holds Krishna's chin; he keeps his mouth firmly shut.",
+     "text": {
+      "en": "Yashoda knelt down. \"Did you eat mud, my little one? Open your mouth and let me see.\" Krishna pressed his lips together and shook his head.",
+      "mr": "यशोदा गुडघ्यावर बसली. \"बाळा, तू माती खाल्लीस का? तोंड उघड, मला पाहू दे.\" कृष्णाने ओठ घट्ट मिटले आणि मान हलवली.",
+      "gu": "યશોદા ઘૂંટણિયે બેઠાં. \"બેટા, તેં માટી ખાધી? મોં ખોલ, મને જોવા દે.\" કૃષ્ણે હોઠ ભીડી દીધા અને માથું ધુણાવ્યું.",
+      "ne": "यशोदा घुँडा टेकेर बसिन्। \"बाबु, तिमीले माटो खायौ? मुख खोल, म हेर्छु।\" कृष्णले ओठ कसेर बन्द गरे र टाउको हल्लाए।"
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "Krishna opens his mouth and a glowing ribbon of stars, mountains and rivers swirls out as Yashoda gasps.",
+     "text": {
+      "en": "At last he opened his mouth. Yashoda looked in, and gasped. She did not see mud. She saw the sun and the moon, mountains and rivers, and more stars than she could count.",
+      "mr": "शेवटी त्याने तोंड उघडले. यशोदेने आत पाहिले आणि ती थक्क झाली. तिला माती दिसली नाही. तिला सूर्य आणि चंद्र, डोंगर आणि नद्या आणि मोजता येणार नाहीत इतके तारे दिसले.",
+      "gu": "આખરે તેણે મોં ખોલ્યું. યશોદાએ અંદર જોયું અને તે આભાં બની ગયાં. તેમને માટી ન દેખાઈ. તેમને સૂર્ય અને ચંદ્ર, પર્વતો અને નદીઓ અને ગણી ન શકાય એટલા તારા દેખાયા.",
+      "ne": "अन्तमा उनले मुख खोले। यशोदाले भित्र हेरिन् र छक्क परिन्। उनले माटो देखिनन्। उनले सूर्य र चन्द्रमा, पहाड र नदीहरू अनि गन्नै नसकिने ताराहरू देखिन्।"
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "The earth floats among stars, sun and moon, and on it a tiny village shows Yashoda with her little boy.",
+     "text": {
+      "en": "She saw the whole wide world. And there, on the earth, was little Gokul. In Gokul was her own yard, and in the yard she saw herself, kneeling beside her little boy.",
+      "mr": "तिला सारे विश्व दिसले. आणि तिथे, पृथ्वीवर, छोटेसे गोकुळ होते. गोकुळात तिचे स्वतःचे अंगण होते आणि अंगणात ती स्वतःच आपल्या बाळाजवळ बसलेली तिला दिसली.",
+      "gu": "તેમને આખું વિશ્વ દેખાયું. અને ત્યાં, પૃથ્વી પર, નાનકડું ગોકુળ હતું. ગોકુળમાં તેમનું પોતાનું આંગણું હતું અને આંગણામાં તેમણે પોતાને જ પોતાના લાડકા પાસે બેઠેલાં જોયાં.",
+      "ne": "उनले सारा संसार देखिन्। अनि त्यहाँ, पृथ्वीमा, सानो गोकुल थियो। गोकुलमा उनकै आँगन थियो र आँगनमा उनले आफैँलाई आफ्नो सानो छोराको छेउमा बसिरहेको देखिन्।"
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "In the evening Krishna sleeps in Yashoda's lap as she strokes his hair by lamplight.",
+     "text": {
+      "en": "Then Krishna closed his mouth and smiled, and it all faded like a dream. He was her little boy again, sleepy and warm. Yashoda held him close. Every child holds a whole world inside.",
+      "mr": "मग कृष्णाने तोंड मिटले आणि तो हसला. सारे काही स्वप्नासारखे विरून गेले. तो पुन्हा तिचा छोटा बाळ झाला, झोपाळू आणि ऊबदार. यशोदेने त्याला जवळ घेतले. प्रत्येक बाळाच्या आत एक अख्खे विश्व असते.",
+      "gu": "પછી કૃષ્ણે મોં બંધ કર્યું અને હસ્યો. બધું સપનાની જેમ ઓગળી ગયું. તે ફરી તેમનો નાનકડો દીકરો હતો, ઊંઘરેટો અને હૂંફાળો. યશોદાએ તેને છાતીસરસો ચાંપ્યો. દરેક બાળકની અંદર એક આખું વિશ્વ હોય છે.",
+      "ne": "त्यसपछि कृष्णले मुख बन्द गरे र मुस्कुराए। सबै कुरा सपनाजस्तै हरायो। उनी फेरि उनको सानो छोरो भए, निद्रालु र न्यानो। यशोदाले उनलाई छातीमा टाँसिन्। हरेक बालकभित्र एउटा सिङ्गो संसार हुन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Wonder. The world is huge and beautiful, and each of us is part of it. Stop sometimes and look at the stars.",
+    "mr": "कुतूहल आणि विस्मय. जग खूप मोठे आणि सुंदर आहे आणि आपण प्रत्येकजण त्याचा भाग आहोत. कधी कधी थांबून ताऱ्यांकडे पाहा.",
+    "gu": "આશ્ચર્ય અને અચરજ. દુનિયા બહુ મોટી અને સુંદર છે અને આપણે દરેક તેનો ભાગ છીએ. ક્યારેક થોભીને તારાઓ સામે જુઓ.",
+    "ne": "आश्चर्य र कौतुहल। संसार धेरै ठूलो र सुन्दर छ र हामी हरेक त्यसको अंश हौँ। कहिलेकाहीँ रोकिएर ताराहरू हेर।"
+   },
+   "wonder": {
+    "en": "Many mothers sing this story as a lullaby, and many families keep a small picture of baby Krishna with butter in his hand.",
+    "mr": "अनेक आया ही गोष्ट अंगाई म्हणून गातात आणि अनेक घरांत हातात लोणी घेतलेल्या बाळकृष्णाचे छोटे चित्र असते.",
+    "gu": "ઘણી માતાઓ આ વાત હાલરડા તરીકે ગાય છે અને ઘણાં ઘરોમાં હાથમાં માખણ લીધેલા બાળકૃષ્ણનું નાનું ચિત્ર હોય છે.",
+    "ne": "धेरै आमाहरू यो कथा लोरीको रूपमा गाउँछन् र धेरै घरमा हातमा नौनी लिएका बालकृष्णको सानो तस्बिर हुन्छ।"
+   }
+  },
+  {
+   "title": {
+    "en": "The Snake in the River",
+    "mr": "नदीतला नाग",
+    "gu": "નદીમાંનો નાગ",
+    "ne": "नदीको नाग"
+   },
+   "pages": [
+    {
+     "img": "c4-p1.jpg",
+     "alt": "Krishna stands with hands on hips by a dark, murky river where serpent hoods show in a whirlpool; the cows will not drink.",
+     "text": {
+      "en": "A great serpent named Kaliya had moved into the river Yamuna. He made the water dark and dirty. The cows would not drink and the trees lost their leaves. \"This must stop,\" said Krishna.",
+      "mr": "कालिया नावाचा एक मोठा नाग यमुना नदीत राहायला आला होता. त्याने पाणी काळे आणि घाण केले. गाई पाणी पीत नव्हत्या आणि झाडांची पाने गळून गेली. कृष्ण म्हणाला, \"हे थांबलेच पाहिजे.\"",
+      "gu": "કાલિય નામનો એક મોટો નાગ યમુના નદીમાં રહેવા આવ્યો હતો. તેણે પાણી કાળું અને ગંદું કરી નાખ્યું. ગાયો પાણી પીતી નહોતી અને ઝાડનાં પાન ખરી ગયાં. કૃષ્ણે કહ્યું, \"આ બંધ થવું જ જોઈએ.\"",
+      "ne": "कालिय नामको एउटा ठूलो नाग यमुना नदीमा बस्न आएको थियो। उसले पानी कालो र फोहोर बनायो। गाईहरू पानी पिउँदैनथे र रूखका पात झरे। कृष्णले भने, \"यो रोकिनैपर्छ।\""
+     }
+    },
+    {
+     "img": "c4-p2.jpg",
+     "alt": "Krishna leaps from a tree branch toward the river as his friends watch from the bank.",
+     "text": {
+      "en": "Krishna climbed a tall tree that leaned over the water. His friends cried, \"Be careful!\" Krishna smiled, spread his arms and jumped.",
+      "mr": "कृष्ण पाण्यावर झुकलेल्या एका उंच झाडावर चढला. त्याचे मित्र ओरडले, \"जपून!\" कृष्ण हसला, त्याने हात पसरले आणि उडी मारली.",
+      "gu": "કૃષ્ણ પાણી પર ઝૂકેલા એક ઊંચા ઝાડ પર ચડ્યો. તેના મિત્રોએ બૂમ પાડી, \"સંભાળજે!\" કૃષ્ણ હસ્યો, તેણે હાથ ફેલાવ્યા અને કૂદકો માર્યો.",
+      "ne": "कृष्ण पानीमाथि झुकेको एउटा अग्लो रूखमा चढे। उनका साथीहरू कराए, \"होस गर!\" कृष्ण मुस्कुराए, हात फैलाए र हाम फाले।"
+     }
+    },
+    {
+     "img": "c4-p3.jpg",
+     "alt": "Krishna dances on the hoods of a five-headed serpent, playing his flute, while villagers watch.",
+     "text": {
+      "en": "Kaliya rose up with his five great hoods. But Krishna hopped onto them and began to dance, playing his flute. Step, step, step! Kaliya grew dizzy and tired. He could not shake the little dancer off.",
+      "mr": "कालियाने आपले पाच मोठे फणे उभारले. पण कृष्ण त्यांच्यावर उडी मारून चढला आणि बासरी वाजवत नाचू लागला. थै, थै, थै! कालिया गरगरला आणि थकला. त्या छोट्या नर्तकाला तो झटकून टाकू शकला नाही.",
+      "gu": "કાલિયે પોતાની પાંચ મોટી ફેણ ઊંચી કરી. પણ કૃષ્ણ તેના પર કૂદીને ચડી ગયો અને વાંસળી વગાડતો નાચવા લાગ્યો. થૈ, થૈ, થૈ! કાલિયને ચક્કર આવ્યાં અને તે થાકી ગયો. તે નાનકડા નર્તકને ખંખેરી શક્યો નહીં.",
+      "ne": "कालियले आफ्ना पाँचवटा ठूला फणा उठायो। तर कृष्ण तिनमाथि उफ्रेर चढे र बाँसुरी बजाउँदै नाच्न थाले। थै, थै, थै! कालियलाई रिँगटा लाग्यो र ऊ थाक्यो। उसले त्यो सानो नर्तकलाई झार्न सकेन।"
+     }
+    },
+    {
+     "img": "c4-p4.jpg",
+     "alt": "Krishna stands on a rock and points down the river; the serpent bows its heads.",
+     "text": {
+      "en": "\"I am sorry,\" said Kaliya, and bowed his heads. Krishna did not hurt him. \"Go and live in the wide sea,\" he said, \"and leave this river clean for everyone.\" And Kaliya swam away.",
+      "mr": "कालियाने आपली डोकी वाकवली आणि तो म्हणाला, \"मला क्षमा कर.\" कृष्णाने त्याला इजा केली नाही. तो म्हणाला, \"तू विशाल समुद्रात जाऊन राहा आणि ही नदी सगळ्यांसाठी स्वच्छ राहू दे.\" आणि कालिया पोहत निघून गेला.",
+      "gu": "કાલિયે પોતાનાં માથાં નમાવ્યાં અને બોલ્યો, \"મને માફ કરો.\" કૃષ્ણે તેને ઈજા ન કરી. તેણે કહ્યું, \"તું વિશાળ સમુદ્રમાં જઈને રહે અને આ નદીને સૌના માટે ચોખ્ખી રહેવા દે.\" અને કાલિય તરતો તરતો ચાલ્યો ગયો.",
+      "ne": "कालियले आफ्ना टाउका झुकायो र भन्यो, \"मलाई माफ गर्नुहोस्।\" कृष्णले उसलाई कुनै चोट दिएनन्। उनले भने, \"तिमी विशाल समुद्रमा गएर बस र यो नदीलाई सबैका लागि सफा रहन देऊ।\" अनि कालिय पौडँदै गयो।"
+     }
+    },
+    {
+     "img": "c4-p5.jpg",
+     "alt": "The river is clear and blue; cows drink, boys splash and Krishna plays his flute on a rock.",
+     "text": {
+      "en": "Soon the Yamuna ran clear and blue again. The cows drank, the fish jumped and the children splashed. Krishna sat on a rock and played his flute. Clean water is a gift for everyone.",
+      "mr": "लवकरच यमुना पुन्हा स्वच्छ आणि निळी वाहू लागली. गाई पाणी प्यायल्या, मासे उड्या मारू लागले आणि मुले पाण्यात खेळू लागली. कृष्ण एका दगडावर बसून बासरी वाजवू लागला. स्वच्छ पाणी ही सगळ्यांसाठी देणगी आहे.",
+      "gu": "થોડી વારમાં યમુના ફરી ચોખ્ખી અને ભૂરી વહેવા લાગી. ગાયોએ પાણી પીધું, માછલીઓ કૂદવા લાગી અને બાળકો પાણીમાં રમવા લાગ્યાં. કૃષ્ણ એક પથ્થર પર બેસીને વાંસળી વગાડવા લાગ્યો. ચોખ્ખું પાણી સૌના માટે ભેટ છે.",
+      "ne": "केही बेरमै यमुना फेरि सफा र निलो भएर बग्न थाली। गाईहरूले पानी पिए, माछाहरू उफ्रन थाले र केटाकेटीहरू पानीमा खेल्न थाले। कृष्ण एउटा ढुङ्गामा बसेर बाँसुरी बजाउन थाले। सफा पानी सबैका लागि उपहार हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Care for nature. Rivers, trees and animals need us to keep the water clean. And even someone who did wrong can be given a chance to do better.",
+    "mr": "निसर्गाची काळजी. नद्या, झाडे आणि प्राण्यांसाठी आपण पाणी स्वच्छ ठेवले पाहिजे. आणि चूक करणाऱ्यालाही सुधारण्याची संधी देता येते.",
+    "gu": "કુદરતની સંભાળ. નદીઓ, ઝાડ અને પ્રાણીઓ માટે આપણે પાણી ચોખ્ખું રાખવું જોઈએ. અને ભૂલ કરનારને પણ સુધરવાની તક આપી શકાય.",
+    "ne": "प्रकृतिको हेरचाह। नदी, रूख र जनावरका लागि हामीले पानी सफा राख्नुपर्छ। अनि गल्ती गर्नेलाई पनि सुध्रिने मौका दिन सकिन्छ।"
+   },
+   "wonder": {
+    "en": "Many people think of rivers as mothers. At some riverbanks, lamps are floated on the water every evening to say thank you.",
+    "mr": "अनेक लोक नद्यांना माता मानतात. काही नदीकाठांवर रोज संध्याकाळी आभार मानण्यासाठी पाण्यात दिवे सोडतात.",
+    "gu": "ઘણા લોકો નદીઓને માતા માને છે. કેટલાક નદીકિનારે રોજ સાંજે આભાર માનવા પાણીમાં દીવા તરતા મૂકવામાં આવે છે.",
+    "ne": "धेरै मानिसहरू नदीलाई आमा मान्छन्। केही नदी किनारमा हरेक साँझ धन्यवाद दिन पानीमा दियो बगाइन्छ।"
+   }
   }
  ]
 };
