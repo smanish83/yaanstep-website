@@ -37,86 +37,20 @@
    "h": 2736
   }
  ],
- "milk": [
-  {
-   "title": "File:Westmoreland Old Quilt milk glass creamer.jpg",
-   "lic": "CC0",
-   "artist": "Areku",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Westmoreland_Old_Quilt_milk_glass_creamer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Westmoreland_Old_Quilt_milk_glass_creamer.jpg"
-  },
-  {
-   "title": "File:Westmoreland Old Quilt milk glass goblets.jpg",
-   "lic": "CC0",
-   "artist": "Areku",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Westmoreland_Old_Quilt_milk_glass_goblets.jpg/960px-Westmoreland_Old_Quilt_milk_glass_goblets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Westmoreland_Old_Quilt_milk_glass_goblets.jpg"
-  },
-  {
-   "title": "File:Owl Drug milk glass cold cream container.jpg",
-   "lic": "Public domain",
-   "artist": "Owl Drug Company",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Owl_Drug_milk_glass_cold_cream_container.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Owl_Drug_milk_glass_cold_cream_container.jpg"
-  },
-  {
-   "title": "File:William Redmore Bigg (1755-1828) - A Glass of Milk - LANMS.1991.406.4 - Judges' Lodgings.jpg",
-   "lic": "Public domain",
-   "artist": "William Redmore Bigg",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/William_Redmore_Bigg_%281755-1828%29_-_A_Glass_of_Milk_-_LANMS.1991.406.4_-_Judges%27_Lodgings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:William_Redmore_Bigg_(1755-1828)_-_A_Glass_of_Milk_-_LANMS.1991.406.4_-_Judges%27_Lodgings.jpg"
-  }
- ],
- "apple": [
-  {
-   "title": "File:Tree with red apples in Barkedal 4.jpg",
-   "lic": "CC0",
-   "artist": "W.carter",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tree_with_red_apples_in_Barkedal_4.jpg/960px-Tree_with_red_apples_in_Barkedal_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tree_with_red_apples_in_Barkedal_4.jpg",
-   "w": 3283,
-   "h": 3283
-  },
-  {
-   "title": "File:Paul Ranson - Apple Tree with Red Fruit - 98.248 - Museum of Fine Arts.jpg",
-   "lic": "Public domain",
-   "artist": "Paul Ranson",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paul_Ranson_-_Apple_Tree_with_Red_Fruit_-_98.248_-_Museum_of_Fine_Arts.jpg/960px-Paul_Ranson_-_Apple_Tree_with_Red_Fruit_-_98.248_-_Museum_of_Fine_Arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Paul_Ranson_-_Apple_Tree_with_Red_Fruit_-_98.248_-_Museum_of_Fine_Arts.jpg",
-   "w": 3200,
-   "h": 2264
-  },
-  {
-   "title": "File:HK TW \u8343\u7063 Tsuen Wan shop fruit red apple August 2025 N13P 02.jpg",
-   "lic": "CC0",
-   "artist": "Wandenging Biimou",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_shop_fruit_red_apple_August_2025_N13P_02.jpg/960px-HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_shop_fruit_red_apple_August_2025_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_shop_fruit_red_apple_August_2025_N13P_02.jpg",
-   "w": 3060,
-   "h": 4080
-  },
-  {
-   "title": "File:HK TW \u8343\u7063 Tsuen Wan shop fruit red apple August 2025 N13P 01.jpg",
-   "lic": "CC0",
-   "artist": "Wandenging Biimou",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_shop_fruit_red_apple_August_2025_N13P_01.jpg/960px-HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_shop_fruit_red_apple_August_2025_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_shop_fruit_red_apple_August_2025_N13P_01.jpg",
-   "w": 4080,
-   "h": 3060
-  }
- ],
+ "milk": [],
+ "apple": [],
  "banana": [
   {
    "title": "File:Bunch of bananas on sale.jpg",
    "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bunch_of_bananas_on_sale.jpg/960px-Bunch_of_bananas_on_sale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg"
   },
   {
    "title": "File:MAL-M7c-Malaya-Japanese Occupation-10 Dollars ND (1944).jpg",
    "lic": "Public domain",
-   "artist": "National Museum of American History\n",
+   "artist": "National Museum of American History",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/MAL-M7c-Malaya-Japanese_Occupation-10_Dollars_ND_%281944%29.jpg/960px-MAL-M7c-Malaya-Japanese_Occupation-10_Dollars_ND_%281944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:MAL-M7c-Malaya-Japanese_Occupation-10_Dollars_ND_(1944).jpg"
   },
@@ -173,67 +107,30 @@
    "h": 2469
   }
  ],
- "house": [
+ "house": [],
+ "book": [],
+ "chair": [
   {
-   "title": "File:Latrobe White House cropa2.jpg",
-   "lic": "Public domain",
-   "artist": "Benjamin Henry Latrobe",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Latrobe_White_House_cropa2.jpg/960px-Latrobe_White_House_cropa2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Latrobe_White_House_cropa2.jpg"
+   "src": "The Met (Open Access)",
+   "lic": "CC0",
+   "title": "Chair",
+   "artist": "Herter Brothers",
+   "date": "1877–79",
+   "medium": "Ebonized cherry, marquetry of lighter woods, gilding",
+   "page": "https://www.metmuseum.org/art/collection/search/14430",
+   "file": "img/chair_0.jpg"
   },
   {
-   "title": "File:Brazil Nordest House interior.jpg",
+   "src": "The Met (Open Access)",
    "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Brazil_Nordest_House_interior.jpg/960px-Brazil_Nordest_House_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Brazil_Nordest_House_interior.jpg"
-  },
-  {
-   "title": "File:Old house typical of the island of Margarita.jpg",
-   "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Old_house_typical_of_the_island_of_Margarita.jpg/960px-Old_house_typical_of_the_island_of_Margarita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Old_house_typical_of_the_island_of_Margarita.jpg"
-  },
-  {
-   "title": "File:Living room of a typical rural house in northeast Brazil.jpg",
-   "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg/960px-Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg"
+   "title": "Chair",
+   "artist": "",
+   "date": "ca. 1825",
+   "medium": "Mahogany, ebony inlay",
+   "page": "https://www.metmuseum.org/art/collection/search/1658",
+   "file": "img/chair_1.jpg"
   }
  ],
- "book": [
-  {
-   "title": "File:Margaret Hamilton - restoration.jpg",
-   "lic": "Public domain",
-   "artist": "Adam Cuerden",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Margaret_Hamilton_-_restoration.jpg/960px-Margaret_Hamilton_-_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg"
-  },
-  {
-   "title": "File:Grandes Heures Anne de Bretagne Saint Marc.jpg",
-   "lic": "Public domain",
-   "artist": "Jean Bourdichon",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Grandes_Heures_Anne_de_Bretagne_Saint_Marc.jpg/960px-Grandes_Heures_Anne_de_Bretagne_Saint_Marc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Marc.jpg"
-  },
-  {
-   "title": "File:Swing into books, Book week, November 1-7, 1964.jpg",
-   "lic": "Public domain",
-   "artist": "\nBruno Munari, artist",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Swing_into_books%2C_Book_week%2C_November_1-7%2C_1964.jpg/960px-Swing_into_books%2C_Book_week%2C_November_1-7%2C_1964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Swing_into_books,_Book_week,_November_1-7,_1964.jpg"
-  },
-  {
-   "title": "File:Assamese books collection.jpg",
-   "lic": "CC0",
-   "artist": "\u09ac\u09a8\u09b6\u09cd\u09f0\u09c0 \u09b6\u09f0\u09cd\u09ae\u09be",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Assamese_books_collection.jpg/960px-Assamese_books_collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Assamese_books_collection.jpg"
-  }
- ],
- "chair": [],
  "spoon": [
   {
    "title": "File:A Brazilian family in Rio de Janeiro by Jean-Baptiste Debret 1839.jpg",
@@ -264,36 +161,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Old_English_narrow_spoon_of_silver_(Good_Housekeeping,_April_1907).png"
   }
  ],
- "ball": [
-  {
-   "title": "File:1936 Orange Bowl Classic Ball.jpg",
-   "lic": "CC0",
-   "artist": "Eoghanacht",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1936_Orange_Bowl_Classic_Ball.jpg/960px-1936_Orange_Bowl_Classic_Ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:1936_Orange_Bowl_Classic_Ball.jpg"
-  },
-  {
-   "title": "File:Betty Ford's \"Monday Night Football\" game ball, 1975.jpg",
-   "lic": "Public domain",
-   "artist": "",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Betty_Ford%27s_%22Monday_Night_Football%22_game_ball%2C_1975.jpg/960px-Betty_Ford%27s_%22Monday_Night_Football%22_game_ball%2C_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Betty_Ford%27s_%22Monday_Night_Football%22_game_ball,_1975.jpg"
-  },
-  {
-   "title": "File:1909-12-15, Actualidades, El deporte de actualidad, Una jugada interesante en un partido de foot-ball, Rivero (cropped).jpg",
-   "lic": "Public domain",
-   "artist": "Ricardo del Rivero",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/1909-12-15%2C_Actualidades%2C_El_deporte_de_actualidad%2C_Una_jugada_interesante_en_un_partido_de_foot-ball%2C_Rivero_%28cropped%29.jpg/960px-1909-12-15%2C_Actualidades%2C_El_deporte_de_actualidad%2C_Una_jugada_interesante_en_un_partido_de_foot-ball%2C_Rivero_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:1909-12-15,_Actualidades,_El_deporte_de_actualidad,_Una_jugada_interesante_en_un_partido_de_foot-ball,_Rivero_(cropped).jpg"
-  },
-  {
-   "title": "File:Inerzia di quiete e di moto.png",
-   "lic": "CC0",
-   "artist": "Salnitrum",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Inerzia_di_quiete_e_di_moto.png/960px-Inerzia_di_quiete_e_di_moto.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Inerzia_di_quiete_e_di_moto.png"
-  }
- ],
+ "ball": [],
  "car": [
   {
    "title": "File:A Brouhot car in Paris, 1910.jpg",
@@ -307,14 +175,14 @@
   {
    "title": "File:Public transport share taxi in Maracaibo city, Zulia, Venezuela.jpg",
    "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Public_transport_share_taxi_in_Maracaibo_city%2C_Zulia%2C_Venezuela.jpg/960px-Public_transport_share_taxi_in_Maracaibo_city%2C_Zulia%2C_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Public_transport_share_taxi_in_Maracaibo_city,_Zulia,_Venezuela.jpg",
    "w": 4288,
    "h": 2848
   },
   {
-   "title": "File:Auto op de Place de l'\u00c9toile, in de koplamp is de weerspiegeling van de Arc de T, Bestanddeelnr 191-0354.jpg",
+   "title": "File:Auto op de Place de l'Étoile, in de koplamp is de weerspiegeling van de Arc de T, Bestanddeelnr 191-0354.jpg",
    "lic": "CC0",
    "artist": "Willem van de Poll",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Auto_op_de_Place_de_l%27%C3%89toile%2C_in_de_koplamp_is_de_weerspiegeling_van_de_Arc_de_T%2C_Bestanddeelnr_191-0354.jpg/960px-Auto_op_de_Place_de_l%27%C3%89toile%2C_in_de_koplamp_is_de_weerspiegeling_van_de_Arc_de_T%2C_Bestanddeelnr_191-0354.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -325,7 +193,7 @@
   {
    "title": "File:Sugarloaf Cable Car viewed from Rio de Janeiro, Brazil.jpg",
    "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sugarloaf_Cable_Car_viewed_from_Rio_de_Janeiro%2C_Brazil.jpg/960px-Sugarloaf_Cable_Car_viewed_from_Rio_de_Janeiro%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Sugarloaf_Cable_Car_viewed_from_Rio_de_Janeiro,_Brazil.jpg",
    "w": 8256,
@@ -345,7 +213,7 @@
   {
    "title": "File:Domestic shorthair cat portrait in grass.jpg",
    "lic": "CC0",
-   "artist": "&lt;a href=\"https://pixnio.com/media/grey-domestic-cat-nose-mouth-whiskers\"&gt;P",
+   "artist": "P",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Domestic_shorthair_cat_portrait_in_grass.jpg/960px-Domestic_shorthair_cat_portrait_in_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Domestic_shorthair_cat_portrait_in_grass.jpg",
    "w": 5184,
@@ -374,21 +242,21 @@
   {
    "title": "File:Mixed-breed dogs in Serles.jpg",
    "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mixed-breed_dogs_in_Serles.jpg/960px-Mixed-breed_dogs_in_Serles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Mixed-breed_dogs_in_Serles.jpg"
   },
   {
-   "title": "File:P S Kr\u00f8yer 1899 - Sommeraften ved Skagens strand. Kunstneren og hans hustru.jpg",
+   "title": "File:P S Krøyer 1899 - Sommeraften ved Skagens strand. Kunstneren og hans hustru.jpg",
    "lic": "Public domain",
-   "artist": "Peder Severin Kr\u00f8yer",
+   "artist": "Peder Severin Krøyer",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg/960px-P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg"
   },
   {
    "title": "File:Dog in Chacachacare.jpg",
    "lic": "CC0",
-   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dog_in_Chacachacare.jpg/960px-Dog_in_Chacachacare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Dog_in_Chacachacare.jpg"
   },
@@ -400,7 +268,28 @@
    "page": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg"
   }
  ],
- "cow": [],
+ "cow": [
+  {
+   "src": "The Met (Open Access)",
+   "lic": "CC0",
+   "title": "[Prize Cow and Calf]",
+   "artist": "Horatio Ross",
+   "date": "ca. 1859",
+   "medium": "Salted paper print",
+   "page": "https://www.metmuseum.org/art/collection/search/288084",
+   "file": "img/cow_0.jpg"
+  },
+  {
+   "src": "Cleveland Museum of Art (Open Access)",
+   "lic": "CC0",
+   "title": "The Patient Cow",
+   "artist": "Clarence Holbrook Carter (American, 1904–2000)",
+   "date": "1928",
+   "medium": "watercolor",
+   "page": "https://clevelandart.org/art/1928.213",
+   "file": "img/cow_1.jpg"
+  }
+ ],
  "fish": [
   {
    "title": "File:Muskellunge USFWS.jpg",
@@ -508,7 +397,28 @@
    "h": 6000
   }
  ],
- "star": [],
+ "star": [
+  {
+   "src": "NASA Image and Video Library",
+   "lic": "NASA media, generally not copyrighted",
+   "title": "Hubble Admires a Youthful Globular Star Cluster",
+   "artist": "GSFC",
+   "date": "2017-12-08",
+   "medium": "photograph",
+   "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000191",
+   "file": "img/star_0.jpg"
+  },
+  {
+   "src": "NASA Image and Video Library",
+   "lic": "NASA media, generally not copyrighted",
+   "title": "Star Cluster Overshadowed by Infrared Objects",
+   "artist": "JPL",
+   "date": "2011-05-23",
+   "medium": "photograph",
+   "page": "https://images.nasa.gov/details/PIA14096",
+   "file": "img/star_1.jpg"
+  }
+ ],
  "tree": [
   {
    "title": "File:Tree with red apples in Barkedal 4.jpg",
@@ -529,7 +439,7 @@
    "h": 3080
   },
   {
-   "title": "File:Trees along the Hald S\u00f8 Viborg Commune Danemark.jpg",
+   "title": "File:Trees along the Hald Sø Viborg Commune Danemark.jpg",
    "lic": "CC0",
    "artist": "Jebulon",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Trees_along_the_Hald_S%C3%B8_Viborg_Commune_Danemark.jpg/960px-Trees_along_the_Hald_S%C3%B8_Viborg_Commune_Danemark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -547,42 +457,23 @@
    "h": 3248
   }
  ],
- "rain": [
-  {
-   "title": "File:Purple rain on roof.jpg",
-   "lic": "CC0",
-   "artist": "W.carter",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Purple_rain_on_roof.jpg/960px-Purple_rain_on_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Purple_rain_on_roof.jpg",
-   "w": 4737,
-   "h": 3078
-  },
-  {
-   "title": "File:Rain (\ube44) signature.png",
-   "lic": "Public domain",
-   "artist": "Rain (\ube44)",
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Rain_%28%EB%B9%84%29_signature.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Rain_(%EB%B9%84)_signature.png",
-   "w": 474,
-   "h": 224
-  },
-  {
-   "title": "File:Rain over Holma marina.jpg",
-   "lic": "CC0",
-   "artist": "W.carter",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rain_over_Holma_marina.jpg/960px-Rain_over_Holma_marina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rain_over_Holma_marina.jpg",
-   "w": 4925,
-   "h": 2770
-  },
-  {
-   "title": "File:Rain Night view.jpg",
-   "lic": "CC0",
-   "artist": "Darakshanehaluddin",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rain_Night_view.jpg/960px-Rain_Night_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rain_Night_view.jpg",
-   "w": 3060,
-   "h": 4080
-  }
+ "rain": [],
+ "_rejected": [
+  "File:MAL-M7c-Malaya-Japanese Occupation-10 Dollars ND (1944).jpg",
+  "File:Margaret Hamilton - restoration.jpg",
+  "File:Grandes Heures Anne de Bretagne Saint Marc.jpg",
+  "File:Latrobe White House cropa2.jpg",
+  "File:Brazil Nordest House interior.jpg",
+  "File:Westmoreland Old Quilt milk glass creamer.jpg",
+  "File:Westmoreland Old Quilt milk glass goblets.jpg",
+  "File:Purple rain on roof.jpg",
+  "File:Rain (비) signature.png",
+  "File:A Brazilian family in Rio de Janeiro by Jean-Baptiste Debret 1839.jpg",
+  "File:1936 Orange Bowl Classic Ball.jpg",
+  "File:Betty Ford's \"Monday Night Football\" game ball, 1975.jpg",
+  "File:Redear sunfish FWS 1.jpg",
+  "File:P S Krøyer 1899 - Sommeraften ved Skagens strand. Kunstneren og hans hustru.jpg",
+  "File:Paul Ranson - Apple Tree with Red Fruit - 98.248 - Museum of Fine Arts.jpg",
+  "File:Tree with red apples in Barkedal 4.jpg"
  ]
 }
