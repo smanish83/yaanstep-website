@@ -26,6 +26,13 @@ button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offs
 .langs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.langs button{font-size:1.3rem;min-height:64px}
 #chs{display:flex;flex-wrap:wrap;gap:8px}#chs button{min-height:44px;font-size:.95rem}
 dialog{border:2px solid var(--line);border-radius:16px;padding:16px;max-width:92vw;width:420px;color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.4)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 14px}.tabs button{min-height:44px;font-size:.95rem;padding:6px 12px}
+.shelf h3{margin:1.1rem 0 .4rem;font-size:1.05rem}.slist{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.scard{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px;min-height:92px}
+.scard.open{border-color:var(--teal)}.scard img{width:100%;height:auto;border-radius:10px}.scard .t{font-weight:700;line-height:1.3}.scard .c{font-size:.85rem;color:var(--muted)}
+.scard button{margin-top:auto}.fest{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0}.fest.next{border-color:var(--teal)}
+.fest .d{font-weight:700;color:var(--teal)}.fest .n{font-size:1.15rem;font-weight:700}.fest.past{opacity:.55}.tag{display:inline-block;font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--muted);margin-left:6px}
+.vlist{padding-left:1.2rem}.vlist li{margin:.5rem 0;font-size:1.1rem}.tl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}.tl span{color:var(--muted);font-size:.9rem}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -38,7 +45,15 @@ dialog{border:2px solid var(--line);border-radius:16px;padding:16px;max-width:92
 <div class="langs" id="chooselangs"></div>
 <p id="count2" style="color:var(--muted)">You can change this later in Settings.</p>
 </section>
+<section id="home" hidden>
+<h1>Yaanstep Diya</h1>
+<div class="tabs" id="tabs"></div>
+<div id="v-stories"><div id="cont"></div><div id="shelves"></div><p id="later" style="color:var(--muted)"></p></div>
+<div id="v-calendar" hidden><p id="calnote" style="color:var(--muted);font-size:.95rem"></p><div id="fests"></div></div>
+<div id="v-values" hidden><p id="valintro" style="color:var(--muted)"></p><ol class="vlist" id="vals"></ol></div>
+</section>
 <section id="app" hidden>
+<div class="row" style="justify-content:flex-start"><button id="tohome">Home</button></div>
 <h1 id="stitle"></h1>
 <h2 id="ctitle"></h2>
 <div class="page">
@@ -51,13 +66,15 @@ dialog{border:2px solid var(--line);border-radius:16px;padding:16px;max-width:92
 <p id="msg"></p>
 <h2 id="chlabel">Chapters</h2>
 <div id="chs"></div>
+<p id="morech" style="color:var(--muted)"></p>
 </section>
 <p class="note"><strong>Early preview.</strong> Story, translations and pictures were made by AI agents; the pictures are AI-generated. The story has not yet been checked against its source texts, and the Gujarati and Nepali text has not been checked by a reader of each language. Please read it with your child.</p>
 <p class="ys-version" id="ver"></p>
 </main>
-<dialog id="settings" aria-labelledby="settitle"><h2 id="settitle" style="color:var(--ink)">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><div class="row" style="justify-content:flex-end"><button id="setdone" class="primary">Done</button></div></dialog>
-<script src="assets/diya-stories.js?v=0.3.0"></script>
-<script src="assets/diya.js?v=0.3.0"></script>
+<dialog id="settings" aria-labelledby="settitle"><h2 id="settitle" style="color:var(--ink)">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row" style="justify-content:flex-start"><button id="dl">Download</button><button id="dlrm">Remove</button></div><p id="dlmsg" style="color:var(--muted)"></p><div class="row" style="justify-content:flex-end"><button id="setdone" class="primary">Done</button></div></dialog>
+<script src="assets/diya-stories.js?v=0.4.0"></script>
+<script src="assets/diya-data.js?v=0.4.0"></script>
+<script src="assets/diya.js?v=0.4.0"></script>
 <script src="assets/thanks.js" defer></script>
 </body>
 </html>
