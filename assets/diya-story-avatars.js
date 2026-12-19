@@ -369,6 +369,222 @@
     "gu": "લોકો આજે પણ દર વર્ષે બલિ રાજાનું સ્વાગત કરે છે. કેરળમાં તે ઓણમનો તહેવાર છે, ફૂલોની રંગોળી સાથે. મહારાષ્ટ્ર અને ગુજરાતમાં દિવાળી પછીનો દિવસ બલિ પ્રતિપદા છે, ત્યારે લોકો કહે છે, \"દુઃખ ટળે અને બલિનું રાજ આવે.\"",
     "ne": "मानिसहरू आज पनि हरेक वर्ष बलि राजालाई स्वागत गर्छन्। केरलमा त्यो ओणम चाड हो, फूलका रङ्गोलीसहित। महाराष्ट्र र गुजरातमा दीपावलीको भोलिपल्ट बलि प्रतिपदा हुन्छ, त्यतिबेला मानिसहरू भन्छन्, \"दुःख टरोस् र बलिको राज फर्कोस्।\""
    }
+  },
+  {
+   "title": {
+    "en": "Parashurama",
+    "mr": "परशुराम",
+    "gu": "પરશુરામ",
+    "ne": "परशुराम"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "Three kings in rich robes lead a white cow away from a hermitage while an old sage and his wife watch sadly.",
+     "text": {
+      "en": "There came a time when some kings forgot what kings are for. They took whatever they liked from people who could not stop them. They even took the cow from a quiet hermitage.",
+      "mr": "एक काळ असा आला की काही राजे राजा कशासाठी असतो तेच विसरले. जे त्यांना अडवू शकत नव्हते, त्यांच्याकडून ते हवे ते घेऊन जात. त्यांनी एका शांत आश्रमातील गायसुद्धा नेली.",
+      "gu": "એક સમય એવો આવ્યો કે કેટલાક રાજાઓ રાજા શા માટે હોય છે તે જ ભૂલી ગયા. જે તેમને રોકી શકતા નહોતા, તેમની પાસેથી તેઓ જે ગમે તે લઈ જતા. તેઓ એક શાંત આશ્રમની ગાય પણ લઈ ગયા.",
+      "ne": "एउटा समय यस्तो आयो कि केही राजाले राजा केका लागि हुन्छ भन्ने नै बिर्से। जसले उनीहरूलाई रोक्न सक्दैनथे, उनीहरूबाट जे मन लाग्यो त्यही लैजान्थे। उनीहरूले एउटा शान्त आश्रमको गाई पनि लगे।"
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "A young sage kneels in the snow before his teacher Shiva, with an axe lying beside him.",
+     "text": {
+      "en": "Vishnu came as Parashurama, the son of a sage. He studied hard with his teacher, Lord Shiva, who gave him an axe. \"Use your strength only to protect,\" said his teacher.",
+      "mr": "विष्णू परशुराम म्हणून आले, एका ऋषींचा मुलगा म्हणून. त्यांनी आपले गुरू भगवान शंकर यांच्याकडे मन लावून शिक्षण घेतले. शंकरांनी त्यांना एक परशू, म्हणजे कुऱ्हाड, दिली. गुरू म्हणाले, \"तुझी शक्ती फक्त रक्षणासाठी वापर.\"",
+      "gu": "વિષ્ણુ પરશુરામ તરીકે આવ્યા, એક ઋષિના પુત્ર તરીકે. તેમણે પોતાના ગુરુ ભગવાન શિવ પાસે મન લગાવીને વિદ્યા લીધી. શિવે તેમને એક પરશુ, એટલે કુહાડી, આપી. ગુરુએ કહ્યું, \"તારી શક્તિ ફક્ત રક્ષણ માટે વાપરજે.\"",
+      "ne": "विष्णु परशुरामका रूपमा आउनुभयो, एक ऋषिका छोरा भएर। उहाँले आफ्ना गुरु भगवान् शिवसँग मन लगाएर सिक्नुभयो। शिवले उहाँलाई एउटा परशु, अर्थात् बन्चरो, दिनुभयो। गुरुले भन्नुभयो, \"तिम्रो शक्ति रक्षाका लागि मात्र प्रयोग गर।\""
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "The sage holds up his palm to three kings while villagers stand behind him and a child peeks out.",
+     "text": {
+      "en": "Parashurama stood between the greedy kings and the people. \"Stop,\" he said. \"A king is there to care for the weak, not to take from them.\" He was not afraid of crowns.",
+      "mr": "परशुराम लोभी राजे आणि लोक यांच्या मध्ये उभे राहिले. ते म्हणाले, \"थांबा. राजा दुबळ्यांची काळजी घेण्यासाठी असतो, त्यांचे हिसकावण्यासाठी नाही.\" त्यांना मुकुटांची भीती नव्हती.",
+      "gu": "પરશુરામ લોભી રાજાઓ અને લોકોની વચ્ચે ઊભા રહ્યા. તેમણે કહ્યું, \"અટકો. રાજા નબળાની સંભાળ લેવા માટે હોય છે, તેમનું છીનવવા માટે નહીં.\" તેમને મુગટનો ડર નહોતો.",
+      "ne": "परशुराम लोभी राजा र जनताको बीचमा उभिनुभयो। उहाँले भन्नुभयो, \"रोकिऊ। राजा कमजोरको हेरचाह गर्न हुन्छ, उनीहरूको खोस्न होइन।\" उहाँलाई मुकुटको डर थिएन।"
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "The sage leads the cow back to the hermitage as the calf follows and three riders leave in the distance.",
+     "text": {
+      "en": "The unkind kings lost their power and went away. What had been taken was given back. The cow came home to her calf.",
+      "mr": "त्या अन्यायी राजांची सत्ता गेली आणि ते निघून गेले. जे हिसकावले होते ते परत मिळाले. गाय आपल्या वासराकडे घरी परतली.",
+      "gu": "એ અન્યાયી રાજાઓની સત્તા ગઈ અને તેઓ ચાલ્યા ગયા. જે છીનવાયું હતું તે પાછું મળ્યું. ગાય પોતાના વાછરડા પાસે ઘરે પાછી આવી.",
+      "ne": "ती अन्यायी राजाहरूको शक्ति गयो र उनीहरू गए। खोसिएको कुरा फिर्ता भयो। गाई आफ्नो बाछोकहाँ घर फर्की।"
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "The sage meditates on a hill above a coast with palms, rice fields and the sea, his axe lying in the grass.",
+     "text": {
+      "en": "Parashurama did not keep any of the land for himself. He gave it all away and went to the mountains to pray. People say he is still there, sitting quietly.",
+      "mr": "परशुरामांनी जमिनीचा एक तुकडाही स्वतःकडे ठेवला नाही. त्यांनी सगळे दान केले आणि ते तप करायला डोंगरावर गेले. लोक सांगतात की ते अजूनही तिथे शांत बसले आहेत.",
+      "gu": "પરશુરામે જમીનનો એક ટુકડો પણ પોતાની પાસે ન રાખ્યો. તેમણે બધું દાન કરી દીધું અને તપ કરવા ડુંગર પર ગયા. લોકો કહે છે કે તેઓ હજી ત્યાં શાંત બેઠા છે.",
+      "ne": "परशुरामले जमिनको एक टुक्रा पनि आफूसँग राख्नुभएन। उहाँले सबै दान गर्नुभयो र तपस्या गर्न पहाडतिर जानुभयो। मानिसहरू भन्छन्, उहाँ अझै त्यहीँ चुपचाप बस्नुभएको छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Be fair. If you are strong, stand up for those who are not. And do not keep for yourself what belongs to everyone.",
+    "mr": "न्यायाने वागा. तुम्ही बलवान असाल तर दुबळ्यांच्या बाजूने उभे राहा. आणि जे सगळ्यांचे आहे ते स्वतःकडे ठेवू नका.",
+    "gu": "ન્યાયથી વર્તો. તમે બળવાન હો તો નબળાના પક્ષે ઊભા રહો. અને જે સૌનું છે તે પોતાની પાસે ન રાખો.",
+    "ne": "न्यायपूर्ण होऊ। तिमी बलियो छौ भने कमजोरको पक्षमा उभिऊ। र जे सबैको हो, त्यो आफूसँग नराख।"
+   },
+   "wonder": {
+    "en": "\"Parashu\" means axe, so Parashurama is \"Rama with the axe\". People on India's west coast, from the Konkan to Kerala, tell how he threw his axe into the sea and the water drew back to make their land. The old books tell his story with many battles; we tell only this much here.",
+    "mr": "\"परशू\" म्हणजे कुऱ्हाड, म्हणून परशुराम म्हणजे \"परशू धारण करणारा राम\". कोकणापासून केरळपर्यंत पश्चिम किनाऱ्यावरचे लोक सांगतात की त्यांनी आपला परशू समुद्रात फेकला आणि समुद्र मागे हटून ही भूमी तयार झाली. जुन्या ग्रंथांत त्यांची गोष्ट अनेक लढायांसह सांगितली आहे; आम्ही इथे एवढीच सांगितली.",
+    "gu": "\"પરશુ\" એટલે કુહાડી, એટલે પરશુરામ એટલે \"પરશુ ધારણ કરનાર રામ\". કોંકણથી કેરળ સુધી પશ્ચિમ કિનારાના લોકો કહે છે કે તેમણે પોતાની પરશુ દરિયામાં ફેંકી અને દરિયો પાછો હટીને આ ભૂમિ બની. જૂના ગ્રંથોમાં તેમની વાર્તા ઘણી લડાઈઓ સાથે કહેવાઈ છે; અમે અહીં આટલી જ કહી છે.",
+    "ne": "\"परशु\" भनेको बन्चरो हो, त्यसैले परशुराम भनेको \"परशु बोक्ने राम\"। कोङ्कणदेखि केरलसम्म पश्चिमी किनारका मानिसहरू भन्छन् कि उहाँले आफ्नो परशु समुद्रमा फाल्नुभयो र समुद्र पछि हटेर यो भूमि बन्यो। पुराना ग्रन्थमा उहाँको कथा धेरै लडाइँसहित भनिएको छ; हामीले यहाँ यति मात्र भनेका छौँ।"
+   }
+  },
+  {
+   "title": {
+    "en": "Rama",
+    "mr": "राम",
+    "gu": "રામ",
+    "ne": "राम"
+   },
+   "pages": [
+    {
+     "img": "c7-p1.jpg",
+     "alt": "Prince Rama stands on a palace terrace with Sita and Lakshmana, waving to people below.",
+     "text": {
+      "en": "The seventh time, Vishnu came as Rama, prince of Ayodhya. Everyone loved him, for he was gentle, truthful and brave. With him were his wife Sita and his brother Lakshmana.",
+      "mr": "सातव्या वेळी विष्णू अयोध्येचा राजपुत्र राम म्हणून आले. सगळ्यांचे त्यांच्यावर प्रेम होते, कारण ते शांत, सत्यवचनी आणि शूर होते. त्यांच्यासोबत पत्नी सीता आणि भाऊ लक्ष्मण होते.",
+      "gu": "સાતમી વાર વિષ્ણુ અયોધ્યાના રાજકુમાર રામ તરીકે આવ્યા. સૌ તેમને ચાહતા, કારણ કે તેઓ શાંત, સત્યવાદી અને બહાદુર હતા. તેમની સાથે પત્ની સીતા અને ભાઈ લક્ષ્મણ હતાં.",
+      "ne": "सातौँ पटक विष्णु अयोध्याका राजकुमार रामका रूपमा आउनुभयो। सबैले उहाँलाई माया गर्थे, किनभने उहाँ शान्त, सत्यवादी र वीर हुनुहुन्थ्यो। उहाँसँग पत्नी सीता र भाइ लक्ष्मण थिए।"
+     }
+    },
+    {
+     "img": "c7-p2.jpg",
+     "alt": "Rama bows to his old father at the palace gate while Sita and Lakshmana wait with small bundles.",
+     "text": {
+      "en": "On the day Rama was to be made king, his father had to keep an old promise, and Rama was asked to live in the forest for fourteen years. Rama was not angry. \"A promise must be kept, Father,\" he said. Sita and Lakshmana chose to go with him.",
+      "mr": "ज्या दिवशी राम राजा होणार होते, त्याच दिवशी त्यांच्या वडिलांना एक जुने वचन पाळावे लागले, आणि रामांना चौदा वर्षे वनात राहायला सांगितले गेले. राम रागावले नाहीत. ते म्हणाले, \"बाबा, दिलेले वचन पाळायलाच हवे.\" सीता आणि लक्ष्मण स्वतःहून त्यांच्यासोबत निघाले.",
+      "gu": "જે દિવસે રામ રાજા બનવાના હતા, તે જ દિવસે તેમના પિતાએ એક જૂનું વચન પાળવું પડ્યું, અને રામને ચૌદ વર્ષ વનમાં રહેવાનું કહેવાયું. રામ ગુસ્સે ન થયા. તેમણે કહ્યું, \"પિતાજી, આપેલું વચન પાળવું જ જોઈએ.\" સીતા અને લક્ષ્મણ પોતાની મરજીથી તેમની સાથે ગયાં.",
+      "ne": "जुन दिन राम राजा बन्नुपर्ने थियो, त्यही दिन उहाँका बुबाले एउटा पुरानो वचन निभाउनुपर्‍यो, र रामलाई चौध वर्ष वनमा बस्न भनियो। राम रिसाउनुभएन। उहाँले भन्नुभयो, \"बुबा, दिएको वचन निभाउनै पर्छ।\" सीता र लक्ष्मण आफ्नै इच्छाले उहाँसँग गए।"
+     }
+    },
+    {
+     "img": "c7-p3.jpg",
+     "alt": "In the forest Rama sits with an old woman offering berries, Sita feeds a deer and Lakshmana carries firewood.",
+     "text": {
+      "en": "In the forest they lived simply and were kind to everyone they met: sages, boatmen, birds and deer. An old woman named Shabari offered Rama berries, and he ate them with joy.",
+      "mr": "वनात ते साधेपणाने राहिले आणि भेटलेल्या प्रत्येकाशी प्रेमाने वागले: ऋषी, नावाडी, पक्षी आणि हरणे. शबरी नावाच्या एका वृद्ध स्त्रीने रामांना बोरे दिली, आणि त्यांनी ती आनंदाने खाल्ली.",
+      "gu": "વનમાં તેઓ સાદાઈથી રહ્યાં અને જે મળે તે સૌની સાથે પ્રેમથી વર્ત્યાં: ઋષિઓ, નાવિકો, પંખીઓ અને હરણ. શબરી નામની એક વૃદ્ધ સ્ત્રીએ રામને બોર આપ્યાં, અને તેમણે તે આનંદથી ખાધાં.",
+      "ne": "वनमा उहाँहरू सादा जीवन बाँच्नुभयो र भेटिएका सबैसँग दयालु हुनुभयो: ऋषि, माझी, चरा र मृग। शबरी नामकी एक वृद्ध महिलाले रामलाई बयर दिइन्, र उहाँले खुसीले खानुभयो।"
+     }
+    },
+    {
+     "img": "c7-p4.jpg",
+     "alt": "Hanuman kneels with folded hands before Rama while other vanaras and a bear watch.",
+     "text": {
+      "en": "When trouble came and Sita was carried far away, Rama found true friends. Hanuman and the forest people helped him search, build a bridge across the sea and bring her home.",
+      "mr": "संकट आले आणि सीतेला दूर नेले गेले, तेव्हा रामांना खरे मित्र मिळाले. हनुमान आणि वनातील लोकांनी त्यांना शोध घ्यायला, समुद्रावर पूल बांधायला आणि सीतेला परत आणायला मदत केली.",
+      "gu": "મુશ્કેલી આવી અને સીતાને દૂર લઈ જવાયાં, ત્યારે રામને સાચા મિત્રો મળ્યા. હનુમાન અને વનના લોકોએ તેમને શોધવામાં, દરિયા પર પુલ બાંધવામાં અને સીતાને પાછાં લાવવામાં મદદ કરી.",
+      "ne": "सङ्कट आयो र सीतालाई टाढा लगियो, त्यतिबेला रामले साँचा साथी पाउनुभयो। हनुमान र वनका मानिसहरूले उहाँलाई खोज्न, समुद्रमा पुल बनाउन र सीतालाई घर ल्याउन सहयोग गरे।"
+     }
+    },
+    {
+     "img": "c7-p5.jpg",
+     "alt": "At night Rama, Sita and Lakshmana walk through a city gate lit by rows of oil lamps as people cheer.",
+     "text": {
+      "en": "After fourteen years they came home. The people of Ayodhya lit a lamp in every window to welcome them. We still light those lamps every year. That night is Diwali.",
+      "mr": "चौदा वर्षांनी ते घरी परतले. अयोध्येच्या लोकांनी त्यांच्या स्वागतासाठी प्रत्येक खिडकीत दिवा लावला. ते दिवे आपण आजही दर वर्षी लावतो. ती रात्र म्हणजे दिवाळी.",
+      "gu": "ચૌદ વર્ષ પછી તેઓ ઘરે પાછાં આવ્યાં. અયોધ્યાના લોકોએ તેમના સ્વાગત માટે દરેક બારીમાં દીવો મૂક્યો. એ દીવા આપણે આજે પણ દર વર્ષે પ્રગટાવીએ છીએ. એ રાત એટલે દિવાળી.",
+      "ne": "चौध वर्षपछि उहाँहरू घर फर्कनुभयो। अयोध्याका मानिसहरूले उहाँहरूको स्वागतमा हरेक झ्यालमा दियो बाले। ती दियो हामी आज पनि हरेक वर्ष बाल्छौँ। त्यो रात दीपावली हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Do your duty and keep your promises, even when it is hard, and stay kind while you do it.",
+    "mr": "आपले कर्तव्य करा आणि दिलेली वचने पाळा, अवघड असले तरी, आणि ते करताना प्रेमळ राहा.",
+    "gu": "પોતાની ફરજ બજાવો અને આપેલાં વચન પાળો, અઘરું હોય તોય, અને તે કરતી વખતે પ્રેમાળ રહો.",
+    "ne": "आफ्नो कर्तव्य गर र दिएको वचन निभाऊ, गाह्रो भए पनि, र त्यसो गर्दा दयालु रहू।"
+   },
+   "wonder": {
+    "en": "This is only a tiny piece of a very long story called the Ramayana. Sita's home, Janakpur, is in Nepal, and people there celebrate her wedding to Rama every year. The full story, \"The Journey of Rama\", is coming here soon.",
+    "mr": "हा रामायण नावाच्या खूप मोठ्या गोष्टीचा एक छोटासा भाग आहे. सीतेचे माहेर जनकपूर नेपाळमध्ये आहे, आणि तिथले लोक दर वर्षी राम-सीतेचा विवाह साजरा करतात. पूर्ण गोष्ट लवकरच इथे येणार आहे.",
+    "gu": "આ રામાયણ નામની બહુ લાંબી વાર્તાનો એક નાનકડો ભાગ છે. સીતાનું પિયર જનકપુર નેપાળમાં છે, અને ત્યાંના લોકો દર વર્ષે રામ-સીતાનો વિવાહ ઊજવે છે. આખી વાર્તા ટૂંક સમયમાં અહીં આવશે.",
+    "ne": "यो रामायण नामको धेरै लामो कथाको एउटा सानो अंश हो। सीताको माइती जनकपुर नेपालमा छ, र त्यहाँका मानिसले हरेक वर्ष राम-सीताको विवाह मनाउँछन्। पूरा कथा चाँडै यहाँ आउँदै छ।"
+   }
+  },
+  {
+   "title": {
+    "en": "Krishna",
+    "mr": "कृष्ण",
+    "gu": "કૃષ્ણ",
+    "ne": "कृष्ण"
+   },
+   "pages": [
+    {
+     "img": "c8-p1.jpg",
+     "alt": "A man wades through a stormy river holding a basket with a baby above his head, sheltered by a many-headed serpent.",
+     "text": {
+      "en": "The eighth time, Vishnu came as Krishna. On a stormy night the baby was carried safely across the river to the village of Gokul, where Yashoda and Nanda brought him up with love.",
+      "mr": "आठव्या वेळी विष्णू कृष्ण म्हणून आले. एका वादळी रात्री त्या बाळाला नदी ओलांडून सुखरूप गोकुळात नेले गेले. तिथे यशोदा आणि नंद यांनी त्याला प्रेमाने वाढवले.",
+      "gu": "આઠમી વાર વિષ્ણુ કૃષ્ણ તરીકે આવ્યા. એક તોફાની રાતે એ બાળકને નદી પાર કરાવીને સલામત ગોકુળ લઈ જવાયું. ત્યાં યશોદા અને નંદે તેને પ્રેમથી ઉછેર્યો.",
+      "ne": "आठौँ पटक विष्णु कृष्णका रूपमा आउनुभयो। एउटा आँधीबेहरीको रात त्यो शिशुलाई नदी तारेर सुरक्षित गोकुल पुर्‍याइयो। त्यहाँ यशोदा र नन्दले उसलाई मायाले हुर्काए।"
+     }
+    },
+    {
+     "img": "c8-p2.jpg",
+     "alt": "Little Krishna sits with his friends sharing butter from a pot while a monkey joins in.",
+     "text": {
+      "en": "Little Krishna was full of fun. He loved butter, and he loved his friends even more. Whatever he found, he shared, even with the monkeys.",
+      "mr": "छोटा कृष्ण फार खोडकर होता. त्याला लोणी आवडे, आणि त्याहूनही जास्त त्याचे मित्र आवडत. जे मिळे ते तो वाटून खाई, अगदी माकडांनाही देई.",
+      "gu": "નાનો કૃષ્ણ બહુ તોફાની હતો. તેને માખણ ગમતું, અને તેનાથીય વધારે તેના મિત્રો ગમતા. જે મળે તે તે વહેંચીને ખાતો, વાંદરાઓને પણ આપતો.",
+      "ne": "सानो कृष्ण साह्रै चकचके थियो। उसलाई नौनी मन पर्थ्यो, र त्योभन्दा बढी आफ्ना साथी मन पर्थे। जे पायो त्यही बाँडेर खान्थ्यो, बाँदरलाई पनि दिन्थ्यो।"
+     }
+    },
+    {
+     "img": "c8-p3.jpg",
+     "alt": "Krishna holds a green hill above his head like an umbrella while villagers and cows shelter beneath it.",
+     "text": {
+      "en": "When a great storm came, Krishna lifted Govardhan hill like an umbrella, and the whole village, cows and all, stood safe and dry beneath it.",
+      "mr": "मोठे वादळ आले तेव्हा कृष्णाने गोवर्धन पर्वत छत्रीसारखा उचलला, आणि सगळे गाव, गाई-वासरांसकट, त्याच्याखाली सुखरूप आणि कोरडे राहिले.",
+      "gu": "મોટું તોફાન આવ્યું ત્યારે કૃષ્ણે ગોવર્ધન પર્વત છત્રીની જેમ ઊંચક્યો, અને આખું ગામ, ગાયો સાથે, તેની નીચે સલામત અને કોરું રહ્યું.",
+      "ne": "ठूलो आँधी आउँदा कृष्णले गोवर्धन पर्वत छाताजस्तै उचाल्यो, र सारा गाउँ, गाईवस्तुसहित, त्यसमुनि सुरक्षित र ओभानो रह्यो।"
+     }
+    },
+    {
+     "img": "c8-p4.jpg",
+     "alt": "Grown-up Krishna runs down palace steps with open arms to greet a poor man in patched clothes.",
+     "text": {
+      "en": "Krishna grew up to be a king, but he never forgot a friend. When poor Sudama came to visit, Krishna ran down the steps to hug him.",
+      "mr": "कृष्ण मोठा होऊन राजा झाला, पण तो मित्राला कधीच विसरला नाही. गरीब सुदामा भेटायला आला, तेव्हा कृष्ण पायऱ्या उतरून धावत त्याला भेटायला गेला.",
+      "gu": "કૃષ્ણ મોટો થઈને રાજા બન્યો, પણ તે મિત્રને કદી ભૂલ્યો નહીં. ગરીબ સુદામા મળવા આવ્યો, ત્યારે કૃષ્ણ પગથિયાં ઊતરીને દોડતો તેને ભેટવા ગયો.",
+      "ne": "कृष्ण हुर्केर राजा भयो, तर उसले साथीलाई कहिल्यै बिर्सेन। गरिब सुदामा भेट्न आउँदा कृष्ण सिँढी ओर्लेर दौडँदै उसलाई अँगालो हाल्न गयो।"
+     }
+    },
+    {
+     "img": "c8-p5.jpg",
+     "alt": "Krishna stands in a golden chariot with white horses and speaks to a worried prince sitting behind him.",
+     "text": {
+      "en": "Later, when his friend Arjuna was worried and did not know what was right, Krishna drove his chariot and gave him wise advice: \"Do what is right, do your best, and do not worry about the reward.\"",
+      "mr": "पुढे त्याचा मित्र अर्जुन चिंतेत होता आणि योग्य काय ते त्याला कळत नव्हते. तेव्हा कृष्णाने त्याचा रथ हाकला आणि त्याला शहाणा सल्ला दिला: \"जे योग्य आहे ते कर, मनापासून कर, आणि फळाची चिंता करू नकोस.\"",
+      "gu": "આગળ જતાં તેનો મિત્ર અર્જુન ચિંતામાં હતો અને સાચું શું છે તે તેને સમજાતું નહોતું. ત્યારે કૃષ્ણે તેનો રથ હાંક્યો અને તેને ડાહી સલાહ આપી: \"જે સાચું છે તે કર, દિલથી કર, અને ફળની ચિંતા ન કર.\"",
+      "ne": "पछि उसका साथी अर्जुन चिन्तित थिए र ठीक के हो भन्ने बुझिरहेका थिएनन्। त्यतिबेला कृष्णले उनको रथ हाँके र बुद्धिमानी सल्लाह दिए: \"जे ठीक छ त्यही गर, मन लगाएर गर, र फलको चिन्ता नगर।\""
+     }
+    }
+   ],
+   "learn": {
+    "en": "Love your friends, share what you have, and do what is right without worrying about a reward.",
+    "mr": "मित्रांवर प्रेम करा, जे आहे ते वाटून घ्या, आणि फळाची चिंता न करता जे योग्य आहे ते करा.",
+    "gu": "મિત્રોને ચાહો, જે હોય તે વહેંચો, અને ફળની ચિંતા કર્યા વિના જે સાચું છે તે કરો.",
+    "ne": "साथीलाई माया गर, जे छ त्यो बाँड, र फलको चिन्ता नगरी जे ठीक छ त्यही गर।"
+   },
+   "wonder": {
+    "en": "Krishna's advice to Arjuna is a famous book called the Bhagavad Gita. You can read more of his childhood in \"Little Krishna\". His birthday, Janmashtami, is kept with songs, swings and pots of butter.",
+    "mr": "कृष्णाने अर्जुनाला दिलेला सल्ला म्हणजे भगवद्गीता हा प्रसिद्ध ग्रंथ. त्याच्या बालपणाच्या आणखी गोष्टी \"बाळकृष्ण\" मध्ये वाचा. त्याचा जन्मदिवस, गोकुळाष्टमी, गाणी, झोपाळे आणि दहीहंडीने साजरा होतो.",
+    "gu": "કૃષ્ણે અર્જુનને આપેલી સલાહ એટલે ભગવદ્ ગીતા નામનો પ્રખ્યાત ગ્રંથ. તેના બાળપણની વધુ વાતો \"બાળકૃષ્ણ\" માં વાંચો. તેનો જન્મદિવસ, જન્માષ્ટમી, ગીતો, હીંચકા અને મટકીથી ઊજવાય છે.",
+    "ne": "कृष्णले अर्जुनलाई दिएको सल्लाह भगवद्गीता नामको प्रसिद्ध ग्रन्थ हो। उसको बाल्यकालका थप कथा \"बालकृष्ण\" मा पढ। उसको जन्मदिन, कृष्ण जन्माष्टमी, भजन, झुला र दहीका भाँडासँग मनाइन्छ।"
+   }
   }
  ]
 };
