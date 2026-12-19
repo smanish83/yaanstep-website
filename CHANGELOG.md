@@ -32,6 +32,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.11.0** (19 Dec 2026): the Little Krishna story is complete: chapters 5 (The Hill Like an Umbrella) and 6 (Sudama's Handful of Rice), ten pictures, four languages. Six chapters, thirty pictures in the story.
 - **0.10.0** (19 Dec 2026): Little Krishna chapters 3 (The World in a Small Mouth) and 4 (The Snake in the River), ten pictures, four languages.
 - **0.9.0** (19 Dec 2026): a second story opens: Little Krishna, chapters 1 (A Baby Crosses the River) and 2 (The Butter Thief), ten pictures, four languages. Janmashtami in the calendar links to it.
 - **0.8.1** (19 Dec 2026): the app can now hold more than one story; each story remembers its own last page. No visible change yet.

@@ -297,8 +297,153 @@
     "gu": "ઘણા લોકો નદીઓને માતા માને છે. કેટલાક નદીકિનારે રોજ સાંજે આભાર માનવા પાણીમાં દીવા તરતા મૂકવામાં આવે છે.",
     "ne": "धेरै मानिसहरू नदीलाई आमा मान्छन्। केही नदी किनारमा हरेक साँझ धन्यवाद दिन पानीमा दियो बगाइन्छ।"
    }
+  },
+  {
+   "title": {
+    "en": "The Hill Like an Umbrella",
+    "mr": "छत्रीसारखा डोंगर",
+    "gu": "છત્રી જેવો પર્વત",
+    "ne": "छाताजस्तो पहाड"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "Villagers lay flowers and food at the foot of a green hill while little Krishna points to it beside Nanda.",
+     "text": {
+      "en": "Near Gokul stood a green hill called Govardhan. \"This hill gives our cows grass and gives us water,\" said Krishna. \"Let us thank it.\" So the whole village brought flowers and food to say thank you.",
+      "mr": "गोकुळाजवळ गोवर्धन नावाचा एक हिरवागार डोंगर होता. कृष्ण म्हणाला, \"हा डोंगर आपल्या गाईंना चारा देतो आणि आपल्याला पाणी देतो. चला, त्याचे आभार मानू.\" मग सारे गाव फुले आणि नैवेद्य घेऊन आभार मानायला आले.",
+      "gu": "ગોકુળ પાસે ગોવર્ધન નામનો એક લીલોછમ પર્વત હતો. કૃષ્ણે કહ્યું, \"આ પર્વત આપણી ગાયોને ઘાસ આપે છે અને આપણને પાણી આપે છે. ચાલો, તેનો આભાર માનીએ.\" એટલે આખું ગામ ફૂલ અને ભોજન લઈને આભાર માનવા આવ્યું.",
+      "ne": "गोकुल नजिकै गोवर्धन नामको एउटा हरियो पहाड थियो। कृष्णले भने, \"यो पहाडले हाम्रा गाईलाई घाँस दिन्छ र हामीलाई पानी दिन्छ। आऊ, यसलाई धन्यवाद दिऔँ।\" त्यसैले सारा गाउँ फूल र खाना लिएर धन्यवाद दिन आयो।"
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "Rain pours on the village under dark clouds; worried villagers hurry while Krishna looks calmly at the hill.",
+     "text": {
+      "en": "Then a great storm came. Dark clouds covered the sky. Rain poured, wind howled and water rushed between the huts. \"Where can we go?\" cried the people. Krishna looked at the hill.",
+      "mr": "मग एक मोठे वादळ आले. आकाश काळ्या ढगांनी भरून गेले. मुसळधार पाऊस पडू लागला, वारा घोंगावू लागला आणि झोपड्यांमधून पाणी वाहू लागले. लोक ओरडले, \"आता कुठे जायचे?\" कृष्णाने डोंगराकडे पाहिले.",
+      "gu": "પછી એક મોટું તોફાન આવ્યું. આકાશ કાળાં વાદળોથી ઢંકાઈ ગયું. મુશળધાર વરસાદ પડ્યો, પવન ફૂંકાયો અને ઝૂંપડીઓ વચ્ચે પાણી વહેવા લાગ્યું. લોકોએ બૂમ પાડી, \"હવે ક્યાં જઈએ?\" કૃષ્ણે પર્વત તરફ જોયું.",
+      "ne": "त्यसपछि एउटा ठूलो आँधी आयो। आकाश कालो बादलले ढाकियो। मुसलधारे पानी पर्न थाल्यो, हावा हुरुरु चल्यो र झुपडीहरूका बीचबाट पानी बग्न थाल्यो। मानिसहरू कराए, \"अब कहाँ जाने?\" कृष्णले पहाडतिर हेरे।"
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "Little Krishna holds a whole green hill above his head on one finger as villagers and cows run underneath.",
+     "text": {
+      "en": "Little Krishna walked to Govardhan and lifted the whole hill, up and up, on the tip of his little finger. \"Come under!\" he called. \"There is room for everyone.\"",
+      "mr": "छोटा कृष्ण गोवर्धनाजवळ गेला आणि त्याने अख्खा डोंगर आपल्या करंगळीच्या टोकावर वर, आणखी वर उचलला. तो ओरडून म्हणाला, \"खाली या! इथे सगळ्यांसाठी जागा आहे.\"",
+      "gu": "નાનો કૃષ્ણ ગોવર્ધન પાસે ગયો અને તેણે આખો પર્વત પોતાની ટચલી આંગળીના ટેરવા પર ઊંચો, હજી ઊંચો ઉપાડ્યો. તેણે બૂમ પાડી, \"નીચે આવી જાઓ! અહીં બધા માટે જગ્યા છે.\"",
+      "ne": "सानो कृष्ण गोवर्धनछेउ गए र सिङ्गो पहाडलाई आफ्नो कान्छी औँलाको टुप्पोमा माथि, अझ माथि उचाले। उनले बोलाए, \"तल आऊ! यहाँ सबैका लागि ठाउँ छ।\""
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "Under the lifted hill the whole village sits together with lamps, food and cows while rain falls outside.",
+     "text": {
+      "en": "People, cows, calves and dogs all hurried under the hill. For seven days and seven nights the rain fell, and for seven days Krishna held the hill. Underneath, everyone stayed warm, dry and together.",
+      "mr": "माणसे, गाई, वासरे आणि कुत्रे सगळे धावत डोंगराखाली आले. सात दिवस आणि सात रात्री पाऊस पडत राहिला आणि सात दिवस कृष्णाने डोंगर धरून ठेवला. खाली सगळे उबदार, कोरडे आणि एकत्र राहिले.",
+      "gu": "માણસો, ગાયો, વાછરડાં અને કૂતરાં બધાં દોડીને પર્વત નીચે આવી ગયાં. સાત દિવસ અને સાત રાત વરસાદ પડતો રહ્યો અને સાત દિવસ કૃષ્ણે પર્વત પકડી રાખ્યો. નીચે બધાં હૂંફાળાં, કોરાં અને સાથે રહ્યાં.",
+      "ne": "मानिस, गाई, बाच्छा र कुकुर सबै हतारिँदै पहाडमुनि आए। सात दिन र सात रात पानी परिरह्यो र सात दिनसम्म कृष्णले पहाड समातिराखे। मुनि सबै न्याना, सुक्खा र सँगै रहे।"
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "A rainbow arches over the hill as cheering villagers lift little Krishna on their shoulders.",
+     "text": {
+      "en": "At last the clouds drifted away and a rainbow shone. Krishna set the hill gently back in its place. The village cheered. When someone needs help, we help, and we do it with a smile.",
+      "mr": "शेवटी ढग निघून गेले आणि इंद्रधनुष्य उमटले. कृष्णाने डोंगर हळूच पुन्हा जागेवर ठेवला. सारे गाव आनंदाने जल्लोष करू लागले. कोणाला मदत हवी असेल तर आपण मदत करतो, आणि तीही हसतमुखाने.",
+      "gu": "આખરે વાદળો વિખેરાઈ ગયાં અને મેઘધનુષ ખીલ્યું. કૃષ્ણે પર્વતને હળવેથી પાછો તેની જગ્યાએ મૂક્યો. આખું ગામ હર્ષથી ઝૂમી ઊઠ્યું. કોઈને મદદની જરૂર હોય તો આપણે મદદ કરીએ, અને તે પણ હસતા મોઢે.",
+      "ne": "अन्तमा बादल हटे र इन्द्रेणी देखियो। कृष्णले पहाडलाई बिस्तारै फेरि आफ्नै ठाउँमा राखे। सारा गाउँ खुसीले कराउन थाल्यो। कसैलाई सहयोग चाहिँदा हामी सहयोग गर्छौँ, त्यो पनि मुस्कुराउँदै।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Helping those in need. Krishna used his strength to keep everyone safe. We are thankful to nature too, for the hills, rain and cows that care for us.",
+    "mr": "गरजूंना मदत करणे. कृष्णाने आपली शक्ती सगळ्यांना सुरक्षित ठेवण्यासाठी वापरली. आपली काळजी घेणाऱ्या डोंगर, पाऊस आणि गाईंचेही आपण आभारी असावे.",
+    "gu": "જરૂરિયાતમંદને મદદ કરવી. કૃષ્ણે પોતાની શક્તિ બધાને સલામત રાખવા વાપરી. આપણી સંભાળ રાખતા પર્વત, વરસાદ અને ગાયોના પણ આપણે આભારી રહીએ.",
+    "ne": "खाँचोमा परेकालाई सहयोग गर्नु। कृष्णले आफ्नो शक्ति सबैलाई सुरक्षित राख्न प्रयोग गरे। हाम्रो हेरचाह गर्ने पहाड, वर्षा र गाईप्रति पनि हामी कृतज्ञ हुनुपर्छ।"
+   },
+   "wonder": {
+    "en": "The day after Diwali, many families make a small hill of food or earth and give thanks, remembering Govardhan. The day is called Govardhan Puja or Annakut.",
+    "mr": "दिवाळीच्या दुसऱ्या दिवशी अनेक कुटुंबे गोवर्धनाची आठवण म्हणून अन्नाचा किंवा मातीचा छोटा डोंगर करून त्याची पूजा करतात. या दिवसाला गोवर्धन पूजा किंवा अन्नकूट म्हणतात.",
+    "gu": "દિવાળીના બીજા દિવસે ઘણા પરિવારો ગોવર્ધનની યાદમાં અન્નનો કે માટીનો નાનો પર્વત બનાવીને તેની પૂજા કરે છે. આ દિવસને ગોવર્ધન પૂજા કે અન્નકૂટ કહે છે.",
+    "ne": "तिहारमा धेरै परिवारले गोवर्धनको सम्झनामा गोबर वा माटोको सानो पहाड बनाएर पूजा गर्छन्। यस दिनलाई गोवर्धन पूजा भनिन्छ।"
+   }
+  },
+  {
+   "title": {
+    "en": "Sudama's Handful of Rice",
+    "mr": "सुदाम्याचे मूठभर पोहे",
+    "gu": "સુદામાના મુઠ્ઠીભર તાંદુલ",
+    "ne": "सुदामाको एक मुठी चिउरा"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "Outside a small hut Sudama's wife hands him a little cloth bundle, with their two children beside her; a far city shines by the sea.",
+     "text": {
+      "en": "Many years passed. Krishna grew up and became a king in the golden city of Dwarka. His school friend Sudama was very poor. \"Go and see your friend,\" said Sudama's wife. She tied a little flattened rice in a cloth as a gift. It was all they had.",
+      "mr": "खूप वर्षे गेली. कृष्ण मोठा झाला आणि सोन्याच्या द्वारकेचा राजा झाला. त्याचा शाळेतला मित्र सुदामा फार गरीब होता. सुदाम्याची पत्नी म्हणाली, \"तुमच्या मित्राला भेटून या.\" तिने भेट म्हणून थोडेसे पोहे एका कापडात बांधून दिले. त्यांच्याकडे तेवढेच होते.",
+      "gu": "ઘણાં વર્ષો વીતી ગયાં. કૃષ્ણ મોટા થયા અને સોનાની નગરી દ્વારકાના રાજા બન્યા. તેમનો શાળાનો મિત્ર સુદામા બહુ ગરીબ હતો. સુદામાની પત્નીએ કહ્યું, \"તમારા મિત્રને મળી આવો.\" તેણે ભેટ તરીકે થોડા તાંદુલ કપડામાં બાંધી આપ્યા. તેમની પાસે બસ એટલું જ હતું.",
+      "ne": "धेरै वर्ष बिते। कृष्ण ठूला भए र सुनको सहर द्वारकाका राजा बने। उनका विद्यालयका साथी सुदामा धेरै गरिब थिए। सुदामाकी पत्नीले भनिन्, \"आफ्नो साथीलाई भेटेर आउनुहोस्।\" उनले उपहारका लागि अलिकति चिउरा कपडामा बाँधिदिइन्। उनीहरूसँग त्यति मात्र थियो।"
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "King Krishna runs down the palace steps with open arms toward shy Sudama.",
+     "text": {
+      "en": "Sudama walked for many days. At the palace gate he felt shy in his old clothes. But Krishna saw him from far away and came running. \"Sudama! My dear friend!\" he cried, and hugged him.",
+      "mr": "सुदामा खूप दिवस चालत राहिला. राजवाड्याच्या दारात आपल्या जुन्या कपड्यांमुळे त्याला संकोच वाटला. पण कृष्णाने त्याला दुरूनच पाहिले आणि तो धावत आला. \"सुदामा! माझ्या प्रिय मित्रा!\" असे म्हणत त्याने त्याला मिठी मारली.",
+      "gu": "સુદામા ઘણા દિવસ ચાલ્યા. મહેલના દરવાજે પોતાનાં જૂનાં કપડાંને લીધે તેમને સંકોચ થયો. પણ કૃષ્ણે તેમને દૂરથી જ જોયા અને દોડતા આવ્યા. \"સુદામા! મારા વહાલા મિત્ર!\" કહીને તેમને ભેટી પડ્યા.",
+      "ne": "सुदामा धेरै दिन हिँडे। दरबारको ढोकामा आफ्ना पुराना लुगाका कारण उनलाई सङ्कोच लाग्यो। तर कृष्णले उनलाई टाढैबाट देखे र दौडेर आए। \"सुदामा! मेरो प्यारो साथी!\" भन्दै उनलाई अँगालो हाले।"
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "In the palace King Krishna kneels and washes Sudama's feet in a golden bowl.",
+     "text": {
+      "en": "Krishna led Sudama inside and gave him the best seat. Then the king knelt down and washed his friend's tired, dusty feet with his own hands. Sudama's eyes filled with tears.",
+      "mr": "कृष्णाने सुदाम्याला आत नेले आणि सर्वांत चांगल्या आसनावर बसवले. मग राजाने स्वतः गुडघ्यावर बसून आपल्या मित्राचे थकलेले, धुळीने माखलेले पाय स्वतःच्या हातांनी धुतले. सुदाम्याच्या डोळ्यांत पाणी आले.",
+      "gu": "કૃષ્ણ સુદામાને અંદર લઈ ગયા અને સૌથી સારા આસન પર બેસાડ્યા. પછી રાજાએ પોતે ઘૂંટણિયે બેસીને મિત્રના થાકેલા, ધૂળવાળા પગ પોતાના હાથે ધોયા. સુદામાની આંખોમાં આંસુ આવી ગયાં.",
+      "ne": "कृष्णले सुदामालाई भित्र लगे र सबैभन्दा राम्रो आसनमा बसाले। त्यसपछि राजाले आफैँ घुँडा टेकेर साथीका थाकेका, धुलाम्मे खुट्टा आफ्नै हातले धोइदिए। सुदामाका आँखा रसाए।"
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "Krishna happily eats flattened rice from Sudama's little bundle as Sudama watches in surprise.",
+     "text": {
+      "en": "\"What did you bring me?\" asked Krishna. Sudama tried to hide his small bundle. Krishna opened it, found the rice and ate a handful. \"Delicious!\" he said. \"A gift given with love is the best gift of all.\"",
+      "mr": "कृष्णाने विचारले, \"माझ्यासाठी काय आणलेस?\" सुदाम्याने आपली छोटी पुरचुंडी लपवायचा प्रयत्न केला. कृष्णाने ती उघडली, पोहे पाहिले आणि मूठभर खाल्ले. तो म्हणाला, \"किती गोड! प्रेमाने दिलेली भेट हीच सर्वांत मोठी भेट.\"",
+      "gu": "કૃષ્ણે પૂછ્યું, \"મારા માટે શું લાવ્યા?\" સુદામાએ પોતાની નાની પોટલી સંતાડવાનો પ્રયત્ન કર્યો. કૃષ્ણે તે ખોલી, તાંદુલ જોયા અને મુઠ્ઠી ભરીને ખાધા. તેમણે કહ્યું, \"કેટલા મીઠા! પ્રેમથી આપેલી ભેટ એ જ સૌથી મોટી ભેટ.\"",
+      "ne": "कृष्णले सोधे, \"मेरा लागि के ल्यायौ?\" सुदामाले आफ्नो सानो पोको लुकाउन खोजे। कृष्णले त्यो खोले, चिउरा देखे र एक मुठी खाए। उनले भने, \"कति मीठो! मायाले दिएको उपहार नै सबैभन्दा ठूलो उपहार हो।\""
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "Sudama stands with folded hands before a good house where his wife and children run to meet him.",
+     "text": {
+      "en": "Sudama never asked for anything. But when he reached home, his family had a good house, food and a cow. Krishna had quietly taken care of them. That is what true friends do.",
+      "mr": "सुदाम्याने काहीच मागितले नाही. पण तो घरी पोहोचला तेव्हा त्याच्या कुटुंबाकडे चांगले घर, अन्न आणि एक गाय होती. कृष्णाने न बोलता त्यांची काळजी घेतली होती. खरे मित्र असेच असतात.",
+      "gu": "સુદામાએ કશું માગ્યું નહીં. પણ તે ઘરે પહોંચ્યા ત્યારે તેમના પરિવાર પાસે સારું ઘર, અન્ન અને એક ગાય હતી. કૃષ્ણે કશું બોલ્યા વગર તેમની સંભાળ લીધી હતી. સાચા મિત્રો આવા જ હોય છે.",
+      "ne": "सुदामाले केही मागेनन्। तर उनी घर पुग्दा उनको परिवारसँग राम्रो घर, खाना र एउटा गाई थियो। कृष्णले केही नभनी उनीहरूको हेरचाह गरेका थिए। साँचो साथीहरू यस्तै हुन्छन्।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Friendship and gratitude. A true friend does not care if you are rich or poor. And the size of a gift does not matter; the love in it does.",
+    "mr": "मैत्री आणि कृतज्ञता. खरा मित्र तुम्ही श्रीमंत आहात की गरीब हे पाहत नाही. आणि भेट किती मोठी आहे हे महत्त्वाचे नसते; त्यातले प्रेम महत्त्वाचे असते.",
+    "gu": "મિત્રતા અને કૃતજ્ઞતા. સાચો મિત્ર તમે અમીર છો કે ગરીબ તે જોતો નથી. અને ભેટ કેટલી મોટી છે તે મહત્ત્વનું નથી; તેમાં રહેલો પ્રેમ મહત્ત્વનો છે.",
+    "ne": "मित्रता र कृतज्ञता। साँचो साथीले तिमी धनी छौ कि गरिब भनेर हेर्दैन। अनि उपहार कति ठूलो छ भन्ने कुरा महत्त्वपूर्ण होइन; त्यसमा भएको माया महत्त्वपूर्ण हो।"
+   },
+   "wonder": {
+    "en": "People still call a small gift given with great love \"Sudama's rice\". Pilgrims visit Dwarka in Gujarat, and Porbandar, which people say was Sudama's home.",
+    "mr": "प्रेमाने दिलेल्या छोट्याशा भेटीला लोक आजही \"सुदाम्याचे पोहे\" म्हणतात. भाविक गुजरातमधील द्वारकेला आणि सुदाम्याचे गाव मानल्या जाणाऱ्या पोरबंदरला भेट देतात.",
+    "gu": "પ્રેમથી આપેલી નાની ભેટને લોકો આજે પણ \"સુદામાના તાંદુલ\" કહે છે. યાત્રાળુઓ ગુજરાતના દ્વારકા અને સુદામાનું ગામ મનાતા પોરબંદરની મુલાકાત લે છે.",
+    "ne": "मायाले दिएको सानो उपहारलाई मानिसहरू आज पनि \"सुदामाको चिउरा\" भन्छन्। तीर्थयात्रीहरू गुजरातको द्वारका र सुदामाको घर मानिने पोरबन्दर जान्छन्।"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.krishna = s; })();
