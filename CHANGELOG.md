@@ -32,6 +32,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.28.0** (19 Dec 2026): English reading voice: the app now picks the device's most natural English voice (Indian English first, for the names in these stories), reads at a calmer natural speed with a short breath between sentences, and Settings has a new "Reading voice" choice with a Listen button, for every language.
 - **0.27.0** (19 Dec 2026): New story, complete: Narsinh Mehta, 5 chapters (The Boy Who Loved to Sing, Everyone Is Welcome, The Daughter's Gift, The Promise Note, A Good Person), in English, Marathi, Gujarati and Nepali.
 - **0.26.0** (19 Dec 2026): New story, complete: Tukaram, 4 chapters (The Shopkeeper Who Gave, The Hill and the Songs, The Notebooks in the River, Songs That Walk), in English, Marathi, Gujarati and Nepali.
 - **0.25.0** (19 Dec 2026): New story, complete: Namdev, 3 chapters (Milk for Vitthal, The Dog and the Roti, Songs on the Road), in English, Marathi, Gujarati and Nepali.

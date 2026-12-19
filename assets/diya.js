@@ -11,14 +11,37 @@
   try{ var sid=localStorage.getItem(SK); if(sid&&STS[sid]){ load(sid); started=true; } else if(localStorage.getItem('diya-last-datta')){ load('datta'); started=true; }
        var l=localStorage.getItem(LK); if(l&&L[l]) lang=l; var r=localStorage.getItem(RK); if(r&&(r==='all'||REL[r])) rel=r; }catch(e){}
   var SOFT=['natural','aria','jenny','sonia','libby','aarohi','swara','dhwani','hemkala','google uk english female','samantha','female','google'];
+  var VT={ en:['Reading voice','Automatic','Listen','This is how the story will sound.'], mr:['वाचनाचा आवाज','आपोआप','ऐका','गोष्ट अशी ऐकू येईल.'],
+           gu:['વાંચનનો અવાજ','આપોઆપ','સાંભળો','વાર્તા આવી સંભળાશે.'], ne:['पढ्ने आवाज','स्वचालित','सुन्नुहोस्','कथा यस्तो सुनिनेछ।'] };
+  function voices(){ if(!window.speechSynthesis) return [];
+    return speechSynthesis.getVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf(L[lang].voice)===0;}); }
+  /* English: prefer the device's natural (neural or online) voices, and an Indian English voice for the names in these stories. */
+  function score(v){ var n=v.name.toLowerCase(), g=v.lang.toLowerCase().replace('_','-'), s=0;
+    if(/natural|neural|online|enhanced|premium|wavenet|siri/.test(n)) s+=40;
+    if(/espeak|compact|robot|whisper|novelty/.test(n)) s-=40;
+    if(n.indexOf('google')>=0) s+=15;
+    if(/female|neerja|heera|aria|jenny|sonia|libby|samantha|karen|veena|rishi|ravi|prabhat/.test(n)) s+=10;
+    if(v.localService===false) s+=8;
+    if(g==='en-in') s+=30; else if(g==='en-gb') s+=12; else if(g==='en-us'||g==='en-au') s+=10;
+    return s; }
   function pickVoice(){
-    if(!window.speechSynthesis) return null;
-    var vs=speechSynthesis.getVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf(L[lang].voice)===0;});
-    if(!vs.length) return null;
+    var vs=voices(); if(!vs.length) return null;
+    try{ var want=localStorage.getItem('diya-voice-'+lang); if(want){ for(var i=0;i<vs.length;i++){ if(vs[i].name===want) return vs[i]; } } }catch(e){}
+    if(lang==='en'){ var best=vs[0], bs=score(vs[0]); for(var q=1;q<vs.length;q++){ var sc=score(vs[q]); if(sc>bs){ bs=sc; best=vs[q]; } } return best; }
     for(var k=0;k<SOFT.length;k++){ for(var j=0;j<vs.length;j++){ if(vs[j].name.toLowerCase().indexOf(SOFT[k])>=0) return vs[j]; } }
     return vs[0];
   }
-  function stop(){ if(window.speechSynthesis) speechSynthesis.cancel(); $('read').setAttribute('aria-pressed','false'); $('read').textContent=UI[lang].read; }
+  /* Speak sentence by sentence so the voice breathes between sentences instead of running on. */
+  var speakRun=0;
+  function say(text,v,done){ var run=++speakRun, parts=(text.match(/[^.!?।]+[.!?।]+["'”’)]*|[^.!?।]+$/g)||[text]).map(function(x){return x.trim();}).filter(Boolean), n=0;
+    for(var m=parts.length-1;m>0;m--){ if(/^[a-z]/.test(parts[m])){ parts[m-1]+=' '+parts[m]; parts.splice(m,1); } }
+    function next(){ if(run!==speakRun) return; if(n>=parts.length){ if(done) done(); return; }
+      var u=new SpeechSynthesisUtterance(parts[n++]); u.voice=v; u.lang=v.lang;
+      if(lang==='en'){ u.rate=0.92; u.pitch=1; } else { u.rate=0.8; u.pitch=1.05; }
+      u.volume=0.9; u.onend=function(){ setTimeout(next,lang==='en'?220:120); }; u.onerror=function(){ if(run===speakRun&&done) done(); };
+      speechSynthesis.speak(u); }
+    next(); }
+  function stop(){ speakRun++; if(window.speechSynthesis) speechSynthesis.cancel(); $('read').setAttribute('aria-pressed','false'); $('read').textContent=UI[lang].read; }
   function view(name){ $('home').hidden=name!=='home'; $('app').hidden=name!=='story'; $('choose').hidden=true; $('opens').hidden=false; window.scrollTo(0,0);
     if(name==='home'){ stop(); home(); } else show(); }
   function openStory(id,c,p){ if(id&&STS[id]&&(id!==S.id||!started)) load(id); if(c!=null){ci=c;pi=p||0;} started=true; try{localStorage.setItem(SK,S.id);}catch(e){} view('story'); }
@@ -82,6 +105,13 @@
     $('settitle').textContent=u.settings; $('setlang').textContent=u.lang; $('setdone').textContent=u.done; $('setrel').textContent=v.religion; $('setdl').textContent=v.downloads;
     $('dl').textContent=v.download; $('dlrm').textContent=v.remove;
     langButtons($('setlangs'),fillSettings);
+    var vt=VT[lang], sel=$('setvoices'), vs=voices(), cur=null; try{cur=localStorage.getItem('diya-voice-'+lang);}catch(e){}
+    $('setvoice').textContent=vt[0]; $('setvoicetry').textContent=vt[2]; sel.setAttribute('aria-label',vt[0]); sel.innerHTML='';
+    var o0=el('option',null,vt[1]); o0.value=''; sel.appendChild(o0);
+    vs.forEach(function(v){ var o=el('option',null,v.name+' ('+v.lang+')'); o.value=v.name; if(v.name===cur) o.selected=true; sel.appendChild(o); });
+    $('setvoicerow').hidden=!vs.length; $('setvoice').hidden=!vs.length;
+    sel.onchange=function(){ try{ if(sel.value) localStorage.setItem('diya-voice-'+lang,sel.value); else localStorage.removeItem('diya-voice-'+lang); }catch(e){} };
+    $('setvoicetry').onclick=function(){ stop(); var v=pickVoice(); if(v) say(vt[3],v,null); };
     var rb=$('setrels'); rb.textContent=''; [['all',v.all]].concat(Object.keys(REL).map(function(k){return [k,tr(REL[k])];})).forEach(function(o){
       var b=el('button',null,o[1]); b.setAttribute('aria-pressed',rel===o[0]?'true':'false'); b.onclick=function(){ rel=o[0]; try{localStorage.setItem(RK,rel);}catch(e){} fillSettings(); refresh(); }; rb.appendChild(b); }); }
   function files(){ var a=['diya.html','assets/diya-stories.js?v='+window.YD_VERSION,'assets/diya-data.js?v='+window.YD_VERSION,'assets/diya.js?v='+window.YD_VERSION];
@@ -96,16 +126,15 @@
   $('next').onclick=function(){ var n=cards(ci).length; if(pi<n-1){pi++;} else if(ci<S.chapters.length-1){ci++;pi=0;window.scrollTo(0,0);} show(); };
   $('first').onclick=function(){ pi=0;show(); };
   $('opens').onclick=function(){ var d=$('settings'); $('dlmsg').textContent=''; fillSettings(); if(d.showModal) d.showModal(); else d.setAttribute('open',''); };
-  $('setdone').onclick=function(){ var d=$('settings'); if(d.close) d.close(); else d.removeAttribute('open'); };
+  $('setdone').onclick=function(){ stop(); var d=$('settings'); if(d.close) d.close(); else d.removeAttribute('open'); };
   $('read').onclick=function(){
     if(!window.speechSynthesis){ $('msg').textContent=UI[lang].noread; return; }
-    if(speechSynthesis.speaking){ stop(); return; }
+    if(speechSynthesis.speaking||$('read').getAttribute('aria-pressed')==='true'){ stop(); return; }
     var v=pickVoice(); if(!v){ $('msg').textContent=UI[lang].novoice.replace('{l}',L[lang].name); return; }
-    var c=cards(ci)[pi], u=new SpeechSynthesisUtterance((c.title?c.title[lang]+'. ':'')+c.text[lang]);
-    u.voice=v; u.lang=v.lang; u.rate=0.8; u.pitch=1.05; u.volume=0.9; u.onend=stop;
-    $('read').setAttribute('aria-pressed','true'); $('read').textContent=UI[lang].stop; speechSynthesis.speak(u);
+    var c=cards(ci)[pi];
+    $('read').setAttribute('aria-pressed','true'); $('read').textContent=UI[lang].stop; say((c.title?c.title[lang]+'. ':'')+c.text[lang],v,stop);
   };
-  if(window.speechSynthesis) speechSynthesis.getVoices();
+  if(window.speechSynthesis){ speechSynthesis.getVoices(); if('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged=function(){ if($('settings').open&&lang) fillSettings(); }; }
   $('ver').textContent='Yaanstep Diya version '+window.YD_VERSION;
   if(lang) view('home'); else { $('choose').hidden=false; $('opens').hidden=true; langButtons($('chooselangs')); }
 })();
