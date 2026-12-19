@@ -3,7 +3,7 @@
 import json, sys, time, urllib.parse, urllib.request, io, os
 from PIL import Image
 
-UA = "YaanstepAksharBot/0.1 (https://yaanstep.com; sandbhor.manish@gmail.com)"
+UA = "YaanstepAksharBot/0.1 (https://yaanstep.com)"
 OUT = "img2"
 os.makedirs(OUT, exist_ok=True)
 
