@@ -25,7 +25,7 @@ window.YD_SHELVES = [
    { r:'hindu', id:'namdev', cover:'assets/diya/namdev/c2-p4.jpg', n:['Namdev','संत नामदेव','સંત નામદેવ','सन्त नामदेव'] },
    { r:'hindu', n:['Narsinh Mehta','नरसी मेहता','નરસિંહ મહેતા','नरसिंह मेहता'] },
    { r:'hindu', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
-   { r:'hindu', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
+   { r:'hindu', id:'tukaram', cover:'assets/diya/tukaram/c2-p4.jpg', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
    { r:'hindu', n:['Swaminarayan: Ghanshyam and Nilkanth','स्वामिनारायण','સ્વામિનારાયણ','स्वामिनारायण'] },
    { r:'hindu', n:['Jalaram Bapa','जलाराम बापा','જલારામ બાપા','जलाराम बापा'] },
    { r:'hindu', n:['Sai Baba of Shirdi','शिर्डीचे साईबाबा','શિરડીના સાંઈબાબા','शिरडीका साईबाबा'] } ] },
