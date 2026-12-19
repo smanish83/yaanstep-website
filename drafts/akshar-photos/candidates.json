@@ -401,7 +401,36 @@
   }
  ],
  "cow": [],
- "fish": [],
+ "fish": [
+  {
+   "title": "File:Muskellunge USFWS.jpg",
+   "lic": "Public domain",
+   "artist": "Knepp, Timothy - U.S. Fish and Wildlife Service",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Muskellunge_USFWS.jpg/960px-Muskellunge_USFWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Muskellunge_USFWS.jpg"
+  },
+  {
+   "title": "File:Redear sunfish FWS 1.jpg",
+   "lic": "Public domain",
+   "artist": "Timothy Knepp - U.S. Fish and Wildlife Service",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Redear_sunfish_FWS_1.jpg/960px-Redear_sunfish_FWS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Redear_sunfish_FWS_1.jpg"
+  },
+  {
+   "title": "File:Histrio histrio by A. H. Baldwin.jpg",
+   "lic": "Public domain",
+   "artist": "A. H. Baldwin",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Histrio_histrio_by_A._H._Baldwin.jpg/960px-Histrio_histrio_by_A._H._Baldwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Histrio_histrio_by_A._H._Baldwin.jpg"
+  },
+  {
+   "title": "File:Shortnose greeneye Chlorophthalmus agassizi.jpg",
+   "lic": "Public domain",
+   "artist": "Edie Widder",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Shortnose_greeneye_Chlorophthalmus_agassizi.jpg/960px-Shortnose_greeneye_Chlorophthalmus_agassizi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Shortnose_greeneye_Chlorophthalmus_agassizi.jpg"
+  }
+ ],
  "hand": [],
  "sun": [
   {
