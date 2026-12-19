@@ -32,6 +32,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.7.0** (19 Dec 2026): chapters 6 (The Bee and the Honey Gatherer) and 7 (The Moth, the Deer and the Fish) of the Datta story, ten new pictures, four languages.
 - **0.6.0** (19 Dec 2026): chapters 4 (Water, Fire, Moon and Sun) and 5 (The Python and the Ocean) of the Datta story, ten new pictures, four languages.
 - **0.5.0** (19 Dec 2026): chapter 3 of the Datta story, "Earth, Wind and Sky", with five new pictures, in four languages.
 - **0.4.0** (19 Dec 2026): opens on a home page instead of a story. Story shelves in order (epics, gods and goddesses, saints and teachers, temples and holy places, Nepal), with stories not yet written marked "Coming later". Festival calendar from Dec 2026 to Oct 2027 with a religion filter and a link to the story; dates for India from published calendars (freepanchang.org, calendarlabs.com, astrolal.com, prokerala.com), sources differ by a day on Holi and Janmashtami. Good values list. Settings: language, religion, downloads for offline reading (not yet tested on a device).
