@@ -22,7 +22,7 @@ window.YD_SHELVES = [
  { name: ['Saints and teachers','संत आणि गुरू','સંતો અને ગુરુ','सन्त र गुरु'], stories: [
    { r:'hindu', id:'pundalik', cover:'assets/diya/pundalik/c2-p4.jpg', n:['Pundalik and the Brick','भक्त पुंडलिक','ભક્ત પુંડલિક','भक्त पुण्डलिक'] },
    { r:'hindu', id:'dnyaneshwar', cover:'assets/diya/dnyaneshwar/c3-p3.jpg', n:['Dnyaneshwar','संत ज्ञानेश्वर','સંત જ્ઞાનેશ્વર','सन्त ज्ञानेश्वर'] },
-   { r:'hindu', n:['Namdev','संत नामदेव','સંત નામદેવ','सन्त नामदेव'] },
+   { r:'hindu', id:'namdev', cover:'assets/diya/namdev/c2-p4.jpg', n:['Namdev','संत नामदेव','સંત નામદેવ','सन्त नामदेव'] },
    { r:'hindu', n:['Narsinh Mehta','नरसी मेहता','નરસિંહ મહેતા','नरसिंह मेहता'] },
    { r:'hindu', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
    { r:'hindu', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
