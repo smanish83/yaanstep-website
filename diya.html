@@ -3,92 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F5F0">
 <title>Yaanstep Diya: story books (early preview)</title>
 <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
 <style>
-:root{--teal:#1F7A6D;--ink:#17312D;--muted:#4F615E;--bg:#F7F5F0;--card:#fff;--line:#DAD6CB;--tint:#EAF4F1}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-main{max-width:640px;margin:0 auto;padding:16px}
-h1{font-size:1.4rem;margin:.2rem 0}h2{font-size:1.1rem;margin:.2rem 0 .6rem;color:var(--muted);font-weight:600}
-.note{background:#FFF8E6;border:2px solid #E3CF7D;border-radius:12px;padding:8px 12px;font-size:.95rem}
-.page{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:12px;margin:12px 0}
-.page img{display:block;width:100%;height:auto;border-radius:12px}
-.page h3{font-size:1.4rem;margin:.6rem 0 0;color:var(--teal)}
-#text{font-size:1.25rem;margin:.7rem .2rem .3rem}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:10px 0}
-button,select{font:inherit;min-height:48px;border-radius:12px;border:2px solid var(--teal);background:#fff;color:var(--ink);padding:8px 16px;cursor:pointer}
-button.primary{background:var(--teal);color:#fff;font-weight:700}button[disabled]{opacity:.4;cursor:default}
-button[aria-pressed="true"]{background:var(--tint);font-weight:700}
-button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offset:2px}
-#count,#msg{color:var(--muted);font-size:.95rem}.ys-version{font-size:.8rem;color:var(--muted);text-align:center;margin:28px 0 8px;user-select:none}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.top a{color:var(--teal);font-weight:700;text-decoration:none}
-.langs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.langs button{font-size:1.3rem;min-height:64px}
-#chs{display:flex;flex-wrap:wrap;gap:8px}#chs button{min-height:44px;font-size:.95rem}
-dialog{border:2px solid var(--line);border-radius:16px;padding:16px;max-width:92vw;width:420px;color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.4)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 14px}.tabs button{min-height:44px;font-size:.95rem;padding:6px 12px}
-.shelf h3{margin:1.1rem 0 .4rem;font-size:1.05rem}.slist{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.scard{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px;min-height:92px}
-.scard.open{border-color:var(--teal)}.scard img{width:100%;height:auto;border-radius:10px}.scard .t{font-weight:700;line-height:1.3}.scard .c{font-size:.85rem;color:var(--muted)}
-.scard button{margin-top:auto}.fest{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0}.fest.next{border-color:var(--teal)}
-.fest .d{font-weight:700;color:var(--teal)}.fest .n{font-size:1.15rem;font-weight:700}.fest.past{opacity:.55}.tag{display:inline-block;font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--muted);margin-left:6px}
-.vlist{padding-left:1.2rem}.vlist li{margin:.5rem 0;font-size:1.1rem}.tl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}.tl span{color:var(--muted);font-size:.9rem}
+/* Heading font: Baloo 2 (Latin, Devanagari) and Baloo Bhai 2 (Gujarati), SIL Open Font License, served from this site only. */
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:700;font-display:swap;src:url(assets/diya-fonts/baloo-2-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:700;font-display:swap;src:url(assets/diya-fonts/baloo-2-devanagari-700.woff2) format("woff2");unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}
+@font-face{font-family:"Baloo Bhai 2";font-style:normal;font-weight:700;font-display:swap;src:url(assets/diya-fonts/baloo-bhai-2-gujarati-700.woff2) format("woff2");unicode-range:U+0A80-0AFF}
+:root{--teal:#1F7A6D;--teal2:#155C52;--ink:#17312D;--muted:#55655F;--bg:#F7F5F0;--card:#fff;--line:#E4DFD3;--tint:#EAF4F1;--amber:#F2A93B;--amber2:#FFE9C2;--brown:#3B2600;
+  --disp:"Baloo 2","Baloo Bhai 2",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.5}
+h1,h2,h3,p,ol{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #E8A33D;outline-offset:2px}
 [hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+svg.i.f{fill:currentColor;stroke:none}
+.btn{min-height:48px;border-radius:14px;border:2px solid var(--teal);background:#fff;color:var(--ink);padding:8px 16px;font-weight:600}
+.btn.primary{background:var(--teal);color:#fff}
+.btn[aria-pressed="true"]{background:var(--tint)}
+.soft{color:var(--muted);font-size:.95rem}
+.note{background:#FFF8E6;border:1.5px solid #E3CF7D;border-radius:14px;padding:10px 14px;font-size:.9rem;margin:22px 16px 0}
+.ys-version{font-size:.8rem;color:var(--muted);text-align:center;margin:18px 0 8px;user-select:none}
+
+/* brand */
+.brand{display:flex;align-items:center;gap:10px;font:700 1.85rem/1 var(--disp)}
+.brand small{display:block;font:500 .8rem/1.2 var(--body);color:var(--muted);margin-top:3px}
+.lamp{width:40px;height:40px;flex:none}
+
+/* first visit: choose a language */
+.choose{max-width:480px;margin:0 auto;padding:28px 16px}
+.choose h2{font:600 1.05rem/1.5 var(--body);color:var(--muted);margin:18px 0 4px}
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.langs .btn{font:700 1.35rem var(--disp);min-height:68px}
+
+/* home */
+.wrap{max-width:1080px;margin:0 auto;padding-bottom:108px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 16px 8px}
+.top a{color:var(--teal);font-weight:700;font-size:.9rem;text-decoration:none;white-space:nowrap}
+.hello{color:var(--muted);padding:2px 16px 10px}
+.pt{font:700 1.5rem/1.2 var(--disp);padding:6px 16px 2px}
+.cont{display:block;width:calc(100% - 32px);max-width:720px;margin:0 16px 16px;border:0;padding:0;text-align:left;border-radius:24px;overflow:hidden;position:relative;height:196px;background:#27413c center 28%/cover;box-shadow:0 8px 22px rgba(23,49,45,.18)}
+.cont::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 18%,rgba(8,26,23,.88) 80%)}
+.cont .in{position:absolute;left:16px;right:16px;bottom:14px;z-index:1;color:#fff;display:flex;align-items:flex-end;gap:12px}
+.cont .tx{flex:1;min-width:0}
+.cont .k{display:block;font:700 .72rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--amber2)}
+.cont .t{display:block;font:700 1.6rem/1.15 var(--disp)}
+.cont .s{display:block;font-size:.9rem;opacity:.94;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cont .bar{display:flex;gap:4px;margin-top:9px}.cont .bar b{height:5px;flex:1;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}.cont .bar i{display:block;height:100%;background:var(--amber)}
+.play{flex:none;width:60px;height:60px;border-radius:50%;background:var(--amber);color:var(--brown);display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.play svg{width:28px;height:28px;margin-left:3px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:3px 16px 6px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;font-weight:600;font-size:.92rem;padding:8px 15px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.shelfh{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:16px 16px 8px}
+.shelfh h2{font:700 1.3rem/1.15 var(--disp)}
+.shelfh button{border:0;background:none;color:var(--teal);font-weight:700;font-size:.9rem;min-height:44px;padding:0 2px;white-space:nowrap}
+.rowx{display:flex;gap:12px;overflow-x:auto;padding:2px 16px 10px;scroll-snap-type:x proximity;scroll-padding-left:16px;scrollbar-width:none}.rowx::-webkit-scrollbar{display:none}
+.gridx{display:grid;grid-template-columns:repeat(auto-fill,minmax(136px,1fr));gap:16px 12px;padding:2px 16px 6px}
+.bk{flex:none;width:136px;border:0;background:none;padding:0;text-align:left;scroll-snap-align:start;border-radius:16px}
+.gridx .bk{width:auto}
+.bk span{display:block}
+.bk .c{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#DDD8CC;box-shadow:0 5px 14px rgba(23,49,45,.16)}
+.bk .c img{width:100%;height:100%;object-fit:cover;display:block}
+.bk .n{font:700 1rem/1.2 var(--disp);margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bk .m{font-size:.8rem;color:var(--muted);margin-top:1px}
+.tick{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;display:grid!important;place-items:center;border:2px solid #fff}.tick svg{width:15px;height:15px;stroke-width:3}
+.prog{position:absolute;left:8px;right:8px;bottom:8px;height:6px;border-radius:3px;background:rgba(255,255,255,.7);overflow:hidden}.prog i{display:block;height:100%;background:var(--amber)}
+.soon{display:flex;flex-wrap:wrap;gap:8px;padding:2px 16px}
+.soon span{font-size:.88rem;padding:6px 12px;border-radius:999px;background:#EFEBE1;color:var(--muted)}
+#later{padding:14px 16px 0}
+.search{display:flex;align-items:center;gap:10px;max-width:720px;margin:0 16px 10px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:0 14px;color:var(--muted)}
+.search:focus-within{border-color:var(--teal)}
+.search input{flex:1;min-width:0;border:0;background:none;font:inherit;color:var(--ink);min-height:48px;outline:none}
+.empty{padding:18px 16px}
+.fest{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 16px}
+.fest.next{border-color:var(--teal);box-shadow:0 4px 14px rgba(31,122,109,.14)}.fest.past{opacity:.55}
+.fest .d{font-weight:700;color:var(--teal);font-size:.92rem}.fest .n{font:700 1.2rem/1.25 var(--disp)}
+.tag{display:inline-block;font:500 .78rem var(--body);border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--muted);margin-left:8px;vertical-align:middle}
+.fest .btn,.vlist .btn{margin-top:8px;font-size:.95rem;min-height:44px}
+.vlist{list-style:none;padding:0;counter-reset:v}
+.vlist li{counter-increment:v;position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:12px 14px 12px 56px;margin:10px 16px;font-size:1.05rem}
+.vlist li::before{content:counter(v);position:absolute;left:12px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--amber2);color:var(--brown);display:grid;place-items:center;font:700 1rem var(--disp)}
+.vlist .btn{display:block}
+#calnote,#valintro{padding:0 16px 4px}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:6px 6px calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(8px)}
+.tabbar div{display:grid;grid-template-columns:repeat(4,1fr);max-width:560px;margin:0 auto}
+.tabbar button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;min-height:56px;padding:4px 0;font-weight:600;font-size:.78rem;color:var(--muted);border-radius:14px}
+.tabbar .pill{display:grid;place-items:center;width:56px;height:30px;border-radius:15px}
+.tabbar button[aria-current]{color:var(--teal)}.tabbar button[aria-current] .pill{background:var(--tint)}
+
+/* story page */
+.reader{position:fixed;inset:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#fff;overflow:hidden}
+.stage{position:relative;flex:none;overflow:hidden;display:flex;justify-content:center;padding-bottom:22px;background:#1B2A28}
+.stage::before{content:"";position:absolute;inset:-34px;background:var(--pic) center/cover;filter:blur(22px) brightness(.72)}
+.stage.plain::before{display:none}
+#pic{position:relative;display:block;width:min(100%,calc(58vh*.8056));width:min(100%,calc(58dvh*.8056));height:auto;aspect-ratio:800/993;object-fit:cover}
+.lcard{position:relative;width:100%;min-height:36vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:72px 24px 18px;background:linear-gradient(160deg,#FFF3D8,#FFD88A);color:var(--brown)}
+.lcard.wonder{background:linear-gradient(160deg,#E4F4F0,#A9D9CF);color:#0F3D36}
+.lcard svg{width:72px;height:72px}
+.lcard h2{font:700 1.8rem/1.2 var(--disp)}
+.segs{position:absolute;top:10px;left:12px;right:12px;display:flex;gap:4px;z-index:2}
+.segs i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.5);box-shadow:0 0 2px rgba(0,0,0,.3)}.segs i.d{background:#fff}
+.stage.plain .segs i{background:rgba(59,38,0,.2);box-shadow:none}.stage.plain .segs i.d{background:var(--brown)}
+.rb{position:absolute;top:24px;z-index:2;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:var(--ink);display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.28)}
+.rb.l{left:12px}.rb.r{right:12px}
+.sheet{position:relative;flex:1;min-height:0;overflow:auto;margin-top:-22px;background:#fff;border-radius:24px 24px 0 0;padding:16px 20px 10px;display:flex;flex-direction:column}
+.sin{width:100%;max-width:38rem;margin:0 auto}
+.ct{font:700 .76rem/1.4 var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--teal)}
+#text{font-size:1.28rem;line-height:1.5;margin-top:6px;color:#182B28}
+#count{margin-top:10px;font-size:.85rem}
+#msg{color:#8A4B00;font-size:.95rem;margin-top:6px}
+.rnote{font-size:.78rem;color:var(--muted);margin-top:14px}
+.ctrl{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 18px calc(14px + env(safe-area-inset-bottom));background:#fff}
+.ctrl>div{display:flex;align-items:center;gap:12px;width:100%;max-width:38rem;margin:0 auto}
+.nav{flex:none;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);background:#fff;color:var(--ink)}
+.nav svg{width:30px;height:30px;stroke-width:2.6}
+.nav[disabled]{opacity:.35;cursor:default}
+.nav.go{width:68px;height:68px;background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 5px 14px rgba(31,122,109,.4)}
+.nav.go.fin{background:var(--amber);border-color:var(--amber);color:var(--brown);box-shadow:0 5px 14px rgba(242,169,59,.45)}
+.listen{flex:1;min-width:0;height:60px;border-radius:30px;border:0;background:var(--amber2);color:#5A3B00;display:flex;align-items:center;justify-content:center;gap:10px;font:700 1.15rem var(--disp);padding:0 12px}
+.listen[aria-pressed="true"]{background:var(--teal);color:#fff}
+.listen span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:700px){
+  .bk{width:176px}.gridx{grid-template-columns:repeat(auto-fill,minmax(176px,1fr))}
+  .cont{height:240px}.top{padding-top:24px}
+  #text{font-size:1.45rem}
+}
+@media (hover:hover) and (pointer:fine){.rowx{scrollbar-width:thin}.rowx::-webkit-scrollbar{display:block;height:8px}.rowx::-webkit-scrollbar-thumb{background:#D5CFC0;border-radius:4px}}
+/* wide or sideways screens: picture on the left, words on the right */
+@media (min-aspect-ratio:5/4) and (min-width:600px){
+  .reader{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  .stage{grid-column:1;grid-row:1/3;padding:0;align-items:center}
+  #pic{width:auto;height:100%;max-width:100%;max-height:100vh;max-height:100dvh;object-fit:contain}
+  .lcard{height:100%;min-height:0;padding-top:24px}
+  .segs{right:auto;width:calc(50vw - 24px)}
+  .sheet{grid-column:2;grid-row:1;margin:0;border-radius:0;padding:clamp(18px,5vh,56px) clamp(20px,4vw,56px) 10px}
+  .sin{margin:auto}
+  .ctrl{grid-column:2;grid-row:2;padding-left:clamp(20px,4vw,56px);padding-right:clamp(20px,4vw,56px)}
+  .rb.r{right:auto;left:calc(50vw - 60px)}
+}
+@media (prefers-reduced-motion:no-preference){.bk .c,.cont{transition:transform .15s}.bk:active .c,.cont:active{transform:scale(.97)}}
+
+/* dialogs */
+dialog{border:0;border-radius:24px;padding:20px;max-width:92vw;width:440px;color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(10,25,22,.5)}
+dialog h2{font:700 1.4rem/1.2 var(--disp);margin-bottom:4px}
+dialog p{margin:12px 0 4px}
+dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;border-radius:12px;border:2px solid var(--teal);background:#fff}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+#chs{list-style:none;padding:0;display:grid;gap:8px;max-height:52vh;overflow:auto;margin-top:10px}
+.chb{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:56px;border-radius:16px;border:1.5px solid var(--line);background:#fff;padding:8px 12px;font-weight:600}
+.chb .no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--amber2);color:var(--brown);display:grid;place-items:center;font:700 1rem var(--disp)}
+.chb[aria-current]{border-color:var(--teal);background:var(--tint)}.chb[aria-current] .no{background:var(--teal);color:#fff}
 </style>
 </head>
 <body>
-<main>
-<div class="top"><a href="index.html">&larr; Yaanstep</a><button id="opens">Settings</button></div>
-<section id="choose" hidden>
-<h1>Yaanstep Diya</h1>
+<section id="choose" class="choose" hidden>
+<div class="brand"><svg class="lamp" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="13" r="11" fill="#F2A93B" opacity=".22"/><path d="M20 3c3.600 4.300 5 6.800 5 9.400a5 5 0 0 1-10 0C15 9.800 16.400 7.300 20 3z" fill="#F2A93B"/><path d="M20 8.500c1.500 1.900 2.100 3 2.100 4.200a2.100 2.100 0 0 1-4.200 0c0-1.200.6-2.300 2.100-4.200z" fill="#FFE9C2"/><path d="M4 21h32c0 7.700-6.800 13-16 13S4 28.700 4 21z" fill="#C2552D"/><path d="M4 21h32c0 1.600-.3 3.100-.9 4.500H4.900A12 12 0 0 1 4 21z" fill="#DB6D3F"/></svg><h1 style="font:inherit">Yaanstep Diya</h1></div>
 <h2>Choose your language · तुमची भाषा निवडा · તમારી ભાષા પસંદ કરો · आफ्नो भाषा छान्नुहोस्</h2>
 <div class="langs" id="chooselangs"></div>
-<p id="count2" style="color:var(--muted)">You can change this later in Settings.</p>
+<p id="count2" class="soft">You can change this later in Settings.</p>
 </section>
-<section id="home" hidden>
-<h1>Yaanstep Diya</h1>
-<div class="tabs" id="tabs"></div>
-<div id="v-stories"><div id="cont"></div><div id="shelves"></div><p id="later" style="color:var(--muted)"></p></div>
-<div id="v-calendar" hidden><p id="calnote" style="color:var(--muted);font-size:.95rem"></p><div id="fests"></div></div>
-<div id="v-values" hidden><p id="valintro" style="color:var(--muted)"></p><ol class="vlist" id="vals"></ol></div>
+
+<div id="home" hidden>
+<div class="wrap">
+<header class="top">
+<div class="brand"><svg class="lamp" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="13" r="11" fill="#F2A93B" opacity=".22"/><path d="M20 3c3.600 4.300 5 6.800 5 9.400a5 5 0 0 1-10 0C15 9.800 16.400 7.300 20 3z" fill="#F2A93B"/><path d="M20 8.500c1.500 1.900 2.100 3 2.100 4.200a2.100 2.100 0 0 1-4.200 0c0-1.200.6-2.300 2.100-4.200z" fill="#FFE9C2"/><path d="M4 21h32c0 7.700-6.800 13-16 13S4 28.700 4 21z" fill="#C2552D"/><path d="M4 21h32c0 1.600-.3 3.100-.9 4.500H4.900A12 12 0 0 1 4 21z" fill="#DB6D3F"/></svg><div><h1 style="font:inherit">Yaanstep Diya</h1><small id="sub"></small></div></div>
+<a href="index.html">&larr; Yaanstep</a>
+</header>
+<main>
+<section id="v-stories">
+<p class="hello" id="hello"></p>
+<div id="cont"></div>
+<label class="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4.300-4.300"/></svg><input id="q" type="search" autocomplete="off" enterkeyhint="search"></label>
+<div class="chips" id="chips" role="group"></div>
+<div id="shelves"></div>
+<p id="later" class="soft"></p>
 </section>
-<section id="app" hidden>
-<div class="row" style="justify-content:flex-start"><button id="tohome">Home</button></div>
-<h1 id="stitle"></h1>
-<h2 id="ctitle"></h2>
-<div class="page">
-<img id="pic" alt="" width="800" height="993">
-<h3 id="ptitle" hidden></h3>
-<p id="text" aria-live="polite"></p>
-</div>
-<div class="row"><button id="read" aria-pressed="false">Read to me</button><span id="count"></span></div>
-<div class="row"><button id="back">Back</button><button id="first">Start again</button><button id="next" class="primary">Next</button></div>
-<p id="msg"></p>
-<h2 id="chlabel">Chapters</h2>
-<div id="chs"></div>
-<p id="morech" style="color:var(--muted)"></p>
-</section>
-<p class="note"><strong>Early preview.</strong> Story, translations and pictures were made by AI agents; the pictures are AI-generated. The story has not yet been checked against its source texts, and the Gujarati and Nepali text has not been checked by a reader of each language. Please read it with your child.</p>
-<p class="ys-version" id="ver"></p>
+<section id="v-calendar" hidden><h2 class="pt" id="caltitle"></h2><p id="calnote" class="soft"></p><div id="fests"></div></section>
+<section id="v-values" hidden><h2 class="pt" id="valtitle"></h2><p id="valintro" class="soft"></p><ol class="vlist" id="vals"></ol></section>
 </main>
-<dialog id="settings" aria-labelledby="settitle"><h2 id="settitle" style="color:var(--ink)">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setvoice">Reading voice</p><div class="row" id="setvoicerow" style="gap:.5rem;flex-wrap:wrap"><select id="setvoices" style="min-height:44px;max-width:100%;font:inherit;padding:.4rem .6rem;border-radius:10px"></select><button id="setvoicetry" type="button">Listen</button></div><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row" style="justify-content:flex-start"><button id="dl">Download</button><button id="dlrm">Remove</button></div><p id="dlmsg" style="color:var(--muted)"></p><div class="row" style="justify-content:flex-end"><button id="setdone" class="primary">Done</button></div></dialog>
-<script src="assets/diya-stories.js?v=0.28.0"></script>
-<script src="assets/diya-story-krishna.js?v=0.28.0"></script>
-<script src="assets/diya-story-ganesha.js?v=0.28.0"></script>
-<script src="assets/diya-story-hanuman.js?v=0.28.0"></script>
-<script src="assets/diya-story-prahlad.js?v=0.28.0"></script>
-<script src="assets/diya-story-dhruva.js?v=0.28.0"></script>
-<script src="assets/diya-story-durga.js?v=0.28.0"></script>
-<script src="assets/diya-story-avatars.js?v=0.28.0"></script>
-<script src="assets/diya-story-balaji.js?v=0.28.0"></script>
-<script src="assets/diya-story-bhavani.js?v=0.28.0"></script>
-<script src="assets/diya-story-pundalik.js?v=0.28.0"></script>
-<script src="assets/diya-story-dnyaneshwar.js?v=0.28.0"></script>
-<script src="assets/diya-story-namdev.js?v=0.28.0"></script>
-<script src="assets/diya-story-tukaram.js?v=0.28.0"></script>
-<script src="assets/diya-story-narsinh.js?v=0.28.0"></script>
-<script src="assets/diya-data.js?v=0.28.0"></script>
-<script src="assets/diya.js?v=0.28.0"></script>
+<p class="note ainote" hidden><strong>Early preview.</strong> Story, translations and pictures were made by AI agents; the pictures are AI-generated. The story has not yet been checked against its source texts, and the Gujarati and Nepali text has not been checked by a reader of each language. Please read it with your child.</p>
+<p class="ys-version" id="ver"></p>
+</div>
+<nav class="tabbar" aria-label="Yaanstep Diya"><div>
+<button type="button" id="tab-stories"><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 4 5v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500z"/><path d="M12 6.500v13"/></svg></span><span class="l"></span></button>
+<button type="button" id="tab-calendar"><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg></span><span class="l"></span></button>
+<button type="button" id="tab-values"><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 7.500 2.600C19.500 15.400 12 20 12 20z"/></svg></span><span class="l"></span></button>
+<button type="button" id="opens"><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.400 15a1.650 1.650 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.830 2.830l-.06-.06a1.650 1.650 0 0 0-1.820-.33 1.650 1.650 0 0 0-1 1.510V21a2 2 0 1 1-4 0v-.09A1.650 1.650 0 0 0 9 19.400a1.650 1.650 0 0 0-1.820.33l-.06.06a2 2 0 1 1-2.830-2.830l.06-.06a1.650 1.650 0 0 0 .33-1.820 1.650 1.650 0 0 0-1.510-1H3a2 2 0 1 1 0-4h.09A1.650 1.650 0 0 0 4.600 9a1.650 1.650 0 0 0-.33-1.820l-.06-.06a2 2 0 1 1 2.830-2.830l.06.06a1.650 1.650 0 0 0 1.820.33H9a1.650 1.650 0 0 0 1-1.510V3a2 2 0 1 1 4 0v.09a1.650 1.650 0 0 0 1 1.510 1.650 1.650 0 0 0 1.820-.33l.06-.06a2 2 0 1 1 2.830 2.830l-.06.06a1.650 1.650 0 0 0-.33 1.820V9a1.650 1.650 0 0 0 1.510 1H21a2 2 0 1 1 0 4h-.09a1.650 1.650 0 0 0-1.510 1z"/></svg></span><span class="l"></span></button>
+</div></nav>
+</div>
+
+<div id="app" class="reader" hidden>
+<div class="stage" id="stage">
+<img id="pic" alt="" width="800" height="993">
+<div class="lcard" id="lcard" hidden><span id="licon"></span><h2 id="ptitle"></h2></div>
+<div class="segs" id="segs" aria-hidden="true"></div>
+<button type="button" class="rb l" id="tohome"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="rb r" id="openchs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.500" cy="6" r=".6"/><circle cx="4.500" cy="12" r=".6"/><circle cx="4.500" cy="18" r=".6"/></svg></button>
+</div>
+<div class="sheet" id="sheet"><div class="sin">
+<h1 id="stitle" class="vh"></h1>
+<p class="ct" id="ctitle"></p>
+<p id="text" aria-live="polite"></p>
+<p id="count" class="soft"></p>
+<p id="msg"></p>
+<p class="rnote ainote" hidden>Early preview: story, translation and pictures were made by AI and are not yet checked. Please read it with your child.</p>
+</div></div>
+<div class="ctrl"><div>
+<button type="button" class="nav" id="back"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="listen" id="read" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16.500 8.800a4.500 4.500 0 0 1 0 6.400M19 6.500a8 8 0 0 1 0 11"/></svg><span id="readt">Read to me</span></button>
+<button type="button" class="nav go" id="next"></button>
+</div></div>
+</div>
+
+<dialog id="chsdlg" aria-labelledby="chlabel"><h2 id="chlabel">Chapters</h2><p id="chstory" class="soft" style="margin:0"></p><ol id="chs"></ol><p id="morech" class="soft"></p><div class="row" style="justify-content:space-between"><button type="button" class="btn" id="first">Start again</button><button type="button" class="btn primary" id="chsdone">Done</button></div></dialog>
+<dialog id="settings" aria-labelledby="settitle"><h2 id="settitle">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setvoice">Reading voice</p><div class="row" id="setvoicerow"><select id="setvoices"></select><button id="setvoicetry" type="button" class="btn">Listen</button></div><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row"><button id="dl" type="button" class="btn">Download</button><button id="dlrm" type="button" class="btn">Remove</button></div><p id="dlmsg" class="soft"></p><div class="row" style="justify-content:flex-end"><button id="setdone" type="button" class="btn primary">Done</button></div></dialog>
+<script src="assets/diya-stories.js?v=0.29.0"></script>
+<script src="assets/diya-story-krishna.js?v=0.29.0"></script>
+<script src="assets/diya-story-ganesha.js?v=0.29.0"></script>
+<script src="assets/diya-story-hanuman.js?v=0.29.0"></script>
+<script src="assets/diya-story-prahlad.js?v=0.29.0"></script>
+<script src="assets/diya-story-dhruva.js?v=0.29.0"></script>
+<script src="assets/diya-story-durga.js?v=0.29.0"></script>
+<script src="assets/diya-story-avatars.js?v=0.29.0"></script>
+<script src="assets/diya-story-balaji.js?v=0.29.0"></script>
+<script src="assets/diya-story-bhavani.js?v=0.29.0"></script>
+<script src="assets/diya-story-pundalik.js?v=0.29.0"></script>
+<script src="assets/diya-story-dnyaneshwar.js?v=0.29.0"></script>
+<script src="assets/diya-story-namdev.js?v=0.29.0"></script>
+<script src="assets/diya-story-tukaram.js?v=0.29.0"></script>
+<script src="assets/diya-story-narsinh.js?v=0.29.0"></script>
+<script src="assets/diya-data.js?v=0.29.0"></script>
+<script src="assets/site-config.js"></script>
+<script src="assets/diya.js?v=0.29.0"></script>
 <script src="assets/thanks.js" defer></script>
 </body>
 </html>
