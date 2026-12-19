@@ -32,6 +32,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.14.0** (19 Dec 2026): New story: Hanuman's Childhood, chapters 1 and 2 (The Son of the Wind, The Sun That Looked Like a Mango), in English, Marathi, Gujarati and Nepali.
 - **0.13.0** (19 Dec 2026): Ganesha's Wisdom is complete: chapters 3 to 5 added (The Race Around the World, The Moon That Laughed, The Broken Tusk), in English, Marathi, Gujarati and Nepali.
 - **0.12.0** (19 Dec 2026): a third story opens: Ganesha, chapters 1 (Parvati's Little Guard) and 2 (The Elephant Head), ten pictures, four languages. Ganesh Chaturthi in the calendar links to it.
 - **0.11.0** (19 Dec 2026): the Little Krishna story is complete: chapters 5 (The Hill Like an Umbrella) and 6 (Sudama's Handful of Rice), ten pictures, four languages. Six chapters, thirty pictures in the story.
