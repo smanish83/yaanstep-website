@@ -32,6 +32,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.19.0** (19 Dec 2026): New story: The Ten Avatars of Vishnu, chapters 1 to 5 (The Fish, The Tortoise, The Boar, The Man-Lion, The Little Brahmin), in English, Marathi, Gujarati and Nepali. Chapter 4 reuses pictures from the Prahlad story.
 - **0.18.0** (19 Dec 2026): New story, complete: Durga and the Nine Nights, 4 chapters (The Buffalo King, Light from Everyone, Nine Nights, The Festival), in English, Marathi, Gujarati and Nepali. Navratri and Dussehra (Dashain) in the calendar link to it.
 - **0.17.0** (19 Dec 2026): New story, complete: Dhruva, the Steady Star, 4 chapters (A Place on Father's Lap, Mother's Advice, In the Forest, The Pole Star), in English, Marathi, Gujarati and Nepali.
 - **0.16.0** (19 Dec 2026): New story, complete: Prahlad, the Fearless Child, 4 chapters (The Proud King, A Boy Who Would Not Stop Praying, The Fire That Did Not Burn, The Pillar), in English, Marathi, Gujarati and Nepali. Holi in the calendar links to it.

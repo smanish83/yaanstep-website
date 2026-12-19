@@ -14,7 +14,7 @@ window.YD_SHELVES = [
    { r:'hindu', id:'prahlad', cover:'assets/diya/prahlad/c1-p4.jpg', n:['Prahlad, the Fearless Child','भक्त प्रल्हाद','ભક્ત પ્રહલાદ','भक्त प्रह्लाद'] },
    { r:'hindu', id:'dhruva', cover:'assets/diya/dhruva/c4-p2.jpg', n:['Dhruva, the Steady Star','ध्रुव बाळ','ધ્રુવ','ध्रुव'] },
    { r:'hindu', id:'durga', cover:'assets/diya/durga/c2-p5.jpg', n:['Durga and the Nine Nights','दुर्गा आणि नवरात्र','દુર્ગા અને નવરાત્રી','दुर्गा र दशैँ'] },
-   { r:'hindu', n:['The Ten Avatars of Vishnu','विष्णूचे दशावतार','વિષ્ણુના દશાવતાર','विष्णुका दश अवतार'] },
+   { r:'hindu', id:'avatars', cover:'assets/diya/avatars/c1-p5.jpg', n:['The Ten Avatars of Vishnu','विष्णूचे दशावतार','વિષ્ણુના દશાવતાર','विष्णुका दश अवतार'] },
    { r:'hindu', id:'datta', n:['Datta and His Twenty-Four Teachers','दत्त आणि त्यांचे चोवीस गुरू','દત્ત અને તેમના ચોવીસ ગુરુ','दत्त र उनका चौबीस गुरु'], cover:'assets/diya/datta/c1-p5.jpg' },
    { r:'hindu', n:['Khandoba of Jejuri','जेजुरीचा खंडोबा','જેજુરીના ખંડોબા','जेजुरीका खण्डोबा'] },
    { r:'hindu', n:['Balaji of the Seven Hills','तिरुपती बालाजी','તિરુપતિ બાલાજી','तिरुपति बालाजी'] },
