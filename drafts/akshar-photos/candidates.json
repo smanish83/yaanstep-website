@@ -370,7 +370,36 @@
    "h": 4284
   }
  ],
- "dog": [],
+ "dog": [
+  {
+   "title": "File:Mixed-breed dogs in Serles.jpg",
+   "lic": "CC0",
+   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mixed-breed_dogs_in_Serles.jpg/960px-Mixed-breed_dogs_in_Serles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mixed-breed_dogs_in_Serles.jpg"
+  },
+  {
+   "title": "File:P S Kr\u00f8yer 1899 - Sommeraften ved Skagens strand. Kunstneren og hans hustru.jpg",
+   "lic": "Public domain",
+   "artist": "Peder Severin Kr\u00f8yer",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg/960px-P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg"
+  },
+  {
+   "title": "File:Dog in Chacachacare.jpg",
+   "lic": "CC0",
+   "artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dog_in_Chacachacare.jpg/960px-Dog_in_Chacachacare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dog_in_Chacachacare.jpg"
+  },
+  {
+   "title": "File:NASA astronaut Leland D. Melvin with his dogs Jake and Scout.jpg",
+   "lic": "Public domain",
+   "artist": "Robert Markowitz",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg/960px-NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg"
+  }
+ ],
  "cow": [],
  "fish": [],
  "hand": [],
