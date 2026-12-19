@@ -29,5 +29,6 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.2.1** (18 Dec 2026): fix: the language box could show empty when a browser kept the older script; scripts now load fresh with each version.
 - **0.2.0** (18 Dec 2026): the draft can be read in Marathi as well as English (language choice is remembered); read-aloud now picks a softer voice where the device has one and reads a little slower. Marathi text not yet checked by a Marathi reader.
 - **0.1.0** (18 Dec 2026): first hidden draft, `diya-draft.html` (not linked, not indexed): chapter 1 of the Datta story, five AI-generated pictures, read-aloud in English, back and next, remembers the last page, with "What we learn" and "The living wonder" pages. Not source-checked, not reviewed, not tested with children.

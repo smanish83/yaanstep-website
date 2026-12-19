@@ -1,5 +1,5 @@
 /* Yaanstep Diya: story text. Pictures carry no writing; all words live here, one entry per language. */
-window.YD_VERSION = '0.2.0';
+window.YD_VERSION = '0.2.1';
 window.YD_LANGS = { en: { name: 'English', voice: 'en' }, mr: { name: 'मराठी', voice: 'mr' } };
 window.YD_UI = {
   en: { read: 'Read to me', stop: 'Stop reading', back: 'Back', next: 'Next', first: 'Start again', page: 'Page {n} of {t}', chapter: 'Chapter', lang: 'Language',
