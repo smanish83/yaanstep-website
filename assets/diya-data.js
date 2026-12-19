@@ -66,7 +66,7 @@ window.YD_VALUES = [
  { n:['Gratitude','कृतज्ञता','કૃતજ્ઞતા','कृतज्ञता'], story:'datta', ch:1 },
  { n:['Forgiveness','क्षमा','ક્ષમા','क्षमा'] },
  { n:['Courage to do the right thing','योग्य ते करण्याचे धैर्य','સાચું કરવાની હિંમત','सही काम गर्ने साहस'] },
- { n:['Patience and self-control','संयम आणि धीर','ધીરજ અને સંયમ','धैर्य र संयम'] },
+ { n:['Patience and self-control','संयम आणि धीर','ધીરજ અને સંયમ','धैर्य र संयम'], story:'datta', ch:2 },
  { n:['Care for nature','निसर्गाची काळजी','કુદરતની સંભાળ','प्रकृतिको हेरचाह'] }
 ];
 window.YD_UI2 = {
