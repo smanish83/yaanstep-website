@@ -17,7 +17,7 @@ window.YD_SHELVES = [
    { r:'hindu', id:'avatars', cover:'assets/diya/avatars/c1-p5.jpg', n:['The Ten Avatars of Vishnu','विष्णूचे दशावतार','વિષ્ણુના દશાવતાર','विष्णुका दश अवतार'] },
    { r:'hindu', id:'datta', n:['Datta and His Twenty-Four Teachers','दत्त आणि त्यांचे चोवीस गुरू','દત્ત અને તેમના ચોવીસ ગુરુ','दत्त र उनका चौबीस गुरु'], cover:'assets/diya/datta/c1-p5.jpg' },
    { r:'hindu', n:['Khandoba of Jejuri','जेजुरीचा खंडोबा','જેજુરીના ખંડોબા','जेजुरीका खण्डोबा'] },
-   { r:'hindu', n:['Balaji of the Seven Hills','तिरुपती बालाजी','તિરુપતિ બાલાજી','तिरुपति बालाजी'] },
+   { r:'hindu', id:'balaji', cover:'assets/diya/balaji/c6-p2.jpg', n:['Balaji of the Seven Hills','तिरुपती बालाजी','તિરુપતિ બાલાજી','तिरुपति बालाजी'] },
    { r:'hindu', n:['Tulja Bhavani, the Mother Who Protects','तुळजाभवानी','તુળજા ભવાની','तुलजा भवानी'] } ] },
  { name: ['Saints and teachers','संत आणि गुरू','સંતો અને ગુરુ','सन्त र गुरु'], stories: [
    { r:'hindu', n:['Pundalik and the Brick','भक्त पुंडलिक','ભક્ત પુંડલિક','भक्त पुण्डलिक'] },
