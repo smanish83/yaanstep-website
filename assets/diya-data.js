@@ -8,7 +8,7 @@ window.YD_SHELVES = [
    { r:'hindu', n:['The Five Brothers (Mahabharat)','महाभारत','મહાભારત','महाभारत'] },
    { r:'hindu', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] } ] },
  { name: ['Gods and goddesses','देव आणि देवी','દેવ અને દેવી','देवी-देवता'], stories: [
-   { r:'hindu', n:['Ganesha','गणपती','ગણેશ','गणेश'] },
+   { r:'hindu', id:'ganesha', cover:'assets/diya/ganesha/c2-p5.jpg', n:['Ganesha','गणपती','ગણેશ','गणेश'] },
    { r:'hindu', id:'krishna', cover:'assets/diya/krishna/c2-p3.jpg', n:['Little Krishna','बाळकृष्ण','બાળકૃષ્ણ','बालकृष्ण'] },
    { r:'hindu', n:["Hanuman's Childhood",'बाल हनुमान','બાળ હનુમાન','बाल हनुमान'] },
    { r:'hindu', n:['Prahlad, the Fearless Child','भक्त प्रल्हाद','ભક્ત પ્રહલાદ','भक्त प्रह्लाद'] },
@@ -52,7 +52,7 @@ window.YD_FESTIVALS = [
  { d:'2027-05-20', r:'buddhist', n:['Buddha Purnima','बुद्ध पौर्णिमा','બુદ્ધ પૂર્ણિમા','बुद्ध जयन्ती'], b:['Buddhists remember the birth of the Buddha at Lumbini.','लुंबिनी येथे झालेल्या बुद्धांच्या जन्माची आठवण.','લુમ્બિનીમાં થયેલા બુદ્ધના જન્મની યાદ.','लुम्बिनीमा भएको बुद्धको जन्मको सम्झना।'] },
  { d:'2027-08-17', r:'hindu', n:['Raksha Bandhan','रक्षाबंधन','રક્ષાબંધન','रक्षाबन्धन (जनै पूर्णिमा)'], b:['Brothers and sisters promise to care for each other.','भाऊ-बहीण एकमेकांची काळजी घेण्याचे वचन देतात.','ભાઈ-બહેન એકબીજાની સંભાળ રાખવાનું વચન આપે છે.','दाजुभाइ र दिदीबहिनी एकअर्काको ख्याल राख्ने वाचा गर्छन्।'] },
  { d:'2027-08-24', d2:'2027-08-25', r:'hindu', story:'krishna', n:['Janmashtami','गोकुळाष्टमी','જન્માષ્ટમી','कृष्ण जन्माष्टमी'], b:['The birthday of Krishna.','श्रीकृष्णाचा जन्मदिवस.','શ્રીકૃષ્ણનો જન્મદિવસ.','श्रीकृष्णको जन्मदिन।'] },
- { d:'2027-09-04', r:'hindu', n:['Ganesh Chaturthi','गणेश चतुर्थी','ગણેશ ચતુર્થી','गणेश चतुर्थी'], b:['Families welcome Ganesha into their homes.','घरोघरी गणपती बाप्पाचे स्वागत होते.','ઘરે ઘરે ગણેશજીનું સ્વાગત થાય છે.','घरघरमा गणेशको स्वागत गरिन्छ।'] },
+ { d:'2027-09-04', r:'hindu', story:'ganesha', n:['Ganesh Chaturthi','गणेश चतुर्थी','ગણેશ ચતુર્થી','गणेश चतुर्थी'], b:['Families welcome Ganesha into their homes.','घरोघरी गणपती बाप्पाचे स्वागत होते.','ઘરે ઘરે ગણેશજીનું સ્વાગત થાય છે.','घरघरमा गणेशको स्वागत गरिन्छ।'] },
  { d:'2027-09-30', r:'hindu', n:['Navratri begins','नवरात्र सुरू','નવરાત્રી શરૂ','नवरात्र (दशैँ) सुरु'], b:['Nine nights for Goddess Durga, with prayer and garba.','दुर्गादेवीच्या नऊ रात्री सुरू होतात.','મા દુર્ગાની નવ રાત શરૂ થાય છે, ગરબા સાથે.','दुर्गा भवानीका नौ रात सुरु हुन्छन्।'] },
  { d:'2027-10-09', r:'hindu', n:['Dussehra (Dashain)','दसरा','દશેરા','विजया दशमी'], b:['The tenth day: goodness wins, and elders give their blessings.','दहावा दिवस: चांगुलपणाचा विजय.','દસમો દિવસ: સારાપણાનો વિજય.','दशौँ दिन: असलको जित। ठूलाबडाले टीका र आशीर्वाद दिन्छन्।'] },
  { d:'2027-10-29', r:'hindu', n:['Diwali (Tihar)','दिवाळी (लक्ष्मीपूजन)','દિવાળી','तिहार (लक्ष्मी पूजा)'], b:['The festival of lights. People light lamps to remember Rama coming home.','दिव्यांचा सण. श्रीराम अयोध्येला परत आले त्याची आठवण.','દીવાઓનો તહેવાર. શ્રીરામ અયોધ્યા પાછા આવ્યા તેની યાદ.','बत्तीहरूको चाड। घरघरमा दियो बालिन्छ।'] }
@@ -64,7 +64,7 @@ window.YD_VALUES = [
  { n:['Helping and sharing','मदत करणे आणि वाटून घेणे','મદદ કરવી અને વહેંચવું','सहयोग गर्नु र बाँड्नु'], story:'datta', ch:3 },
  { n:['Respect for parents, teachers and elders','आई-वडील, गुरू आणि मोठ्यांचा आदर','માતા-પિતા, ગુરુ અને વડીલોનો આદર','आमाबुबा, गुरु र ठूलाबडाको आदर'] },
  { n:['Gratitude','कृतज्ञता','કૃતજ્ઞતા','कृतज्ञता'], story:'datta', ch:1 },
- { n:['Forgiveness','क्षमा','ક્ષમા','क्षमा'] },
+ { n:['Forgiveness','क्षमा','ક્ષમા','क्षमा'], story:'ganesha', ch:1 },
  { n:['Courage to do the right thing','योग्य ते करण्याचे धैर्य','સાચું કરવાની હિંમત','सही काम गर्ने साहस'], story:'krishna', ch:0 },
  { n:['Patience and self-control','संयम आणि धीर','ધીરજ અને સંયમ','धैर्य र संयम'], story:'datta', ch:2 },
  { n:['Care for nature','निसर्गाची काळजी','કુદરતની સંભાળ','प्रकृतिको हेरचाह'], story:'datta', ch:9 }
