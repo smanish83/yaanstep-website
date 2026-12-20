@@ -109,6 +109,12 @@ svg.i.f{fill:currentColor;stroke:none}
 .lcard.wonder{background:linear-gradient(160deg,#E4F4F0,#A9D9CF);color:#0F3D36}
 .lcard svg{width:72px;height:72px}
 .lcard h2{font:700 1.8rem/1.2 var(--disp)}
+.cv{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:90px 20px 40px;color:#fff;background:linear-gradient(to bottom,rgba(20,12,4,0),rgba(20,12,4,.78) 55%,rgba(20,12,4,.92))}
+.cv[hidden]{display:none}
+.cvs{font:700 .82rem/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#FFD88A}
+.cvn{font:700 .8rem/1 var(--body);padding:5px 12px;border-radius:999px;background:#FFD88A;color:#3B2600}
+.cvt{font:700 1.9rem/1.2 var(--disp);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.5);max-width:22ch}
+.oncover #text{display:none}
 .segs{position:absolute;top:10px;left:12px;right:12px;display:flex;gap:4px;z-index:2}
 .segs i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.5);box-shadow:0 0 2px rgba(0,0,0,.3)}.segs i.d{background:#fff}
 .stage.plain .segs i{background:rgba(59,38,0,.2);box-shadow:none}.stage.plain .segs i.d{background:var(--brown)}
@@ -206,6 +212,7 @@ dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;bo
 <div class="stage" id="stage">
 <img id="pic" alt="" width="800" height="993">
 <div class="lcard" id="lcard" hidden><span id="licon"></span><h2 id="ptitle"></h2></div>
+<div class="cv" id="cover" hidden><span class="cvs" id="cvs"></span><span class="cvn" id="cvn"></span><h2 class="cvt" id="cvt"></h2></div>
 <div class="segs" id="segs" aria-hidden="true"></div>
 <button type="button" class="rb l" id="tohome"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
 <button type="button" class="rb r2" id="share"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="12" r="2.500"/><circle cx="18" cy="18.500" r="2.500"/><path d="M8.200 10.800l7.600-4.100M8.200 13.200l7.600 4.100"/></svg></button>
@@ -228,38 +235,38 @@ dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;bo
 
 <dialog id="chsdlg" aria-labelledby="chlabel"><h2 id="chlabel">Chapters</h2><p id="chstory" class="soft" style="margin:0"></p><ol id="chs"></ol><p id="morech" class="soft"></p><div class="row" style="justify-content:space-between"><button type="button" class="btn" id="first">Start again</button><button type="button" class="btn primary" id="chsdone">Done</button></div></dialog>
 <dialog id="settings" aria-labelledby="settitle"><h2 id="settitle">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setlangnote" class="soft" hidden></p><p id="setvoice">Reading voice</p><div class="row" id="setvoicerow"><select id="setvoices"></select><button id="setvoicetry" type="button" class="btn">Listen</button></div><details id="setvoicehelp" class="vhelp" hidden><summary id="setvoicehelps">Make the voice sound better</summary><ol id="setvoicehelpl"></ol><p id="setvoicehelpn" class="soft"></p></details><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row"><button id="dl" type="button" class="btn">Download</button><button id="dlrm" type="button" class="btn">Remove</button></div><p id="dlmsg" class="soft"></p><div class="row" style="justify-content:flex-end"><button id="setdone" type="button" class="btn primary">Done</button></div></dialog>
-<script src="assets/diya-stories.js?v=0.58.0"></script>
-<script src="assets/diya-story-krishna.js?v=0.58.0"></script>
-<script src="assets/diya-story-ganesha.js?v=0.58.0"></script>
-<script src="assets/diya-story-hanuman.js?v=0.58.0"></script>
-<script src="assets/diya-story-prahlad.js?v=0.58.0"></script>
-<script src="assets/diya-story-dhruva.js?v=0.58.0"></script>
-<script src="assets/diya-story-durga.js?v=0.58.0"></script>
-<script src="assets/diya-story-avatars.js?v=0.58.0"></script>
-<script src="assets/diya-story-balaji.js?v=0.58.0"></script>
-<script src="assets/diya-story-bhavani.js?v=0.58.0"></script>
-<script src="assets/diya-story-pundalik.js?v=0.58.0"></script>
-<script src="assets/diya-story-dnyaneshwar.js?v=0.58.0"></script>
-<script src="assets/diya-story-namdev.js?v=0.58.0"></script>
-<script src="assets/diya-story-tukaram.js?v=0.58.0"></script>
-<script src="assets/diya-story-narsinh.js?v=0.58.0"></script>
-<script src="assets/diya-story-christmas.js?v=0.58.0"></script>
-<script src="assets/diya-story-jalaram.js?v=0.58.0"></script>
-<script src="assets/diya-story-mirabai.js?v=0.58.0"></script>
-<script src="assets/diya-story-saibaba.js?v=0.58.0"></script>
-<script src="assets/diya-story-swaminarayan.js?v=0.58.0"></script>
-<script src="assets/diya-story-khandoba.js?v=0.58.0"></script>
-<script src="assets/diya-story-sita.js?v=0.58.0"></script>
-<script src="assets/diya-story-buddha.js?v=0.58.0"></script>
-<script src="assets/diya-story-neemkaroli.js?v=0.58.0"></script>
-<script src="assets/diya-story-trimbakeshwar.js?v=0.58.0"></script>
-<script src="assets/diya-story-pashupatinath.js?v=0.58.0"></script>
-<script src="assets/diya-story-muktinath.js?v=0.58.0"></script>
-<script src="assets/diya-story-kasardevi.js?v=0.58.0"></script>
-<script src="assets/diya-story-kamakhya.js?v=0.58.0"></script><script src="assets/diya-story-gita.js?v=0.58.0"></script><script src="assets/diya-story-samaritan.js?v=0.58.0"></script><script src="assets/diya-story-lostsheep.js?v=0.58.0"></script><script src="assets/diya-story-rama.js?v=0.58.0"></script><script src="assets/diya-story-pandavas.js?v=0.58.0"></script><script src="assets/diya-story-kindanimals.js?v=0.58.0"></script><script src="assets/diya-story-ramadan.js?v=0.58.0"></script><script src="assets/diya-story-hajj.js?v=0.58.0"></script>
-<script src="assets/diya-data.js?v=0.58.0"></script>
+<script src="assets/diya-stories.js?v=0.59.0"></script>
+<script src="assets/diya-story-krishna.js?v=0.59.0"></script>
+<script src="assets/diya-story-ganesha.js?v=0.59.0"></script>
+<script src="assets/diya-story-hanuman.js?v=0.59.0"></script>
+<script src="assets/diya-story-prahlad.js?v=0.59.0"></script>
+<script src="assets/diya-story-dhruva.js?v=0.59.0"></script>
+<script src="assets/diya-story-durga.js?v=0.59.0"></script>
+<script src="assets/diya-story-avatars.js?v=0.59.0"></script>
+<script src="assets/diya-story-balaji.js?v=0.59.0"></script>
+<script src="assets/diya-story-bhavani.js?v=0.59.0"></script>
+<script src="assets/diya-story-pundalik.js?v=0.59.0"></script>
+<script src="assets/diya-story-dnyaneshwar.js?v=0.59.0"></script>
+<script src="assets/diya-story-namdev.js?v=0.59.0"></script>
+<script src="assets/diya-story-tukaram.js?v=0.59.0"></script>
+<script src="assets/diya-story-narsinh.js?v=0.59.0"></script>
+<script src="assets/diya-story-christmas.js?v=0.59.0"></script>
+<script src="assets/diya-story-jalaram.js?v=0.59.0"></script>
+<script src="assets/diya-story-mirabai.js?v=0.59.0"></script>
+<script src="assets/diya-story-saibaba.js?v=0.59.0"></script>
+<script src="assets/diya-story-swaminarayan.js?v=0.59.0"></script>
+<script src="assets/diya-story-khandoba.js?v=0.59.0"></script>
+<script src="assets/diya-story-sita.js?v=0.59.0"></script>
+<script src="assets/diya-story-buddha.js?v=0.59.0"></script>
+<script src="assets/diya-story-neemkaroli.js?v=0.59.0"></script>
+<script src="assets/diya-story-trimbakeshwar.js?v=0.59.0"></script>
+<script src="assets/diya-story-pashupatinath.js?v=0.59.0"></script>
+<script src="assets/diya-story-muktinath.js?v=0.59.0"></script>
+<script src="assets/diya-story-kasardevi.js?v=0.59.0"></script>
+<script src="assets/diya-story-kamakhya.js?v=0.59.0"></script><script src="assets/diya-story-gita.js?v=0.59.0"></script><script src="assets/diya-story-samaritan.js?v=0.59.0"></script><script src="assets/diya-story-lostsheep.js?v=0.59.0"></script><script src="assets/diya-story-rama.js?v=0.59.0"></script><script src="assets/diya-story-pandavas.js?v=0.59.0"></script><script src="assets/diya-story-kindanimals.js?v=0.59.0"></script><script src="assets/diya-story-ramadan.js?v=0.59.0"></script><script src="assets/diya-story-hajj.js?v=0.59.0"></script>
+<script src="assets/diya-data.js?v=0.59.0"></script>
 <script src="assets/site-config.js"></script>
-<script src="assets/diya.js?v=0.58.0"></script>
+<script src="assets/diya.js?v=0.59.0"></script>
 <script src="assets/thanks.js" defer></script>
 </body>
 </html>
