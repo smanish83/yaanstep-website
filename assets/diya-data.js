@@ -1,7 +1,7 @@
 /* Yaanstep Diya: library shelves, festival calendar and shared values. Names are [en, mr, gu, ne].
    Festival dates are for India, entered by hand from published calendars (see CHANGELOG); refresh this list every year. */
 window.YD_ORDER = ['en','mr','gu','ne'];
-window.YD_RELIGIONS = { hindu: ['Hindu','हिंदू','હિંદુ','हिन्दू'], buddhist: ['Buddhist','बौद्ध','બૌદ્ધ','बौद्ध'], christian: ['Christian','ख्रिस्ती','ખ્રિસ્તી','इसाई'], muslim: ['Muslim','मुस्लिम','મુસ્લિમ','मुस्लिम'] };
+window.YD_RELIGIONS = { hindu: ['Hindu','हिंदू','હિંદુ','हिन्दू'], buddhist: ['Buddhist','बौद्ध','બૌદ્ધ','बौद्ध'], christian: ['Christian','ख्रिस्ती','ખ્રિસ્તી','इसाई'], muslim: ['Muslim','मुस्लिम','મુસ્લિમ','मुस्लिम'], sikh: ['Sikh','शीख','શીખ','सिख'], jain: ['Jain','जैन','જૈન','जैन'], jewish: ['Jewish','ज्यू','યહૂદી','यहुदी'], parsi: ['Parsi (Zoroastrian)','पारशी','પારસી','पारसी'], bahai: ["Baha'i",'बहाई','બહાઈ','बहाई'] };
 window.YD_SHELVES = [
  { name: ['The great epics','महाकाव्ये','મહાકાવ્યો','महाकाव्यहरू'], stories: [
    { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana Lakshmana Bharata Dasharatha Kaikeyi Guha Ravana bridge squirrel promise sandals golden deer', r:'hindu', id:'rama', cover:'assets/diya/rama/c2-p7.jpg', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
@@ -23,7 +23,7 @@ window.YD_SHELVES = [
  { name: ['Saints and teachers','संत आणि गुरू','સંતો અને ગુરુ','सन्त र गुरु'], stories: [
    { k:'Pandharpur Vitthal Vithoba Wari Maharashtra', r:'hindu', id:'pundalik', cover:'assets/diya/pundalik/c2-p4.jpg', n:['Pundalik and the Brick','भक्त पुंडलिक','ભક્ત પુંડલિક','भक्त पुण्डलिक'] },
    { k:'Alandi Paithan Nevasa Maharashtra Mauli Wari Jnaneshwar', r:'hindu', id:'dnyaneshwar', cover:'assets/diya/dnyaneshwar/c3-p3.jpg', n:['Dnyaneshwar','संत ज्ञानेश्वर','સંત જ્ઞાનેશ્વર','सन्त ज्ञानेश्वर'] },
-   { k:'Pandharpur Punjab Vitthal Maharashtra', r:'hindu', id:'namdev', cover:'assets/diya/namdev/c2-p4.jpg', n:['Namdev','संत नामदेव','સંત નામદેવ','सन्त नामदेव'] },
+   { k:'Pandharpur Punjab Vitthal Maharashtra Gora Kumbhar potter unbaked pot Muktabai Dnyaneshwar Visoba Khechar Janabai Jani grinding stone mill', r:'hindu', id:'namdev', cover:'assets/diya/namdev/c2-p4.jpg', n:['Namdev','संत नामदेव','સંત નામદેવ','सन्त नामदेव'] },
    { k:'Junagadh Gujarat Dwarka Krishna', r:'hindu', id:'narsinh', cover:'assets/diya/narsinh/c2-p3.jpg', n:['Narsinh Mehta','नरसी मेहता','નરસિંહ મહેતા','नरसिंह मेहता'] },
    { k:'Rajasthan Mewar Krishna Meera Merta Chittor Vrindavan Dwarka songs bhajan', r:'hindu', id:'mirabai', cover:'assets/diya/mirabai/c2-p3.jpg', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
    { k:'Dehu Pune Maharashtra Wari Vitthal', r:'hindu', id:'tukaram', cover:'assets/diya/tukaram/c2-p4.jpg', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
@@ -37,15 +37,37 @@ window.YD_SHELVES = [
    { id:'kamakhya', cover:'assets/diya/kamakhya/c4-p2.jpg', k:'Kamakhya Guwahati Assam Nilachal Brahmaputra Sati Shiva Daksha Naraka mother goddess blue hill', r:'hindu', n:['Kamakhya, Mother on the Blue Hill','कामाख्या','કામાખ્યા','कामाख्या'] },
    { id:'kasardevi', cover:'assets/diya/kasardevi/c1-p3.jpg', k:'Kasar Devi Almora Uttarakhand Kumaon Katyayani goddess Vivekananda cave quiet meditation Himalaya pine', r:'hindu', n:['Kasar Devi, the Quiet Hill','कसार देवी','કસાર દેવી','कसार देवी'] },
    { id:'pashupatinath', cover:'assets/diya/pashupatinath/c3-p2.jpg', k:'Pashupatinath Pashupati Kathmandu Nepal Shiva Parvati Bagmati deer cow Nandi pagoda Shivaratri animals', r:'hindu', n:['Pashupatinath, Lord of All Living Things','पशुपतिनाथ','પશુપતિનાથ','पशुपतिनाथ'] },
-   { id:'muktinath', cover:'assets/diya/muktinath/c3-p1.jpg', k:'Muktinath Mustang Nepal Vishnu Kali Gandaki shaligram fossil 108 water spouts Jwala Mai flame Buddhist Chumig Gyatsa Himalaya', r:'hindu', n:['Muktinath, the Temple in the Mountains','मुक्तिनाथ','મુક્તિનાથ','मुक्तिनाथ'] } ] },
+   { id:'muktinath', cover:'assets/diya/muktinath/c3-p1.jpg', k:'Muktinath Mustang Nepal Vishnu Kali Gandaki shaligram fossil 108 water spouts Jwala Mai flame Buddhist Chumig Gyatsa Himalaya', r:'hindu', n:['Muktinath, the Temple in the Mountains','मुक्तिनाथ','મુક્તિનાથ','मुक्तिनाथ'] },
+   { k:'Jyotirlinga Shiva Somnath Mallikarjuna Mahakaleshwar Omkareshwar Kedarnath Bhimashankar Kashi Vishwanath Trimbakeshwar Vaidyanath Nageshwar Rameshwaram Grishneshwar twelve', r:'hindu', n:["The Twelve Jyotirlingas", "बारा ज्योतिर्लिंगे", "બાર જ્યોતિર્લિંગ", "बाह्र ज्योतिर्लिङ्ग"] } ] },
  { name: ['Stories of Jesus','येशूच्या गोष्टी','ઈસુની વાર્તાઓ','येशूका कथाहरू'], stories: [
    { k:'Christmas Jesus Mary Joseph Bethlehem Nazareth Bible nativity star shepherds wise men', r:'christian', id:'christmas', cover:'assets/diya/christmas/c2-p5.jpg', n:['The First Christmas','पहिला नाताळ','પહેલી નાતાલ','पहिलो क्रिसमस'] },
    { k:'Good Samaritan Jesus parable neighbour Jericho Jerusalem donkey inn kindness stranger Bible Luke', r:'christian', id:'samaritan', cover:'assets/diya/samaritan/c3-p2.jpg', n:['The Good Samaritan','दयाळू शोमरोनी','ભલો સમરૂની','दयालु सामरी'] },
-   { k:'Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke', r:'christian', id:'lostsheep', cover:'assets/diya/lostsheep/c2-p5.jpg', n:['The Lost Sheep','हरवलेलं मेंढरू','ખોવાયેલું ઘેટું','हराएको भेडा'] } ] },
+   { k:'Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke', r:'christian', id:'lostsheep', cover:'assets/diya/lostsheep/c2-p5.jpg', n:['The Lost Sheep','हरवलेलं मेंढरू','ખોવાયેલું ઘેટું','हराएको भेडा'] },
+   { k:'Jesus loaves fishes five thousand boy sharing Bible', r:'christian', n:["The Boy with Five Loaves", "पाच भाकरींचा मुलगा", "પાંચ રોટલીવાળો છોકરો", "पाँच रोटी बोकेको केटो"] },
+   { k:'Jesus parable prodigal son father forgiveness Bible Luke', r:'christian', n:["The Son Who Came Home", "घरी परतलेला मुलगा", "ઘરે પાછો આવેલો દીકરો", "घर फर्केको छोरो"] } ] },
  { name: ['Stories from Islam','इस्लाममधल्या गोष्टी','ઇસ્લામની વાર્તાઓ','इस्लामका कथाहरू'], stories: [
    { k:'Islam Muslim Prophet Muhammad hadith thirsty dog well shoe camel garden Madinah Medina kindness animals mercy donkey', r:'muslim', id:'kindanimals', cover:'assets/diya/kindanimals/c1-p9.jpg', n:['Kindness to Animals','प्राण्यांवर दया','પ્રાણીઓ પર દયા','जनावरप्रति दया'] },
    { k:'Islam Muslim Ramadan Ramzan Eid al-Fitr fasting roza sehri suhoor iftar dates moon mosque Eidi sheer khurma sharing neighbours', r:'muslim', id:'ramadan', cover:'assets/diya/ramadan/c1-p1.jpg', n:['Ramadan and Eid','रमजान आणि ईद','રમઝાન અને ઈદ','रमजान र ईद'] },
-   { k:'Islam Muslim Hajj Haj Makkah Mecca Kaaba Zamzam Hajar Safa Marwa Mina Arafat pilgrimage pilgrim white clothes equal journey', r:'muslim', id:'hajj', cover:'assets/diya/hajj/c2-p1.jpg', n:['The Journey to Makkah (Hajj)','मक्केची यात्रा (हज)','મક્કાની યાત્રા (હજ)','मक्काको यात्रा (हज)'] } ] }
+   { k:'Islam Muslim Hajj Haj Makkah Mecca Kaaba Zamzam Hajar Safa Marwa Mina Arafat pilgrimage pilgrim white clothes equal journey', r:'muslim', id:'hajj', cover:'assets/diya/hajj/c2-p1.jpg', n:['The Journey to Makkah (Hajj)','मक्केची यात्रा (हज)','મક્કાની યાત્રા (હજ)','मक्काको यात्रा (हज)'] },
+   { k:'Islam Muslim honesty trade market truthful merchant', r:'muslim', n:["Honest in the Market", "बाजारातला प्रामाणिकपणा", "બજારમાં ઈમાનદારી", "बजारमा इमानदारी"] },
+   { k:'Islam Muslim neighbour neighbours kindness sharing', r:'muslim', n:["Good Neighbours", "चांगले शेजारी", "સારા પડોશી", "असल छिमेकी"] } ] },
+ { name: ['Buddhist stories','बौद्ध गोष्टी','બૌદ્ધ વાર્તાઓ','बौद्ध कथाहरू'], stories: [
+   { k:'Buddha Siddhartha palace four sights Bodh Gaya enlightenment', r:'buddhist', n:["Siddhartha Leaves the Palace", "सिद्धार्थ राजवाडा सोडतो", "સિદ્ધાર્થ મહેલ છોડે છે", "सिद्धार्थले दरबार छोड्छन्"] },
+   { k:'Jataka tale Buddha banyan deer king kindness animals', r:'buddhist', n:["The Banyan Deer (a Jataka tale)", "वटमृग (जातक कथा)", "વટમૃગ (જાતક કથા)", "न्यग्रोध मृग (जातक कथा)"] } ] },
+ { name: ['Stories of the Sikh Gurus','शीख गुरूंच्या गोष्टी','શીખ ગુરુઓની વાર્તાઓ','सिख गुरुहरूका कथा'], stories: [
+   { k:'Sikh Guru Nanak Sacha Sauda true bargain feeding hungry Punjab', r:'sikh', n:["Guru Nanak and the True Bargain", "गुरू नानक आणि खरा सौदा", "ગુરુ નાનક અને સાચો સોદો", "गुरु नानक र साँचो सौदा"] },
+   { k:'Sikh langar free kitchen Golden Temple Amritsar seva equality', r:'sikh', n:["The Langar: One Kitchen for Everyone", "लंगर: सगळ्यांसाठी एकच स्वयंपाकघर", "લંગર: સૌ માટે એક રસોડું", "लङ्गर: सबैका लागि एउटै भान्सा"] },
+   { k:'Sikh Bhai Kanhaiya water wounded everyone seva Guru Gobind Singh', r:'sikh', n:["Bhai Kanhaiya, Who Gave Water to All", "सगळ्यांना पाणी देणारे भाई कन्हैया", "સૌને પાણી પાનાર ભાઈ કન્હૈયા", "सबैलाई पानी दिने भाइ कन्हैया"] } ] },
+ { name: ['Jain stories','जैन गोष्टी','જૈન વાર્તાઓ','जैन कथाहरू'], stories: [
+   { k:'Jain Mahavira ahimsa non-violence kindness Vardhaman Mahavir Jayanti', r:'jain', n:["Mahavira and the Path of Kindness", "महावीर आणि दयेचा मार्ग", "મહાવીર અને દયાનો માર્ગ", "महावीर र दयाको बाटो"] },
+   { k:'Jain Meghkumar elephant rabbit forest fire compassion', r:'jain', n:["The Elephant Who Sheltered a Rabbit", "सशाला आसरा देणारा हत्ती", "સસલાને આશરો આપનાર હાથી", "खरायोलाई ओत दिने हात्ती"] } ] },
+ { name: ['Jewish stories','ज्यू गोष्टी','યહૂદી વાર્તાઓ','यहुदी कथाहरू'], stories: [
+   { k:'Jewish Judaism Hanukkah festival of lights menorah oil eight days', r:'jewish', n:["Hanukkah, the Festival of Lights", "हनुक्का, दिव्यांचा सण", "હનુક્કા, દીવાઓનો તહેવાર", "हनुक्का, बत्तीहरूको चाड"] },
+   { k:'Jewish Judaism Ruth Naomi loyalty kindness harvest', r:'jewish', n:["Ruth and Naomi", "रूथ आणि नाओमी", "રૂથ અને નાઓમી", "रूथ र नाओमी"] } ] },
+ { name: ['Parsi stories','पारशी गोष्टी','પારસી વાર્તાઓ','पारसी कथाहरू'], stories: [
+   { k:'Parsi Zoroastrian Sanjan Gujarat milk sugar Jadi Rana welcome', r:'parsi', n:["The Bowl of Milk and Sugar", "दूध आणि साखरेचा कटोरा", "દૂધ અને સાકરનો વાટકો", "दूध र चिनीको कचौरा"] } ] },
+ { name: ["Baha'i stories",'बहाई गोष्टी','બહાઈ વાર્તાઓ','बहाई कथाहरू'], stories: [
+   { k:"Baha'i Bahai unity one garden many flowers Lotus Temple Delhi", r:'bahai', n:["One Garden, Many Flowers", "एक बाग, अनेक फुलं", "એક બાગ, અનેક ફૂલો", "एउटै बगैँचा, धेरै फूल"] } ] }
 ];
 window.YD_FESTIVALS = [
  { d:'2026-12-23', r:'hindu', story:'datta', n:['Datta Jayanti','दत्त जयंती','દત્ત જયંતી','दत्त जयन्ती'], b:['Families remember the birth of Datta.','या दिवशी दत्तांच्या जन्माची आठवण केली जाते.','આ દિવસે દત્તના જન્મને યાદ કરવામાં આવે છે.','यस दिन दत्तको जन्मको सम्झना गरिन्छ।'] },

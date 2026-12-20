@@ -37,6 +37,8 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.60.0** (20 Dec 2026): Coming later: placeholders for stories on the way from more traditions (Buddhist, Sikh, Jain, Jewish, Parsi and Baha'i shelves, more stories of Jesus and from Islam, and The Twelve Jyotirlingas). All traditions are treated equally.
+- **0.60.0** (20 Dec 2026): Namdev: two new picture books of ten pages each, The Unbaked Pot and Jani's Grinding Song (the story of Janabai).
 - **0.59.0** (20 Dec 2026): Every chapter now opens with a title page, like the cover of a comic in a series: the story name, the chapter number and the chapter name over a picture from that chapter. Read to me reads the title page aloud too.
 - **0.58.0** (20 Dec 2026): Sai Baba of Shirdi: two new picture books of ten pages each, The Lost Mare and The Song of the Red Sari.
 - **0.57.0** (20 Dec 2026): New story on the Stories from Islam shelf, The Journey to Makkah (Hajj): two picture books of ten pages each, Nana and Nani Get Ready and Around the Kaaba.
