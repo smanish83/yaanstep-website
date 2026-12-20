@@ -25,7 +25,7 @@ window.YD_SHELVES = [
    { k:'Alandi Paithan Nevasa Maharashtra Mauli Wari Jnaneshwar', r:'hindu', id:'dnyaneshwar', cover:'assets/diya/dnyaneshwar/c3-p3.jpg', n:['Dnyaneshwar','संत ज्ञानेश्वर','સંત જ્ઞાનેશ્વર','सन्त ज्ञानेश्वर'] },
    { k:'Pandharpur Punjab Vitthal Maharashtra', r:'hindu', id:'namdev', cover:'assets/diya/namdev/c2-p4.jpg', n:['Namdev','संत नामदेव','સંત નામદેવ','सन्त नामदेव'] },
    { k:'Junagadh Gujarat Dwarka Krishna', r:'hindu', id:'narsinh', cover:'assets/diya/narsinh/c2-p3.jpg', n:['Narsinh Mehta','नरसी मेहता','નરસિંહ મહેતા','नरसिंह मेहता'] },
-   { k:'Rajasthan Mewar Krishna Meera', r:'hindu', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
+   { k:'Rajasthan Mewar Krishna Meera Merta Chittor Vrindavan Dwarka songs bhajan', r:'hindu', id:'mirabai', cover:'assets/diya/mirabai/c2-p3.jpg', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
    { k:'Dehu Pune Maharashtra Wari Vitthal', r:'hindu', id:'tukaram', cover:'assets/diya/tukaram/c2-p4.jpg', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
    { k:'Gujarat Chhapaiya', r:'hindu', n:['Swaminarayan: Ghanshyam and Nilkanth','स्वामिनारायण','સ્વામિનારાયણ','स्वामिनारायण'] },
    { k:'Virpur Gujarat Virbai sadavrat khichdi Jalaram Jayanti', r:'hindu', id:'jalaram', cover:'assets/diya/jalaram/c2-p3.jpg', n:['Jalaram Bapa','जलाराम बापा','જલારામ બાપા','जलाराम बापा'] },
