@@ -16,7 +16,7 @@ window.YD_SHELVES = [
    { k:'Navratri Dussehra Dashain Nepal Bengal Gujarat garba', r:'hindu', id:'durga', cover:'assets/diya/durga/c2-p5.jpg', n:['Durga and the Nine Nights','दुर्गा आणि नवरात्र','દુર્ગા અને નવરાત્રી','दुर्गा र दशैँ'] },
    { k:'Vishnu Dashavatara Matsya Kurma Rama Krishna', r:'hindu', id:'avatars', cover:'assets/diya/avatars/c1-p5.jpg', n:['The Ten Avatars of Vishnu','विष्णूचे दशावतार','વિષ્ણુના દશાવતાર','विष्णुका दश अवतार'] },
    { k:'Dattatreya Datta Jayanti Maharashtra', r:'hindu', id:'datta', n:['Datta and His Twenty-Four Teachers','दत्त आणि त्यांचे चोवीस गुरू','દત્ત અને તેમના ચોવીસ ગુરુ','दत्त र उनका चौबीस गुरु'], cover:'assets/diya/datta/c1-p5.jpg' },
-   { k:'Jejuri Pune Maharashtra', r:'hindu', n:['Khandoba of Jejuri','जेजुरीचा खंडोबा','જેજુરીના ખંડોબા','जेजुरीका खण्डोबा'] },
+   { k:'Jejuri Pune Maharashtra Malhar Martand Bhairav Mani Malla turmeric bhandara Champa Shashthi', r:'hindu', id:'khandoba', cover:'assets/diya/khandoba/c4-p5.jpg', n:['Khandoba of Jejuri','जेजुरीचा खंडोबा','જેજુરીના ખંડોબા','जेजुरीका खण्डोबा'] },
    { k:'Tirupati Tirumala Venkateswara Andhra Pradesh', r:'hindu', id:'balaji', cover:'assets/diya/balaji/c6-p2.jpg', n:['Balaji of the Seven Hills','तिरुपती बालाजी','તિરુપતિ બાલાજી','तिरुपति बालाजी'] },
    { k:'Tuljapur Dharashiv Maharashtra Navratri Taleju Nepal', r:'hindu', id:'bhavani', cover:'assets/diya/bhavani/c2-p3.jpg', n:['Tulja Bhavani, the Mother Who Protects','तुळजाभवानी','તુળજા ભવાની','तुलजा भवानी'] },
    { k:'Janakpur Nepal Mithila Ramayan', r:'hindu', n:['Sita of Janakpur','जनकपूरची सीता','જનકપુરની સીતા','जनकपुरकी सीता'] } ] },
