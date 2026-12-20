@@ -31,6 +31,12 @@
   var SOFT=['natural','aria','jenny','sonia','libby','aarohi','swara','dhwani','hemkala','google uk english female','samantha','female','google'];
   var VT={ en:['Reading voice','Automatic','Listen','This is how the story will sound.','Read aloud is not available on this device for: {l}. We are working on it.'], mr:['वाचनाचा आवाज','आपोआप','ऐका','गोष्ट अशी ऐकू येईल.','या उपकरणावर या भाषेत वाचून दाखवणे उपलब्ध नाही: {l}. आम्ही त्यावर काम करत आहोत.'],
            gu:['વાંચનનો અવાજ','આપોઆપ','સાંભળો','વાર્તા આવી સંભળાશે.','આ ઉપકરણ પર આ ભાષામાં વાંચી સંભળાવવું ઉપલબ્ધ નથી: {l}. અમે તેના પર કામ કરી રહ્યા છીએ.'], ne:['पढ्ने आवाज','स्वचालित','सुन्नुहोस्','कथा यस्तो सुनिनेछ।','यो उपकरणमा यो भाषामा पढेर सुनाउने सुविधा उपलब्ध छैन: {l}। हामी यसमा काम गर्दैछौं।'] };
+  /* Android: the voice comes from the phone's own speech engine. These steps help a parent install a better one. Shown in Settings on Android only. */
+  var ANDROID=/Android/i.test(navigator.userAgent||'');
+  var VH={ en:['Make the voice sound better',['Open your phone\'s Settings and search for "Text-to-speech".','Under "Preferred engine", choose the Google engine.','Tap the settings icon beside it, then "Install voice data".','Choose {l}, download a voice and select it.','Come back here and tap "Listen".'],'Menu names differ from phone to phone. The voice comes from your phone, not from Yaanstep Diya.'],
+           mr:['आवाज अधिक चांगला करा',['फोनच्या Settings मध्ये जा आणि "Text-to-speech" शोधा.','"Preferred engine" मध्ये Google चे इंजिन निवडा.','त्याच्या शेजारील सेटिंग्जच्या चिन्हावर टॅप करा आणि "Install voice data" निवडा.','{l} निवडा, एक आवाज डाउनलोड करा आणि तो निवडा.','इथे परत या आणि "ऐका" वर टॅप करा.'],'प्रत्येक फोनमध्ये मेनूची नावे थोडी वेगळी असतात. आवाज तुमच्या फोनमधून येतो, Yaanstep Diya मधून नाही.'],
+           gu:['અવાજ વધુ સારો બનાવો',['ફોનના Settings માં જાઓ અને "Text-to-speech" શોધો.','"Preferred engine" માં Google નું એન્જિન પસંદ કરો.','તેની બાજુના સેટિંગ્સના ચિહ્ન પર ટૅપ કરો અને "Install voice data" પસંદ કરો.','{l} પસંદ કરો, એક અવાજ ડાઉનલોડ કરો અને તેને પસંદ કરો.','અહીં પાછા આવો અને "સાંભળો" પર ટૅપ કરો.'],'દરેક ફોનમાં મેનૂનાં નામ થોડાં જુદાં હોય છે. અવાજ તમારા ફોનમાંથી આવે છે, Yaanstep Diya માંથી નહીં.'],
+           ne:['आवाज अझ राम्रो बनाउनुहोस्',['फोनको Settings मा जानुहोस् र "Text-to-speech" खोज्नुहोस्।','"Preferred engine" मा Google को इन्जिन छान्नुहोस्।','त्यसको छेउको सेटिङको चिन्हमा ट्याप गर्नुहोस् र "Install voice data" छान्नुहोस्।','{l} छान्नुहोस्, एउटा आवाज डाउनलोड गर्नुहोस् र त्यसलाई छान्नुहोस्।','यहाँ फर्कनुहोस् र "सुन्नुहोस्" मा ट्याप गर्नुहोस्।'],'फोनअनुसार मेनुका नाम अलि फरक हुन्छन्। आवाज तपाईंको फोनबाट आउँछ, Yaanstep Diya बाट होइन।'] };
   /* iPhone and iPad have no Marathi or Nepali voice; their Hindi voice reads the same script, so it is used as a stand-in. */
   var LTAG={en:'en-GB',mr:'mr-IN',gu:'gu-IN',ne:'ne-NP'}, ALT={mr:'hi',ne:'hi'};
   function allVoices(){ try{ return window.speechSynthesis?speechSynthesis.getVoices()||[]:[]; }catch(e){ return []; } }
@@ -206,6 +212,8 @@
     var o0=el('option',null,vt[1]); o0.value=''; sel.appendChild(o0);
     vs.forEach(function(vv){ var o=el('option',null,vv.name+' ('+vv.lang+')'); o.value=vv.name; if(vv.name===cur) o.selected=true; sel.appendChild(o); });
     $('setvoicerow').hidden=!vs.length; $('setvoice').hidden=!vs.length;
+    var vh=VH[lang], hb=$('setvoicehelp'), ol=$('setvoicehelpl'); hb.hidden=!ANDROID||!window.speechSynthesis; $('setvoicehelps').textContent=vh[0]; ol.textContent='';
+    vh[1].forEach(function(t){ ol.appendChild(el('li',null,t.replace('{l}',L[lang].name))); }); $('setvoicehelpn').textContent=vh[2];
     var none=Object.keys(L).filter(function(k){return canRead(k)===false;}).map(function(k){return L[k].name;});
     $('setlangnote').hidden=!none.length||!window.speechSynthesis; $('setlangnote').textContent=none.length?vt[4].replace('{l}',none.join(', ')):'';
     sel.onchange=function(){ try{ if(sel.value) localStorage.setItem('diya-voice-'+lang,sel.value); else localStorage.removeItem('diya-voice-'+lang); }catch(e){} };
