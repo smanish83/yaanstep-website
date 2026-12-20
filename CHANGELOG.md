@@ -37,6 +37,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.74.0** (20 Dec 2026): New Sikh story: Bhai Kanhaiya, Who Gave Water to All, in 2 chapters (water for both sides at Anandpur, and the Guru's blessing), 20 pictures, four languages. Guru Gobind Singh is shown only from behind; no battle scenes.
 - **0.73.0** (20 Dec 2026): New Buddhist story: The Banyan Deer, a Jataka tale in 2 chapters (the golden deer king who took a mother doe's place, and the king's promise to every creature), 20 pictures, four languages. The Buddha is not drawn as a person.
 - **0.72.0** (20 Dec 2026): Twelve Jyotirlingas complete: chapters 11 Rameshwaram (Sita's sand linga and Hanuman's linga from Kailash) and 12 Grishneshwar (Ghushma, who forgave), 20 new pictures, four languages.
 - **0.71.0** (20 Dec 2026): Twelve Jyotirlingas: chapters 9 and 10 added, Vaidyanath (Ravana and the linga that would not move) and Nageshwar (Supriya's prayer in the cave), 20 new pictures, four languages.
