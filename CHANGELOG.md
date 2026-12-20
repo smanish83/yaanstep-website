@@ -37,6 +37,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.54.0** (20 Dec 2026): Ghanshyam and Nilkanth: two new picture books of ten pages each, The Talks under the Neem Tree (the Vachanamrut) and Stone by Stone (the six temples).
 - **0.53.0** (20 Dec 2026): New story, The Five Brothers (Mahabharat): two picture books of ten pages each, Five Brothers and One Teacher, and Staying Together. No battle is shown.
 - **0.52.0** (20 Dec 2026): New story, complete: The Journey of Rama, from the Ramayana (2 chapters of 10 pages each, 20 pictures): the prince who kept a promise, and friends who built a bridge. The first story with longer, comic-book chapters. No fighting is shown or described.
 - **0.51.0** (20 Dec 2026): New story, complete: The Lost Sheep (3 chapters, 15 pictures): one hundred sheep, the search, and home on his shoulders. On the Stories of Jesus shelf.

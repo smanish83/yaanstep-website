@@ -585,6 +585,250 @@
     "gu": "આ અઠવાડિયે તું પોતાના હાથે કોઈને કેવી રીતે મદદ કરી શકે?",
     "ne": "यो हप्ता तिमी आफ्नै हातले कसैलाई कसरी सघाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "The Talks under the Neem Tree",
+    "mr": "कडुलिंबाखालच्या गोष्टी",
+    "gu": "લીમડા નીચેની વાતો",
+    "ne": "नीमको रूखमुनिका कुरा"
+   },
+   "pages": [
+    {
+     "img": "c9-p1.jpg",
+     "alt": "At the wooden gate of a courtyard house in a small river town, a village chief in white greets the teacher with joined palms; monks stand behind and children peep out.",
+     "text": {
+      "en": "In the small town of Gadhada, beside the river Ghela, lived a kind village chief called Dada Khachar. He and his family loved Sahajanand Swami and asked him to stay in their home. For many years it was the place he came back to.",
+      "mr": "घेला नदीकाठच्या गढडा नावाच्या छोट्या गावात दादा खाचर नावाचे एक प्रेमळ गावप्रमुख राहत होते. त्यांचं आणि त्यांच्या कुटुंबाचं सहजानंद स्वामींवर फार प्रेम होतं, आणि त्यांनी स्वामींना आपल्या घरी राहण्याची विनंती केली. पुष्कळ वर्षं स्वामी पुन्हा पुन्हा इथेच परत येत.",
+      "gu": "ઘેલા નદીને કાંઠે ગઢડા નામના નાના ગામમાં દાદા ખાચર નામના એક માયાળુ દરબાર રહેતા હતા. તેમને અને તેમના કુટુંબને સહજાનંદ સ્વામી પર બહુ પ્રેમ હતો, અને તેમણે સ્વામીને પોતાના ઘરે રહેવા વિનંતી કરી. ઘણાં વર્ષો સુધી સ્વામી ફરી ફરીને અહીં જ પાછા આવતા.",
+      "ne": "घेला नदीको किनारमा गढडा नामको सानो गाउँमा दादा खाचर नामका एक दयालु गाउँका मुखिया बस्थे। उनी र उनको परिवार सहजानन्द स्वामीलाई धेरै माया गर्थे, र उनीहरूले स्वामीलाई आफ्नै घरमा बस्न बिन्ती गरे। धेरै वर्षसम्म स्वामी फर्की फर्की यहीँ आउँथे।"
+     }
+    },
+    {
+     "img": "c9-p2.jpg",
+     "alt": "Under a big neem tree in a village yard the teacher sits on a low seat with a book on his lap; monks, village men, women and children sit on mats in front of him.",
+     "text": {
+      "en": "In the yard grew a big, shady neem tree. In the mornings and evenings people gathered there: monks, farmers, mothers, grandfathers and children. Sahajanand Swami sat down with them, and they talked.",
+      "mr": "अंगणात एक मोठं, सावली देणारं कडुलिंबाचं झाड होतं. सकाळी आणि संध्याकाळी लोक तिथे जमायचे: साधू, शेतकरी, आया, आजोबा आणि मुलं. सहजानंद स्वामी त्यांच्याबरोबर बसायचे, आणि सगळे गप्पा मारायचे.",
+      "gu": "આંગણામાં એક મોટો, છાંયો આપતો લીમડો હતો. સવારે અને સાંજે લોકો ત્યાં ભેગા થતા: સાધુઓ, ખેડૂતો, માતાઓ, દાદાઓ અને બાળકો. સહજાનંદ સ્વામી તેમની સાથે બેસતા, અને સૌ વાતો કરતા.",
+      "ne": "आँगनमा एउटा ठूलो, छाया दिने नीमको रूख थियो। बिहान र बेलुका मानिसहरू त्यहाँ भेला हुन्थे: साधु, किसान, आमाहरू, हजुरबुबाहरू र केटाकेटी। सहजानन्द स्वामी उनीहरूसँगै बस्थे, र सबैले कुराकानी गर्थे।"
+     }
+    },
+    {
+     "img": "c9-p3.jpg",
+     "alt": "An old farmer in a white turban stands with joined palms asking something; the seated teacher listens to him with a smile while children and listeners look on.",
+     "text": {
+      "en": "Anyone could ask a question. A farmer might stand up and ask, 'How can I think of God when I am busy in my field all day?' Sahajanand Swami listened to every question with care, whoever asked it.",
+      "mr": "कोणीही प्रश्न विचारू शकत असे. एखादा शेतकरी उभा राहून विचारायचा, 'मी दिवसभर शेतात कामात असतो, मग देवाची आठवण कशी ठेवू?' प्रश्न कोणीही विचारला तरी सहजानंद स्वामी तो मन लावून ऐकायचे.",
+      "gu": "કોઈ પણ સવાલ પૂછી શકતું. કોઈ ખેડૂત ઊભો થઈને પૂછતો, 'હું આખો દિવસ ખેતરમાં કામમાં હોઉં છું, તો ભગવાનને કેવી રીતે યાદ રાખું?' સવાલ કોઈ પણ પૂછે, સહજાનંદ સ્વામી તે ધ્યાનથી સાંભળતા.",
+      "ne": "जसले पनि प्रश्न सोध्न सक्थ्यो। कुनै किसान उभिएर सोध्थे, 'म दिनभर खेतमा काममा हुन्छु, अनि भगवान्‌लाई कसरी सम्झूँ?' प्रश्न जसले सोधे पनि सहजानन्द स्वामी ध्यान दिएर सुन्थे।"
+     }
+    },
+    {
+     "img": "c9-p4.jpg",
+     "alt": "The teacher holds out an open hand towards three monks in saffron, inviting them to answer; one monk speaks with a raised hand and another thinks with his chin in his hand.",
+     "text": {
+      "en": "Often he did not answer straight away. He turned to the monks and said, 'What do you think? You answer first.' They thought hard and tried. Then he added what was missing. It was a way of learning together.",
+      "mr": "पुष्कळदा ते लगेच उत्तर देत नसत. ते साधूंकडे वळून म्हणायचे, 'तुम्हाला काय वाटतं? आधी तुम्ही उत्तर द्या.' साधू नीट विचार करून प्रयत्न करायचे. मग जे राहून गेलं असेल ते स्वामी सांगायचे. एकत्र शिकण्याची ही एक पद्धत होती.",
+      "gu": "ઘણી વાર તે તરત જવાબ ન આપતા. તે સાધુઓ તરફ ફરીને કહેતા, 'તમને શું લાગે છે? પહેલાં તમે જવાબ આપો.' સાધુઓ બરાબર વિચારીને પ્રયત્ન કરતા. પછી જે રહી ગયું હોય તે સ્વામી ઉમેરતા. સાથે મળીને શીખવાની આ એક રીત હતી.",
+      "ne": "धेरैजसो उनी तुरुन्तै उत्तर दिँदैनथे। उनी साधुहरूतिर फर्केर भन्थे, 'तिमीहरूलाई के लाग्छ? पहिले तिमीहरू उत्तर देऊ।' साधुहरू राम्ररी सोचेर प्रयास गर्थे। अनि जे छुटेको हुन्थ्यो, स्वामीले थप्थे। यो सँगै सिक्ने एउटा तरिका थियो।"
+     }
+    },
+    {
+     "img": "c9-p5.jpg",
+     "alt": "The teacher holds up something tiny between finger and thumb while children and monks sit close and look up; a small clay lamp burns beside him.",
+     "text": {
+      "en": "He explained big ideas with small things that everybody knew: a seed, a lamp, a river. That way a child could understand him as well as a scholar could.",
+      "mr": "मोठ्या कल्पना ते सगळ्यांना माहीत असलेल्या छोट्या गोष्टींनी समजावायचे: एक बी, एक दिवा, एक नदी. त्यामुळे विद्वानाइतकंच एखाद्या लहान मुलालाही त्यांचं बोलणं समजायचं.",
+      "gu": "મોટા વિચારો તે સૌ જાણતા હોય એવી નાની વસ્તુઓથી સમજાવતા: એક બીજ, એક દીવો, એક નદી. એટલે વિદ્વાનની જેમ નાનું બાળક પણ તેમની વાત સમજી શકતું.",
+      "ne": "ठूला विचारहरू उनी सबैले चिनेका साना कुराले बुझाउँथे: एउटा बीउ, एउटा दियो, एउटा नदी। त्यसैले विद्वान्‌ले जस्तै सानो बच्चाले पनि उनको कुरा बुझ्न सक्थ्यो।"
+     }
+    },
+    {
+     "img": "c9-p6.jpg",
+     "alt": "At night monks in saffron sit on mats round an oil lamp with reed pens and long blank pages; one looks up, remembering.",
+     "text": {
+      "en": "Some of the senior monks did not want these talks to be forgotten. So they wrote them down as carefully as they could, often late at night by the light of a lamp.",
+      "mr": "काही ज्येष्ठ साधूंना वाटलं की या गोष्टी विसरल्या जाऊ नयेत. म्हणून त्यांनी त्या शक्य तितक्या काळजीपूर्वक लिहून ठेवल्या, पुष्कळदा रात्री उशिरा दिव्याच्या उजेडात.",
+      "gu": "કેટલાક વડીલ સાધુઓને થયું કે આ વાતો ભુલાઈ ન જવી જોઈએ. એટલે તેમણે તે બને તેટલી કાળજીથી લખી લીધી, ઘણી વાર મોડી રાતે દીવાના અજવાળે.",
+      "ne": "केही ज्येष्ठ साधुहरूलाई यी कुरा बिर्सिनु हुँदैन भन्ने लाग्यो। त्यसैले उनीहरूले सकेसम्म ध्यान दिएर ती लेखेर राखे, धेरैजसो राति अबेर दियोको उज्यालोमा।"
+     }
+    },
+    {
+     "img": "c9-p7.jpg",
+     "alt": "The teacher sits dressed all in white with a flower garland and flowers in his turban, while a monk with a reed pen and a blank page looks at him closely.",
+     "text": {
+      "en": "They wrote more than the words. For each talk they noted the day, the place, who was sitting there, and even what he was wearing: 'dressed all in white', or 'with a garland of yellow flowers'. Reading it is like being there.",
+      "mr": "त्यांनी फक्त शब्दच लिहिले नाहीत. प्रत्येक गोष्टीसाठी त्यांनी दिवस, ठिकाण, तिथे कोण बसलं होतं, आणि स्वामींनी काय घातलं होतं हेही नोंदवलं: 'सगळे पांढरे कपडे', किंवा 'पिवळ्या फुलांचा हार'. ते वाचताना आपण तिथेच बसलो आहोत असं वाटतं.",
+      "gu": "તેમણે ફક્ત શબ્દો જ ન લખ્યા. દરેક વાત માટે તેમણે દિવસ, સ્થળ, ત્યાં કોણ બેઠું હતું, અને સ્વામીએ શું પહેર્યું હતું તે પણ નોંધ્યું: 'બધાં ધોળાં વસ્ત્રો', અથવા 'પીળાં ફૂલોનો હાર'. તે વાંચતાં આપણે ત્યાં જ બેઠા હોઈએ એવું લાગે.",
+      "ne": "उनीहरूले शब्द मात्र लेखेनन्। हरेक कुराकानीका लागि उनीहरूले दिन, ठाउँ, त्यहाँ को को बसेका थिए, र स्वामीले के लगाएका थिए भन्ने पनि टिपे: 'सबै सेता लुगा', वा 'पहेँला फूलको माला'। त्यो पढ्दा आफू त्यहीँ बसेको जस्तो लाग्छ।"
+     }
+    },
+    {
+     "img": "c9-p8.jpg",
+     "alt": "On a veranda a kneeling monk offers a tied stack of pages to the teacher, who holds one page and looks at it, pleased; other monks wait behind.",
+     "text": {
+      "en": "The monks brought the pages to Sahajanand Swami, and he looked through them. The talks went on for about ten years, from 1819 to 1829, in Gadhada and in other towns and villages of Gujarat.",
+      "mr": "साधूंनी ती पानं सहजानंद स्वामींकडे आणली, आणि त्यांनी ती पाहिली. या गोष्टी सुमारे दहा वर्षं चालल्या, १८१९ पासून १८२९ पर्यंत, गढड्यात आणि गुजरातमधल्या इतर गावांत.",
+      "gu": "સાધુઓ તે પાનાં સહજાનંદ સ્વામી પાસે લાવ્યા, અને તેમણે તે જોયાં. આ વાતો લગભગ દસ વર્ષ ચાલી, ૧૮૧૯થી ૧૮૨૯ સુધી, ગઢડામાં અને ગુજરાતનાં બીજાં ગામોમાં.",
+      "ne": "साधुहरूले ती पानाहरू सहजानन्द स्वामीकहाँ ल्याए, र उनले ती हेरे। यी कुराकानी झन्डै दस वर्ष चले, १८१९ देखि १८२९ सम्म, गढडामा र गुजरातका अरू गाउँसहरमा।"
+     }
+    },
+    {
+     "img": "c9-p9.jpg",
+     "alt": "A thick book wrapped in red cloth rests on a carved wooden stand beside a small brass lamp, marigolds and a bowl of sweets, with morning light from a window.",
+     "text": {
+      "en": "Together the talks became a book called the Vachanamrut. 'Vachan' means words, and 'amrut' means nectar, the sweetest drink there is. So the name means 'words as sweet as nectar'. It holds more than two hundred and fifty talks, in simple Gujarati.",
+      "mr": "या सगळ्या गोष्टी मिळून एक ग्रंथ झाला, त्याचं नाव वचनामृत. 'वचन' म्हणजे शब्द, आणि 'अमृत' म्हणजे सगळ्यात गोड पेय. म्हणजे या नावाचा अर्थ 'अमृतासारखे गोड शब्द'. त्यात अडीचशेहून जास्त गोष्टी आहेत, सोप्या गुजराती भाषेत.",
+      "gu": "આ બધી વાતો મળીને એક ગ્રંથ બન્યો, તેનું નામ વચનામૃત. 'વચન' એટલે શબ્દો, અને 'અમૃત' એટલે સૌથી મીઠું પીણું. એટલે આ નામનો અર્થ 'અમૃત જેવા મીઠા શબ્દો'. તેમાં અઢીસોથી વધારે વાતો છે, સાદી ગુજરાતી ભાષામાં.",
+      "ne": "यी सबै कुराकानी मिलेर एउटा ग्रन्थ बन्यो, जसको नाम वचनामृत हो। 'वचन' भनेको शब्द, र 'अमृत' भनेको सबैभन्दा मीठो पेय। त्यसैले यो नामको अर्थ 'अमृत जस्तै मीठा शब्द' हो। यसमा अढाई सयभन्दा बढी कुराकानी छन्, सरल गुजराती भाषामा।"
+     }
+    },
+    {
+     "img": "c9-p10.jpg",
+     "alt": "Today in a living room a grandfather reads from a red book while a girl beside him raises her hand to ask something; her little brother and parents listen.",
+     "text": {
+      "en": "Today families and temples still read a little of the Vachanamrut together. And the best part has not changed in two hundred years: anybody, even the smallest child, may put up a hand and ask a question.",
+      "mr": "आजही कुटुंबं आणि मंदिरं एकत्र बसून वचनामृताचा थोडा भाग वाचतात. आणि सगळ्यात छान गोष्ट दोनशे वर्षांत बदललेली नाही: कोणीही, अगदी सगळ्यात लहान मूलही, हात वर करून प्रश्न विचारू शकतं.",
+      "gu": "આજે પણ કુટુંબો અને મંદિરો સાથે બેસીને વચનામૃતનો થોડો ભાગ વાંચે છે. અને સૌથી સરસ વાત બસો વર્ષમાં બદલાઈ નથી: કોઈ પણ, સૌથી નાનું બાળક પણ, હાથ ઊંચો કરીને સવાલ પૂછી શકે છે.",
+      "ne": "आज पनि परिवार र मन्दिरहरूले सँगै बसेर वचनामृतको अलिकति भाग पढ्छन्। र सबैभन्दा राम्रो कुरा दुई सय वर्षमा बदलिएको छैन: जसले पनि, सबैभन्दा सानो बच्चाले पनि, हात उठाएर प्रश्न सोध्न सक्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Asking questions is how we learn. Listen with care to everyone, and explain things simply.",
+    "mr": "प्रश्न विचारूनच आपण शिकतो. प्रत्येकाचं मन लावून ऐक, आणि गोष्टी सोप्या करून सांग.",
+    "gu": "સવાલ પૂછીને જ આપણે શીખીએ છીએ. દરેકની વાત ધ્યાનથી સાંભળ, અને વાત સાદી રીતે સમજાવ.",
+    "ne": "प्रश्न सोधेरै हामी सिक्छौँ। सबैको कुरा ध्यान दिएर सुन, र कुरा सरल गरी बुझाऊ।"
+   },
+   "wonder": {
+    "en": "What is one big question you would like to ask? Who could you ask it to?",
+    "mr": "तुला विचारावासा वाटणारा एक मोठा प्रश्न कोणता? तो तू कोणाला विचारशील?",
+    "gu": "તને પૂછવાનું મન થાય એવો એક મોટો સવાલ કયો? તે તું કોને પૂછીશ?",
+    "ne": "तिमीलाई सोध्न मन लागेको एउटा ठूलो प्रश्न के हो? त्यो तिमी कसलाई सोध्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Stone by Stone",
+    "mr": "दगडावर दगड",
+    "gu": "પથ્થર પર પથ્થર",
+    "ne": "ढुङ्गामाथि ढुङ्गा"
+   },
+   "pages": [
+    {
+     "img": "c10-p1.jpg",
+     "alt": "At the edge of a town the teacher stands with townspeople, children and two monks, looking at a wide empty piece of ground that one man points to.",
+     "text": {
+      "en": "As more and more people followed Sahajanand Swami, they asked him for something. 'We would like a place where we can all come together to pray, to sing and to learn.' He agreed. They would build temples.",
+      "mr": "सहजानंद स्वामींच्या मागे येणारे लोक वाढत गेले, तेव्हा त्यांनी स्वामींकडे एक गोष्ट मागितली. 'आम्हा सगळ्यांना एकत्र येऊन प्रार्थना करता येईल, गाता येईल आणि शिकता येईल अशी एक जागा हवी.' स्वामींनी होकार दिला. मंदिरं बांधायचं ठरलं.",
+      "gu": "સહજાનંદ સ્વામીની પાછળ આવનારા લોકો વધતા ગયા, ત્યારે તેમણે સ્વામી પાસે એક વસ્તુ માગી. 'અમને સૌને ભેગા મળીને પ્રાર્થના કરવા, ગાવા અને શીખવા માટે એક જગ્યા જોઈએ.' સ્વામીએ હા પાડી. મંદિરો બાંધવાનું નક્કી થયું.",
+      "ne": "सहजानन्द स्वामीको पछि लाग्ने मानिस बढ्दै गए, अनि उनीहरूले स्वामीसँग एउटा कुरा मागे। 'हामी सबै भेला भएर प्रार्थना गर्न, गाउन र सिक्न मिल्ने एउटा ठाउँ चाहियो।' स्वामीले हुन्छ भने। मन्दिरहरू बनाउने भयो।"
+     }
+    },
+    {
+     "img": "c10-p2.jpg",
+     "alt": "A carved stone temple is half built in an old city, with bamboo scaffolding, a rope and pulley lifting a stone block, workers mixing lime and a bullock cart bringing timber.",
+     "text": {
+      "en": "The first one was built in the city of Ahmedabad, in 1822. Stone was lifted with ropes, wood was carved into flowers and birds, and slowly the temple rose above the rooftops.",
+      "mr": "पहिलं मंदिर अहमदाबाद शहरात बांधलं गेलं, १८२२ साली. दोरांनी दगड वर चढवले गेले, लाकडात फुलं आणि पक्षी कोरले गेले, आणि हळूहळू मंदिर घरांच्या छपरांवर उंच उभं राहिलं.",
+      "gu": "પહેલું મંદિર અમદાવાદ શહેરમાં બંધાયું, ૧૮૨૨માં. દોરડાંથી પથ્થરો ઉપર ચડાવાયા, લાકડામાં ફૂલો અને પંખીઓ કોતરાયાં, અને ધીમે ધીમે મંદિર ઘરોનાં છાપરાંથી ઊંચું ઊભું થયું.",
+      "ne": "पहिलो मन्दिर अहमदाबाद सहरमा बन्यो, सन् १८२२ मा। डोरीले ढुङ्गा माथि तानियो, काठमा फूल र चरा कुँदिए, र बिस्तारै मन्दिर घरका छानाभन्दा अग्लो भएर उभियो।"
+     }
+    },
+    {
+     "img": "c10-p3.jpg",
+     "alt": "In a craftsmen's yard a smiling monk in saffron shows a drawing of a temple to the master builder, while a stone carver works on a pillar, a woodcarver carves a peacock and a boy sweeps.",
+     "text": {
+      "en": "Sahajanand Swami gave the work to his monks. They were not only men of prayer. Some were poets, some were singers, and some learned to plan buildings and to guide the stone carvers and woodcarvers.",
+      "mr": "सहजानंद स्वामींनी हे काम आपल्या साधूंवर सोपवलं. ते फक्त प्रार्थना करणारे नव्हते. काही कवी होते, काही गायक होते, आणि काही जण इमारतींची आखणी करायला आणि दगड व लाकूड कोरणाऱ्या कारागिरांना मार्ग दाखवायला शिकले.",
+      "gu": "સહજાનંદ સ્વામીએ આ કામ પોતાના સાધુઓને સોંપ્યું. તેઓ ફક્ત પ્રાર્થના કરનારા નહોતા. કેટલાક કવિ હતા, કેટલાક ગાયક હતા, અને કેટલાક મકાનની યોજના બનાવતાં અને પથ્થર તથા લાકડું કોતરનારા કારીગરોને દોરવણી આપતાં શીખ્યા.",
+      "ne": "सहजानन्द स्वामीले यो काम आफ्ना साधुहरूलाई सुम्पे। उनीहरू प्रार्थना गर्ने मात्र थिएनन्। कोही कवि थिए, कोही गायक थिए, र कोहीले भवनको योजना बनाउन र ढुङ्गा र काठ कुँद्ने कालिगढलाई बाटो देखाउन सिके।"
+     }
+    },
+    {
+     "img": "c10-p4.jpg",
+     "alt": "The teacher walks up from a stony river carrying a flat stone on his turban, followed by monks, villagers and children each carrying a stone or basket on the head; a half-built wall stands beyond.",
+     "text": {
+      "en": "He did not only give orders. His followers tell that when the temple at Gadhada was being built, he carried stones up from the river on his own head, again and again, walking with everyone else.",
+      "mr": "ते फक्त सांगून मोकळे झाले नाहीत. त्यांचे अनुयायी सांगतात की गढड्याचं मंदिर बांधलं जात असताना ते स्वतः नदीतून डोक्यावर दगड वाहून आणायचे, पुन्हा पुन्हा, सगळ्यांच्या बरोबरीने चालत.",
+      "gu": "તેમણે ફક્ત હુકમ ન કર્યા. તેમના અનુયાયીઓ કહે છે કે ગઢડાનું મંદિર બંધાતું હતું ત્યારે તે પોતે નદીમાંથી માથે પથ્થર ઊંચકીને લાવતા, ફરી ફરીને, સૌની સાથે ચાલીને.",
+      "ne": "उनले आदेश मात्र दिएनन्। उनका अनुयायीहरू भन्छन् कि गढडाको मन्दिर बन्दै गर्दा उनी आफैँ नदीबाट टाउकोमा ढुङ्गा बोकेर ल्याउँथे, पटक पटक, सबैसँगै हिँडेर।"
+     }
+    },
+    {
+     "img": "c10-p5.jpg",
+     "alt": "At a temple building site a grandmother hands a brick to a girl, two boys carry a basket on a pole, women pour water, a carpenter saws and a bullock cart brings stone.",
+     "text": {
+      "en": "When people saw that, everybody wanted to help. Grandmothers passed bricks, children carried sand, farmers lent their carts and bullocks. Nobody's help was too small.",
+      "mr": "ते पाहून सगळ्यांनाच मदत करावीशी वाटली. आज्यांनी विटा पुढे दिल्या, मुलांनी वाळू वाहिली, शेतकऱ्यांनी आपल्या गाड्या आणि बैल दिले. कोणाचीही मदत लहान नव्हती.",
+      "gu": "તે જોઈને સૌને મદદ કરવાનું મન થયું. દાદીઓએ ઈંટો આપી, બાળકોએ રેતી ઊંચકી, ખેડૂતોએ પોતાનાં ગાડાં અને બળદ આપ્યાં. કોઈની મદદ નાની નહોતી.",
+      "ne": "त्यो देखेर सबैलाई सघाउन मन लाग्यो। हजुरआमाहरूले इँटा दिए, केटाकेटीले बालुवा बोके, किसानहरूले आफ्ना गाडा र गोरु दिए। कसैको सहयोग सानो थिएन।"
+     }
+    },
+    {
+     "img": "c10-p6.jpg",
+     "alt": "Under the neem tree the village chief in white, with the women of his family beside him, opens his arm to offer his courtyard to the teacher, who raises a hand in blessing; monks look on.",
+     "text": {
+      "en": "In Gadhada, Dada Khachar and his family gave the land of their own home for the temple. They had welcomed their teacher into their house for years. Now they gave the house itself.",
+      "mr": "गढड्यात दादा खाचर आणि त्यांच्या कुटुंबाने मंदिरासाठी आपल्या स्वतःच्या घराची जमीन दिली. कितीतरी वर्षं त्यांनी आपल्या गुरूंना घरात आदराने ठेवलं होतं. आता त्यांनी घरच देऊन टाकलं.",
+      "gu": "ગઢડામાં દાદા ખાચર અને તેમના કુટુંબે મંદિર માટે પોતાના ઘરની જ જમીન આપી. કેટલાંય વર્ષ તેમણે પોતાના ગુરુને ઘરમાં આદરથી રાખ્યા હતા. હવે તેમણે ઘર જ આપી દીધું.",
+      "ne": "गढडामा दादा खाचर र उनको परिवारले मन्दिरका लागि आफ्नै घरको जग्गा दिए। कति वर्षसम्म उनीहरूले आफ्ना गुरुलाई घरमा आदरसाथ राखेका थिए। अब उनीहरूले घर नै दिए।"
+     }
+    },
+    {
+     "img": "c10-p7.jpg",
+     "alt": "A wide view from above of plains, a winding river, hills and a sea coast, with small temples standing far apart and thin roads joining them.",
+     "text": {
+      "en": "In six years, from 1822 to 1828, six great temples rose across Gujarat: at Ahmedabad, Bhuj, Vadtal, Dholera, Junagadh and Gadhada. Pilgrims began to walk the roads from one to the next.",
+      "mr": "सहा वर्षांत, १८२२ पासून १८२८ पर्यंत, गुजरातभर सहा मोठी मंदिरं उभी राहिली: अहमदाबाद, भुज, वडताल, धोलेरा, जुनागढ आणि गढडा इथे. यात्रेकरू एका मंदिरापासून दुसऱ्या मंदिरापर्यंत चालत जाऊ लागले.",
+      "gu": "છ વર્ષમાં, ૧૮૨૨થી ૧૮૨૮ સુધીમાં, આખા ગુજરાતમાં છ મોટાં મંદિરો ઊભાં થયાં: અમદાવાદ, ભુજ, વડતાલ, ધોલેરા, જૂનાગઢ અને ગઢડામાં. યાત્રાળુઓ એક મંદિરથી બીજા મંદિર સુધી ચાલીને જવા લાગ્યા.",
+      "ne": "छ वर्षमा, सन् १८२२ देखि १८२८ सम्म, गुजरातभरि छवटा ठूला मन्दिर उभिए: अहमदाबाद, भुज, वडताल, धोलेरा, जुनागढ र गढडामा। यात्रीहरू एउटा मन्दिरबाट अर्को मन्दिरसम्म हिँडेर जान थाले।"
+     }
+    },
+    {
+     "img": "c10-p8.jpg",
+     "alt": "On the steps of a new stone temple hung with marigolds and flags the teacher raises both hands in blessing, while drummers play, women throw petals and children dance.",
+     "text": {
+      "en": "The day a temple opened was a great festival. Drums played, flowers were thrown and children danced on the steps. People who had carried one small stone could say, 'I helped to build this.'",
+      "mr": "मंदिर खुलं होण्याचा दिवस म्हणजे मोठा उत्सव असायचा. ढोल वाजायचे, फुलं उधळली जायची आणि मुलं पायऱ्यांवर नाचायची. ज्यांनी एक छोटासा दगड वाहिला होता, तेही म्हणू शकत होते, 'हे बांधायला माझाही हात लागला आहे.'",
+      "gu": "મંદિર ખૂલવાનો દિવસ મોટો ઉત્સવ હતો. ઢોલ વાગતા, ફૂલો ઉછાળાતાં અને બાળકો પગથિયાં પર નાચતાં. જેમણે એક નાનો પથ્થર ઊંચક્યો હતો, તે પણ કહી શકતા, 'આ બાંધવામાં મારો પણ હાથ છે.'",
+      "ne": "मन्दिर खुल्ने दिन ठूलो उत्सव हुन्थ्यो। ढोल बज्थे, फूल छरिन्थे र केटाकेटी सिँढीमा नाच्थे। एउटा सानो ढुङ्गा बोकेकाहरूले पनि भन्न सक्थे, 'यो बनाउन मैले पनि सघाएको हुँ।'"
+     }
+    },
+    {
+     "img": "c10-p9.jpg",
+     "alt": "In a shady temple courtyard people eat together from leaf plates, a monk teaches children under a tree, a woman gives water to an old traveller and a boy feeds a cow and calf.",
+     "text": {
+      "en": "A temple was more than a place to pray. Travellers and poor people were given food there. Children learned there. Anyone who was tired could sit in the shade and rest.",
+      "mr": "मंदिर म्हणजे फक्त प्रार्थनेची जागा नव्हती. तिथे प्रवाशांना आणि गरिबांना जेवण मिळायचं. तिथे मुलं शिकायची. थकलेला कोणीही सावलीत बसून विसावा घेऊ शकत असे.",
+      "gu": "મંદિર ફક્ત પ્રાર્થનાની જગ્યા નહોતું. ત્યાં મુસાફરોને અને ગરીબોને ભોજન મળતું. ત્યાં બાળકો શીખતાં. થાકેલું કોઈ પણ છાંયામાં બેસીને આરામ કરી શકતું.",
+      "ne": "मन्दिर प्रार्थना गर्ने ठाउँ मात्र थिएन। त्यहाँ यात्री र गरिबलाई खाना दिइन्थ्यो। त्यहाँ केटाकेटी सिक्थे। थाकेको जोसुकै छायामा बसेर आराम गर्न सक्थ्यो।"
+     }
+    },
+    {
+     "img": "c10-p10.jpg",
+     "alt": "Today at sunrise a family walks up the steps of a carved stone temple; the girl in front rests her hand on the carved stone railing while pigeons sit on the steps.",
+     "text": {
+      "en": "Those temples still stand, and thousands of people climb their steps every day. Next time you visit a temple, touch one of its stones gently. Somebody carried it there, two hundred years ago, so that you could come.",
+      "mr": "ती मंदिरं आजही उभी आहेत, आणि हजारो लोक रोज त्यांच्या पायऱ्या चढतात. पुढच्या वेळी एखाद्या मंदिरात गेलास की तिथल्या एका दगडाला हळूच हात लाव. दोनशे वर्षांपूर्वी कोणीतरी तो तिथे वाहून आणला, आज तुला तिथे येता यावं म्हणून.",
+      "gu": "એ મંદિરો આજે પણ ઊભાં છે, અને હજારો લોકો રોજ તેમનાં પગથિયાં ચડે છે. હવે પછી કોઈ મંદિરે જાય ત્યારે તેના એક પથ્થરને હળવેથી અડકજે. બસો વર્ષ પહેલાં કોઈક તેને ત્યાં ઊંચકી લાવ્યું હતું, જેથી આજે તું ત્યાં આવી શકે.",
+      "ne": "ती मन्दिरहरू आज पनि उभिएका छन्, र हजारौँ मानिस हरेक दिन तिनका सिँढी चढ्छन्। अर्को पटक कुनै मन्दिर जाँदा त्यहाँको एउटा ढुङ्गालाई बिस्तारै छोऊ। दुई सय वर्षअघि कसैले त्यो त्यहाँ बोकेर ल्याएको थियो, ताकि आज तिमी त्यहाँ आउन सक।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Big things are built by many hands, one stone at a time. A good leader works alongside everyone else.",
+    "mr": "मोठ्या गोष्टी पुष्कळ हातांनी घडतात, एकेक दगड ठेवून. चांगला नेता सगळ्यांच्या बरोबरीने काम करतो.",
+    "gu": "મોટાં કામ ઘણા હાથથી થાય છે, એક એક પથ્થર મૂકીને. સારો આગેવાન સૌની સાથે મળીને કામ કરે છે.",
+    "ne": "ठूला कुरा धेरै हातले बन्छन्, एक एक ढुङ्गा राखेर। असल अगुवाले सबैसँगै मिलेर काम गर्छ।"
+   },
+   "wonder": {
+    "en": "What could you and your friends or family build or do together that one person could not do alone?",
+    "mr": "एकट्याला जमणार नाही असं काय तू आणि तुझे मित्र किंवा कुटुंब मिळून बनवू किंवा करू शकाल?",
+    "gu": "એકલાથી ન થઈ શકે એવું શું તું અને તારા મિત્રો કે કુટુંબ સાથે મળીને બનાવી કે કરી શકો?",
+    "ne": "एक्लैले गर्न नसक्ने के कुरा तिमी र तिम्रा साथी वा परिवार मिलेर बनाउन वा गर्न सक्छौ?"
+   }
   }
  ],
  "complete": true
