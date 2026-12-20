@@ -1,7 +1,7 @@
 /* Yaanstep Diya: library shelves, festival calendar and shared values. Names are [en, mr, gu, ne].
    Festival dates are for India, entered by hand from published calendars (see CHANGELOG); refresh this list every year. */
 window.YD_ORDER = ['en','mr','gu','ne'];
-window.YD_RELIGIONS = { hindu: ['Hindu','हिंदू','હિંદુ','हिन्दू'], buddhist: ['Buddhist','बौद्ध','બૌદ્ધ','बौद्ध'], christian: ['Christian','ख्रिस्ती','ખ્રિસ્તી','इसाई'] };
+window.YD_RELIGIONS = { hindu: ['Hindu','हिंदू','હિંદુ','हिन्दू'], buddhist: ['Buddhist','बौद्ध','બૌદ્ધ','बौद्ध'], christian: ['Christian','ख्रिस्ती','ખ્રિસ્તી','इसाई'], muslim: ['Muslim','मुस्लिम','મુસ્લિમ','मुस्लिम'] };
 window.YD_SHELVES = [
  { name: ['The great epics','महाकाव्ये','મહાકાવ્યો','महाकाव्यहरू'], stories: [
    { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana Lakshmana Bharata Dasharatha Kaikeyi Guha Ravana bridge squirrel promise sandals golden deer', r:'hindu', id:'rama', cover:'assets/diya/rama/c2-p7.jpg', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
@@ -41,7 +41,9 @@ window.YD_SHELVES = [
  { name: ['Stories of Jesus','येशूच्या गोष्टी','ઈસુની વાર્તાઓ','येशूका कथाहरू'], stories: [
    { k:'Christmas Jesus Mary Joseph Bethlehem Nazareth Bible nativity star shepherds wise men', r:'christian', id:'christmas', cover:'assets/diya/christmas/c2-p5.jpg', n:['The First Christmas','पहिला नाताळ','પહેલી નાતાલ','पहिलो क्रिसमस'] },
    { k:'Good Samaritan Jesus parable neighbour Jericho Jerusalem donkey inn kindness stranger Bible Luke', r:'christian', id:'samaritan', cover:'assets/diya/samaritan/c3-p2.jpg', n:['The Good Samaritan','दयाळू शोमरोनी','ભલો સમરૂની','दयालु सामरी'] },
-   { k:'Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke', r:'christian', id:'lostsheep', cover:'assets/diya/lostsheep/c2-p5.jpg', n:['The Lost Sheep','हरवलेलं मेंढरू','ખોવાયેલું ઘેટું','हराएको भेडा'] } ] }
+   { k:'Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke', r:'christian', id:'lostsheep', cover:'assets/diya/lostsheep/c2-p5.jpg', n:['The Lost Sheep','हरवलेलं मेंढरू','ખોવાયેલું ઘેટું','हराएको भेडा'] } ] },
+ { name: ['Stories from Islam','इस्लाममधल्या गोष्टी','ઇસ્લામની વાર્તાઓ','इस्लामका कथाहरू'], stories: [
+   { k:'Islam Muslim Prophet Muhammad hadith thirsty dog well shoe camel garden Madinah Medina kindness animals mercy donkey', r:'muslim', id:'kindanimals', cover:'assets/diya/kindanimals/c1-p9.jpg', n:['Kindness to Animals','प्राण्यांवर दया','પ્રાણીઓ પર દયા','जनावरप्रति दया'] } ] }
 ];
 window.YD_FESTIVALS = [
  { d:'2026-12-23', r:'hindu', story:'datta', n:['Datta Jayanti','दत्त जयंती','દત્ત જયંતી','दत्त जयन्ती'], b:['Families remember the birth of Datta.','या दिवशी दत्तांच्या जन्माची आठवण केली जाते.','આ દિવસે દત્તના જન્મને યાદ કરવામાં આવે છે.','यस दिन दत्तको जन्मको सम्झना गरिन्छ।'] },
