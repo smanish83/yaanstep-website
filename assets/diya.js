@@ -31,8 +31,12 @@
   var SOFT=['natural','aria','jenny','sonia','libby','aarohi','swara','dhwani','hemkala','google uk english female','samantha','female','google'];
   var VT={ en:['Reading voice','Automatic','Listen','This is how the story will sound.'], mr:['वाचनाचा आवाज','आपोआप','ऐका','गोष्ट अशी ऐकू येईल.'],
            gu:['વાંચનનો અવાજ','આપોઆપ','સાંભળો','વાર્તા આવી સંભળાશે.'], ne:['पढ्ने आवाज','स्वचालित','सुन्नुहोस्','कथा यस्तो सुनिनेछ।'] };
+  /* iPhone and iPad have no Marathi or Nepali voice; their Hindi voice reads the same script, so it is used as a stand-in. */
+  var LTAG={en:'en-GB',mr:'mr-IN',gu:'gu-IN',ne:'ne-NP'}, ALT={mr:'hi',ne:'hi'};
+  function allVoices(){ try{ return window.speechSynthesis?speechSynthesis.getVoices()||[]:[]; }catch(e){ return []; } }
+  function byLang(code){ return allVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().replace('_','-').indexOf(code)===0;}); }
   function voices(){ if(!window.speechSynthesis) return [];
-    return speechSynthesis.getVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf(L[lang].voice)===0;}); }
+    var vs=byLang(L[lang].voice); if(!vs.length&&ALT[lang]) vs=byLang(ALT[lang]); return vs; }
   /* English: prefer the device's natural (neural or online) voices, and an Indian English voice for the names in these stories. */
   function score(v){ var n=v.name.toLowerCase(), g=v.lang.toLowerCase().replace('_','-'), s=0;
     if(/natural|neural|online|enhanced|premium|wavenet|siri/.test(n)) s+=40;
@@ -54,21 +58,25 @@
   function say(text,v,done){ var run=++speakRun, parts=(text.match(/[^.!?।]+[.!?।]+["'”’)]*|[^.!?।]+$/g)||[text]).map(function(x){return x.trim();}).filter(Boolean), n=0;
     for(var m=parts.length-1;m>0;m--){ if(/^[a-z]/.test(parts[m])){ parts[m-1]+=' '+parts[m]; parts.splice(m,1); } }
     function next(){ if(run!==speakRun) return; if(n>=parts.length){ if(done) done(); return; }
-      var u=new SpeechSynthesisUtterance(parts[n++]); u.voice=v; u.lang=v.lang;
+      var u=new SpeechSynthesisUtterance(parts[n++]); if(v){ u.voice=v; u.lang=v.lang; } else u.lang=LTAG[lang]; window.__ydU=u; /* kept so Safari does not drop it before it ends */
       if(lang==='en'){ u.rate=0.92; u.pitch=1; } else { u.rate=0.8; u.pitch=1.05; }
       u.volume=0.9; u.onend=function(){ setTimeout(next,lang==='en'?220:120); }; u.onerror=function(){ if(run===speakRun&&done) done(); };
       speechSynthesis.speak(u); }
     next(); }
   /* Read-aloud mode: once "Read to me" is on it stays on, so each new page is read as it opens, until the reader presses the button again or leaves the story. */
   var SPK='<path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16.500 8.800a4.500 4.500 0 0 1 0 6.400M19 6.500a8 8 0 0 1 0 11"/>', STP='<rect x="6.500" y="6.500" width="11" height="11" rx="2"/>';
-  function quiet(){ speakRun++; if(window.speechSynthesis) speechSynthesis.cancel(); }
+  /* Safari on iPhone can swallow speech that follows a cancel, so cancel only when something is really playing. Returns true if it had to cancel. */
+  function quiet(){ speakRun++; var ss=window.speechSynthesis, busy=false; if(ss){ try{ busy=!!(ss.speaking||ss.pending); if(busy) ss.cancel(); }catch(e){} } return busy; }
   function readUI(){ $('read').setAttribute('aria-pressed',reading?'true':'false'); $('readi').innerHTML=reading?STP:SPK; if(lang) $('readt').textContent=UI[lang][reading?'stop':'read']; }
   function stop(){ quiet(); reading=false; readUI(); }
-  function speak(){
-    if(!window.speechSynthesis){ reading=false; readUI(); $('msg').textContent=UI[lang].noread; return; }
-    var v=pickVoice(); if(!v){ reading=false; readUI(); $('msg').textContent=UI[lang].novoice.replace('{l}',L[lang].name); return; }
-    var c=cards(ci)[pi], run=speakRun;
-    setTimeout(function(){ if(run!==speakRun||!reading) return; say((c.title?c.title[lang]+'. ':'')+c.text[lang],v,null); },90); }
+  /* iPhone only lets speech start straight from a tap, so speak at once; wait a moment only when other speech was just cancelled. */
+  function speak(wasBusy){
+    if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){ reading=false; readUI(); $('msg').textContent=UI[lang].noread; return; }
+    var v=pickVoice();
+    if(!v&&allVoices().length){ reading=false; readUI(); $('msg').textContent=UI[lang].novoice.replace('{l}',L[lang].name); return; }
+    var c=cards(ci)[pi], text=(c.title?c.title[lang]+'. ':'')+c.text[lang];
+    if(!wasBusy){ say(text,v,null); return; }
+    var run=speakRun; setTimeout(function(){ if(run!==speakRun||!reading) return; say(text,v,null); },90); }
   function surl(){ return '?story='+encodeURIComponent(S.id)+(ci>0?'&ch='+(ci+1):''); }
   function setUrl(push){ var st={diya:'story'}, u=location.pathname+surl();
     try{ if(push) history.pushState(st,'',u); else history.replaceState(st,'',u); }
@@ -89,7 +97,7 @@
   /* ---------- story page ---------- */
   function show(){
     var cs=cards(ci), c=cs[pi], u=UI[lang], last=pi===cs.length-1, more=ci<S.chapters.length-1, end=last&&!more;
-    quiet(); document.documentElement.lang=lang;
+    var busy=quiet(); document.documentElement.lang=lang;
     $('tohome').setAttribute('aria-label',U2[lang].home); $('share').setAttribute('aria-label',X[lang].share); $('openchs').setAttribute('aria-label',U2[lang].timeline);
     $('stitle').textContent=S.title[lang];
     $('ctitle').textContent=S.title[lang]+' \u00b7 '+u.chapter+' '+(ci+1)+' \u00b7 '+S.chapters[ci].title[lang];
@@ -103,7 +111,7 @@
     $('msg').textContent=end&&!S.complete?U2[lang].morech:''; $('sheet').scrollTop=0;
     put(key(),JSON.stringify({c:ci,p:pi})); if(end&&S.complete) put('diya-done-'+S.id,'1');
     var nxt=cs[pi+1]||(more?cards(ci+1)[0]:null); if(nxt&&nxt.img){ var pre=new Image(); pre.src=nxt.img; }
-    if(inStory()) setUrl(false); readUI(); if(reading) speak();
+    if(inStory()) setUrl(false); readUI(); if(reading) speak(busy);
   }
   function fillChs(){ $('chlabel').textContent=U2[lang].timeline; $('chstory').textContent=S.title[lang]; var box=$('chs'); box.textContent='';
     S.chapters.forEach(function(ch,k){ var li=el('li'), b=el('button','chb'); b.type='button'; b.appendChild(el('span','no',String(k+1))); b.appendChild(el('span',null,ch.title[lang]));
@@ -194,7 +202,7 @@
     vs.forEach(function(vv){ var o=el('option',null,vv.name+' ('+vv.lang+')'); o.value=vv.name; if(vv.name===cur) o.selected=true; sel.appendChild(o); });
     $('setvoicerow').hidden=!vs.length; $('setvoice').hidden=!vs.length;
     sel.onchange=function(){ try{ if(sel.value) localStorage.setItem('diya-voice-'+lang,sel.value); else localStorage.removeItem('diya-voice-'+lang); }catch(e){} };
-    $('setvoicetry').onclick=function(){ stop(); var pv=pickVoice(); if(pv) say(vt[3],pv,null); };
+    $('setvoicetry').onclick=function(){ stop(); var pv=pickVoice(); if(pv||!allVoices().length) say(vt[3],pv,null); };
     var rb=$('setrels'); rb.textContent=''; [['all',v.all]].concat(Object.keys(REL).map(function(k){return [k,tr(REL[k])];})).forEach(function(o){
       var b=el('button','btn',o[1]); b.type='button'; b.setAttribute('aria-pressed',rel===o[0]?'true':'false'); b.onclick=function(){ rel=o[0]; put(RK,rel); fillSettings(); refresh(); }; rb.appendChild(b); }); }
   function files(){ var V='?v='+window.YD_VERSION, a=['diya.html','assets/diya-stories.js'+V,'assets/diya-data.js'+V,'assets/diya.js'+V,
@@ -218,7 +226,7 @@
   $('setdone').onclick=function(){ stop(); closeDlg('settings'); };
   [['tab-stories','stories'],['tab-calendar','calendar'],['tab-values','values']].forEach(function(t){ $(t[0]).onclick=function(){ tab=t[1]; home(); window.scrollTo(0,0); }; });
   $('q').oninput=function(){ query=$('q').value; shelves(); };
-  $('read').onclick=function(){ if(reading){ stop(); return; } reading=true; readUI(); quiet(); speak(); };
+  $('read').onclick=function(){ if(reading){ stop(); return; } reading=true; readUI(); speak(quiet()); };
   $('share').onclick=function(){ var url=location.href.split('#')[0].split('?')[0]+surl(), t=S.title[lang], m=$('msg');
     if(navigator.share){ navigator.share({title:t+' \u00b7 Yaanstep Diya',text:t,url:url}).catch(function(){}); return; }
     if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(function(){ m.textContent=X[lang].copied; },function(){ m.textContent=url; }); }
