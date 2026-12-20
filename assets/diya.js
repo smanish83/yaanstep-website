@@ -29,14 +29,17 @@
 
   /* ---------- reading aloud ---------- */
   var SOFT=['natural','aria','jenny','sonia','libby','aarohi','swara','dhwani','hemkala','google uk english female','samantha','female','google'];
-  var VT={ en:['Reading voice','Automatic','Listen','This is how the story will sound.'], mr:['वाचनाचा आवाज','आपोआप','ऐका','गोष्ट अशी ऐकू येईल.'],
-           gu:['વાંચનનો અવાજ','આપોઆપ','સાંભળો','વાર્તા આવી સંભળાશે.'], ne:['पढ्ने आवाज','स्वचालित','सुन्नुहोस्','कथा यस्तो सुनिनेछ।'] };
+  var VT={ en:['Reading voice','Automatic','Listen','This is how the story will sound.','Read aloud is not available on this device for: {l}. We are working on it.'], mr:['वाचनाचा आवाज','आपोआप','ऐका','गोष्ट अशी ऐकू येईल.','या उपकरणावर या भाषेत वाचून दाखवणे उपलब्ध नाही: {l}. आम्ही त्यावर काम करत आहोत.'],
+           gu:['વાંચનનો અવાજ','આપોઆપ','સાંભળો','વાર્તા આવી સંભળાશે.','આ ઉપકરણ પર આ ભાષામાં વાંચી સંભળાવવું ઉપલબ્ધ નથી: {l}. અમે તેના પર કામ કરી રહ્યા છીએ.'], ne:['पढ्ने आवाज','स्वचालित','सुन्नुहोस्','कथा यस्तो सुनिनेछ।','यो उपकरणमा यो भाषामा पढेर सुनाउने सुविधा उपलब्ध छैन: {l}। हामी यसमा काम गर्दैछौं।'] };
   /* iPhone and iPad have no Marathi or Nepali voice; their Hindi voice reads the same script, so it is used as a stand-in. */
   var LTAG={en:'en-GB',mr:'mr-IN',gu:'gu-IN',ne:'ne-NP'}, ALT={mr:'hi',ne:'hi'};
   function allVoices(){ try{ return window.speechSynthesis?speechSynthesis.getVoices()||[]:[]; }catch(e){ return []; } }
   function byLang(code){ return allVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().replace('_','-').indexOf(code)===0;}); }
-  function voices(){ if(!window.speechSynthesis) return [];
-    var vs=byLang(L[lang].voice); if(!vs.length&&ALT[lang]) vs=byLang(ALT[lang]); return vs; }
+  function voicesFor(k){ if(!window.speechSynthesis) return [];
+    var vs=byLang(L[k].voice); if(!vs.length&&ALT[k]) vs=byLang(ALT[k]); return vs; }
+  function voices(){ return voicesFor(lang); }
+  /* Can this device read language k aloud? true or false once the device has listed its voices; null while the list is still empty (then we try anyway). */
+  function canRead(k){ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance) return false; if(!allVoices().length) return null; return voicesFor(k).length>0; }
   /* English: prefer the device's natural (neural or online) voices, and an Indian English voice for the names in these stories. */
   function score(v){ var n=v.name.toLowerCase(), g=v.lang.toLowerCase().replace('_','-'), s=0;
     if(/natural|neural|online|enhanced|premium|wavenet|siri/.test(n)) s+=40;
@@ -67,7 +70,7 @@
   var SPK='<path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16.500 8.800a4.500 4.500 0 0 1 0 6.400M19 6.500a8 8 0 0 1 0 11"/>', STP='<rect x="6.500" y="6.500" width="11" height="11" rx="2"/>';
   /* Safari on iPhone can swallow speech that follows a cancel, so cancel only when something is really playing. Returns true if it had to cancel. */
   function quiet(){ speakRun++; var ss=window.speechSynthesis, busy=false; if(ss){ try{ busy=!!(ss.speaking||ss.pending); if(busy) ss.cancel(); }catch(e){} } return busy; }
-  function readUI(){ $('read').setAttribute('aria-pressed',reading?'true':'false'); $('readi').innerHTML=reading?STP:SPK; if(lang) $('readt').textContent=UI[lang][reading?'stop':'read']; }
+  function readUI(){ var off=!!lang&&canRead(lang)===false; if(off&&reading){ reading=false; quiet(); } $('read').classList.toggle('off',off); $('read').setAttribute('aria-disabled',off?'true':'false'); $('read').setAttribute('aria-pressed',reading?'true':'false'); $('readi').innerHTML=reading?STP:SPK; if(lang) $('readt').textContent=UI[lang][reading?'stop':'read']; }
   function stop(){ quiet(); reading=false; readUI(); }
   /* iPhone only lets speech start straight from a tap, so speak at once; wait a moment only when other speech was just cancelled. */
   function speak(wasBusy){
@@ -201,6 +204,8 @@
     var o0=el('option',null,vt[1]); o0.value=''; sel.appendChild(o0);
     vs.forEach(function(vv){ var o=el('option',null,vv.name+' ('+vv.lang+')'); o.value=vv.name; if(vv.name===cur) o.selected=true; sel.appendChild(o); });
     $('setvoicerow').hidden=!vs.length; $('setvoice').hidden=!vs.length;
+    var none=Object.keys(L).filter(function(k){return canRead(k)===false;}).map(function(k){return L[k].name;});
+    $('setlangnote').hidden=!none.length||!window.speechSynthesis; $('setlangnote').textContent=none.length?vt[4].replace('{l}',none.join(', ')):'';
     sel.onchange=function(){ try{ if(sel.value) localStorage.setItem('diya-voice-'+lang,sel.value); else localStorage.removeItem('diya-voice-'+lang); }catch(e){} };
     $('setvoicetry').onclick=function(){ stop(); var pv=pickVoice(); if(pv||!allVoices().length) say(vt[3],pv,null); };
     var rb=$('setrels'); rb.textContent=''; [['all',v.all]].concat(Object.keys(REL).map(function(k){return [k,tr(REL[k])];})).forEach(function(o){
@@ -238,7 +243,7 @@
     if(dx<0){ if(!atEnd) $('next').click(); } else if(!$('back').disabled) $('back').click(); },{passive:true});
   document.addEventListener('keydown',function(e){ if($('app').hidden||document.querySelector('dialog[open]')) return;
     if(e.key==='ArrowRight'){ if(!(pi===cards(ci).length-1&&ci===S.chapters.length-1)) $('next').click(); } else if(e.key==='ArrowLeft'&&!$('back').disabled) $('back').click(); });
-  if(window.speechSynthesis){ speechSynthesis.getVoices(); if('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged=function(){ if($('settings').open&&lang) fillSettings(); }; }
+  if(window.speechSynthesis){ speechSynthesis.getVoices(); if('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged=function(){ if(lang) readUI(); if($('settings').open&&lang) fillSettings(); }; }
   Array.prototype.forEach.call(document.querySelectorAll('.ainote'),function(n){ n.hidden=!CFG.aiNote; });
   $('ver').textContent='Yaanstep Diya version '+window.YD_VERSION;
   /* A shared link looks like diya.html?story=krishna or diya.html?story=krishna&ch=3 and opens that story. */

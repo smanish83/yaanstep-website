@@ -1,20 +1,20 @@
 /* Yaanstep Diya: story text. Pictures carry no writing; all words live here, one entry per language.
    To add a language: add it to YD_LANGS and YD_UI, then add its text to every title and page below. */
-window.YD_VERSION = '0.39.0';
+window.YD_VERSION = '0.40.0';
 window.YD_LANGS = { en: { name: 'English', voice: 'en' }, mr: { name: 'मराठी', voice: 'mr' }, gu: { name: 'ગુજરાતી', voice: 'gu' }, ne: { name: 'नेपाली', voice: 'ne' } };
 window.YD_UI = {
   en: { read: 'Read to me', stop: 'Stop reading', back: 'Back', next: 'Next', first: 'Start again', nextch: 'Next chapter', page: 'Page {n} of {t}', chapter: 'Chapter', chapters: 'Chapters',
         settings: 'Settings', lang: 'Story language', done: 'Done', choose: 'Choose your language', chooseNote: 'You can change this later in Settings.',
-        novoice: 'This device has no {l} voice. Please read the page aloud together.', noread: 'This device cannot read aloud. Please read the page together.' },
+        novoice: 'Read aloud is not available in {l} on this device yet. We are working on it. Until then, please read the story together.', noread: 'This device cannot read aloud. Please read the page together.' },
   mr: { read: 'वाचून दाखवा', stop: 'वाचन थांबवा', back: 'मागे', next: 'पुढे', first: 'पहिल्यापासून', nextch: 'पुढचा भाग', page: 'पान {n} / {t}', chapter: 'भाग', chapters: 'भाग',
         settings: 'सेटिंग्ज', lang: 'गोष्टीची भाषा', done: 'झाले', choose: 'तुमची भाषा निवडा', chooseNote: 'नंतर सेटिंग्जमध्ये भाषा बदलता येईल.',
-        novoice: 'या उपकरणात {l} आवाज नाही. कृपया पान मोठ्याने वाचून दाखवा.', noread: 'हे उपकरण वाचून दाखवू शकत नाही. कृपया पान एकत्र वाचा.' },
+        novoice: 'या उपकरणावर {l} भाषेत वाचून दाखवणे अजून उपलब्ध नाही. आम्ही त्यावर काम करत आहोत. तोपर्यंत गोष्ट एकत्र वाचा.', noread: 'हे उपकरण वाचून दाखवू शकत नाही. कृपया पान एकत्र वाचा.' },
   gu: { read: 'વાંચી સંભળાવો', stop: 'વાંચન બંધ કરો', back: 'પાછળ', next: 'આગળ', first: 'ફરી શરૂથી', nextch: 'આગળનો ભાગ', page: 'પાનું {n} / {t}', chapter: 'ભાગ', chapters: 'ભાગ',
         settings: 'સેટિંગ્સ', lang: 'વાર્તાની ભાષા', done: 'થઈ ગયું', choose: 'તમારી ભાષા પસંદ કરો', chooseNote: 'પછીથી સેટિંગ્સમાં ભાષા બદલી શકાશે.',
-        novoice: 'આ ઉપકરણમાં {l} અવાજ નથી. કૃપા કરીને પાનું મોટેથી વાંચી સંભળાવો.', noread: 'આ ઉપકરણ વાંચી સંભળાવી શકતું નથી. કૃપા કરીને પાનું સાથે વાંચો.' },
+        novoice: 'આ ઉપકરણ પર {l} ભાષામાં વાંચી સંભળાવવાની સુવિધા હજી ઉપલબ્ધ નથી. અમે તેના પર કામ કરી રહ્યા છીએ. ત્યાં સુધી વાર્તા સાથે મળીને વાંચો.', noread: 'આ ઉપકરણ વાંચી સંભળાવી શકતું નથી. કૃપા કરીને પાનું સાથે વાંચો.' },
   ne: { read: 'पढेर सुनाउनुहोस्', stop: 'पढ्न रोक्नुहोस्', back: 'पछाडि', next: 'अगाडि', first: 'सुरुदेखि', nextch: 'अर्को भाग', page: 'पाना {n} / {t}', chapter: 'भाग', chapters: 'भागहरू',
         settings: 'सेटिङ', lang: 'कथाको भाषा', done: 'भयो', choose: 'आफ्नो भाषा छान्नुहोस्', chooseNote: 'पछि सेटिङमा भाषा बदल्न सकिन्छ।',
-        novoice: 'यो उपकरणमा {l} आवाज छैन। कृपया पाना ठूलो स्वरमा पढेर सुनाउनुहोस्।', noread: 'यो उपकरणले पढेर सुनाउन सक्दैन। कृपया पाना सँगै पढ्नुहोस्।' }
+        novoice: 'यो उपकरणमा {l} भाषामा पढेर सुनाउने सुविधा अहिले उपलब्ध छैन। हामी यसमा काम गर्दैछौं। त्यतिन्जेल कथा सँगै पढ्नुहोस्।', noread: 'यो उपकरणले पढेर सुनाउन सक्दैन। कृपया पाना सँगै पढ्नुहोस्।' }
 };
 window.YD_STORY = {
   id: 'datta', complete: true, dir: 'assets/diya/datta/',

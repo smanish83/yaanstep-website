@@ -130,6 +130,7 @@ svg.i.f{fill:currentColor;stroke:none}
 .nav.go.fin{background:var(--amber);border-color:var(--amber);color:var(--brown);box-shadow:0 5px 14px rgba(242,169,59,.45)}
 .listen{flex:1;min-width:0;height:60px;border-radius:30px;border:0;background:var(--amber2);color:#5A3B00;display:flex;align-items:center;justify-content:center;gap:10px;font:700 1.15rem var(--disp);padding:0 12px}
 .listen[aria-pressed="true"]{background:var(--teal);color:#fff}
+.listen.off{background:#E7E2D8;color:#6B6558;opacity:.85}
 .listen span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (min-width:700px){
   .bk{width:176px}.gridx{grid-template-columns:repeat(auto-fill,minmax(176px,1fr))}
@@ -226,33 +227,33 @@ dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;bo
 </div>
 
 <dialog id="chsdlg" aria-labelledby="chlabel"><h2 id="chlabel">Chapters</h2><p id="chstory" class="soft" style="margin:0"></p><ol id="chs"></ol><p id="morech" class="soft"></p><div class="row" style="justify-content:space-between"><button type="button" class="btn" id="first">Start again</button><button type="button" class="btn primary" id="chsdone">Done</button></div></dialog>
-<dialog id="settings" aria-labelledby="settitle"><h2 id="settitle">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setvoice">Reading voice</p><div class="row" id="setvoicerow"><select id="setvoices"></select><button id="setvoicetry" type="button" class="btn">Listen</button></div><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row"><button id="dl" type="button" class="btn">Download</button><button id="dlrm" type="button" class="btn">Remove</button></div><p id="dlmsg" class="soft"></p><div class="row" style="justify-content:flex-end"><button id="setdone" type="button" class="btn primary">Done</button></div></dialog>
-<script src="assets/diya-stories.js?v=0.39.0"></script>
-<script src="assets/diya-story-krishna.js?v=0.39.0"></script>
-<script src="assets/diya-story-ganesha.js?v=0.39.0"></script>
-<script src="assets/diya-story-hanuman.js?v=0.39.0"></script>
-<script src="assets/diya-story-prahlad.js?v=0.39.0"></script>
-<script src="assets/diya-story-dhruva.js?v=0.39.0"></script>
-<script src="assets/diya-story-durga.js?v=0.39.0"></script>
-<script src="assets/diya-story-avatars.js?v=0.39.0"></script>
-<script src="assets/diya-story-balaji.js?v=0.39.0"></script>
-<script src="assets/diya-story-bhavani.js?v=0.39.0"></script>
-<script src="assets/diya-story-pundalik.js?v=0.39.0"></script>
-<script src="assets/diya-story-dnyaneshwar.js?v=0.39.0"></script>
-<script src="assets/diya-story-namdev.js?v=0.39.0"></script>
-<script src="assets/diya-story-tukaram.js?v=0.39.0"></script>
-<script src="assets/diya-story-narsinh.js?v=0.39.0"></script>
-<script src="assets/diya-story-christmas.js?v=0.39.0"></script>
-<script src="assets/diya-story-jalaram.js?v=0.39.0"></script>
-<script src="assets/diya-story-mirabai.js?v=0.39.0"></script>
-<script src="assets/diya-story-saibaba.js?v=0.39.0"></script>
-<script src="assets/diya-story-swaminarayan.js?v=0.39.0"></script>
-<script src="assets/diya-story-khandoba.js?v=0.39.0"></script>
-<script src="assets/diya-story-sita.js?v=0.39.0"></script>
-<script src="assets/diya-story-buddha.js?v=0.39.0"></script>
-<script src="assets/diya-data.js?v=0.39.0"></script>
+<dialog id="settings" aria-labelledby="settitle"><h2 id="settitle">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setlangnote" class="soft" hidden></p><p id="setvoice">Reading voice</p><div class="row" id="setvoicerow"><select id="setvoices"></select><button id="setvoicetry" type="button" class="btn">Listen</button></div><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row"><button id="dl" type="button" class="btn">Download</button><button id="dlrm" type="button" class="btn">Remove</button></div><p id="dlmsg" class="soft"></p><div class="row" style="justify-content:flex-end"><button id="setdone" type="button" class="btn primary">Done</button></div></dialog>
+<script src="assets/diya-stories.js?v=0.40.0"></script>
+<script src="assets/diya-story-krishna.js?v=0.40.0"></script>
+<script src="assets/diya-story-ganesha.js?v=0.40.0"></script>
+<script src="assets/diya-story-hanuman.js?v=0.40.0"></script>
+<script src="assets/diya-story-prahlad.js?v=0.40.0"></script>
+<script src="assets/diya-story-dhruva.js?v=0.40.0"></script>
+<script src="assets/diya-story-durga.js?v=0.40.0"></script>
+<script src="assets/diya-story-avatars.js?v=0.40.0"></script>
+<script src="assets/diya-story-balaji.js?v=0.40.0"></script>
+<script src="assets/diya-story-bhavani.js?v=0.40.0"></script>
+<script src="assets/diya-story-pundalik.js?v=0.40.0"></script>
+<script src="assets/diya-story-dnyaneshwar.js?v=0.40.0"></script>
+<script src="assets/diya-story-namdev.js?v=0.40.0"></script>
+<script src="assets/diya-story-tukaram.js?v=0.40.0"></script>
+<script src="assets/diya-story-narsinh.js?v=0.40.0"></script>
+<script src="assets/diya-story-christmas.js?v=0.40.0"></script>
+<script src="assets/diya-story-jalaram.js?v=0.40.0"></script>
+<script src="assets/diya-story-mirabai.js?v=0.40.0"></script>
+<script src="assets/diya-story-saibaba.js?v=0.40.0"></script>
+<script src="assets/diya-story-swaminarayan.js?v=0.40.0"></script>
+<script src="assets/diya-story-khandoba.js?v=0.40.0"></script>
+<script src="assets/diya-story-sita.js?v=0.40.0"></script>
+<script src="assets/diya-story-buddha.js?v=0.40.0"></script>
+<script src="assets/diya-data.js?v=0.40.0"></script>
 <script src="assets/site-config.js"></script>
-<script src="assets/diya.js?v=0.39.0"></script>
+<script src="assets/diya.js?v=0.40.0"></script>
 <script src="assets/thanks.js" defer></script>
 </body>
 </html>
