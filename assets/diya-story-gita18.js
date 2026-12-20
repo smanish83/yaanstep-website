@@ -497,6 +497,250 @@
     "gu": "તારા મનમાં ઘોળાતો કોઈ એક પ્રશ્ન કયો છે? તે તું કોને પૂછી શકે?",
     "ne": "तिम्रो मनमा घुमिरहेको कुनै एउटा प्रश्न के हो? त्यो तिमी कसलाई सोध्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: Like a Lotus Leaf",
+    "mr": "अध्याय ५: कमळाच्या पानासारखे",
+    "gu": "અધ્યાય ૫: કમળના પાન જેવું",
+    "ne": "अध्याय ५: कमलको पातजस्तै"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "In the golden chariot with white horses, Arjuna holds up fingers on both hands as if comparing two choices, with a curious face, while blue Krishna listens and smiles.",
+     "text": {
+      "en": "Arjuna asked again. Krishna, you praise giving things up, and you also praise doing good work. Please tell me plainly: which one is better?",
+      "mr": "अर्जुनाने पुन्हा विचारले. कृष्णा, तू त्यागाचीही स्तुती करतोस आणि चांगल्या कर्माचीही. कृपा करून मला स्पष्ट सांग: या दोघांत चांगले कोणते?",
+      "gu": "અર્જુને ફરી પૂછ્યું. કૃષ્ણ, તમે ત્યાગનાં પણ વખાણ કરો છો અને સારા કર્મનાં પણ. કૃપા કરીને મને સ્પષ્ટ કહો: બંનેમાંથી સારું કયું?",
+      "ne": "अर्जुनले फेरि सोधे। कृष्ण, तपाईं त्यागको पनि प्रशंसा गर्नुहुन्छ र असल कर्मको पनि। कृपया मलाई स्पष्ट भन्नुहोस्: दुईमध्ये राम्रो कुन हो?"
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "Two winding paths climb different sides of a green hill, one with a quiet sage and one with a farmer and child, and both meet at a sunny hilltop with a glowing tree.",
+     "text": {
+      "en": "Both paths lead to the same hilltop, Krishna said. One person sits quietly and lets go of everything. Another keeps working, but lets go of selfishness. The second path is easier for most people, and it reaches the very same place.",
+      "mr": "दोन्ही मार्ग एकाच टेकडीवर जातात, कृष्ण म्हणाला. एक माणूस शांत बसतो आणि सगळ्याचा त्याग करतो. दुसरा काम करत राहतो, पण स्वार्थाचा त्याग करतो. बहुतेकांसाठी दुसरा मार्ग सोपा असतो, आणि तोही त्याच ठिकाणी पोहोचवतो.",
+      "gu": "બંને માર્ગ એક જ ટેકરી પર જાય છે, કૃષ્ણે કહ્યું. એક માણસ શાંત બેસે છે અને બધાનો ત્યાગ કરે છે. બીજો કામ કરતો રહે છે, પણ સ્વાર્થનો ત્યાગ કરે છે. મોટા ભાગના લોકો માટે બીજો માર્ગ સહેલો છે, અને તે પણ એ જ જગ્યાએ પહોંચાડે છે.",
+      "ne": "दुवै बाटो एउटै डाँडामा पुग्छन्, कृष्णले भने। एकजना चुपचाप बसेर सबै त्याग्छ। अर्को काम गरिरहन्छ, तर स्वार्थ त्याग्छ। धेरैजसो मानिसका लागि दोस्रो बाटो सजिलो हुन्छ, र त्यो पनि उही ठाउँमा पुर्‍याउँछ।"
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "Raindrops fall on a big round green lotus leaf floating in a pond beside a pink lotus flower, and roll off as shiny beads, leaving the leaf dry, while a small frog watches.",
+     "text": {
+      "en": "Look at a lotus leaf, Krishna said. It lives its whole life in the water, yet water never sticks to it. Drops roll right off. A wise person is like that leaf: they live and work in the busy world, but worries and wrong ways do not stick to them.",
+      "mr": "कमळाच्या पानाकडे पाहा, कृष्ण म्हणाला. ते आयुष्यभर पाण्यात असते, तरी पाणी त्याला कधीच चिकटत नाही. थेंब घरंगळून जातात. ज्ञानी माणूस त्या पानासारखा असतो: तो धावपळीच्या जगात राहतो, काम करतो, पण चिंता आणि वाईट मार्ग त्याला चिकटत नाहीत.",
+      "gu": "કમળના પાનને જો, કૃષ્ણે કહ્યું. તે આખું જીવન પાણીમાં રહે છે, છતાં પાણી તેને ક્યારેય ચોંટતું નથી. ટીપાં સરકી જાય છે. જ્ઞાની માણસ એ પાન જેવો હોય છે: તે ધમાલવાળા જગતમાં રહે છે અને કામ કરે છે, પણ ચિંતાઓ અને ખોટા માર્ગ તેને ચોંટતા નથી.",
+      "ne": "कमलको पात हेर, कृष्णले भने। यो जीवनभर पानीमै रहन्छ, तैपनि पानी यसमा कहिल्यै टाँसिँदैन। थोपा चिप्लिएर झर्छन्। ज्ञानी मानिस त्यो पातजस्तै हुन्छ: ऊ व्यस्त संसारमा बस्छ र काम गर्छ, तर चिन्ता र गलत बाटो उसमा टाँसिँदैनन्।"
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "A laughing boy washes vegetables at a garden tap, water splashing his shirt and a little mud on his knee, while his grandfather smiles beside him holding a basket.",
+     "text": {
+      "en": "Think of a boy helping in the garden. Water splashes him and mud gets on his knee, but he laughs, shakes it off, and keeps going. Small upsets roll off him like drops off a lotus leaf.",
+      "mr": "बागेत मदत करणाऱ्या एका मुलाचा विचार कर. त्याच्यावर पाणी उडते, गुडघ्याला चिखल लागतो, पण तो हसतो, झटकून टाकतो, आणि काम चालू ठेवतो. छोट्या अडचणी कमळाच्या पानावरून थेंब घरंगळतात तशा त्याच्यावरून निघून जातात.",
+      "gu": "બગીચામાં મદદ કરતા એક છોકરાનો વિચાર કર. તેના પર પાણી ઊડે છે અને ઘૂંટણે કાદવ લાગે છે, પણ તે હસે છે, ખંખેરી નાખે છે, અને કામ ચાલુ રાખે છે. નાની નાની તકલીફો કમળના પાન પરથી ટીપાં સરકે તેમ તેના પરથી સરકી જાય છે.",
+      "ne": "बगैँचामा सघाउने एउटा केटाबारे सोच। उसमाथि पानी छिट्टिन्छ र घुँडामा हिलो लाग्छ, तर ऊ हाँस्छ, झट्कार्छ, र काम गरिरहन्छ। स-साना समस्या कमलको पातबाट थोपा चिप्लिएझैँ उसबाट चिप्लिन्छन्।"
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "In a village square, an old scholar with a palm-leaf bundle, a cow, an elephant, a little dog and a poor traveller stand together, the same golden glow shining in each one's heart.",
+     "text": {
+      "en": "The wise see everyone with equal eyes, Krishna said. A learned teacher, a gentle cow, a big elephant, a little dog and a poor traveller: in each one, they see the same light. No one is too small or too low to be loved.",
+      "mr": "ज्ञानी लोक सगळ्यांकडे समान नजरेने पाहतात, कृष्ण म्हणाला. एक विद्वान गुरू, एक सौम्य गाय, एक मोठा हत्ती, एक छोटा कुत्रा आणि एक गरीब वाटसरू: प्रत्येकात त्यांना तोच प्रकाश दिसतो. प्रेम मिळण्यासाठी कुणीही फार लहान किंवा फार हलका नसतो.",
+      "gu": "જ્ઞાની લોકો દરેકને સમાન નજરે જુએ છે, કૃષ્ણે કહ્યું. એક વિદ્વાન ગુરુ, એક સૌમ્ય ગાય, એક મોટો હાથી, એક નાનો કૂતરો અને એક ગરીબ મુસાફર: દરેકમાં તેમને એ જ પ્રકાશ દેખાય છે. પ્રેમ પામવા માટે કોઈ પણ બહુ નાનું કે નીચું નથી.",
+      "ne": "ज्ञानीहरूले सबैलाई समान आँखाले हेर्छन्, कृष्णले भने। एक विद्वान् गुरु, एउटी सोझी गाई, एउटा ठूलो हात्ती, एउटा सानो कुकुर र एक गरिब यात्री: हरेकमा उनीहरू उही ज्योति देख्छन्। माया पाउन कोही पनि धेरै सानो वा तल्लो हुँदैन।"
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "A girl sits happily under a shady tree with no toys, smiling with eyes half closed in the breeze, a butterfly near her hand, while a red balloon floats far away in the sky.",
+     "text": {
+      "en": "The wise find happiness inside themselves, Krishna said. They do not need a pile of toys or treats to feel glad. Like a girl enjoying the breeze under a tree, they can let a balloon float away and still smile.",
+      "mr": "ज्ञानी लोक आनंद आपल्या आतच शोधतात, कृष्ण म्हणाला. आनंदी वाटायला त्यांना खेळण्यांचा किंवा खाऊचा ढीग लागत नाही. झाडाखाली वाऱ्याचा आनंद घेणाऱ्या मुलीसारखे, फुगा उडून गेला तरी ते हसू शकतात.",
+      "gu": "જ્ઞાની લોકો આનંદ પોતાની અંદર જ શોધે છે, કૃષ્ણે કહ્યું. ખુશ થવા તેમને રમકડાં કે નાસ્તાના ઢગલાની જરૂર નથી. ઝાડ નીચે પવનની મજા માણતી છોકરીની જેમ, ફુગ્ગો ઊડી જાય તોય તેઓ હસી શકે છે.",
+      "ne": "ज्ञानीहरूले खुसी आफूभित्रै भेट्छन्, कृष्णले भने। खुसी हुन उनीहरूलाई खेलौना वा मिठाइको थुप्रो चाहिँदैन। रूखमुनि हावाको आनन्द लिने केटीझैँ, बेलुन उडेर गए पनि उनीहरू मुस्कुराउन सक्छन्।"
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "In a bedroom, one boy grins at a shiny new toy car while another boy sits calmly looking at a small potted plant on the windowsill that has just flowered.",
+     "text": {
+      "en": "A shiny new toy can make us happy, but only for a short while; soon it is forgotten on the floor. Joy that grows from inside, like caring for a plant until it flowers, stays with us much longer.",
+      "mr": "एखादे चकचकीत नवे खेळणे आपल्याला आनंद देते, पण थोडा वेळच; लवकरच ते जमिनीवर विसरून पडलेले असते. आतून उमलणारा आनंद, जसे एखाद्या रोपाची फूल येईपर्यंत काळजी घेणे, आपल्यासोबत खूप जास्त काळ राहतो.",
+      "gu": "ચળકતું નવું રમકડું આપણને ખુશ કરે છે, પણ થોડી વાર માટે જ; જલદી તે જમીન પર ભુલાઈને પડ્યું રહે છે. અંદરથી ખીલતો આનંદ, જેમ કે એક છોડને ફૂલ આવે ત્યાં સુધી તેની સંભાળ રાખવી, આપણી સાથે ઘણો લાંબો સમય રહે છે.",
+      "ne": "चम्किलो नयाँ खेलौनाले हामीलाई खुसी बनाउँछ, तर केही बेरका लागि मात्र; चाँडै त्यो भुइँमा बिर्सिएर पल्टिन्छ। भित्रबाट फुल्ने आनन्द, जस्तै बिरुवामा फूल नफुलेसम्म हेरचाह गर्नु, हामीसँग धेरै लामो समय रहन्छ।"
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "A kind old man with a white beard sits by a river at sunset scattering grain, as birds, a deer, a rabbit and a squirrel gather calmly around him and a small boy comes to sit beside him.",
+     "text": {
+      "en": "Such a person is at peace, Krishna said, and others feel peaceful near them too. They wish well to every living thing, like an old man feeding the birds by the river, whom even shy animals do not fear.",
+      "mr": "असा माणूस शांत असतो, कृष्ण म्हणाला, आणि त्याच्याजवळ इतरांनाही शांत वाटते. नदीकाठी पक्ष्यांना दाणे घालणाऱ्या आजोबांसारखा, ज्यांना लाजरे प्राणीसुद्धा घाबरत नाहीत, तो प्रत्येक जिवाचे भले चिंततो.",
+      "gu": "આવો માણસ શાંત હોય છે, કૃષ્ણે કહ્યું, અને તેની પાસે બીજાને પણ શાંતિ લાગે છે. નદીકિનારે પંખીઓને દાણા નાખતા દાદાની જેમ, જેમનાથી શરમાળ પ્રાણીઓ પણ ડરતાં નથી, તે દરેક જીવનું ભલું ઇચ્છે છે.",
+      "ne": "यस्तो मानिस शान्त हुन्छ, कृष्णले भने, र उसको नजिक अरूलाई पनि शान्ति लाग्छ। नदीकिनारमा चरालाई दाना छर्ने हजुरबुबाझैँ, जसलाई लजालु जनावरले पनि डराउँदैनन्, ऊ हरेक प्राणीको भलो चाहन्छ।"
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "Blue Krishna and Arjuna sit side by side in the golden chariot, smiling warmly at each other, Arjuna's hand on his heart, while the white horses graze calmly.",
+     "text": {
+      "en": "Arjuna smiled. So I do not have to run away from my work to be free, he said. I can work like the lotus leaf, with my heart clean and calm. Krishna nodded happily.",
+      "mr": "अर्जुन हसला. म्हणजे मुक्त होण्यासाठी मला माझ्या कामापासून पळून जायची गरज नाही, तो म्हणाला. कमळाच्या पानासारखे, स्वच्छ आणि शांत मनाने मी काम करू शकतो. कृष्णाने आनंदाने मान डोलावली.",
+      "gu": "અર્જુન હસ્યો. એટલે મુક્ત થવા મારે મારા કામથી ભાગવાની જરૂર નથી, તેણે કહ્યું. કમળના પાનની જેમ, ચોખ્ખા અને શાંત મનથી હું કામ કરી શકું. કૃષ્ણે આનંદથી માથું હલાવ્યું.",
+      "ne": "अर्जुन मुस्कुराए। मतलब मुक्त हुन मैले आफ्नो कामबाट भाग्नु पर्दैन, उनले भने। कमलको पातझैँ, सफा र शान्त मनले म काम गर्न सक्छु। कृष्णले खुसी भएर टाउको हल्लाए।"
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today on a school playground, children of many different looks hold hands in a circle game, including a girl in a wheelchair, and a smiling girl welcomes a shy new child into the circle.",
+     "text": {
+      "en": "Today: seeing everyone with equal eyes can start on the playground. The new child, the child who looks different, the child who is shy: each one has the same light inside. Who could you invite into your game?",
+      "mr": "आज: सगळ्यांकडे समान नजरेने पाहणे खेळाच्या मैदानावरही सुरू होऊ शकते. नवे मूल, वेगळे दिसणारे मूल, लाजरे मूल: प्रत्येकाच्या आत तोच प्रकाश आहे. तू तुझ्या खेळात कुणाला बोलावू शकतोस?",
+      "gu": "આજે: દરેકને સમાન નજરે જોવાની શરૂઆત રમતના મેદાનથી પણ થઈ શકે. નવું બાળક, જુદું દેખાતું બાળક, શરમાળ બાળક: દરેકની અંદર એ જ પ્રકાશ છે. તું તારી રમતમાં કોને બોલાવી શકે?",
+      "ne": "आज: सबैलाई समान आँखाले हेर्ने काम खेलमैदानबाट पनि सुरु हुन सक्छ। नयाँ बच्चा, फरक देखिने बच्चा, लजालु बच्चा: हरेकभित्र उही ज्योति छ। तिमी आफ्नो खेलमा कसलाई बोलाउन सक्छौ?"
+     }
+    }
+   ],
+   "learn": {
+    "en": "You do not have to run away from life to be good and free. Like a lotus leaf in water, you can live and work in the busy world and let worries roll off. And try to see the same light in everyone, big or small.",
+    "mr": "चांगले आणि मुक्त होण्यासाठी आयुष्यापासून पळून जाण्याची गरज नाही. पाण्यातल्या कमळाच्या पानासारखे, तू धावपळीच्या जगात राहून काम करू शकतोस आणि चिंता घरंगळून जाऊ देऊ शकतोस. आणि लहान-मोठ्या प्रत्येकात तोच प्रकाश पाहण्याचा प्रयत्न कर.",
+    "gu": "સારા અને મુક્ત થવા જીવનથી ભાગવાની જરૂર નથી. પાણીમાંના કમળના પાનની જેમ, તું ધમાલવાળા જગતમાં રહીને કામ કરી શકે અને ચિંતાઓને સરકી જવા દઈ શકે. અને નાના-મોટા દરેકમાં એ જ પ્રકાશ જોવાનો પ્રયત્ન કર.",
+    "ne": "असल र मुक्त हुन जीवनबाट भाग्नु पर्दैन। पानीको कमलपातझैँ, तिमी व्यस्त संसारमा बसेर काम गर्न र चिन्तालाई चिप्लिन दिन सक्छौ। अनि सानो-ठूलो सबैमा उही ज्योति देख्ने प्रयास गर।"
+   },
+   "wonder": {
+    "en": "What is one small upset you could let roll off you today, like water off a lotus leaf?",
+    "mr": "आज कमळाच्या पानावरून पाणी घरंगळते, तशी तू कोणती छोटी अडचण घरंगळून जाऊ देऊ शकतोस?",
+    "gu": "આજે કમળના પાન પરથી પાણી સરકે, તેમ તું કઈ નાની તકલીફને સરકી જવા દઈ શકે?",
+    "ne": "आज कमलपातबाट पानी चिप्लिएझैँ, तिमी कुन सानो समस्यालाई चिप्लिन दिन सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 6: Your Own Best Friend",
+    "mr": "अध्याय ६: स्वतःचा सर्वोत्तम मित्र",
+    "gu": "અધ્યાય ૬: પોતાનો સૌથી સારો મિત્ર",
+    "ne": "अध्याय ६: आफ्नै सबैभन्दा मिल्ने साथी"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "In the golden chariot with white horses, blue Krishna gently places his hand on Arjuna's heart and smiles encouragingly, and Arjuna looks down at his heart with a warm, surprised smile.",
+     "text": {
+      "en": "Krishna said: Lift yourself up by your own effort, and do not pull yourself down. Your own mind can be your best friend, or it can be your worst enemy. Be a good friend to yourself.",
+      "mr": "कृष्ण म्हणाला: स्वतःच्या प्रयत्नाने स्वतःला वर उचल, आणि स्वतःला खाली ओढू नकोस. तुझे स्वतःचे मन तुझा सर्वोत्तम मित्र असू शकते, किंवा सर्वात मोठा शत्रूही. स्वतःचा चांगला मित्र हो.",
+      "gu": "કૃષ્ણે કહ્યું: પોતાના પ્રયત્નથી પોતાને ઊંચો ઉઠાવ, અને પોતાને નીચે ન ખેંચ. તારું પોતાનું મન તારો સૌથી સારો મિત્ર બની શકે છે, કે સૌથી મોટો દુશ્મન પણ. પોતાનો સારો મિત્ર બન.",
+      "ne": "कृष्णले भने: आफ्नै प्रयासले आफूलाई माथि उठाऊ, र आफूलाई तल नतान। तिम्रो आफ्नै मन तिम्रो सबैभन्दा मिल्ने साथी बन्न सक्छ, वा सबैभन्दा ठूलो शत्रु पनि। आफ्नो असल साथी बन।"
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "A girl at her desk beside a crumpled drawing looks in a small mirror and gives herself a kind thumbs-up and a brave smile, then starts a fresh drawing.",
+     "text": {
+      "en": "What does it mean to be your own friend? When you make a mistake, you speak to yourself kindly, the way a good friend would: That's all right. Let's try again. And then you try again.",
+      "mr": "स्वतःचा मित्र होणे म्हणजे काय? तुझ्याकडून चूक झाली, की चांगला मित्र बोलेल तसे तू स्वतःशी प्रेमाने बोलतोस: काही हरकत नाही. चल, पुन्हा प्रयत्न करू. आणि मग तू पुन्हा प्रयत्न करतोस.",
+      "gu": "પોતાનો મિત્ર બનવું એટલે શું? તારાથી ભૂલ થાય, ત્યારે સારો મિત્ર બોલે તેમ તું પોતાની સાથે પ્રેમથી બોલે: કંઈ વાંધો નહીં. ચાલ, ફરી પ્રયત્ન કરીએ. અને પછી તું ફરી પ્રયત્ન કરે.",
+      "ne": "आफ्नै साथी बन्नु भनेको के हो? तिमीबाट गल्ती हुँदा, असल साथीले बोलेझैँ तिमी आफूसँग मायालु भएर बोल्छौ: केही छैन। आऊ, फेरि प्रयास गरौँ। अनि तिमी फेरि प्रयास गर्छौ।"
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "A quiet, clean garden corner under a leafy tree in early morning, with a soft woven mat, a round cushion, a small flower bed and a little bird on a branch.",
+     "text": {
+      "en": "Then Krishna taught Arjuna how to sit quietly, which is called meditation. First, find a clean, peaceful place, he said, not too high and not too low, where you can sit comfortably.",
+      "mr": "मग कृष्णाने अर्जुनाला शांत कसे बसायचे ते शिकवले, त्याला ध्यान म्हणतात. आधी एखादी स्वच्छ, शांत जागा शोध, तो म्हणाला, फार उंच नाही आणि फार खालीही नाही, जिथे तू आरामात बसू शकशील.",
+      "gu": "પછી કૃષ્ણે અર્જુનને શાંતિથી કેવી રીતે બેસવું તે શીખવ્યું, તેને ધ્યાન કહે છે. પહેલાં કોઈ ચોખ્ખી, શાંત જગ્યા શોધ, તેમણે કહ્યું, બહુ ઊંચી નહીં અને બહુ નીચી પણ નહીં, જ્યાં તું આરામથી બેસી શકે.",
+      "ne": "त्यसपछि कृष्णले अर्जुनलाई चुपचाप कसरी बस्ने भनेर सिकाए, जसलाई ध्यान भनिन्छ। पहिले सफा र शान्त ठाउँ खोज, उनले भने, धेरै अग्लो पनि होइन र धेरै होचो पनि होइन, जहाँ तिमी आरामसँग बस्न सक्छौ।"
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "In the quiet garden corner under the tree, a boy sits comfortably on a round cushion with legs loosely crossed and hands on his knees, eyes softly closed, breathing slowly with a peaceful smile.",
+     "text": {
+      "en": "Sit comfortably, Krishna said, with your back gently straight, and let your body be still. Close your eyes softly. Breathe slowly in, and slowly out. Bring your mind gently back each time it wanders.",
+      "mr": "आरामात बस, कृष्ण म्हणाला, पाठ सहज ताठ ठेव, आणि शरीर स्थिर होऊ दे. हळूच डोळे मिट. संथपणे श्वास आत घे, आणि संथपणे बाहेर सोड. मन भटकले की प्रत्येक वेळी त्याला हळुवारपणे परत आण.",
+      "gu": "આરામથી બેસ, કૃષ્ણે કહ્યું, પીઠ સહજ ટટ્ટાર રાખ, અને શરીરને સ્થિર થવા દે. ધીમેથી આંખો બંધ કર. ધીમે ધીમે શ્વાસ અંદર લે, અને ધીમે ધીમે બહાર કાઢ. મન ભટકે ત્યારે દર વખતે તેને હળવેથી પાછું લાવ.",
+      "ne": "आरामसँग बस, कृष्णले भने, ढाड सजिलैसँग सोझो राख, र शरीरलाई स्थिर हुन देऊ। बिस्तारै आँखा चिम्ल। बिस्तारै सास भित्र लेऊ, र बिस्तारै बाहिर फाल। मन भड्कँदा हरेक पटक त्यसलाई बिस्तारै फर्काऊ।"
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "A single small clay oil lamp sits on a low wooden table in a quiet, tidy room, its golden flame standing perfectly straight and still in a circle of warm light.",
+     "text": {
+      "en": "A calm mind is like the flame of a lamp in a room where no wind blows, Krishna said. It does not flicker or shake. It stands straight and steady, giving gentle light.",
+      "mr": "शांत मन हे वारा नसलेल्या खोलीतल्या दिव्याच्या ज्योतीसारखे असते, कृष्ण म्हणाला. ती फडफडत नाही, हलत नाही. ती सरळ आणि स्थिर राहून सौम्य प्रकाश देते.",
+      "gu": "શાંત મન પવન ન હોય એવા ઓરડામાંના દીવાની જ્યોત જેવું હોય છે, કૃષ્ણે કહ્યું. તે ફફડતી નથી કે હાલતી નથી. તે સીધી અને સ્થિર રહીને હળવો પ્રકાશ આપે છે.",
+      "ne": "शान्त मन हावा नचल्ने कोठाको दियोको ज्योतिजस्तै हुन्छ, कृष्णले भने। त्यो फरफराउँदैन, हल्लिँदैन। त्यो सोझो र स्थिर भएर कोमल उज्यालो दिन्छ।"
+     }
+    },
+    {
+     "img": "c6-p6.jpg",
+     "alt": "In a cosy home, a girl eats a sensible plate of rice, dal and vegetables at a table, and beside it the same girl sleeps peacefully in bed with the moon in the window.",
+     "text": {
+      "en": "This is not for people who eat far too much or far too little, Krishna said, or who sleep far too much or hardly at all. Eat enough, sleep enough, work and play enough. A balanced day helps the mind grow calm.",
+      "mr": "हे खूप जास्त किंवा खूप कमी खाणाऱ्यांसाठी नाही, कृष्ण म्हणाला, किंवा खूप जास्त झोपणाऱ्यांसाठी किंवा जवळजवळ न झोपणाऱ्यांसाठीही नाही. पुरेसे खा, पुरेसे झोप, पुरेसे काम आणि खेळ कर. संतुलित दिवस मनाला शांत व्हायला मदत करतो.",
+      "gu": "આ બહુ વધારે કે બહુ ઓછું ખાનારા માટે નથી, કૃષ્ણે કહ્યું, કે બહુ વધારે ઊંઘનારા કે માંડ ઊંઘનારા માટે પણ નથી. પૂરતું ખા, પૂરતું ઊંઘ, પૂરતું કામ અને રમત કર. સંતુલિત દિવસ મનને શાંત થવામાં મદદ કરે છે.",
+      "ne": "यो धेरै धेरै खाने वा धेरै थोरै खानेका लागि होइन, कृष्णले भने, न त धेरै सुत्ने वा मुस्किलले सुत्नेका लागि। पुग्दो खाऊ, पुग्दो सुत, पुग्दो काम र खेल गर। सन्तुलित दिनले मनलाई शान्त हुन मद्दत गर्छ।"
+     }
+    },
+    {
+     "img": "c6-p7.jpg",
+     "alt": "A gusty wind swirls leaves around the golden chariot and the orange flag flaps wildly, as Arjuna holds his hair and gestures at the leaves with a worried face while blue Krishna stays calm.",
+     "text": {
+      "en": "But Krishna, Arjuna said, my mind is so restless! It runs here and there like the wind. Holding it still feels as hard as catching the wind in my hands.",
+      "mr": "पण कृष्णा, अर्जुन म्हणाला, माझे मन खूप चंचल आहे! ते वाऱ्यासारखे इकडे तिकडे धावते. त्याला स्थिर धरणे म्हणजे वारा हातात पकडण्याइतके कठीण वाटते.",
+      "gu": "પણ કૃષ્ણ, અર્જુને કહ્યું, મારું મન બહુ ચંચળ છે! તે પવનની જેમ અહીંતહીં દોડે છે. તેને સ્થિર પકડવું પવનને હાથમાં પકડવા જેટલું અઘરું લાગે છે.",
+      "ne": "तर कृष्ण, अर्जुनले भने, मेरो मन यति चञ्चल छ! यो हावाझैँ यता र उता दौडन्छ। यसलाई स्थिर समात्नु हावालाई हातमा समात्नुजत्तिकै गाह्रो लाग्छ।"
+     }
+    },
+    {
+     "img": "c6-p8.jpg",
+     "alt": "On a country lane, a girl who once wobbled and tipped over on her bicycle in the background now rides smoothly with a proud grin while her father jogs beside her clapping.",
+     "text": {
+      "en": "You are right, Krishna said kindly. The mind is restless. But it can be trained by practice, a little every day, and by gently letting go of what pulls it away. Remember learning to ride a bicycle? You wobble and fall, and then one day you ride.",
+      "mr": "तू बरोबर आहेस, कृष्ण प्रेमाने म्हणाला. मन चंचल आहे. पण रोज थोडा थोडा सराव करून, आणि त्याला ओढणाऱ्या गोष्टी हळुवारपणे सोडून, त्याला शिकवता येते. सायकल चालवायला शिकलास ते आठवते? तू डगमगतोस, पडतोस, आणि मग एके दिवशी सायकल चालवू लागतोस.",
+      "gu": "તારી વાત સાચી છે, કૃષ્ણે પ્રેમથી કહ્યું. મન ચંચળ છે. પણ રોજ થોડો થોડો અભ્યાસ કરીને, અને તેને ખેંચતી વસ્તુઓને હળવેથી છોડીને, તેને કેળવી શકાય છે. સાઇકલ ચલાવતાં શીખ્યો હતો તે યાદ છે? તું ડગમગે છે, પડે છે, અને પછી એક દિવસ ચલાવવા લાગે છે.",
+      "ne": "तिमी ठीक हौ, कृष्णले मायालु भएर भने। मन चञ्चल छ। तर दिनहुँ थोरै थोरै अभ्यास गरेर, र यसलाई तान्ने कुरा बिस्तारै छोडेर, यसलाई सिकाउन सकिन्छ। साइकल चलाउन सिकेको सम्झना छ? तिमी डगमगाउँछौ, लड्छौ, अनि एक दिन चलाउन थाल्छौ।"
+     }
+    },
+    {
+     "img": "c6-p9.jpg",
+     "alt": "In a sunny backyard, a lively puppy that has been chasing butterflies finally sits still, tail wagging and looking up proudly, as a beaming boy teaches it.",
+     "text": {
+      "en": "A restless mind is a little like a lively puppy, always bouncing after butterflies. You do not shout at it. You gently bring it back, again and again, until one day it learns to sit.",
+      "mr": "चंचल मन थोडे खेळकर पिल्लासारखे असते, सतत फुलपाखरांमागे उड्या मारणारे. त्याच्यावर ओरडायचे नसते. त्याला पुन्हा पुन्हा हळुवारपणे परत आणायचे, एके दिवशी ते बसायला शिकेपर्यंत.",
+      "gu": "ચંચળ મન થોડું રમતિયાળ ગલૂડિયા જેવું હોય છે, હંમેશાં પતંગિયાં પાછળ કૂદતું. તેના પર બૂમો નથી પાડવાની. તેને ફરી ફરી હળવેથી પાછું લાવવાનું, એક દિવસ તે બેસતાં શીખે ત્યાં સુધી.",
+      "ne": "चञ्चल मन अलि चञ्चल कुकुरछाउरोजस्तै हुन्छ, सधैँ पुतलीको पछि उफ्रिने। त्यसलाई कराउनु हुँदैन। एक दिन बस्न नसिकुन्जेल, त्यसलाई फेरि फेरि बिस्तारै फर्काउनुपर्छ।"
+     }
+    },
+    {
+     "img": "c6-p10.jpg",
+     "alt": "Today in a bright classroom, the whole class sits comfortably on chairs with feet on the floor and hands in laps, eyes gently closed, taking a quiet minute of slow breathing with their teacher.",
+     "text": {
+      "en": "Today: you can try it too. Sit comfortably on your chair, feet on the floor, hands resting in your lap. Close your eyes and take five slow breaths. If your mind runs off, that is fine. Just bring it gently back, like a good friend would.",
+      "mr": "आज: तूही हे करून पाहू शकतोस. खुर्चीवर आरामात बस, पाय जमिनीवर, हात मांडीवर. डोळे मिट आणि पाच संथ श्वास घे. मन पळाले तरी हरकत नाही. चांगला मित्र आणेल तसे त्याला हळुवारपणे परत आण.",
+      "gu": "આજે: તું પણ આ કરી જોઈ શકે. ખુરશી પર આરામથી બેસ, પગ જમીન પર, હાથ ખોળામાં. આંખો બંધ કર અને પાંચ ધીમા શ્વાસ લે. મન દોડી જાય તોય વાંધો નહીં. સારો મિત્ર લાવે તેમ તેને હળવેથી પાછું લાવ.",
+      "ne": "आज: तिमी पनि यो गरेर हेर्न सक्छौ। कुर्सीमा आरामसँग बस, खुट्टा भुइँमा, हात काखमा। आँखा चिम्ल र पाँच पटक बिस्तारै सास फेर। मन भागे पनि केही छैन। असल साथीले झैँ त्यसलाई बिस्तारै फर्काऊ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Be your own best friend: speak to yourself kindly and keep trying. A calm mind is like a steady lamp flame. Even a restless mind can learn to settle, with gentle practice every day and a balanced life.",
+    "mr": "स्वतःचा सर्वोत्तम मित्र हो: स्वतःशी प्रेमाने बोल आणि प्रयत्न करत राहा. शांत मन स्थिर दिव्याच्या ज्योतीसारखे असते. रोजच्या सौम्य सरावाने आणि संतुलित जीवनाने चंचल मनसुद्धा स्थिर व्हायला शिकू शकते.",
+    "gu": "પોતાનો સૌથી સારો મિત્ર બન: પોતાની સાથે પ્રેમથી બોલ અને પ્રયત્ન કરતો રહે. શાંત મન સ્થિર દીવાની જ્યોત જેવું હોય છે. રોજના હળવા અભ્યાસ અને સંતુલિત જીવનથી ચંચળ મન પણ સ્થિર થતાં શીખી શકે છે.",
+    "ne": "आफ्नै सबैभन्दा मिल्ने साथी बन: आफूसँग मायालु भएर बोल र प्रयास गरिरहू। शान्त मन स्थिर दियोको ज्योतिजस्तै हुन्छ। दिनहुँको कोमल अभ्यास र सन्तुलित जीवनले चञ्चल मन पनि शान्त हुन सिक्न सक्छ।"
+   },
+   "wonder": {
+    "en": "What kind words could you say to yourself the next time you make a mistake?",
+    "mr": "पुढच्या वेळी तुझ्याकडून चूक होईल, तेव्हा तू स्वतःला कोणते प्रेमळ शब्द सांगू शकशील?",
+    "gu": "હવે પછી તારાથી ભૂલ થાય, ત્યારે તું પોતાને કયા પ્રેમાળ શબ્દો કહી શકે?",
+    "ne": "अर्को पटक तिमीबाट गल्ती हुँदा, तिमी आफैँलाई कस्ता मायालु शब्द भन्न सक्छौ?"
+   }
   }
  ],
  "complete": false
