@@ -5,7 +5,7 @@ window.YD_RELIGIONS = { hindu: ['Hindu','हिंदू','હિંદુ','ह
 window.YD_SHELVES = [
  { name: ['The great epics','महाकाव्ये','મહાકાવ્યો','महाकाव्यहरू'], stories: [
    { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana Lakshmana Bharata Dasharatha Kaikeyi Guha Ravana bridge squirrel promise sandals golden deer', r:'hindu', id:'rama', cover:'assets/diya/rama/c2-p7.jpg', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
-   { k:'Hastinapur Pandava Kurukshetra Mahabharata', r:'hindu', n:['The Five Brothers (Mahabharat)','महाभारत','મહાભારત','महाभारत'] },
+   { k:'Hastinapur Pandava Pandavas Kurukshetra Mahabharata Yudhishthira Bhima Arjuna Nakula Sahadeva Kunti Draupadi Drona Krishna Duryodhana bird eye sharing brothers forest pot crane', r:'hindu', id:'pandavas', cover:'assets/diya/pandavas/c1-p1.jpg', n:['The Five Brothers (Mahabharat)','महाभारत','મહાભારત','महाभारत'] },
    { k:'Krishna Arjuna Kurukshetra Gita Bhagavad Mahabharata chariot Sanjaya Vyasa calm mind duty kindness', r:'hindu', id:'gita', cover:'assets/diya/gita/c1-p2.jpg', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] } ] },
  { name: ['Gods and goddesses','देव आणि देवी','દેવ અને દેવી','देवी-देवता'], stories: [
    { k:'Ganpati Ganesh Chaturthi Kailash Shiva Parvati Maharashtra', r:'hindu', id:'ganesha', cover:'assets/diya/ganesha/c2-p5.jpg', n:['Ganesha','गणपती','ગણેશ','गणेश'] },
