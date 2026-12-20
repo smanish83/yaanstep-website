@@ -6,7 +6,7 @@ window.YD_SHELVES = [
  { name: ['The great epics','महाकाव्ये','મહાકાવ્યો','महाकाव्यहरू'], stories: [
    { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana', r:'hindu', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
    { k:'Hastinapur Pandava Kurukshetra Mahabharata', r:'hindu', n:['The Five Brothers (Mahabharat)','महाभारत','મહાભારત','महाभारत'] },
-   { k:'Krishna Arjuna Kurukshetra Gita', r:'hindu', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] } ] },
+   { k:'Krishna Arjuna Kurukshetra Gita Bhagavad Mahabharata chariot Sanjaya Vyasa calm mind duty kindness', r:'hindu', id:'gita', cover:'assets/diya/gita/c1-p2.jpg', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] } ] },
  { name: ['Gods and goddesses','देव आणि देवी','દેવ અને દેવી','देवी-देवता'], stories: [
    { k:'Ganpati Ganesh Chaturthi Kailash Shiva Parvati Maharashtra', r:'hindu', id:'ganesha', cover:'assets/diya/ganesha/c2-p5.jpg', n:['Ganesha','गणपती','ગણેશ','गणेश'] },
    { k:'Gokul Vrindavan Mathura Janmashtami butter', r:'hindu', id:'krishna', cover:'assets/diya/krishna/c2-p3.jpg', n:['Little Krishna','बाळकृष्ण','બાળકૃષ્ણ','बालकृष्ण'] },
