@@ -70,8 +70,9 @@
     for(var m=parts.length-1;m>0;m--){ if(/^[a-z]/.test(parts[m])){ parts[m-1]+=' '+parts[m]; parts.splice(m,1); } }
     function next(){ if(run!==speakRun) return; if(n>=parts.length){ if(done) done(); return; }
       var u=new SpeechSynthesisUtterance(parts[n++]); if(v){ u.voice=v; u.lang=v.lang; } else u.lang=LTAG[lang]; window.__ydU=u; /* kept so Safari does not drop it before it ends */
-      if(lang==='en'){ u.rate=0.92; u.pitch=1; } else { u.rate=0.8; u.pitch=1.05; }
-      u.volume=0.9; u.onend=function(){ setTimeout(next,lang==='en'?220:120); }; u.onerror=function(){ if(run===speakRun&&done) done(); };
+      /* Natural pitch for every language, and only a little slowing: speech engines sound more mechanical the further they are pushed from their normal pitch and speed. */
+      u.pitch=1; u.rate=lang==='en'?0.95:0.88;
+      u.volume=0.9; u.onend=function(){ setTimeout(next,320); }; u.onerror=function(){ if(run===speakRun&&done) done(); };
       speechSynthesis.speak(u); }
     next(); }
   /* Read-aloud mode: once "Read to me" is on it stays on, so each new page is read as it opens, until the reader presses the button again or leaves the story. */
