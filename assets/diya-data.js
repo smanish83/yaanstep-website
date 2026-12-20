@@ -28,7 +28,7 @@ window.YD_SHELVES = [
    { k:'Rajasthan Mewar Krishna Meera', r:'hindu', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
    { k:'Dehu Pune Maharashtra Wari Vitthal', r:'hindu', id:'tukaram', cover:'assets/diya/tukaram/c2-p4.jpg', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
    { k:'Gujarat Chhapaiya', r:'hindu', n:['Swaminarayan: Ghanshyam and Nilkanth','स्वामिनारायण','સ્વામિનારાયણ','स्वामिनारायण'] },
-   { k:'Virpur Gujarat', r:'hindu', n:['Jalaram Bapa','जलाराम बापा','જલારામ બાપા','जलाराम बापा'] },
+   { k:'Virpur Gujarat Virbai sadavrat khichdi Jalaram Jayanti', r:'hindu', id:'jalaram', cover:'assets/diya/jalaram/c2-p3.jpg', n:['Jalaram Bapa','जलाराम बापा','જલારામ બાપા','जलाराम बापा'] },
    { k:'Shirdi Maharashtra', r:'hindu', n:['Sai Baba of Shirdi','शिर्डीचे साईबाबा','શિરડીના સાંઈબાબા','शिरडीका साईबाबा'] },
    { k:'Lumbini Nepal Buddha', r:'buddhist', n:['The Buddha Is Born at Lumbini','लुंबिनीत बुद्धांचा जन्म','લુમ્બિનીમાં બુદ્ધનો જન્મ','लुम्बिनीमा बुद्धको जन्म'] } ] },
  { name: ['Temples and holy places','मंदिरे आणि तीर्थक्षेत्रे','મંદિરો અને તીર્થસ્થાનો','मन्दिर र तीर्थस्थल'], stories: [
