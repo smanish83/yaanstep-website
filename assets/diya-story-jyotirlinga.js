@@ -985,6 +985,250 @@
     "gu": "તમારા નળમાં આવતું પાણી ક્યાંથી આવે છે? તે જે નદી, તળાવ કે કૂવામાંથી શરૂ થાય છે તે તમે શોધી શકો?",
     "ne": "तपाईंको धारामा आउने पानी कहाँबाट आउँछ? त्यो जुन नदी, ताल वा इनारबाट सुरु हुन्छ त्यो तपाईं खोज्न सक्नुहुन्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Vaidyanath: The Stone That Would Not Move",
+    "mr": "वैद्यनाथ: जागचे न हलणारे लिंग",
+    "gu": "વૈદ્યનાથ: જે લિંગ જરાય ન ખસ્યું",
+    "ne": "वैद्यनाथ: नहल्लिने लिङ्ग"
+   },
+   "pages": [
+    {
+     "img": "c9-p1.jpg",
+     "alt": "A tall king in a golden crown and a red and gold robe stands on a palace terrace, looking out over a golden island city by a blue sea with sailing ships.",
+     "text": {
+      "en": "Long ago, across the sea, there was a golden island city called Lanka. Its king, Ravana, was strong, clever and very proud. He loved music and books, and he loved Shiva with all his heart. Old tellings say he had ten heads. In our pictures we draw him as a king with one.",
+      "mr": "फार पूर्वी, समुद्राच्या पलीकडे लंका नावाची सोन्याची बेट-नगरी होती. तिचा राजा रावण बलवान, हुशार आणि खूप अभिमानी होता. त्याला संगीत आणि ग्रंथ आवडायचे, आणि तो मनापासून शिवाचा भक्त होता. जुन्या कथा सांगतात की त्याला दहा डोकी होती. आमच्या चित्रांत आम्ही त्याला एका डोक्याचा राजा म्हणून दाखवतो.",
+      "gu": "ઘણા સમય પહેલાં, દરિયાની પેલે પાર લંકા નામની સોનાની ટાપુ-નગરી હતી. તેનો રાજા રાવણ બળવાન, હોશિયાર અને બહુ અભિમાની હતો. તેને સંગીત અને ગ્રંથો ગમતા, અને તે દિલથી શિવનો ભક્ત હતો. જૂની કથાઓ કહે છે કે તેને દસ માથાં હતાં. અમારાં ચિત્રોમાં અમે તેને એક માથાવાળા રાજા તરીકે દોરીએ છીએ.",
+      "ne": "धेरै पहिले, समुद्रपारि लङ्का नामको सुनौलो टापु-सहर थियो। त्यसको राजा रावण बलियो, चलाख र निकै घमण्डी थियो। उसलाई सङ्गीत र ग्रन्थ मन पर्थे, र ऊ मनैदेखि शिवको भक्त थियो। पुराना कथाहरू भन्छन् उसका दस टाउका थिए। हाम्रा चित्रमा हामी उसलाई एउटै टाउको भएको राजाका रूपमा देखाउँछौँ।"
+     }
+    },
+    {
+     "img": "c9-p2.jpg",
+     "alt": "The king sits cross-legged on a snowy rock high in the mountains, eyes closed and palms joined, with snow on his shoulders while a snow leopard watches from far away.",
+     "text": {
+      "en": "Ravana wished that Shiva would come and live in Lanka. So he went up into the snowy Himalaya and prayed, day after day, through wind and ice. Some tellings say he offered everything he had, even himself, and Shiva healed him and made him well. That is why Shiva here is called Vaidyanath, the Lord of Healers.",
+      "mr": "शिवाने लंकेत येऊन राहावे, अशी रावणाची इच्छा होती. म्हणून तो बर्फाळ हिमालयात गेला आणि वाऱ्यात, बर्फात दिवसेंदिवस प्रार्थना करत राहिला. काही कथा सांगतात की त्याने आपल्याजवळचे सगळे, अगदी स्वतःलासुद्धा अर्पण केले, आणि शिवाने त्याला बरे करून पुन्हा निरोगी केले. म्हणूनच इथे शिवाला वैद्यनाथ, म्हणजे बरे करणाऱ्यांचा स्वामी, म्हणतात.",
+      "gu": "શિવ લંકામાં આવીને રહે, એવી રાવણની ઇચ્છા હતી. એટલે તે બરફીલા હિમાલયમાં ગયો અને પવન ને બરફમાં દિવસો સુધી પ્રાર્થના કરતો રહ્યો. કેટલીક કથાઓ કહે છે કે તેણે પોતાની પાસેનું બધું, પોતાની જાત સુધ્ધાં અર્પણ કરી, અને શિવે તેને સાજો કરીને ફરી તંદુરસ્ત કર્યો. એટલે જ અહીં શિવને વૈદ્યનાથ, એટલે કે સાજા કરનારાઓના સ્વામી, કહે છે.",
+      "ne": "शिव लङ्कामा आएर बसून् भन्ने रावणको इच्छा थियो। त्यसैले ऊ हिउँले ढाकिएको हिमालयमा गयो र हावा र हिउँमा दिनदिनै प्रार्थना गरिरह्यो। केही कथा भन्छन्, उसले आफूसँग भएको सबै, आफैँलाई समेत अर्पण गर्‍यो, र शिवले उसलाई निको पारेर फेरि स्वस्थ बनाए। त्यसैले यहाँ शिवलाई वैद्यनाथ, अर्थात् निको पार्नेहरूका स्वामी भनिन्छ।"
+     }
+    },
+    {
+     "img": "c9-p3.jpg",
+     "alt": "In a pillar of light on the snowy mountain, Shiva holds out a small glowing stone to the kneeling king and raises one finger as a gentle warning.",
+     "text": {
+      "en": "At last Shiva appeared in a pillar of light. He gave Ravana a small shining linga and said, Carry this to Lanka. But remember one rule. If you set it down on the ground anywhere on the way, it will stay in that place forever.",
+      "mr": "शेवटी शिव प्रकाशाच्या स्तंभात प्रकट झाले. त्यांनी रावणाला एक छोटे तेजस्वी लिंग दिले आणि म्हणाले, हे लंकेला घेऊन जा. पण एक नियम लक्षात ठेव. वाटेत कुठेही तू हे जमिनीवर ठेवलेस, तर ते कायमचे तिथेच राहील.",
+      "gu": "છેવટે શિવ પ્રકાશના સ્તંભમાં પ્રગટ થયા. તેમણે રાવણને એક નાનું ઝળહળતું લિંગ આપ્યું અને કહ્યું, આ લંકા લઈ જા. પણ એક નિયમ યાદ રાખજે. રસ્તામાં ક્યાંય પણ તું આને જમીન પર મૂકીશ, તો તે હંમેશ માટે ત્યાં જ રહી જશે.",
+      "ne": "अन्त्यमा शिव उज्यालोको खम्बामा प्रकट भए। उनले रावणलाई एउटा सानो चम्किलो लिङ्ग दिए र भने, यसलाई लङ्का लैजाऊ। तर एउटा नियम सम्झ। बाटोमा कतै पनि यसलाई भुइँमा राख्यौ भने, यो सधैँका लागि त्यहीँ रहनेछ।"
+     }
+    },
+    {
+     "img": "c9-p4.jpg",
+     "alt": "The king walks along a dusty road past green rice fields and a buffalo in a pond, holding the small stone carefully against his chest.",
+     "text": {
+      "en": "Ravana set off for home, holding the linga close to his chest. He walked and walked, past rivers, forests and rice fields. The sun grew hot and the road grew long. Some tellings say the gods were worried, and quietly made a plan.",
+      "mr": "रावण ते लिंग छातीशी धरून घरी निघाला. तो चालत राहिला, नद्या, जंगले, भाताची शेते मागे टाकत. ऊन तापू लागले, रस्ता लांबत गेला. काही कथा सांगतात की देवांना काळजी वाटली आणि त्यांनी गुपचूप एक योजना आखली.",
+      "gu": "રાવણ એ લિંગ છાતીસરસું પકડીને ઘરે જવા નીકળ્યો. તે ચાલતો જ રહ્યો, નદીઓ, જંગલો ને ડાંગરનાં ખેતરો પાછળ છોડતો. તડકો તપવા લાગ્યો, રસ્તો લાંબો થતો ગયો. કેટલીક કથાઓ કહે છે કે દેવોને ચિંતા થઈ, અને તેમણે ચૂપચાપ એક યોજના ઘડી.",
+      "ne": "रावण त्यो लिङ्ग छातीमा टाँसेर घरतिर लाग्यो। ऊ हिँडिरह्यो, नदी, जङ्गल र धानखेत पार गर्दै। घाम चर्कियो, बाटो लामो हुँदै गयो। केही कथा भन्छन्, देवताहरू चिन्तित भए र चुपचाप एउटा उपाय सोचे।"
+     }
+    },
+    {
+     "img": "c9-p5.jpg",
+     "alt": "Beside a pond, the king hands the small stone to a smiling cowherd boy with a peacock feather in his hair, pointing at the ground as a warning.",
+     "text": {
+      "en": "On the way, Ravana had to stop for a little while. Nearby stood a cheerful cowherd boy with his cows. Please hold this for me, said Ravana, and whatever happens, do not put it down. The boy nodded. Some tellings say this boy was really a god in disguise.",
+      "mr": "वाटेत रावणाला थोडा वेळ थांबावे लागले. जवळच एक हसतमुख गुराखी मुलगा आपल्या गाईंसोबत उभा होता. रावण म्हणाला, हे माझ्यासाठी जरा धर, आणि काहीही झाले तरी खाली ठेवू नकोस. मुलाने मान डोलावली. काही कथा सांगतात की हा मुलगा खरे तर वेश बदललेला देव होता.",
+      "gu": "રસ્તામાં રાવણને થોડી વાર રોકાવું પડ્યું. નજીકમાં એક હસમુખો ગોવાળ છોકરો તેની ગાયો સાથે ઊભો હતો. રાવણે કહ્યું, આ મારા માટે જરા પકડી રાખ, અને ગમે તે થાય, નીચે મૂકતો નહીં. છોકરાએ માથું હલાવ્યું. કેટલીક કથાઓ કહે છે કે આ છોકરો ખરેખર વેશ બદલેલો દેવ હતો.",
+      "ne": "बाटोमा रावणलाई केही बेर रोकिनुपर्‍यो। नजिकै एउटा हँसिलो गोठाला केटो आफ्ना गाईसँग उभिएको थियो। रावणले भन्यो, यो मेरा लागि एकछिन समाऊ, र जे भए पनि भुइँमा नराख्नू। केटाले टाउको हल्लायो। केही कथा भन्छन्, यो केटो वास्तवमा भेष बदलेका देवता थिए।"
+     }
+    },
+    {
+     "img": "c9-p6.jpg",
+     "alt": "The cowherd boy leans back with puffed cheeks, holding the stone as if it has become very heavy, while the king walks away far down the road.",
+     "text": {
+      "en": "Ravana walked away. And then something strange happened. The little linga grew heavier, and heavier, and heavier. The boy puffed and wobbled. Soon it felt as heavy as a mountain.",
+      "mr": "रावण दूर गेला. आणि मग एक विचित्र गोष्ट घडली. ते छोटे लिंग जड, आणखी जड, आणखीच जड होत गेले. मुलगा फुगलेल्या गालांनी डगमगू लागला. लवकरच ते डोंगराइतके जड वाटू लागले.",
+      "gu": "રાવણ દૂર ગયો. અને પછી એક અજબ વાત બની. એ નાનું લિંગ ભારે, વધુ ભારે, હજી વધુ ભારે થતું ગયું. છોકરો ગાલ ફુલાવીને ડગમગવા લાગ્યો. થોડી વારમાં તે પહાડ જેટલું ભારે લાગવા માંડ્યું.",
+      "ne": "रावण टाढा गयो। अनि एउटा अनौठो कुरा भयो। त्यो सानो लिङ्ग गह्रौँ, झन् गह्रौँ, झनै गह्रौँ हुँदै गयो। केटो गाला फुलाएर डगमगाउन थाल्यो। चाँडै त्यो पहाडजत्तिकै गह्रौँ लाग्न थाल्यो।"
+     }
+    },
+    {
+     "img": "c9-p7.jpg",
+     "alt": "The small stone now stands in the grass, sending a thin beam of light into the sky, while the boy stands beside it with joined palms and a quiet smile and cows gather round.",
+     "text": {
+      "en": "So the boy set the linga down gently on the grass. At once it shone, and a thin beam of light rose into the sky. It was fixed to the earth, just as Shiva had said. That place is now the town of Deoghar, which means home of the gods.",
+      "mr": "मग त्या मुलाने ते लिंग हळूच गवतावर ठेवले. लगेच ते चमकू लागले आणि प्रकाशाचा एक बारीक किरण आकाशात गेला. शिवाने सांगितल्याप्रमाणे ते जमिनीला घट्ट चिकटले. ते ठिकाण आता देवघर हे गाव आहे, म्हणजे देवांचे घर.",
+      "gu": "એટલે છોકરાએ લિંગ હળવેથી ઘાસ પર મૂકી દીધું. તરત જ તે ઝળહળી ઊઠ્યું, અને પ્રકાશનું એક પાતળું કિરણ આકાશમાં ગયું. શિવે કહ્યું હતું તેમ, તે ધરતી સાથે જડાઈ ગયું. એ જગ્યા આજે દેવઘર નગર છે, એટલે કે દેવોનું ઘર.",
+      "ne": "अनि केटाले लिङ्गलाई बिस्तारै घाँसमा राखिदियो। तुरुन्तै त्यो चम्कियो, र उज्यालोको एउटा मसिनो किरण आकाशतिर गयो। शिवले भनेझैँ त्यो धरतीमा अडियो। त्यो ठाउँ आज देवघर सहर हो, जसको अर्थ देवताहरूको घर हो।"
+     }
+    },
+    {
+     "img": "c9-p8.jpg",
+     "alt": "The king crouches and wraps both arms round the stone fixed in the ground, cheeks puffed and eyebrows raised in surprise, but it does not move at all.",
+     "text": {
+      "en": "When Ravana came back, the boy was gone and the linga sat on the ground. Ravana wrapped his arms round it and pulled with all his strength. He pushed. He heaved. It did not move even a tiny bit.",
+      "mr": "रावण परत आला तेव्हा मुलगा निघून गेला होता आणि लिंग जमिनीवर होते. रावणाने त्याला मिठी मारली आणि सगळ्या ताकदीनिशी ओढले. त्याने ढकलले. त्याने जोर लावला. ते जराही हलले नाही.",
+      "gu": "રાવણ પાછો આવ્યો ત્યારે છોકરો જતો રહ્યો હતો અને લિંગ જમીન પર હતું. રાવણે તેને બાથ ભીડી અને પૂરી તાકાતથી ખેંચ્યું. તેણે ધક્કો માર્યો. તેણે જોર લગાવ્યું. તે જરા પણ ન ખસ્યું.",
+      "ne": "रावण फर्केर आउँदा केटो गइसकेको थियो र लिङ्ग भुइँमा थियो। रावणले त्यसलाई अँगालो हालेर पूरा बलले तान्यो। उसले धकेल्यो। उसले जोड लगायो। त्यो अलिकति पनि हल्लिएन।"
+     }
+    },
+    {
+     "img": "c9-p9.jpg",
+     "alt": "At evening the king kneels before the glowing stone with joined palms and a calm face, having laid flowers before it, while faint heavenly figures watch from the clouds.",
+     "text": {
+      "en": "At last Ravana grew quiet. He understood that Shiva wished to stay right here. He bowed, laid flowers and leaves before the linga, and went home to Lanka. Even a mighty king cannot carry away what is meant to stay.",
+      "mr": "शेवटी रावण शांत झाला. शिवाला इथेच राहायचे आहे, हे त्याला कळले. त्याने नमस्कार केला, लिंगापुढे फुले आणि पाने ठेवली, आणि तो लंकेला परत गेला. जे राहायचे ठरलेले असते, ते बलाढ्य राजालाही उचलून नेता येत नाही.",
+      "gu": "છેવટે રાવણ શાંત થયો. શિવ અહીં જ રહેવા માગે છે, તે તેને સમજાયું. તેણે પ્રણામ કર્યા, લિંગ આગળ ફૂલ અને પાન મૂક્યાં, અને લંકા પાછો ગયો. જે રહેવાનું નક્કી હોય, તેને બળવાન રાજા પણ ઉપાડી જઈ શકતો નથી.",
+      "ne": "अन्त्यमा रावण शान्त भयो। शिव यहीँ बस्न चाहन्छन् भन्ने उसले बुझ्यो। उसले प्रणाम गर्‍यो, लिङ्गअगाडि फूल र पात चढायो, र लङ्का फर्कियो। जे रहनु पर्ने हो, त्यसलाई बलियो राजाले पनि उचालेर लैजान सक्दैन।"
+     }
+    },
+    {
+     "img": "c9-p10.jpg",
+     "alt": "Today, cheerful pilgrims in orange clothes carry small water pots on bamboo poles across their shoulders toward a tall white temple beside a lake.",
+     "text": {
+      "en": "Today the great temple at Deoghar in Jharkhand is called Baba Baidyanath Dham. In the rainy month of Shravan, huge crowds walk there in orange, carrying Ganga water to pour on the linga, and here families may pour the water themselves. Parli Vaijnath in Maharashtra and Baijnath in Himachal Pradesh are also honoured as Vaidyanath. Each is dearly loved, and we do not choose between them.",
+      "mr": "आज झारखंडमधील देवघर येथील मोठ्या मंदिराला बाबा बैद्यनाथ धाम म्हणतात. पावसाळ्यातील श्रावण महिन्यात भगव्या कपड्यांतले खूप लोक गंगेचे पाणी घेऊन चालत येतात आणि लिंगावर अर्पण करतात. इथे कुटुंबे स्वतः पाणी अर्पण करू शकतात. महाराष्ट्रातील परळी वैजनाथ आणि हिमाचल प्रदेशातील बैजनाथ यांनाही वैद्यनाथ मानले जाते. सगळी ठिकाणे लोकांना प्रिय आहेत, आणि आम्ही त्यांच्यात निवड करत नाही.",
+      "gu": "આજે ઝારખંડના દેવઘરમાં આવેલા મોટા મંદિરને બાબા બૈદ્યનાથ ધામ કહે છે. ચોમાસાના શ્રાવણ મહિનામાં કેસરી કપડાંમાં અસંખ્ય લોકો ગંગાજળ લઈને ચાલતા આવે છે અને લિંગ પર ચઢાવે છે. અહીં પરિવારો જાતે જળ ચઢાવી શકે છે. મહારાષ્ટ્રનું પરળી વૈજનાથ અને હિમાચલ પ્રદેશનું બૈજનાથ પણ વૈદ્યનાથ તરીકે પૂજાય છે. દરેક સ્થળ લોકોને વહાલું છે, અને અમે તેમની વચ્ચે પસંદગી કરતા નથી.",
+      "ne": "आज झारखण्डको देवघरमा रहेको ठूलो मन्दिरलाई बाबा बैद्यनाथ धाम भनिन्छ। वर्षाको साउन महिनामा सुन्तला रङका लुगा लगाएका असंख्य मानिस गङ्गाजल बोकेर हिँड्दै आउँछन् र लिङ्गमा चढाउँछन्। यहाँ परिवारहरू आफैँ जल चढाउन सक्छन्। महाराष्ट्रको परळी वैजनाथ र हिमाचल प्रदेशको बैजनाथलाई पनि वैद्यनाथ मानिन्छ। हरेक ठाउँ मानिसलाई प्यारो छ, र हामी तीमध्ये एउटा छान्दैनौँ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Ravana was given one simple rule, and the story shows how hard a promise can be when we are tired and in a hurry. Even a mighty king could not move what was meant to stay. People still walk a long way with water to show their love.",
+    "mr": "रावणाला एकच साधा नियम दिला होता, आणि ही गोष्ट दाखवते की आपण थकलेलो किंवा घाईत असताना वचन पाळणे किती कठीण असते. जे राहायचे ठरले होते, ते बलाढ्य राजालाही हलवता आले नाही. आजही लोक आपले प्रेम दाखवण्यासाठी पाणी घेऊन लांबवर चालत जातात.",
+    "gu": "રાવણને એક જ સાદો નિયમ મળ્યો હતો, અને આ વાર્તા બતાવે છે કે આપણે થાકેલા કે ઉતાવળમાં હોઈએ ત્યારે વચન પાળવું કેટલું અઘરું હોય છે. જે રહેવાનું નક્કી હતું, તેને બળવાન રાજા પણ ખસેડી ન શક્યો. આજે પણ લોકો પોતાનો પ્રેમ બતાવવા જળ લઈને દૂર સુધી ચાલે છે.",
+    "ne": "रावणलाई एउटै सजिलो नियम दिइएको थियो, र यो कथाले देखाउँछ कि हामी थाकेका वा हतारमा हुँदा वाचा पूरा गर्न कति गाह्रो हुन्छ। जे रहनु पर्ने थियो, त्यसलाई बलियो राजाले पनि हल्लाउन सकेन। आज पनि मानिसहरू आफ्नो माया देखाउन जल बोकेर टाढासम्म हिँड्छन्।"
+   },
+   "wonder": {
+    "en": "Have you ever held something for someone? What would you do if it became too heavy?",
+    "mr": "तू कधी कुणासाठी काही धरून ठेवले आहेस का? ते खूप जड झाले तर तू काय करशील?",
+    "gu": "તેં ક્યારેય કોઈના માટે કંઈ પકડી રાખ્યું છે? તે બહુ ભારે થઈ જાય તો તું શું કરે?",
+    "ne": "तिमीले कहिल्यै कसैका लागि केही समातेर राखेका छौ? त्यो धेरै गह्रौँ भयो भने तिमी के गर्थ्यौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Nageshwar: The Prayer in the Cave",
+    "mr": "नागेश्वर: गुहेतील प्रार्थना",
+    "gu": "નાગેશ્વર: ગુફામાંની પ્રાર્થના",
+    "ne": "नागेश्वर: गुफाभित्रको प्रार्थना"
+   },
+   "pages": [
+    {
+     "img": "c10-p1.jpg",
+     "alt": "A kind merchant in a white turban and saffron shawl smiles on the deck of a wooden sailing ship while sailors haul ropes and stack bales near a palm-lined shore.",
+     "text": {
+      "en": "Long ago, a kind merchant named Supriya sailed along the western coast of India. His ships carried cloth and grain from port to port. Wherever he went, Supriya kept Shiva's name in his heart and on his lips.",
+      "mr": "फार पूर्वी, सुप्रिय नावाचा एक दयाळू व्यापारी भारताच्या पश्चिम किनाऱ्याने जहाजांतून प्रवास करायचा. त्याची जहाजे एका बंदरातून दुसऱ्या बंदरात कापड आणि धान्य न्यायची. सुप्रिय जिथे जाई तिथे शिवाचे नाव त्याच्या मनात आणि ओठांवर असायचे.",
+      "gu": "ઘણા સમય પહેલાં, સુપ્રિય નામનો એક દયાળુ વેપારી ભારતના પશ્ચિમ કિનારે વહાણોમાં ફરતો. તેનાં વહાણો એક બંદરથી બીજા બંદરે કાપડ અને અનાજ લઈ જતાં. સુપ્રિય જ્યાં જાય ત્યાં શિવનું નામ તેના મનમાં અને હોઠે રહેતું.",
+      "ne": "धेरै पहिले, सुप्रिय नामका एक दयालु व्यापारी भारतको पश्चिमी किनारतिर पानीजहाजमा यात्रा गर्थे। उनका जहाजले एउटा बन्दरगाहबाट अर्कोमा कपडा र अन्न पुर्‍याउँथे। सुप्रिय जहाँ गए पनि शिवको नाम उनको मनमा र ओठमा हुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c10-p2.jpg",
+     "alt": "At sunset on the ship's deck, the merchant sits on a mat with eyes closed and palms joined beside a small oil lamp, and sailors and travellers pray with him.",
+     "text": {
+      "en": "Every evening, Supriya lit a small lamp on the deck and prayed. One by one, the sailors and travellers came and sat beside him. Praying together made them feel like one big family on the wide sea.",
+      "mr": "रोज संध्याकाळी सुप्रिय डेकवर एक छोटा दिवा लावून प्रार्थना करायचा. एकेक करून खलाशी आणि प्रवासी त्याच्याजवळ येऊन बसायचे. एकत्र प्रार्थना केल्याने विशाल समुद्रावर ते सगळे एका मोठ्या कुटुंबासारखे वाटायचे.",
+      "gu": "રોજ સાંજે સુપ્રિય તૂતક પર એક નાનો દીવો કરીને પ્રાર્થના કરતો. એક પછી એક ખલાસીઓ અને મુસાફરો આવીને તેની પાસે બેસતા. સાથે પ્રાર્થના કરવાથી વિશાળ દરિયા પર તેઓ બધા એક મોટા પરિવાર જેવા લાગતા.",
+      "ne": "हरेक साँझ सुप्रिय जहाजको डेकमा एउटा सानो दियो बालेर प्रार्थना गर्थे। एकएक गर्दै नाविक र यात्रीहरू आएर उनको छेउमा बस्थे। सँगै प्रार्थना गर्दा फराकिलो समुद्रमा उनीहरू सबै एउटै ठूलो परिवारजस्तो महसुस गर्थे।"
+     }
+    },
+    {
+     "img": "c10-p3.jpg",
+     "alt": "Under a stormy grey sky, the ship has been pushed onto a dark shore, and the merchant and the worried travellers hold hands as they look at a gloomy forest.",
+     "text": {
+      "en": "One day a storm pushed the ship onto a dark, wild shore with tall forest trees. The stories say this forest was ruled by a cruel giant named Daruka, who did not like travellers at all.",
+      "mr": "एके दिवशी वादळाने जहाज उंच झाडांच्या एका अंधाऱ्या, रानटी किनाऱ्यावर ढकलले. कथा सांगतात की या जंगलावर दारुक नावाच्या एका क्रूर राक्षसाचे राज्य होते, आणि त्याला प्रवासी अजिबात आवडत नसत.",
+      "gu": "એક દિવસ તોફાને વહાણને ઊંચાં વૃક્ષોવાળા એક અંધારા, જંગલી કિનારે ધકેલી દીધું. કથાઓ કહે છે કે આ જંગલ પર દારુક નામના એક ક્રૂર રાક્ષસનું રાજ હતું, અને તેને મુસાફરો જરાય ગમતા નહીં.",
+      "ne": "एक दिन आँधीले जहाजलाई अग्ला रूखहरू भएको एउटा अँध्यारो, जङ्गली किनारमा धकेलिदियो। कथाहरू भन्छन्, यो जङ्गलमा दारुक नामको एउटा क्रूर राक्षसको राज थियो, र उसलाई यात्रीहरू पटक्कै मन पर्दैनथे।"
+     }
+    },
+    {
+     "img": "c10-p4.jpg",
+     "alt": "Inside a shadowy cave lit by a beam of daylight, the merchant and the tired travellers sit on the floor behind a heavy gate made of thick logs.",
+     "text": {
+      "en": "Daruka's men locked Supriya and all the travellers inside a big stone cave, behind a heavy gate of logs. The cave was dark and cold. A little girl leaned on her mother. Everyone felt sad and afraid.",
+      "mr": "दारुकाच्या माणसांनी सुप्रिय आणि सगळ्या प्रवाशांना ओंडक्यांच्या जड दाराआड एका मोठ्या दगडी गुहेत कोंडले. गुहा अंधारी आणि थंड होती. एक छोटी मुलगी आपल्या आईला टेकून बसली. सगळे दुःखी आणि घाबरलेले होते.",
+      "gu": "દારુકના માણસોએ સુપ્રિય અને બધા મુસાફરોને લાકડાના ભારે દરવાજા પાછળ એક મોટી પથ્થરની ગુફામાં પૂરી દીધા. ગુફા અંધારી અને ઠંડી હતી. એક નાની છોકરી તેની માને ટેકે બેઠી. બધા ઉદાસ અને ડરેલા હતા.",
+      "ne": "दारुकका मानिसहरूले सुप्रिय र सबै यात्रीलाई काठका मुढाले बनेको गह्रौँ ढोकापछाडि एउटा ठूलो ढुङ्गे गुफामा थुनिदिए। गुफा अँध्यारो र चिसो थियो। एउटी सानी केटी आमाको काखमा अडेस लागेर बसी। सबै दुःखी र डराएका थिए।"
+     }
+    },
+    {
+     "img": "c10-p5.jpg",
+     "alt": "In the cave, the merchant kneels and shapes a small rounded stone out of wet clay on a flat rock, with flowers and leaves beside it, while a boy brings a cup of water.",
+     "text": {
+      "en": "But Supriya did not give up. He took some wet clay from the cave floor and shaped a small linga with his hands. A boy brought water in a cup, and someone found a few wild flowers and leaves. Slowly, the sad faces began to brighten.",
+      "mr": "पण सुप्रियने हार मानली नाही. त्याने गुहेच्या जमिनीतली ओली माती घेतली आणि हातांनी एक छोटे लिंग घडवले. एका मुलाने कपातून पाणी आणले, आणि कुणीतरी काही रानफुले आणि पाने शोधून आणली. हळूहळू उदास चेहरे उजळू लागले.",
+      "gu": "પણ સુપ્રિયે હાર ન માની. તેણે ગુફાની જમીનમાંથી ભીની માટી લીધી અને હાથેથી એક નાનું લિંગ ઘડ્યું. એક છોકરો પ્યાલામાં પાણી લાવ્યો, અને કોઈએ થોડાં જંગલી ફૂલ અને પાન શોધી કાઢ્યાં. ધીમે ધીમે ઉદાસ ચહેરા ખીલવા લાગ્યા.",
+      "ne": "तर सुप्रियले हार मानेनन्। उनले गुफाको भुइँबाट भिजेको माटो लिए र हातले एउटा सानो लिङ्ग बनाए। एउटा केटाले कचौरामा पानी ल्यायो, र कसैले केही जङ्गली फूल र पात खोजेर ल्यायो। बिस्तारै उदास अनुहारहरू उज्यालिन थाले।"
+     }
+    },
+    {
+     "img": "c10-p6.jpg",
+     "alt": "Everyone in the cave sits in a circle round the small clay stone and a tiny oil lamp, palms joined and eyes closed, with calm and peaceful faces.",
+     "text": {
+      "en": "Supriya taught everyone to pray together, softly, Om Namah Shivaya. Day after day they sat in a circle and chanted. Their fear grew smaller, and their courage grew bigger.",
+      "mr": "सुप्रियने सगळ्यांना एकत्र, हळू आवाजात, ओम नमः शिवाय म्हणायला शिकवले. दिवसेंदिवस ते गोल बसून जप करत राहिले. त्यांची भीती लहान होत गेली, आणि धैर्य मोठे होत गेले.",
+      "gu": "સુપ્રિયે બધાંને સાથે મળીને, ધીમા અવાજે, ઓમ નમઃ શિવાય બોલતાં શીખવ્યું. દિવસો સુધી તેઓ ગોળ બેસીને જપ કરતા રહ્યા. તેમનો ડર નાનો થતો ગયો, અને હિંમત મોટી થતી ગઈ.",
+      "ne": "सुप्रियले सबैलाई सँगै, बिस्तारै, ॐ नमः शिवाय भन्न सिकाए। दिनदिनै उनीहरू गोलो घेरा बनाएर जप गरिरहे। उनीहरूको डर सानो हुँदै गयो, र साहस ठूलो हुँदै गयो।"
+     }
+    },
+    {
+     "img": "c10-p7.jpg",
+     "alt": "A burst of golden light rises from the clay stone, and in it stands Shiva with a hand raised in blessing, while the heavy gate swings open and daylight pours into the cave.",
+     "text": {
+      "en": "Then a great light rose from the little clay linga, and Shiva stood there, calm and smiling. The stories say that in one moment Shiva overcame Daruka, and the heavy gate swung open by itself. Sunlight poured into the cave.",
+      "mr": "मग त्या छोट्या मातीच्या लिंगातून मोठा प्रकाश उठला, आणि तिथे शिव शांत, हसतमुख उभे होते. कथा सांगतात की एका क्षणात शिवाने दारुकाला हरवले, आणि ते जड दार आपोआप उघडले. गुहेत सूर्यप्रकाश भरून आला.",
+      "gu": "પછી એ નાના માટીના લિંગમાંથી મોટો પ્રકાશ ઊઠ્યો, અને ત્યાં શિવ શાંત, હસતા ઊભા હતા. કથાઓ કહે છે કે એક પળમાં શિવે દારુકને હરાવ્યો, અને એ ભારે દરવાજો આપમેળે ખૂલી ગયો. ગુફામાં સૂરજનો પ્રકાશ રેલાયો.",
+      "ne": "त्यसपछि त्यो सानो माटोको लिङ्गबाट ठूलो उज्यालो उठ्यो, र त्यहाँ शिव शान्त, मुस्कुराउँदै उभिए। कथाहरू भन्छन्, एकै क्षणमा शिवले दारुकलाई जिते, र त्यो गह्रौँ ढोका आफैँ खुल्यो। गुफाभरि घामको उज्यालो छायो।"
+     }
+    },
+    {
+     "img": "c10-p8.jpg",
+     "alt": "In bright morning light, the merchant and the happy travellers walk out of the cave toward the sea and their ship, while the small stone glows softly behind them.",
+     "text": {
+      "en": "Everyone walked out into the morning sunshine, laughing and hugging. Shiva stayed in that place to protect all who pray there. He is called Nageshwar, the Lord of the Serpents, for the snake he wears round his neck.",
+      "mr": "सगळे हसत, एकमेकांना मिठ्या मारत सकाळच्या उन्हात बाहेर आले. तिथे प्रार्थना करणाऱ्या सगळ्यांचे रक्षण करण्यासाठी शिव त्या ठिकाणी राहिले. त्यांच्या गळ्यातील नागामुळे त्यांना नागेश्वर, म्हणजे नागांचा स्वामी, म्हणतात.",
+      "gu": "બધા હસતાં, એકબીજાને ભેટતાં સવારના તડકામાં બહાર આવ્યાં. ત્યાં પ્રાર્થના કરનારા બધાંની રક્ષા કરવા શિવ એ જગ્યાએ રહ્યા. તેમના ગળામાંના નાગને લીધે તેમને નાગેશ્વર, એટલે કે નાગોના સ્વામી, કહે છે.",
+      "ne": "सबै जना हाँस्दै, एकअर्कालाई अँगालो हाल्दै बिहानको घाममा बाहिर निस्के। त्यहाँ प्रार्थना गर्ने सबैको रक्षा गर्न शिव त्यही ठाउँमा बसे। उनको घाँटीमा बेरिएको नागका कारण उनलाई नागेश्वर, अर्थात् नागहरूका स्वामी भनिन्छ।"
+     }
+    },
+    {
+     "img": "c10-p9.jpg",
+     "alt": "Today, a family with a grandmother, parents, a baby and two children walks along a stone path toward a cream temple with a tall tower and a large seated statue of Shiva by the water.",
+     "text": {
+      "en": "Today, near Dwarka on the coast of Gujarat, stands the Nageshwar temple. Beside it sits a very large statue of Shiva, calm and peaceful under the open sky. Families come with water and flowers, just as Supriya did.",
+      "mr": "आज गुजरातच्या किनाऱ्यावर द्वारकेजवळ नागेश्वर मंदिर उभे आहे. त्याच्या शेजारी उघड्या आकाशाखाली शांत बसलेली शिवाची खूप मोठी मूर्ती आहे. सुप्रियसारखीच कुटुंबे पाणी आणि फुले घेऊन येतात.",
+      "gu": "આજે ગુજરાતના કિનારે દ્વારકા પાસે નાગેશ્વર મંદિર ઊભું છે. તેની બાજુમાં ખુલ્લા આકાશ નીચે શાંત બેઠેલી શિવની ઘણી મોટી પ્રતિમા છે. સુપ્રિયની જેમ જ પરિવારો જળ અને ફૂલ લઈને આવે છે.",
+      "ne": "आज गुजरातको किनारमा द्वारकानजिक नागेश्वर मन्दिर छ। त्यसको छेउमा खुला आकाशमुनि शान्त बसेको शिवको धेरै ठूलो मूर्ति छ। सुप्रियजस्तै परिवारहरू जल र फूल लिएर आउँछन्।"
+     }
+    },
+    {
+     "img": "c10-p10.jpg",
+     "alt": "A landscape with three temples: an old dark stone temple in green fields, small stone temples among tall deodar trees in the hills, and a cream temple by the sea, with families at each.",
+     "text": {
+      "en": "Other temples are honoured as Nageshwar too: Aundha Nagnath in Maharashtra, and Jageshwar among tall deodar trees in the hills of Uttarakhand. The old books name a forest called Darukavana, and people understand it in different ways. Each temple is dearly loved, and we do not choose between them.",
+      "mr": "इतर मंदिरांनाही नागेश्वर मानले जाते: महाराष्ट्रातील औंढा नागनाथ, आणि उत्तराखंडच्या डोंगरांत उंच देवदार वृक्षांमधील जागेश्वर. जुन्या ग्रंथांत दारुकावन नावाच्या जंगलाचा उल्लेख आहे, आणि लोक त्याचा वेगवेगळा अर्थ लावतात. प्रत्येक मंदिर लोकांना प्रिय आहे, आणि आम्ही त्यांच्यात निवड करत नाही.",
+      "gu": "બીજાં મંદિરો પણ નાગેશ્વર તરીકે પૂજાય છે: મહારાષ્ટ્રનું ઔંઢા નાગનાથ, અને ઉત્તરાખંડના પહાડોમાં ઊંચાં દેવદાર વૃક્ષો વચ્ચેનું જાગેશ્વર. જૂના ગ્રંથોમાં દારુકાવન નામના જંગલનો ઉલ્લેખ છે, અને લોકો તેનો જુદો જુદો અર્થ કરે છે. દરેક મંદિર લોકોને વહાલું છે, અને અમે તેમની વચ્ચે પસંદગી કરતા નથી.",
+      "ne": "अरू मन्दिरलाई पनि नागेश्वर मानिन्छ: महाराष्ट्रको औंढा नागनाथ, र उत्तराखण्डका पहाडमा अग्ला देवदारका रूखबीचको जागेश्वर। पुराना ग्रन्थमा दारुकावन नामको जङ्गलको उल्लेख छ, र मानिसहरू त्यसलाई फरकफरक तरिकाले बुझ्छन्। हरेक मन्दिर मानिसलाई प्यारो छ, र हामी तीमध्ये एउटा छान्दैनौँ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Supriya stayed calm in a frightening place and helped others feel brave. Praying together, or simply being together, can make fear smaller. Many of Shiva's names tell a little story: Nageshwar means Lord of the Serpents.",
+    "mr": "सुप्रिय एका भीतिदायक ठिकाणीही शांत राहिला आणि त्याने इतरांना धीर दिला. एकत्र प्रार्थना केल्याने, किंवा नुसते सोबत राहिल्यानेही, भीती कमी होऊ शकते. शिवाच्या अनेक नावांत एक छोटी गोष्ट दडलेली असते: नागेश्वर म्हणजे नागांचा स्वामी.",
+    "gu": "સુપ્રિય એક ડરામણી જગ્યાએ પણ શાંત રહ્યો અને બીજાંને હિંમત આપી. સાથે પ્રાર્થના કરવાથી, કે બસ સાથે રહેવાથી પણ, ડર ઓછો થઈ શકે છે. શિવનાં ઘણાં નામોમાં એક નાની વાર્તા છુપાયેલી હોય છે: નાગેશ્વર એટલે નાગોના સ્વામી.",
+    "ne": "सुप्रिय डरलाग्दो ठाउँमा पनि शान्त रहे र अरूलाई साहसी बनाए। सँगै प्रार्थना गर्दा, वा केवल सँगै हुँदा पनि, डर सानो हुन सक्छ। शिवका धेरै नाममा एउटा सानो कथा लुकेको हुन्छ: नागेश्वरको अर्थ नागहरूका स्वामी हो।"
+   },
+   "wonder": {
+    "en": "When you feel scared, what helps you feel brave? Who could you help to feel braver?",
+    "mr": "तुला भीती वाटते तेव्हा तुला धीर कशाने येतो? तू कुणाला धीर देऊ शकशील?",
+    "gu": "તને ડર લાગે ત્યારે શેનાથી હિંમત આવે છે? તું કોને હિંમત આપી શકે?",
+    "ne": "तिमीलाई डर लाग्दा के कुराले साहस दिन्छ? तिमी कसलाई साहसी बनाउन मद्दत गर्न सक्छौ?"
+   }
   }
  ]
 };

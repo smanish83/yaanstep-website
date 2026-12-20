@@ -37,6 +37,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.71.0** (20 Dec 2026): Twelve Jyotirlingas: chapters 9 and 10 added, Vaidyanath (Ravana and the linga that would not move) and Nageshwar (Supriya's prayer in the cave), 20 new pictures, four languages.
 - **0.70.0** (20 Dec 2026): Second Sikh story in Diya: The Langar, One Kitchen for Everyone, in two picture books. The emperor Akbar comes to meet Guru Amar Das and is asked, like everyone else, to sit on the floor and eat in the langar first.
 - **0.69.0** (20 Dec 2026): Coming later on the epics shelf: the seven parts of the Ramayan, from Bala Kand and Ayodhya Kand to Sundar Kand and Uttar Kand.
 - **0.68.0** (20 Dec 2026): Two more shrines in The Twelve Jyotirlingas: Kashi Vishwanath, the city of light on the Ganga, with the story of the endless pillar of light, and a short chapter on Trimbakeshwar, where the river Godavari is born.
