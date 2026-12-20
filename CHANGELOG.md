@@ -36,6 +36,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.46.0** (20 Dec 2026): New story, complete: Kasar Devi, the Quiet Hill (4 chapters, 20 pictures): the hill among the pines, the goddess appears, the monk in the cave, and visitors from everywhere. On the Temples and holy places shelf. Painted pages only.
 - **0.45.0** (20 Dec 2026): New story, complete: Muktinath, the Temple in the Mountains (4 chapters, 20 pictures): the long road up, the stones in the river, water and fire, and one temple, two faiths. On the Temples and holy places shelf. Painted pages only.
 - **0.44.0** (20 Dec 2026): New story, complete: Pashupatinath, Lord of All Living Things (4 chapters, 20 pictures): the deer in the forest, the cow and the hidden light, the golden roof, and the night of Shiva. On the Temples and holy places shelf. Painted pages only.
 - **0.43.0** (19 Dec 2026): New story, complete: Trimbakeshwar, Where the Godavari Begins (5 chapters, 25 pictures): the pillar of light, the dry years, Gautama's prayer, the river arrives, and three in one. The first story on the Temples and holy places shelf. Painted pages only; real photographs of the place are not added yet.

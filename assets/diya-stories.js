@@ -1,6 +1,6 @@
 /* Yaanstep Diya: story text. Pictures carry no writing; all words live here, one entry per language.
    To add a language: add it to YD_LANGS and YD_UI, then add its text to every title and page below. */
-window.YD_VERSION = '0.45.0';
+window.YD_VERSION = '0.46.0';
 window.YD_LANGS = { en: { name: 'English', voice: 'en' }, mr: { name: 'मराठी', voice: 'mr' }, gu: { name: 'ગુજરાતી', voice: 'gu' }, ne: { name: 'नेपाली', voice: 'ne' } };
 window.YD_UI = {
   en: { read: 'Read to me', stop: 'Stop reading', back: 'Back', next: 'Next', first: 'Start again', nextch: 'Next chapter', page: 'Page {n} of {t}', chapter: 'Chapter', chapters: 'Chapters',
