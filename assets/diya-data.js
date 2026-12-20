@@ -43,7 +43,7 @@ window.YD_SHELVES = [
    { k:'Christmas Jesus Mary Joseph Bethlehem Nazareth Bible nativity star shepherds wise men', r:'christian', id:'christmas', cover:'assets/diya/christmas/c2-p5.jpg', n:['The First Christmas','पहिला नाताळ','પહેલી નાતાલ','पहिलो क्रिसमस'] },
    { k:'Good Samaritan Jesus parable neighbour Jericho Jerusalem donkey inn kindness stranger Bible Luke', r:'christian', id:'samaritan', cover:'assets/diya/samaritan/c3-p2.jpg', n:['The Good Samaritan','दयाळू शोमरोनी','ભલો સમરૂની','दयालु सामरी'] },
    { k:'Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke', r:'christian', id:'lostsheep', cover:'assets/diya/lostsheep/c2-p5.jpg', n:['The Lost Sheep','हरवलेलं मेंढरू','ખોવાયેલું ઘેટું','हराएको भेडा'] },
-   { k:'Jesus loaves fishes five thousand boy sharing Bible', r:'christian', n:["The Boy with Five Loaves", "पाच भाकरींचा मुलगा", "પાંચ રોટલીવાળો છોકરો", "पाँच रोटी बोकेको केटो"] },
+   { k:'Jesus loaves fishes five thousand boy sharing Bible Andrew Philip Galilee miracle baskets', r:'christian', id:'fiveloaves', cover:'assets/diya/fiveloaves/c1-p10.jpg', n:["The Boy with Five Loaves", "पाच भाकरींचा मुलगा", "પાંચ રોટલીવાળો છોકરો", "पाँच रोटी बोकेको केटो"] },
    { k:'Jesus parable prodigal son father forgiveness Bible Luke', r:'christian', n:["The Son Who Came Home", "घरी परतलेला मुलगा", "ઘરે પાછો આવેલો દીકરો", "घर फर्केको छोरो"] } ] },
  { name: ['Stories from Islam','इस्लाममधल्या गोष्टी','ઇસ્લામની વાર્તાઓ','इस्लामका कथाहरू'], stories: [
    { k:'Islam Muslim Prophet Muhammad hadith thirsty dog well shoe camel garden Madinah Medina kindness animals mercy donkey', r:'muslim', id:'kindanimals', cover:'assets/diya/kindanimals/c1-p9.jpg', n:['Kindness to Animals','प्राण्यांवर दया','પ્રાણીઓ પર દયા','जनावरप्रति दया'] },
