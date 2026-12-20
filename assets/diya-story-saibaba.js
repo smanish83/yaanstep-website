@@ -657,6 +657,250 @@
     "gu": "કોઈએ આપેલી કઈ નાનકડી વસ્તુ તેં હજી સાચવી રાખી છે? તે ખાસ કેમ છે?",
     "ne": "कसैले दिएको कुन सानो कुरा तिमीले अझै जोगाएर राखेका छौ? त्यो किन विशेष छ?"
    }
+  },
+  {
+   "title": {
+    "en": "The Lost Mare",
+    "mr": "हरवलेली घोडी",
+    "gu": "ખોવાયેલી ઘોડી",
+    "ne": "हराएकी घोडी"
+   },
+   "pages": [
+    {
+     "img": "c10-p1.jpg",
+     "alt": "A village headman in a green turban rides a chestnut mare with a white star on her forehead along a road between fields.",
+     "text": {
+      "en": "This story happened before the young stranger came back to Shirdi. In a village called Dhupkhed lived the headman, Chand Patil. He had a chestnut mare, and he loved her dearly. She carried him everywhere.",
+      "mr": "ही गोष्ट तो तरुण अनोळखी माणूस शिर्डीला परत येण्याआधीची आहे. धूपखेड नावाच्या गावात चांद पाटील नावाचे गावप्रमुख राहत होते. त्यांच्याकडे एक तांबूस रंगाची घोडी होती, आणि तिच्यावर त्यांचा फार जीव होता. ती त्यांना सगळीकडे घेऊन जायची.",
+      "gu": "આ વાત પેલો જુવાન અજાણ્યો માણસ શિરડી પાછો આવ્યો તે પહેલાંની છે. ધૂપખેડ નામના ગામમાં ચાંદ પાટીલ નામના મુખી રહેતા હતા. તેમની પાસે એક રાતી ઘોડી હતી, અને તેના પર તેમને બહુ હેત હતું. તે તેમને બધે લઈ જતી.",
+      "ne": "यो कथा ती युवा अपरिचित मानिस शिर्डी फर्कनुअघिको हो। धूपखेड नामको गाउँमा चाँद पाटिल नामका मुखिया बस्थे। उनीसँग एउटा रातो रङकी घोडी थिई, र उनी त्यसलाई असाध्यै माया गर्थे। त्यसले उनलाई जताततै पुर्‍याउँथी।"
+     }
+    },
+    {
+     "img": "c10-p2.jpg",
+     "alt": "The headman stands with both hands on his head beside a post with an empty rope; his saddle lies on the ground and hoof prints lead away.",
+     "text": {
+      "en": "One day, on a journey to the city of Aurangabad, he woke to find the rope hanging empty. The mare was gone. Only her hoof prints were left in the dust.",
+      "mr": "एकदा औरंगाबाद शहराकडे जाताना, सकाळी उठून पाहतात तर दोर रिकामा लोंबत होता. घोडी नाहीशी झाली होती. धुळीत फक्त तिच्या खुरांचे ठसे उरले होते.",
+      "gu": "એક વાર ઔરંગાબાદ શહેર જતાં, સવારે ઊઠીને જુએ છે તો દોરડું ખાલી લટકતું હતું. ઘોડી ગાયબ હતી. ધૂળમાં ફક્ત તેની ખરીનાં નિશાન બાકી હતાં.",
+      "ne": "एक पटक औरंगाबाद सहर जाँदै गर्दा, बिहान उठेर हेर्दा डोरी रित्तै झुन्डिएको थियो। घोडी हराएकी थिई। धुलोमा उसका खुरका डोब मात्र बाँकी थिए।"
+     }
+    },
+    {
+     "img": "c10-p3.jpg",
+     "alt": "On a dry hillside the headman asks a shepherd with goats, holding his hand flat at the height of a horse's back; the shepherd spreads his hands.",
+     "text": {
+      "en": "He searched everywhere. He asked shepherds on the hills and farmers in the fields. 'A chestnut mare, with a white star on her forehead?' Everybody shook their heads.",
+      "mr": "त्यांनी सगळीकडे शोध घेतला. डोंगरावरच्या मेंढपाळांना आणि शेतातल्या शेतकऱ्यांना विचारलं. 'तांबूस घोडी, कपाळावर पांढरा ठिपका असलेली?' सगळ्यांनी नकारार्थी मान हलवली.",
+      "gu": "તેમણે બધે શોધ કરી. ડુંગર પરના ભરવાડોને અને ખેતરના ખેડૂતોને પૂછ્યું. 'રાતી ઘોડી, કપાળ પર ધોળા ટપકાવાળી?' સૌએ ના પાડી.",
+      "ne": "उनले जताततै खोजे। डाँडाका गोठालाहरूलाई र खेतका किसानहरूलाई सोधे। 'रातो घोडी, निधारमा सेतो टीका भएकी?' सबैले टाउको हल्लाएर छैन भने।"
+     }
+    },
+    {
+     "img": "c10-p4.jpg",
+     "alt": "The headman walks along a dusty road carrying a leather saddle and red saddle cloth on his own shoulder, looking tired.",
+     "text": {
+      "en": "Two whole months went by. At last Chand Patil gave up. He put the saddle on his own shoulder and began the long walk home, tired and sad.",
+      "mr": "पूर्ण दोन महिने गेले. शेवटी चांद पाटलांनी आशा सोडली. त्यांनी खोगीर स्वतःच्याच खांद्यावर टाकलं आणि थकलेल्या, उदास मनाने घराची लांब वाट धरली.",
+      "gu": "પૂરા બે મહિના વીતી ગયા. છેવટે ચાંદ પાટીલે આશા છોડી દીધી. તેમણે જીન પોતાના જ ખભે નાખ્યું અને થાકેલા, ઉદાસ મને ઘરનો લાંબો રસ્તો પકડ્યો.",
+      "ne": "पूरै दुई महिना बिते। अन्तमा चाँद पाटिलले आशा छोडे। उनले काठी आफ्नै काँधमा राखे र थाकेको, उदास मनले घरको लामो बाटो लागे।"
+     }
+    },
+    {
+     "img": "c10-p5.jpg",
+     "alt": "A calm young man in a white robe and white head-cloth sits with closed eyes under a mango tree beside a country road, a stick beside him.",
+     "text": {
+      "en": "Beside the road stood a big mango tree. In its shade sat a young man in a long white robe, with a cloth tied round his head and a short stick beside him. He looked calm and happy, as if he needed nothing at all.",
+      "mr": "वाटेच्या कडेला एक मोठं आंब्याचं झाड होतं. त्याच्या सावलीत एक तरुण बसला होता: अंगात लांब पांढरी कफनी, डोक्याला फडकं बांधलेलं, आणि शेजारी एक छोटी काठी. तो शांत आणि आनंदी दिसत होता, जणू त्याला कशाचीच गरज नव्हती.",
+      "gu": "રસ્તાની બાજુમાં એક મોટો આંબો હતો. તેના છાંયામાં એક જુવાન બેઠો હતો: લાંબી સફેદ કફની, માથે બાંધેલું કપડું, અને બાજુમાં એક નાની લાકડી. તે શાંત અને ખુશ દેખાતો હતો, જાણે તેને કશાની જરૂર નહોતી.",
+      "ne": "बाटोको छेउमा एउटा ठूलो आँपको रूख थियो। त्यसको छायामा एक जना युवक बसेका थिए: लामो सेतो कफनी, टाउकोमा बाँधेको कपडा, र छेउमा एउटा सानो लौरो। उनी शान्त र खुसी देखिन्थे, मानौँ उनलाई केही चाहिएको थिएन।"
+     }
+    },
+    {
+     "img": "c10-p6.jpg",
+     "alt": "Under the mango tree the headman stands with open hands, his saddle on the ground; the seated young man looks up at him and points at the saddle.",
+     "text": {
+      "en": "'Come, sit and rest a while,' the young man called. Then he pointed. 'What is that saddle for?' Chand Patil sat down heavily. 'It belongs to my mare,' he said. 'I lost her two months ago. I have looked everywhere.'",
+      "mr": "'या, थोडा वेळ बसा, विसावा घ्या,' तरुणाने हाक मारली. मग त्याने बोट दाखवलं. 'हे खोगीर कशासाठी?' चांद पाटील धपकन खाली बसले. ते म्हणाले, 'हे माझ्या घोडीचं आहे. दोन महिन्यांपूर्वी ती हरवली. मी सगळीकडे शोधलं.'",
+      "gu": "'આવો, થોડી વાર બેસો, આરામ કરો,' જુવાને સાદ પાડ્યો. પછી તેણે આંગળી ચીંધી. 'આ જીન શા માટે?' ચાંદ પાટીલ ધબ દઈને બેસી પડ્યા. તેમણે કહ્યું, 'આ મારી ઘોડીનું છે. બે મહિના પહેલાં તે ખોવાઈ ગઈ. મેં બધે શોધ્યું.'",
+      "ne": "'आउनुस्, एकछिन बस्नुस्, आराम गर्नुस्,' युवकले बोलाए। अनि उनले औँला देखाए। 'यो काठी केका लागि?' चाँद पाटिल थचक्क बसे। उनले भने, 'यो मेरी घोडीको हो। दुई महिनाअघि ऊ हराई। मैले जताततै खोजेँ।'"
+     }
+    },
+    {
+     "img": "c10-p7.jpg",
+     "alt": "The young man stands and points across the field towards a line of green bushes by a stream; the headman shades his eyes and looks.",
+     "text": {
+      "en": "The young man listened to the whole story. Then he stood up and pointed across the field. 'Go and look by the stream, there, behind those bushes,' he said.",
+      "mr": "तरुणाने सगळी हकिकत ऐकून घेतली. मग तो उठला आणि त्याने शेतापलीकडे बोट दाखवलं. तो म्हणाला, 'जा, त्या झुडपांमागे, ओढ्याजवळ बघा.'",
+      "gu": "જુવાને આખી વાત સાંભળી. પછી તે ઊભો થયો અને ખેતરની પેલે પાર આંગળી ચીંધી. તેણે કહ્યું, 'જાઓ, પેલી ઝાડીઓ પાછળ, વહેળા પાસે જુઓ.'",
+      "ne": "युवकले सबै कुरा सुने। अनि उनी उठे र खेतपारि औँला देखाए। उनले भने, 'जानुस्, ती झाडीहरूको पछाडि, खोलाको छेउमा हेर्नुस्।'"
+     }
+    },
+    {
+     "img": "c10-p8.jpg",
+     "alt": "The headman pushes aside leafy branches and stares in joy at his chestnut mare drinking from a stream.",
+     "text": {
+      "en": "Chand Patil did not really believe it. He had already searched for two months! But he went. He pushed the branches aside, and there she was, drinking quietly from the stream.",
+      "mr": "चांद पाटलांचा त्यावर फारसा विश्वास बसला नाही. दोन महिने तर त्यांनी आधीच शोधलं होतं! पण ते गेले. त्यांनी फांद्या बाजूला केल्या, आणि ती तिथेच होती, शांतपणे ओढ्याचं पाणी पीत.",
+      "gu": "ચાંદ પાટીલને બહુ ભરોસો ન બેઠો. બે મહિના તો તેમણે પહેલેથી શોધ્યું હતું! પણ તે ગયા. તેમણે ડાળીઓ બાજુએ કરી, અને તે ત્યાં જ હતી, શાંતિથી વહેળાનું પાણી પીતી.",
+      "ne": "चाँद पाटिललाई खासै विश्वास लागेन। दुई महिना त उनले पहिल्यै खोजिसकेका थिए! तर उनी गए। उनले हाँगा पन्छाए, र ऊ त्यहीँ थिई, चुपचाप खोलाको पानी पिउँदै।"
+     }
+    },
+    {
+     "img": "c10-p9.jpg",
+     "alt": "By the water the headman hugs the neck of his chestnut mare, his cheek against her, as she leans her head on his shoulder.",
+     "text": {
+      "en": "He threw his arms round her neck. The mare pushed her nose against his shoulder, as if she had missed him too. Chand Patil laughed and cried at the same time.",
+      "mr": "त्यांनी तिच्या गळ्याला मिठी मारली. घोडीने आपलं नाक त्यांच्या खांद्यावर घासलं, जणू तिलाही त्यांची आठवण येत होती. चांद पाटील एकाच वेळी हसत होते आणि रडत होते.",
+      "gu": "તેમણે તેના ગળે બાથ ભીડી. ઘોડીએ પોતાનું નાક તેમના ખભે ઘસ્યું, જાણે તેને પણ તેમની યાદ આવતી હતી. ચાંદ પાટીલ એકસાથે હસતા હતા અને રડતા હતા.",
+      "ne": "उनले उसको घाँटीमा अँगालो हाले। घोडीले आफ्नो नाक उनको काँधमा दली, मानौँ उसलाई पनि उनको याद आएको थियो। चाँद पाटिल एकैचोटि हाँसिरहेका र रोइरहेका थिए।"
+     }
+    },
+    {
+     "img": "c10-p10.jpg",
+     "alt": "At sunset the headman leads his saddled mare along a road towards a village, walking beside the young man in white, who carries a stick.",
+     "text": {
+      "en": "He led her back to the mango tree. 'You are no ordinary traveller,' he said. 'Please come and stay in my house.' The young man went with him. Soon afterwards a wedding party set out from that village for Shirdi, and he travelled with it. That is how Sai Baba came back to Shirdi.",
+      "mr": "ते तिला घेऊन आंब्याच्या झाडापाशी परत आले. ते म्हणाले, 'तुम्ही कोणी साधेसुधे वाटसरू नाही. कृपा करून माझ्या घरी राहायला चला.' तरुण त्यांच्याबरोबर गेला. थोड्याच दिवसांत त्या गावातून एक वऱ्हाड शिर्डीला निघालं, आणि तो त्याच्याबरोबर गेला. साईबाबा शिर्डीला परत आले ते असे.",
+      "gu": "તે તેને લઈને આંબા પાસે પાછા આવ્યા. તેમણે કહ્યું, 'તમે કોઈ સામાન્ય મુસાફર નથી. મહેરબાની કરીને મારે ઘેર રહેવા ચાલો.' જુવાન તેમની સાથે ગયો. થોડા જ દિવસમાં તે ગામથી એક જાન શિરડી જવા નીકળી, અને તે તેની સાથે ગયો. સાંઈબાબા શિરડી પાછા આવ્યા તે આ રીતે.",
+      "ne": "उनी उसलाई लिएर आँपको रूखमा फर्के। उनले भने, 'तपाईं कुनै साधारण बटुवा हुनुहुन्न। कृपया मेरो घरमा बस्न आउनुस्।' युवक उनीसँगै गए। केही दिनमै त्यो गाउँबाट एउटा जन्ती शिर्डीतिर हिँड्यो, र उनी त्यससँगै गए। साईबाबा शिर्डी फर्केको यसरी हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "When someone looks tired and sad, ask kindly what is wrong. And do not give up hope too soon.",
+    "mr": "कोणी थकलेलं आणि उदास दिसलं, तर प्रेमाने विचार की काय झालं. आणि आशा फार लवकर सोडू नको.",
+    "gu": "કોઈ થાકેલું અને ઉદાસ દેખાય, તો પ્રેમથી પૂછ કે શું થયું. અને આશા બહુ જલદી ન છોડ.",
+    "ne": "कोही थाकेको र उदास देखिए, मायाले सोध के भयो भनेर। र आशा धेरै चाँडो नछोड।"
+   },
+   "wonder": {
+    "en": "Have you ever lost something you loved and found it again? How did you feel?",
+    "mr": "तुझी आवडती एखादी वस्तू कधी हरवून पुन्हा सापडली आहे का? तेव्हा तुला कसं वाटलं?",
+    "gu": "તારી ગમતી કોઈ વસ્તુ કદી ખોવાઈને પાછી મળી છે? ત્યારે તને કેવું લાગ્યું?",
+    "ne": "तिमीलाई मन पर्ने कुनै कुरा कहिल्यै हराएर फेरि भेटिएको छ? त्यतिबेला कस्तो लाग्यो?"
+   }
+  },
+  {
+   "title": {
+    "en": "The Song of the Red Sari",
+    "mr": "लाल साडीचं गाणं",
+    "gu": "લાલ સાડીનું ગીત",
+    "ne": "रातो सारीको गीत"
+   },
+   "pages": [
+    {
+     "img": "c11-p1.jpg",
+     "alt": "By lamplight a man in a red turban sits at a low writing desk with a pen and a blank sheet, scratching his head; crumpled sheets lie on the floor beside a wrapped book.",
+     "text": {
+      "en": "Das Ganu was a singer and a writer who loved Sai Baba. He was writing a book to explain a very old and wise poem in simple Marathi. But one idea in it puzzled him: that a person can be truly happy with whatever they have. How could that be? He could not explain it.",
+      "mr": "दास गणू हे एक कीर्तनकार आणि लेखक होते, आणि त्यांचं साईबाबांवर फार प्रेम होतं. एक फार जुनं आणि ज्ञानाचं काव्य सोप्या मराठीत समजावणारं पुस्तक ते लिहीत होते. पण त्यातल्या एका कल्पनेने ते गोंधळले: माणूस आपल्याकडे जे आहे त्यातच खरा सुखी राहू शकतो. हे कसं शक्य आहे? त्यांना ते समजावता येईना.",
+      "gu": "દાસ ગણુ એક કીર્તનકાર અને લેખક હતા, અને તેમને સાંઈબાબા પર બહુ પ્રેમ હતો. એક બહુ જૂનું અને જ્ઞાનભર્યું કાવ્ય સાદી મરાઠીમાં સમજાવતું પુસ્તક તે લખતા હતા. પણ તેમાંના એક વિચારે તેમને મૂંઝવ્યા: માણસ પોતાની પાસે જે છે તેમાં જ સાચો સુખી રહી શકે. એ કેવી રીતે બને? તે સમજાવી શકતા નહોતા.",
+      "ne": "दास गणु एक कीर्तनकार र लेखक थिए, र उनी साईबाबालाई धेरै माया गर्थे। एउटा धेरै पुरानो र ज्ञानले भरिएको काव्यलाई सरल मराठीमा बुझाउने पुस्तक उनी लेख्दै थिए। तर त्यसको एउटा विचारले उनलाई अलमल्यायो: मानिस आफूसँग जे छ त्यसैमा साँच्चै सुखी रहन सक्छ। यो कसरी हुन सक्छ? उनले बुझाउन सकेनन्।"
+     }
+    },
+    {
+     "img": "c11-p2.jpg",
+     "alt": "In a stone room with a small fire the old holy man in white smiles and points far away, while the man in the red turban sits before him with joined palms and a surprised face.",
+     "text": {
+      "en": "He went to Shirdi and asked Baba. Baba smiled. 'There is nothing hard in this,' he said. 'When you go to the city, the little maid in your friend's house will teach you.' Das Ganu was astonished. A servant girl, teach him what scholars could not?",
+      "mr": "ते शिर्डीला गेले आणि त्यांनी बाबांना विचारलं. बाबा हसले. ते म्हणाले, 'यात अवघड काहीच नाही. तू शहरात जाशील तेव्हा तुझ्या मित्राच्या घरची छोटी मोलकरीण तुला शिकवेल.' दास गणू चकित झाले. विद्वानांना जे जमलं नाही, ते एक कामवाली मुलगी शिकवणार?",
+      "gu": "તે શિરડી ગયા અને બાબાને પૂછ્યું. બાબા હસ્યા. તેમણે કહ્યું, 'આમાં કશું અઘરું નથી. તું શહેર જશે ત્યારે તારા મિત્રના ઘરની નાની કામવાળી તને શીખવશે.' દાસ ગણુ નવાઈ પામ્યા. વિદ્વાનોથી જે ન થયું, તે એક કામ કરતી છોકરી શીખવશે?",
+      "ne": "उनी शिर्डी गए र बाबालाई सोधे। बाबा मुस्कुराए। उनले भने, 'यसमा गाह्रो केही छैन। तिमी सहर जाँदा तिम्रो साथीको घरकी सानी काम गर्ने केटीले तिमीलाई सिकाउनेछ।' दास गणु छक्क परे। विद्वान्‌हरूले नसकेको कुरा एउटी काम गर्ने केटीले सिकाउने?"
+     }
+    },
+    {
+     "img": "c11-p3.jpg",
+     "alt": "The man in the red turban sits by a train window with his chin in his hand, while a steam train curves through green country towards a town by the sea.",
+     "text": {
+      "en": "Still, he trusted Baba. He took the train to the city, wondering all the way. What could a child who had never been to school teach a writer of books?",
+      "mr": "तरीही त्यांचा बाबांवर विश्वास होता. ते आगगाडीने शहराकडे निघाले, आणि वाटभर विचार करत राहिले. कधी शाळेत न गेलेली एक मुलगी पुस्तकं लिहिणाऱ्या माणसाला काय शिकवणार?",
+      "gu": "તોયે તેમને બાબા પર ભરોસો હતો. તે આગગાડીમાં શહેર જવા નીકળ્યા, અને આખે રસ્તે વિચારતા રહ્યા. કદી નિશાળે ન ગયેલી છોકરી પુસ્તકો લખનારને શું શીખવે?",
+      "ne": "तैपनि उनलाई बाबामाथि भरोसा थियो। उनी रेल चढेर सहरतिर लागे, र बाटोभरि सोचिरहे। कहिल्यै विद्यालय नगएकी एउटी केटीले पुस्तक लेख्ने मानिसलाई के सिकाउली?"
+     }
+    },
+    {
+     "img": "c11-p4.jpg",
+     "alt": "In the evening a gentleman in a dark coat and black cap welcomes the man in the red turban on the veranda of a house, while a servant carries a bundle inside.",
+     "text": {
+      "en": "His friend welcomed him warmly and gave him a room. Das Ganu was tired after the journey and soon fell asleep.",
+      "mr": "मित्राने त्यांचं प्रेमाने स्वागत केलं आणि त्यांना एक खोली दिली. प्रवासाने थकलेले दास गणू लवकरच झोपी गेले.",
+      "gu": "મિત્રે તેમનું પ્રેમથી સ્વાગત કર્યું અને તેમને એક ઓરડો આપ્યો. મુસાફરીથી થાકેલા દાસ ગણુ જલદી ઊંઘી ગયા.",
+      "ne": "साथीले उनलाई मायाले स्वागत गरे र एउटा कोठा दिए। यात्राले थाकेका दास गणु चाँडै निदाए।"
+     }
+    },
+    {
+     "img": "c11-p5.jpg",
+     "alt": "In a back yard by a well a girl in a torn, patched brown sari scrubs brass pots and sings with her head thrown back; a man in a red turban looks down from an upstairs window.",
+     "text": {
+      "en": "In the morning he woke to the sound of singing. He looked out. In the yard below, a girl of about eight was scrubbing the big brass pots. Her clothes were old and torn and patched. And she was singing with all her heart.",
+      "mr": "सकाळी गाण्याच्या आवाजाने त्यांना जाग आली. त्यांनी बाहेर डोकावलं. खालच्या अंगणात आठेक वर्षांची एक मुलगी मोठी पितळी भांडी घासत होती. तिचे कपडे जुने, फाटके आणि ठिगळं लावलेले होते. आणि ती अगदी मनापासून गात होती.",
+      "gu": "સવારે ગાવાના અવાજથી તેમની આંખ ખૂલી. તેમણે બહાર જોયું. નીચે આંગણામાં આઠેક વર્ષની એક છોકરી મોટાં પિત્તળનાં વાસણ માંજતી હતી. તેનાં કપડાં જૂનાં, ફાટેલાં અને થીંગડાંવાળાં હતાં. અને તે પૂરા દિલથી ગાતી હતી.",
+      "ne": "बिहान गीतको आवाजले उनी ब्यूँझे। उनले बाहिर हेरे। तल आँगनमा आठ वर्ष जतिकी एउटी केटी ठूला पित्तलका भाँडा माझ्दै थिई। उसका लुगा पुराना, च्यातिएका र टालेका थिए। र ऊ पूरा मनले गाउँदै थिई।"
+     }
+    },
+    {
+     "img": "c11-p6.jpg",
+     "alt": "In the yard the girl in her torn brown sari twirls on her toes with her eyes closed, holding out the ragged end of her cloth, smiling.",
+     "text": {
+      "en": "He listened to the words. She was singing about a beautiful red sari with a golden border: how fine it was, how it shone, how it swung when you danced. She had no such sari. She had only rags. Yet no princess ever sounded happier.",
+      "mr": "त्यांनी गाण्याचे शब्द ऐकले. ती सोनेरी काठाच्या एका सुंदर लाल साडीबद्दल गात होती: ती किती छान आहे, किती झळकते, नाचताना कशी झुलते. तिच्याकडे तशी साडी नव्हती. तिच्याकडे फक्त फाटके कपडे होते. तरीही कोणतीही राजकुमारी इतकी आनंदी वाटली नसती.",
+      "gu": "તેમણે ગીતના શબ્દો સાંભળ્યા. તે સોનેરી કિનારવાળી એક સુંદર લાલ સાડી વિશે ગાતી હતી: તે કેટલી સરસ છે, કેટલી ચમકે છે, નાચતી વખતે કેવી ઝૂલે છે. તેની પાસે એવી સાડી નહોતી. તેની પાસે ફક્ત ફાટેલાં કપડાં હતાં. છતાં કોઈ રાજકુમારી આટલી ખુશ ન લાગી હોત.",
+      "ne": "उनले गीतका शब्द सुने। ऊ सुनौलो किनार भएको एउटा राम्रो रातो सारीको बारेमा गाउँदै थिई: त्यो कति राम्रो छ, कति चम्किन्छ, नाच्दा कसरी हल्लिन्छ। ऊसँग त्यस्तो सारी थिएन। ऊसँग च्यातिएका लुगा मात्र थिए। तैपनि कुनै राजकुमारी यति खुसी सुनिन्नथिन्।"
+     }
+    },
+    {
+     "img": "c11-p7.jpg",
+     "alt": "On a veranda a gentleman in a dark coat holds out a folded red sari with a golden border to the girl, who presses her hands to her cheeks; the man in the red turban stands smiling behind her.",
+     "text": {
+      "en": "Das Ganu's heart was touched. 'Please,' he said to a kind gentleman of the house, 'could this child be given a new sari?' The gentleman bought one, red with a golden border. The girl could hardly believe her eyes.",
+      "mr": "दास गणूंचं मन भरून आलं. त्यांनी घरातल्या एका दयाळू गृहस्थांना म्हटलं, 'कृपा करून या मुलीला एक नवी साडी देता येईल का?' त्या गृहस्थांनी एक साडी आणली, लाल, सोनेरी काठाची. मुलीचा आपल्या डोळ्यांवर विश्वासच बसेना.",
+      "gu": "દાસ ગણુનું દિલ ભરાઈ આવ્યું. તેમણે ઘરના એક દયાળુ સજ્જનને કહ્યું, 'મહેરબાની કરીને આ છોકરીને એક નવી સાડી અપાવી શકાય?' એ સજ્જન એક સાડી લઈ આવ્યા, લાલ, સોનેરી કિનારવાળી. છોકરીને પોતાની આંખો પર ભરોસો ન બેઠો.",
+      "ne": "दास गणुको मन पग्लियो। उनले घरका एक दयालु सज्जनलाई भने, 'कृपया यो केटीलाई एउटा नयाँ सारी दिन सकिन्छ?' ती सज्जनले एउटा सारी ल्याइदिए, रातो, सुनौलो किनार भएको। केटीले आफ्नै आँखालाई पत्याउन सकिन।"
+     }
+    },
+    {
+     "img": "c11-p8.jpg",
+     "alt": "In a sunny lane the girl in a new red sari with a golden border whirls in a circle dance holding hands with three other girls; a white goat watches.",
+     "text": {
+      "en": "Next day she wore it. She whirled and danced with the other girls, and her golden border flew out like a wheel of light. She was the happiest of them all.",
+      "mr": "दुसऱ्या दिवशी तिने ती नेसली. ती इतर मुलींबरोबर गरागरा फिरली आणि नाचली, आणि तिचा सोनेरी काठ प्रकाशाच्या चक्रासारखा फिरला. सगळ्यांत तीच सगळ्यात जास्त आनंदी होती.",
+      "gu": "બીજે દિવસે તેણે તે પહેરી. તે બીજી છોકરીઓ સાથે ફુદરડી ફરી અને નાચી, અને તેની સોનેરી કિનાર પ્રકાશના ચક્રની જેમ ઘૂમી. સૌમાં તે જ સૌથી વધારે ખુશ હતી.",
+      "ne": "भोलिपल्ट उसले त्यो लगाई। ऊ अरू केटीहरूसँग फनफनी घुमी र नाची, र उसको सुनौलो किनार उज्यालोको चक्का जस्तै घुम्यो। सबैमा ऊ नै सबैभन्दा खुसी थिई।"
+     }
+    },
+    {
+     "img": "c11-p9.jpg",
+     "alt": "In the yard the girl is back in her torn brown sari, sweeping with a long broom and laughing; the red sari is folded on a shelf inside the door, and the man in the red turban watches from the window.",
+     "text": {
+      "en": "The day after, Das Ganu looked out again. The new sari was folded away, and the girl was back in her old rags, sweeping the yard. And she was singing just as happily as before. Not one bit less.",
+      "mr": "त्याच्या पुढच्या दिवशी दास गणूंनी पुन्हा बाहेर पाहिलं. नवी साडी घडी करून ठेवलेली होती, आणि मुलगी पुन्हा आपल्या जुन्या फाटक्या कपड्यांत अंगण झाडत होती. आणि ती आधीइतक्याच आनंदाने गात होती. जराही कमी नाही.",
+      "gu": "તે પછીના દિવસે દાસ ગણુએ ફરી બહાર જોયું. નવી સાડી ગડી વાળીને મૂકેલી હતી, અને છોકરી ફરી પોતાનાં જૂનાં ફાટેલાં કપડાંમાં આંગણું વાળતી હતી. અને તે પહેલાં જેટલા જ આનંદથી ગાતી હતી. જરાય ઓછું નહીં.",
+      "ne": "त्यसको भोलिपल्ट दास गणुले फेरि बाहिर हेरे। नयाँ सारी पट्याएर राखिएको थियो, र केटी फेरि आफ्ना पुराना च्यातिएका लुगामा आँगन बढार्दै थिई। र ऊ पहिले जत्तिकै खुसीले गाउँदै थिई। अलिकति पनि कम होइन।"
+     }
+    },
+    {
+     "img": "c11-p10.jpg",
+     "alt": "In daylight the man in the red turban sits smiling at his writing desk, pen moving over a sheet, with a neat pile of sheets and the wrapped book beside him; a sparrow sits at the window.",
+     "text": {
+      "en": "Then Das Ganu understood. Her happiness did not come from the sari. It was not in the new one, and it was not missing from the old one. It came from inside her. He sat down and finished his book, smiling. Baba had been right: a little girl had taught him.",
+      "mr": "तेव्हा दास गणूंना उमगलं. तिचा आनंद साडीतून येत नव्हता. तो नव्या साडीत नव्हता, आणि जुन्या कपड्यांत हरवलाही नव्हता. तो तिच्या आतून येत होता. ते खाली बसले आणि हसत हसत त्यांनी आपलं पुस्तक पूर्ण केलं. बाबांचं म्हणणं खरं ठरलं: एका छोट्या मुलीने त्यांना शिकवलं होतं.",
+      "gu": "ત્યારે દાસ ગણુને સમજાયું. તેનો આનંદ સાડીમાંથી આવતો નહોતો. તે નવી સાડીમાં નહોતો, અને જૂનાં કપડાંમાં ખોવાયો પણ નહોતો. તે તેની અંદરથી આવતો હતો. તે બેઠા અને હસતાં હસતાં પોતાનું પુસ્તક પૂરું કર્યું. બાબાની વાત સાચી પડી: એક નાની છોકરીએ તેમને શીખવ્યું હતું.",
+      "ne": "त्यतिबेला दास गणुले बुझे। उसको खुसी सारीबाट आएको थिएन। त्यो नयाँ सारीमा थिएन, र पुराना लुगामा हराएको पनि थिएन। त्यो उसको भित्रबाट आएको थियो। उनी बसे र मुस्कुराउँदै आफ्नो पुस्तक पूरा गरे। बाबाको कुरा साँचो ठहरियो: एउटी सानी केटीले उनलाई सिकाएकी थिई।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Happiness comes from inside us, not from the things we own. And we can learn from anyone, even from someone smaller or poorer than we are.",
+    "mr": "आनंद आपल्या आतून येतो, आपल्याकडच्या वस्तूंमधून नाही. आणि आपण कोणाकडूनही शिकू शकतो, आपल्यापेक्षा लहान किंवा गरीब असलेल्याकडूनही.",
+    "gu": "આનંદ આપણી અંદરથી આવે છે, આપણી પાસેની વસ્તુઓમાંથી નહીં. અને આપણે કોઈની પાસેથી પણ શીખી શકીએ, આપણાથી નાના કે ગરીબ પાસેથી પણ.",
+    "ne": "खुसी हाम्रो भित्रबाट आउँछ, हामीसँग भएका वस्तुबाट होइन। र हामी जोसँग पनि सिक्न सक्छौँ, आफूभन्दा सानो वा गरिबसँग पनि।"
+   },
+   "wonder": {
+    "en": "What makes you happy that costs nothing at all?",
+    "mr": "एकही पैसा न लागणारी अशी कोणती गोष्ट तुला आनंद देते?",
+    "gu": "એક પણ પૈસો ન લાગે એવી કઈ વાત તને ખુશ કરે છે?",
+    "ne": "एक पैसा पनि नलाग्ने कुन कुराले तिमीलाई खुसी बनाउँछ?"
+   }
   }
  ],
  "complete": true
