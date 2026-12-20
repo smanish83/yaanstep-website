@@ -1,6 +1,7 @@
 // Keeps the menu and footer the same on every page. Edit src/menu.json or src/partials/*, then run: node build.mjs
 // No dependencies. It rewrites the <header class="site"> and <footer class="site"> blocks in each root .html file.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import vm from 'node:vm';
 const menu = JSON.parse(readFileSync('src/menu.json', 'utf8')).items;
 const header = readFileSync('src/partials/header.html', 'utf8').trim();
 const footer = readFileSync('src/partials/footer.html', 'utf8').trim();
@@ -11,6 +12,66 @@ const versionLine = file => {
   const p = Object.values(ver.products || {}).find(x => (x.pages || []).includes(file));
   return (p ? `${p.name} version ${p.version} · ` : '') + `Website version ${ver.site}`;
 };
+// "What's new" page: built from CHANGELOG.md, with version numbers and no dates. Lines that mention people, AI agents,
+// hidden drafts or the admin pages are internal notes and are left off the public page.
+{
+  const log = readFileSync('CHANGELOG.md', 'utf8');
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/`([^`]*)`/g, '$1');
+  let body = '', left = 0, shown = 0, open = false;
+  for (const line of log.slice(log.indexOf('\n## ')).split('\n')) {
+    const h = line.match(/^## (.+)$/);
+    if (h) { if (open) body += '</ul>\n'; body += `<h2>${esc(h[1])}</h2>\n<ul class="log">\n`; open = true; continue; }
+    const m = line.match(/^- \*\*([0-9.]+)\*\*(?: \([^)]*\))?: (.+)$/);
+    if (!m) continue;
+    const text = m[2].replace(/ \((?:name chosen|design [^)]*approved) by Manish\)/g, '').replace(/ \(design ([^,)]*), ("[^"]*"), approved by Manish\)/g, '')
+      .replace(/, as Manish chose/g, '').replace(/, approved by Manish/g, '');
+    if (/\bAI\b|agent|Manish|Rusha|admin|hidden|not linked|draft|working name/i.test(text)) { left++; continue; }
+    body += `<li><strong>Version ${m[1]}</strong> ${esc(text)}</li>\n`; shown++;
+  }
+  if (open) body += '</ul>\n';
+  const page = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new | Yaanstep</title>
+<meta name="description" content="Versions and improvements to the Yaanstep website and apps.">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/themes.css">
+<script src="assets/theme.js"></script>
+<script src="assets/analytics-config.js" defer></script><script src="assets/analytics.js" defer></script>
+<style>.log{padding-left:1.1rem}.log li{margin:.5rem 0}.log strong{display:block}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"></header>
+<main id="main" class="wrap">
+<h1>What's new</h1>
+<p>Every improvement to the website and to each app, newest first, by version number.</p>
+${body}</main>
+<footer class="site"></footer>
+</body>
+</html>
+`;
+  writeFileSync('whats-new.html', page);
+  console.log(`whats-new.html: ${shown} entries shown, ${left} internal entries left off`);
+}
+// Home page count for Yaanstep Diya: counted from the published story files and rounded down, so it is never ahead of the truth.
+{
+  const w = {}; const ctx = vm.createContext({ window: w, document: {}, navigator: { userAgent: '' } });
+  vm.runInContext(readFileSync('assets/diya-stories.js', 'utf8'), ctx);
+  const d = readFileSync('diya.html', 'utf8');
+  for (const m of d.matchAll(/assets\/(diya-story-[a-z0-9]+\.js)/g)) vm.runInContext(readFileSync('assets/' + m[1], 'utf8'), ctx);
+  const all = Object.values(w.YD_STORIES || {}).filter(s => s.chapters && s.chapters.length);
+  const stories = all.length, books = all.reduce((n, s) => n + s.chapters.length, 0);
+  const down = (n, step) => Math.floor(n / step) * step;
+  const text = `${down(stories, 10)}+ stories told in ${down(books, books >= 100 ? 50 : 10)}+ short picture books, and more.`;
+  const f = 'index.html', h = readFileSync(f, 'utf8');
+  const out = h.replace(/<!--DIYA_COUNT-->[\s\S]*?<!--\/DIYA_COUNT-->/, `<!--DIYA_COUNT-->${text}<!--/DIYA_COUNT-->`);
+  if (out !== h) writeFileSync(f, out);
+  console.log(`Yaanstep Diya: ${stories} stories, ${books} chapters; home page says "${text}"`);
+}
 let changed = 0;
 for (const file of readdirSync('.').filter(f => f.endsWith('.html'))) {
   const nav = menu.map(m => {
