@@ -741,6 +741,250 @@
     "gu": "કોઈના પર દાદાગીરી થતી જુઓ, તો તમે શું કરી શકો? તમે કયા મોટા માણસને કહેશો?",
     "ne": "कसैमाथि दादागिरी भइरहेको देख्नुभयो भने तपाईं के गर्न सक्नुहुन्छ? तपाईं कुन ठूलो मान्छेलाई भन्नुहुन्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Kashi Vishwanath: The City of Light",
+    "mr": "काशी विश्वनाथ: प्रकाशाची नगरी",
+    "gu": "કાશી વિશ્વનાથ: પ્રકાશની નગરી",
+    "ne": "काशी विश्वनाथ: प्रकाशको नगरी"
+   },
+   "pages": [
+    {
+     "img": "c7-p1.jpg",
+     "alt": "From a rowing boat on a wide calm river at sunrise, a boatman, a grandmother and a boy look at a long bank of stone steps crowded with old buildings and temple spires.",
+     "text": {
+      "en": "On the bank of the river Ganga stands one of the oldest living cities in the world. Today most people call it Varanasi. Its very old name is Kashi, which people explain as the shining one, the city of light. Why light? Here is the story that is told.",
+      "mr": "गंगा नदीच्या काठावर जगातल्या सगळ्यात जुन्या जिवंत शहरांपैकी एक शहर वसलं आहे. आज बहुतेक लोक त्याला वाराणसी म्हणतात. त्याचं फार जुनं नाव काशी, आणि त्याचा अर्थ लोक असा सांगतात: उजळणारी, प्रकाशाची नगरी. प्रकाश का? त्याची ही गोष्ट.",
+      "gu": "ગંગા નદીના કિનારે દુનિયાનાં સૌથી જૂનાં જીવંત શહેરોમાંનું એક શહેર વસેલું છે. આજે મોટા ભાગના લોકો તેને વારાણસી કહે છે. તેનું બહુ જૂનું નામ કાશી, અને તેનો અર્થ લોકો આમ સમજાવે છે: ઝળહળતી, પ્રકાશની નગરી. પ્રકાશ કેમ? તેની આ વાર્તા.",
+      "ne": "गङ्गा नदीको किनारमा संसारका सबैभन्दा पुराना जीवित सहरमध्ये एउटा सहर छ। आज धेरैजसो मानिस त्यसलाई वाराणसी भन्छन्। त्यसको धेरै पुरानो नाम काशी हो, र त्यसको अर्थ मानिसहरू यसरी बताउँछन्: चम्किलो, प्रकाशको नगरी। प्रकाश किन? त्यसको यो कथा।"
+     }
+    },
+    {
+     "img": "c7-p2.jpg",
+     "alt": "Among golden clouds, bearded Brahma on a pink lotus and blue-skinned Vishnu in a golden crown each point to themselves in a friendly argument.",
+     "text": {
+      "en": "Long, long ago, says the old book called the Shiva Purana, Brahma and Vishnu had an argument. I am the greatest, said Brahma. No, I am, said Vishnu. They went on and on, and neither would give way.",
+      "mr": "शिवपुराण नावाचा जुना ग्रंथ सांगतो की फार फार पूर्वी ब्रह्मदेव आणि विष्णू यांच्यात वाद झाला. ब्रह्मदेव म्हणाले, मीच सगळ्यात श्रेष्ठ. विष्णू म्हणाले, नाही, मी. ते बोलतच राहिले, आणि कुणीच माघार घेईना.",
+      "gu": "શિવપુરાણ નામનો જૂનો ગ્રંથ કહે છે કે બહુ બહુ સમય પહેલાં બ્રહ્મા અને વિષ્ણુ વચ્ચે વિવાદ થયો. બ્રહ્મા બોલ્યા, હું જ સૌથી મહાન. વિષ્ણુ બોલ્યા, ના, હું. તેઓ બોલતા જ રહ્યા, અને કોઈ નમતું ન આપે.",
+      "ne": "शिवपुराण नामको पुरानो ग्रन्थले भन्छ कि धेरै धेरै पहिले ब्रह्मा र विष्णुबीच विवाद भयो। ब्रह्माले भने, म नै सबैभन्दा महान्। विष्णुले भने, होइन, म। उनीहरू बोलिरहे, र कोही पछि हटेन।"
+     }
+    },
+    {
+     "img": "c7-p3.jpg",
+     "alt": "A huge pillar of golden-white light rises through the clouds between Brahma and Vishnu, who look up at it in wonder.",
+     "text": {
+      "en": "Suddenly a great pillar of light stood between them. It rose up through the sky and went down through the earth. They could see no top and no bottom. Whoever finds the end of it, they agreed, is the greatest. Many people believe that Kashi is the very place where this light first appeared.",
+      "mr": "अचानक त्यांच्या मधोमध प्रकाशाचा एक प्रचंड खांब उभा राहिला. तो वर आकाशातून आणि खाली पृथ्वीतून पार गेला होता. त्याचा वरचा शेवटही दिसेना आणि खालचाही. त्यांनी ठरवलं, ज्याला याचं टोक सापडेल तोच श्रेष्ठ. हा प्रकाश सगळ्यात आधी जिथे प्रकट झाला ते ठिकाण म्हणजे काशी, असं पुष्कळ लोक मानतात.",
+      "gu": "અચાનક તેમની વચ્ચે પ્રકાશનો એક વિશાળ થાંભલો ઊભો થયો. તે ઉપર આકાશમાંથી અને નીચે પૃથ્વીમાંથી પસાર થતો હતો. તેનો ઉપરનો છેડો પણ ન દેખાય અને નીચેનો પણ નહીં. તેમણે નક્કી કર્યું, જેને આનો છેડો મળે તે જ મહાન. આ પ્રકાશ સૌથી પહેલાં જ્યાં પ્રગટ થયો તે જગ્યા કાશી છે, એમ ઘણા લોકો માને છે.",
+      "ne": "अचानक उनीहरूको बीचमा प्रकाशको एउटा विशाल खम्बा उभियो। त्यो माथि आकाश हुँदै र तल पृथ्वी हुँदै गएको थियो। त्यसको माथिको टुप्पो पनि देखिएन र तलको पनि। उनीहरूले निधो गरे, जसले यसको छेउ भेट्छ उही महान्। यो प्रकाश सबैभन्दा पहिले प्रकट भएको ठाउँ काशी हो भनेर धेरै मानिस विश्वास गर्छन्।"
+     }
+    },
+    {
+     "img": "c7-p4.jpg",
+     "alt": "A white swan flies up through a starry night sky beside the pillar of light, which goes on above it without end.",
+     "text": {
+      "en": "Brahma became a white swan and flew up. He flew past the clouds, past the moon, past the stars. He flew for a very, very long time. The light went on and on above him.",
+      "mr": "ब्रह्मदेव पांढरा हंस झाले आणि वर उडाले. ते ढगांच्या पलीकडे, चंद्राच्या पलीकडे, ताऱ्यांच्या पलीकडे गेले. ते खूप खूप काळ उडत राहिले. प्रकाश त्यांच्या वर पुढे पुढेच जात राहिला.",
+      "gu": "બ્રહ્મા સફેદ હંસ બન્યા અને ઉપર ઊડ્યા. તેઓ વાદળોની પાર, ચંદ્રની પાર, તારાઓની પાર ગયા. તેઓ બહુ બહુ લાંબો સમય ઊડતા રહ્યા. પ્રકાશ તેમની ઉપર આગળ ને આગળ જતો રહ્યો.",
+      "ne": "ब्रह्मा सेतो हाँस बने र माथि उडे। उनी बादलभन्दा पर, चन्द्रमाभन्दा पर, ताराभन्दा पर गए। उनी धेरै धेरै समय उडिरहे। प्रकाश उनको माथि अझ अझ पर गइरह्यो।"
+     }
+    },
+    {
+     "img": "c7-p5.jpg",
+     "alt": "Deep under the earth a sturdy boar digs downward beside the pillar of light, which goes on below without end.",
+     "text": {
+      "en": "Vishnu became a strong boar and dug down. He dug through soil and stone, past roots and hidden rivers. He dug for a very, very long time. The light went on and on below him.",
+      "mr": "विष्णू एक बलवान वराह झाले आणि खाली खणत गेले. माती आणि दगड, झाडांची मुळं आणि जमिनीखालच्या नद्या पार करत ते खणत राहिले. ते खूप खूप काळ खणत राहिले. प्रकाश त्यांच्या खाली पुढे पुढेच जात राहिला.",
+      "gu": "વિષ્ણુ એક બળવાન વરાહ બન્યા અને નીચે ખોદતા ગયા. માટી અને પથ્થર, મૂળિયાં અને ભૂગર્ભની નદીઓ પાર કરતા તેઓ ખોદતા રહ્યા. તેઓ બહુ બહુ લાંબો સમય ખોદતા રહ્યા. પ્રકાશ તેમની નીચે આગળ ને આગળ જતો રહ્યો.",
+      "ne": "विष्णु एउटा बलियो वराह बने र तल खन्दै गए। माटो र ढुङ्गा, जरा र जमिनमुनिका नदी पार गर्दै उनी खनिरहे। उनी धेरै धेरै समय खनिरहे। प्रकाश उनको तल अझ अझ पर गइरह्यो।"
+     }
+    },
+    {
+     "img": "c7-p6.jpg",
+     "alt": "In a glowing cloud of light the calm face of Shiva appears; Vishnu bows with joined palms and Brahma stands behind him looking down.",
+     "text": {
+      "en": "Vishnu came back and said honestly, I could not find the end. Brahma did not want to lose, so he said, I saw the top. Then the light opened, and Shiva was there. He knew who had told the truth. The endless light, the story says, was Shiva himself, and people call him Vishwanath, the Lord of all the world.",
+      "mr": "विष्णू परत आले आणि प्रामाणिकपणे म्हणाले, मला शेवट सापडला नाही. ब्रह्मदेवांना हरायचं नव्हतं, म्हणून ते म्हणाले, मी वरचं टोक पाहिलं. मग प्रकाश उघडला, आणि तिथे शंकर होते. खरं कोण बोललं ते त्यांना माहीत होतं. गोष्ट सांगते की तो अनंत प्रकाश म्हणजे स्वतः शंकरच होते, आणि लोक त्यांना विश्वनाथ म्हणतात, म्हणजे साऱ्या जगाचे नाथ.",
+      "gu": "વિષ્ણુ પાછા આવ્યા અને પ્રામાણિકપણે બોલ્યા, મને છેડો મળ્યો નહીં. બ્રહ્માને હારવું નહોતું, એટલે તેઓ બોલ્યા, મેં ઉપરનો છેડો જોયો. પછી પ્રકાશ ખૂલ્યો, અને ત્યાં શિવ હતા. સાચું કોણ બોલ્યું તે તેઓ જાણતા હતા. વાર્તા કહે છે કે એ અનંત પ્રકાશ સ્વયં શિવ જ હતા, અને લોકો તેમને વિશ્વનાથ કહે છે, એટલે આખા જગતના નાથ.",
+      "ne": "विष्णु फर्केर आए र इमानदारीसाथ भने, मैले छेउ भेटिनँ। ब्रह्मा हार्न चाहँदैनथे, त्यसैले उनले भने, मैले माथिको टुप्पो देखेँ। अनि प्रकाश खुल्यो, र त्यहाँ शिव थिए। साँचो कसले बोल्यो उनलाई थाहा थियो। कथाले भन्छ त्यो अनन्त प्रकाश स्वयं शिव नै थिए, र मानिसहरू उनलाई विश्वनाथ भन्छन्, अर्थात् सारा संसारका नाथ।"
+     }
+    },
+    {
+     "img": "c7-p7.jpg",
+     "alt": "About 250 years ago a queen in a plain white sari looks at a small wooden model of a temple held by a builder, while masons work on a stone temple with scaffolding beside a river.",
+     "text": {
+      "en": "Many temples have stood in Kashi over the centuries. The one that people visit today was built in the year 1780 by a queen named Ahilyabai Holkar, who ruled from the city of Indore. She dressed simply in white, lived plainly, and spent her wealth on building temples, wells and rest houses for travellers all over India.",
+      "mr": "शतकानुशतकं काशीत अनेक देवळं उभी राहिली. आज लोक ज्या देवळात जातात ते १७८० साली अहिल्याबाई होळकर नावाच्या राणीने बांधलं, ज्या इंदूरहून राज्य करायच्या. त्या साधी पांढरी साडी नेसायच्या, साधेपणाने राहायच्या, आणि आपली संपत्ती भारतभर देवळं, विहिरी आणि प्रवाशांसाठी धर्मशाळा बांधण्यात खर्च करायच्या.",
+      "gu": "સદીઓથી કાશીમાં ઘણાં મંદિરો ઊભાં થયાં છે. આજે લોકો જે મંદિરમાં જાય છે તે ૧૭૮૦માં અહિલ્યાબાઈ હોળકર નામનાં રાણીએ બંધાવ્યું, જેઓ ઇન્દોરથી રાજ કરતાં હતાં. તેઓ સાદી સફેદ સાડી પહેરતાં, સાદાઈથી રહેતાં, અને પોતાની સંપત્તિ આખા ભારતમાં મંદિરો, કૂવા અને મુસાફરો માટે ધર્મશાળાઓ બાંધવામાં વાપરતાં.",
+      "ne": "शताब्दीऔँदेखि काशीमा धेरै मन्दिर बनेका छन्। आज मानिसहरू जाने मन्दिर सन् १७८० मा अहिल्याबाई होलकर नामकी रानीले बनाएकी हुन्, जसले इन्दौरबाट शासन गर्थिन्। उनी सादा सेतो सारी लगाउँथिन्, सादा जीवन बिताउँथिन्, र आफ्नो सम्पत्ति भारतभरि मन्दिर, इनार र यात्रुका लागि धर्मशाला बनाउन खर्च गर्थिन्।"
+     }
+    },
+    {
+     "img": "c7-p8.jpg",
+     "alt": "Craftsmen on bamboo scaffolding fix bright sheets of gold onto a temple spire and dome, while people in the courtyard below look up beside an ox cart carrying wooden chests.",
+     "text": {
+      "en": "Some years later, in 1835, a gift arrived from far away in Punjab. Maharaja Ranjit Singh, a Sikh king, sent gold to cover the temple's spire and dome. A Hindu queen had built the temple, and a Sikh king made it shine. That is why many visitors call it the Golden Temple of Kashi.",
+      "mr": "काही वर्षांनंतर, १८३५ साली, दूर पंजाबमधून एक भेट आली. शीख राजे महाराजा रणजितसिंग यांनी देवळाचा कळस आणि घुमट मढवण्यासाठी सोनं पाठवलं. एका हिंदू राणीने देऊळ बांधलं, आणि एका शीख राजाने ते झळाळून टाकलं. म्हणूनच अनेक यात्रेकरू त्याला काशीचं सुवर्ण मंदिर म्हणतात.",
+      "gu": "થોડાં વર્ષો પછી, ૧૮૩૫માં, દૂર પંજાબથી એક ભેટ આવી. શીખ રાજા મહારાજા રણજિતસિંહે મંદિરનું શિખર અને ઘુમ્મટ મઢવા માટે સોનું મોકલ્યું. એક હિંદુ રાણીએ મંદિર બંધાવ્યું, અને એક શીખ રાજાએ તેને ઝળહળતું કર્યું. તેથી જ ઘણા યાત્રાળુઓ તેને કાશીનું સુવર્ણ મંદિર કહે છે.",
+      "ne": "केही वर्षपछि, सन् १८३५ मा, टाढा पन्जाबबाट एउटा उपहार आयो। सिख राजा महाराजा रणजित सिंहले मन्दिरको गजुर र गुम्बज मोहोर्न सुन पठाए। एक हिन्दू रानीले मन्दिर बनाइन्, र एक सिख राजाले त्यसलाई चम्किलो बनाए। त्यसैले धेरै यात्रुहरू त्यसलाई काशीको स्वर्ण मन्दिर भन्छन्।"
+     }
+    },
+    {
+     "img": "c7-p9.jpg",
+     "alt": "Today at evening on the river steps, young priests lift large many-flamed brass lamps while a big crowd of families watches from the steps and from boats on the dark water.",
+     "text": {
+      "en": "Today, every evening, the river bank at Kashi glows. On the wide steps, priests lift great brass lamps with many flames and move them in slow circles to thank the river Ganga. Bells ring. Families watch from the steps and from boats crowded on the water. People come from every part of India, and from all over the world.",
+      "mr": "आज, रोज संध्याकाळी, काशीचा नदीकाठ उजळून निघतो. रुंद घाटांवर पुजारी अनेक ज्योतींचे मोठे पितळी दिवे उचलतात आणि गंगा नदीचे आभार मानण्यासाठी ते सावकाश गोल फिरवतात. घंटा वाजतात. कुटुंबं घाटांवरून आणि पाण्यावर गर्दी केलेल्या होड्यांमधून पाहतात. भारताच्या प्रत्येक भागातून आणि जगभरातून लोक इथे येतात.",
+      "gu": "આજે, દરરોજ સાંજે, કાશીનો નદીકિનારો ઝળહળી ઊઠે છે. પહોળા ઘાટ પર પૂજારીઓ ઘણી જ્યોતવાળા મોટા પિત્તળના દીવા ઊંચકે છે અને ગંગા નદીનો આભાર માનવા તેને ધીમે ધીમે ગોળ ફેરવે છે. ઘંટ વાગે છે. પરિવારો ઘાટ પરથી અને પાણી પર ભીડ કરેલી હોડીઓમાંથી જુએ છે. ભારતના દરેક ભાગમાંથી અને આખી દુનિયામાંથી લોકો અહીં આવે છે.",
+      "ne": "आज, हरेक साँझ, काशीको नदी किनार झलमल हुन्छ। फराकिला घाटमा पुजारीहरू धेरै ज्योति भएका ठूला पित्तलका दियो उचाल्छन् र गङ्गा नदीलाई धन्यवाद दिन तिनलाई बिस्तारै गोलो घुमाउँछन्। घण्टी बज्छन्। परिवारहरू घाटबाट र पानीमा भीड लागेका डुङ्गाबाट हेर्छन्। भारतको हरेक भागबाट र संसारभरिबाट मानिसहरू यहाँ आउँछन्।"
+     }
+    },
+    {
+     "img": "c7-p10.jpg",
+     "alt": "Today at night a girl in a red frock sets a small leaf boat with a lamp and flowers on the river, helped by her grandfather, while many tiny lamps float away across the dark water.",
+     "text": {
+      "en": "And when it is dark, children kneel at the water's edge and set tiny lamps afloat in little boats made of leaves. One by one the lamps drift away, until the whole river looks like a path of stars. The great pillar of light had no beginning and no end. But every small lamp is a piece of the same light.",
+      "mr": "आणि अंधार पडला की मुलं पाण्याच्या कडेला बसून पानांच्या छोट्या द्रोणांत इवलेसे दिवे सोडतात. एकेक करत दिवे वाहत दूर जातात, आणि शेवटी सगळी नदी ताऱ्यांच्या वाटेसारखी दिसू लागते. प्रकाशाच्या त्या मोठ्या खांबाला सुरुवातही नव्हती आणि शेवटही नव्हता. पण प्रत्येक छोटा दिवा त्याच प्रकाशाचा एक अंश आहे.",
+      "gu": "અને અંધારું થાય ત્યારે બાળકો પાણીની ધારે બેસીને પાંદડાંના નાના પડિયામાં ટચૂકડા દીવા તરતા મૂકે છે. એક પછી એક દીવા વહીને દૂર જાય છે, અને છેવટે આખી નદી તારાઓના રસ્તા જેવી લાગે છે. પ્રકાશના એ મોટા થાંભલાની શરૂઆત પણ નહોતી અને અંત પણ નહોતો. પણ દરેક નાનો દીવો એ જ પ્રકાશનો એક અંશ છે.",
+      "ne": "र अँध्यारो भएपछि केटाकेटीहरू पानीको छेउमा बसेर पातका साना दुनामा स-साना दियो बगाउँछन्। एक एक गर्दै दियोहरू बग्दै टाढा जान्छन्, र अन्त्यमा पूरै नदी ताराको बाटोजस्तो देखिन्छ। प्रकाशको त्यो ठूलो खम्बाको सुरु पनि थिएन र अन्त्य पनि थिएन। तर हरेक सानो दियो त्यही प्रकाशको एउटा अंश हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Tell the truth even when it means you do not win. Some things are too great for anyone to measure, and it is good to say so honestly.",
+    "mr": "जिंकता आलं नाही तरी खरं बोलावं. काही गोष्टी इतक्या मोठ्या असतात की कुणालाच त्या मोजता येत नाहीत, आणि ते प्रामाणिकपणे मान्य करणं चांगलं.",
+    "gu": "જીત ન મળે તોપણ સાચું બોલવું. કેટલીક વાતો એટલી મોટી હોય છે કે કોઈ તેને માપી ન શકે, અને તે પ્રામાણિકપણે સ્વીકારવું સારું છે.",
+    "ne": "जित्न नसके पनि साँचो बोल्नुपर्छ। कुनै कुरा यति ठूला हुन्छन् कि कसैले नाप्न सक्दैन, र त्यो इमानदारीसाथ स्विकार्नु राम्रो हो।"
+   },
+   "wonder": {
+    "en": "Can you think of something that seems to have no end, like the sky or counting numbers? Why was it brave of Vishnu to say, I could not find it?",
+    "mr": "आकाश किंवा अंक मोजणं यांसारखं, ज्याला शेवटच नाही असं काहीतरी तुम्हाला सुचतं का? मला सापडलं नाही, असं म्हणणं विष्णूंसाठी धैर्याचं का होतं?",
+    "gu": "આકાશ કે આંકડા ગણવા જેવું, જેનો અંત જ ન હોય એવું કંઈક તમને સૂઝે છે? મને મળ્યું નહીં, એમ કહેવું વિષ્ણુ માટે હિંમતનું કામ કેમ હતું?",
+    "ne": "आकाश वा अङ्क गन्नुजस्तै, अन्त्य नै नभएको कुनै कुरा तपाईंलाई सम्झना आउँछ? मैले भेटिनँ, भन्नु विष्णुका लागि किन साहसको कुरा थियो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Trimbakeshwar: Where a River Is Born",
+    "mr": "त्र्यंबकेश्वर: जिथे नदी जन्म घेते",
+    "gu": "ત્ર્યંબકેશ્વર: જ્યાં નદી જન્મે છે",
+    "ne": "त्र्यम्बकेश्वर: जहाँ नदी जन्मिन्छ"
+   },
+   "pages": [
+    {
+     "img": "c8-p1.jpg",
+     "alt": "Cracked dry land and a riverbed of stones; people walk with empty pots, and a thin cow and a deer stand nearby.",
+     "text": {
+      "en": "This chapter is a short one, because Diya already has a longer story about this place. You can find it on the Temples shelf: Trimbakeshwar, Where the Godavari Begins. Here is the heart of it. Once, in the land we now call Maharashtra, no rain fell for many years. Rivers turned to stones and fields turned to dust.",
+      "mr": "हा अध्याय छोटा आहे, कारण या ठिकाणाची एक मोठी गोष्ट दियामध्ये आधीच आहे. ती तुम्हाला देवळांच्या कप्प्यात सापडेल: त्र्यंबकेश्वर, जिथे गोदावरी उगम पावते. तिचं सार हे असं. एकदा, आज आपण ज्याला महाराष्ट्र म्हणतो त्या प्रदेशात कित्येक वर्षं पाऊस पडला नाही. नद्यांचे दगड झाले आणि शेतांची धूळ झाली.",
+      "gu": "આ અધ્યાય નાનો છે, કારણ કે આ જગ્યાની એક મોટી વાર્તા દિયામાં પહેલેથી છે. તે તમને મંદિરોના ખાનામાં મળશે: ત્ર્યંબકેશ્વર, જ્યાંથી ગોદાવરી નીકળે છે. તેનો સાર આ રહ્યો. એક વાર, આજે આપણે જેને મહારાષ્ટ્ર કહીએ છીએ તે પ્રદેશમાં ઘણાં વર્ષો સુધી વરસાદ ન પડ્યો. નદીઓ પથ્થર થઈ ગઈ અને ખેતરો ધૂળ થઈ ગયાં.",
+      "ne": "यो अध्याय छोटो छ, किनभने यो ठाउँको एउटा लामो कथा दियामा पहिल्यै छ। त्यो तपाईंले मन्दिरहरूको तखतामा भेट्नुहुनेछ: त्र्यम्बकेश्वर, जहाँबाट गोदावरी सुरु हुन्छ। त्यसको सार यस्तो छ। एक पटक, आज हामीले महाराष्ट्र भन्ने ठाउँमा धेरै वर्षसम्म पानी परेन। नदीहरू ढुङ्गा भए र खेतहरू धुलो भए।"
+     }
+    },
+    {
+     "img": "c8-p2.jpg",
+     "alt": "A hermitage with a thatched hut, a green garden and a full pond; a white-bearded sage in orange waters the plants and his wife carries a basket of grain.",
+     "text": {
+      "en": "At the foot of Brahmagiri hill lived the sage Gautama and his wife Ahalya. They prayed and worked hard, and the story says they were blessed with a small pond that never ran dry. Around it their garden stayed green while everything else was brown.",
+      "mr": "ब्रह्मगिरी डोंगराच्या पायथ्याशी गौतम ऋषी आणि त्यांची पत्नी अहल्या राहायचे. ते प्रार्थना करायचे आणि खूप कष्ट करायचे, आणि गोष्ट सांगते की त्यांना कधीही न आटणाऱ्या एका छोट्या तळ्याचं वरदान मिळालं होतं. बाकी सगळं करपलेलं असताना त्या तळ्याभोवती त्यांची बाग हिरवीगार राहिली.",
+      "gu": "બ્રહ્મગિરિ ડુંગરની તળેટીમાં ગૌતમ ઋષિ અને તેમનાં પત્ની અહલ્યા રહેતાં હતાં. તેઓ પ્રાર્થના કરતાં અને બહુ મહેનત કરતાં, અને વાર્તા કહે છે કે તેમને ક્યારેય ન સુકાય તેવા એક નાના તળાવનું વરદાન મળ્યું હતું. બીજું બધું સુકાઈ ગયું હતું ત્યારે એ તળાવની આસપાસ તેમનો બગીચો લીલોછમ રહ્યો.",
+      "ne": "ब्रह्मगिरि डाँडाको फेदमा गौतम ऋषि र उनकी पत्नी अहल्या बस्थे। उनीहरू प्रार्थना गर्थे र धेरै मेहनत गर्थे, र कथाले भन्छ उनीहरूले कहिल्यै नसुक्ने एउटा सानो पोखरीको वरदान पाएका थिए। अरू सबै सुकेको बेला त्यो पोखरीको वरिपरि उनीहरूको बगैँचा हरियो रह्यो।"
+     }
+    },
+    {
+     "img": "c8-p3.jpg",
+     "alt": "At the hermitage gate the sage's wife pours grain into the bowls of a line of hungry families.",
+     "text": {
+      "en": "They did not keep it for themselves. Every morning Ahalya stood at the gate and gave grain to each hungry family. Gautama gave water to every traveller, and to the deer and the cows as well. Water belongs to everyone who is thirsty, he said.",
+      "mr": "त्यांनी ते स्वतःसाठी राखून ठेवलं नाही. रोज सकाळी अहल्या दारात उभी राहून प्रत्येक भुकेल्या कुटुंबाला धान्य द्यायची. गौतम प्रत्येक वाटसरूला पाणी द्यायचे, आणि हरणांना व गाईंनाही. ते म्हणायचे, पाणी तहानलेल्या प्रत्येकाचं आहे.",
+      "gu": "તેમણે તે પોતાના માટે ન રાખ્યું. દરરોજ સવારે અહલ્યા દરવાજે ઊભાં રહીને દરેક ભૂખ્યા પરિવારને અનાજ આપતાં. ગૌતમ દરેક મુસાફરને પાણી આપતા, અને હરણ તથા ગાયોને પણ. તેઓ કહેતા, પાણી દરેક તરસ્યાનું છે.",
+      "ne": "उनीहरूले त्यो आफ्ना लागि मात्र राखेनन्। हरेक बिहान अहल्या ढोकामा उभिएर हरेक भोको परिवारलाई अन्न दिन्थिन्। गौतमले हरेक यात्रुलाई पानी दिन्थे, र मृग र गाईलाई पनि। उनी भन्थे, पानी हरेक तिर्खाएकाको हो।"
+     }
+    },
+    {
+     "img": "c8-p4.jpg",
+     "alt": "The sage, small against a tall dry hill, climbs a steep rocky path with a staff and a water pot.",
+     "text": {
+      "en": "Then something sad happened. One day, without meaning to, Gautama made a mistake that caused harm. His heart was heavy. He did not hide it and he did not blame anyone else. He took his staff and climbed to the top of Brahmagiri hill to pray to Shiva.",
+      "mr": "मग एक दुःखद गोष्ट घडली. एके दिवशी, नकळत, गौतमांच्या हातून एक चूक झाली आणि त्यामुळे नुकसान झालं. त्यांचं मन जड झालं. त्यांनी ती लपवली नाही आणि दुसऱ्या कुणाला दोषही दिला नाही. त्यांनी काठी घेतली आणि शंकराची प्रार्थना करण्यासाठी ते ब्रह्मगिरीच्या माथ्यावर चढून गेले.",
+      "gu": "પછી એક દુઃખદ વાત બની. એક દિવસ, અજાણતાં, ગૌતમથી એક ભૂલ થઈ અને તેનાથી નુકસાન થયું. તેમનું મન ભારે થઈ ગયું. તેમણે તે છુપાવી નહીં અને બીજા કોઈને દોષ પણ ન આપ્યો. તેમણે લાકડી લીધી અને શિવની પ્રાર્થના કરવા તેઓ બ્રહ્મગિરિની ટોચ પર ચડ્યા.",
+      "ne": "अनि एउटा दुःखद कुरा भयो। एक दिन, नजानीकन, गौतमबाट एउटा गल्ती भयो र त्यसले हानि पुर्‍यायो। उनको मन गह्रौँ भयो। उनले त्यो लुकाएनन् र अरू कसैलाई दोष पनि दिएनन्। उनले लट्ठी लिए र शिवको प्रार्थना गर्न ब्रह्मगिरिको टुप्पोमा चढे।"
+     }
+    },
+    {
+     "img": "c8-p5.jpg",
+     "alt": "Under a starry sky the sage sits cross-legged on a rock with joined palms, a small lamp beside him.",
+     "text": {
+      "en": "He prayed through cold nights and hot days. He asked for two things: to be forgiven, and for water to come back to the thirsty land. He asked for nothing for himself.",
+      "mr": "थंड रात्री आणि उष्ण दिवस ते प्रार्थना करत राहिले. त्यांनी दोन गोष्टी मागितल्या: क्षमा मिळावी, आणि तहानलेल्या भूमीला पुन्हा पाणी मिळावं. स्वतःसाठी त्यांनी काहीच मागितलं नाही.",
+      "gu": "ઠંડી રાતો અને ગરમ દિવસો તેઓ પ્રાર્થના કરતા રહ્યા. તેમણે બે વાતો માગી: માફી મળે, અને તરસી ધરતીને ફરી પાણી મળે. પોતાના માટે તેમણે કશું ન માગ્યું.",
+      "ne": "चिसा रात र ताता दिनभरि उनी प्रार्थना गरिरहे। उनले दुई कुरा मागे: माफी पाऊँ, र तिर्खाएको भूमिमा फेरि पानी आओस्। आफ्ना लागि उनले केही मागेनन्।"
+     }
+    },
+    {
+     "img": "c8-p6.jpg",
+     "alt": "At dawn a soft golden light with the faint outline of a kind face and a raised hand glows before the kneeling sage.",
+     "text": {
+      "en": "At last, one dawn, a gentle light filled the hilltop. The story says Shiva himself stood before Gautama. Your heart is true, he said. You are forgiven. And the water you ask for is coming.",
+      "mr": "शेवटी, एका पहाटे, डोंगरमाथा एका सौम्य प्रकाशाने भरून गेला. गोष्ट सांगते की स्वतः शंकर गौतमांसमोर उभे राहिले. ते म्हणाले, तुझं मन खरं आहे. तुला क्षमा आहे. आणि तू मागतो आहेस ते पाणी येतं आहे.",
+      "gu": "છેવટે, એક પરોઢે, ડુંગરની ટોચ એક સૌમ્ય પ્રકાશથી ભરાઈ ગઈ. વાર્તા કહે છે કે સ્વયં શિવ ગૌતમની સામે ઊભા રહ્યા. તેઓ બોલ્યા, તારું મન સાચું છે. તને માફી છે. અને તું જે પાણી માગે છે તે આવી રહ્યું છે.",
+      "ne": "अन्त्यमा, एक बिहानीपख, डाँडाको टुप्पो एउटा कोमल प्रकाशले भरियो। कथाले भन्छ स्वयं शिव गौतमको अगाडि उभिए। उनले भने, तिम्रो मन साँचो छ। तिमीलाई माफी छ। र तिमीले मागेको पानी आउँदै छ।"
+     }
+    },
+    {
+     "img": "c8-p7.jpg",
+     "alt": "On the hilltop at sunrise clear water bursts from a crack in the rock and runs away as a stream; the sage cups it in his hands, laughing, and a small rainbow shines in the spray.",
+     "text": {
+      "en": "Clear water burst from a crack in the rock. It ran over Gautama's hands and tumbled away down the hill. He laughed out loud. A river had been born. People named it the Godavari, and some call it Gautami, after the sage who prayed for it.",
+      "mr": "खडकातल्या एका भेगेतून स्वच्छ पाणी उसळून बाहेर आलं. ते गौतमांच्या हातांवरून वाहिलं आणि डोंगरावरून खाली धावत सुटलं. ते मोठ्याने हसले. एका नदीचा जन्म झाला होता. लोकांनी तिचं नाव गोदावरी ठेवलं, आणि तिच्यासाठी प्रार्थना करणाऱ्या ऋषींच्या नावावरून काही जण तिला गौतमी म्हणतात.",
+      "gu": "ખડકની એક ફાટમાંથી ચોખ્ખું પાણી ફૂટી નીકળ્યું. તે ગૌતમના હાથ પરથી વહ્યું અને ડુંગર પરથી નીચે દોડી ગયું. તેઓ ખડખડાટ હસ્યા. એક નદીનો જન્મ થયો હતો. લોકોએ તેનું નામ ગોદાવરી પાડ્યું, અને તેના માટે પ્રાર્થના કરનાર ઋષિના નામ પરથી કેટલાક તેને ગૌતમી કહે છે.",
+      "ne": "चट्टानको एउटा चिराबाट सफा पानी फुटेर निस्कियो। त्यो गौतमका हातमाथि बग्यो र डाँडाबाट तल दौडियो। उनी खित्का छोडेर हाँसे। एउटा नदी जन्मिएको थियो। मानिसहरूले त्यसको नाम गोदावरी राखे, र त्यसका लागि प्रार्थना गर्ने ऋषिको नामबाट कतिपयले त्यसलाई गौतमी भन्छन्।"
+     }
+    },
+    {
+     "img": "c8-p8.jpg",
+     "alt": "A fresh river runs through greening fields; villagers fill pots, children splash and swim, and a cow, a deer and kingfishers come to the water.",
+     "text": {
+      "en": "The river ran on through the dry land, and everything it touched turned green. Villagers filled their pots. Children jumped in and splashed. Cows, deer and kingfishers came to drink. The Godavari still flows today, right across India to the sea.",
+      "mr": "नदी कोरड्या भूमीतून पुढे वाहत गेली, आणि तिने स्पर्श केलेलं सगळं हिरवं झालं. गावकऱ्यांनी घागरी भरल्या. मुलांनी पाण्यात उड्या मारल्या. गाई, हरणं आणि खंड्या पक्षी पाणी प्यायला आले. गोदावरी आजही वाहते आहे, सगळा भारत ओलांडून थेट समुद्रापर्यंत.",
+      "gu": "નદી સૂકી ધરતીમાંથી આગળ વહી, અને તેણે જેને અડી તે બધું લીલું થઈ ગયું. ગામલોકોએ ઘડા ભર્યા. બાળકોએ પાણીમાં કૂદકા માર્યા. ગાયો, હરણ અને કલકલિયા પાણી પીવા આવ્યાં. ગોદાવરી આજે પણ વહે છે, આખું ભારત પાર કરીને છેક દરિયા સુધી.",
+      "ne": "नदी सुक्खा भूमि हुँदै अघि बग्यो, र त्यसले छोएको सबै कुरा हरियो भयो। गाउँलेहरूले गाग्री भरे। केटाकेटीहरू पानीमा हाम फाले। गाई, मृग र माटीकोरे चराहरू पानी पिउन आए। गोदावरी आज पनि बगिरहेको छ, पूरै भारत पार गरेर समुद्रसम्मै।"
+     }
+    },
+    {
+     "img": "c8-p9.jpg",
+     "alt": "A drawing of an old black stone temple with a tall carved tower, a golden top and an orange flag, standing in a courtyard between green misty hills.",
+     "text": {
+      "en": "Gautama asked Shiva to stay, and Shiva stayed. Today a temple of black stone stands at the foot of Brahmagiri, about 28 kilometres from the city of Nashik. Something here is different from every other Jyotirlinga: inside are three small lingas together, for Brahma, Vishnu and Shiva. The three who once argued are honoured side by side.",
+      "mr": "गौतमांनी शंकरांना तिथेच राहण्याची विनंती केली, आणि शंकर राहिले. आज ब्रह्मगिरीच्या पायथ्याशी काळ्या दगडाचं एक देऊळ उभं आहे, नाशिक शहरापासून सुमारे २८ किलोमीटरवर. इथली एक गोष्ट बाकी सगळ्या ज्योतिर्लिंगांपेक्षा वेगळी आहे: आत तीन छोटी लिंगं एकत्र आहेत, ब्रह्मा, विष्णू आणि शंकर यांची. एकेकाळी वाद घालणाऱ्या तिघांचा इथे शेजारी शेजारी सन्मान होतो.",
+      "gu": "ગૌતમે શિવને ત્યાં જ રહેવા વિનંતી કરી, અને શિવ રહ્યા. આજે બ્રહ્મગિરિની તળેટીમાં કાળા પથ્થરનું એક મંદિર ઊભું છે, નાસિક શહેરથી આશરે ૨૮ કિલોમીટર દૂર. અહીંની એક વાત બીજાં બધાં જ્યોતિર્લિંગોથી જુદી છે: અંદર ત્રણ નાનાં લિંગ સાથે છે, બ્રહ્મા, વિષ્ણુ અને શિવનાં. એક સમયે વિવાદ કરનારા ત્રણેયનું અહીં પાસપાસે સન્માન થાય છે.",
+      "ne": "गौतमले शिवलाई त्यहीँ बस्न बिन्ती गरे, र शिव बसे। आज ब्रह्मगिरिको फेदमा कालो ढुङ्गाको एउटा मन्दिर उभिएको छ, नासिक सहरबाट करिब २८ किलोमिटर टाढा। यहाँको एउटा कुरा अरू सबै ज्योतिर्लिङ्गभन्दा फरक छ: भित्र तीन वटा साना लिङ्ग सँगै छन्, ब्रह्मा, विष्णु र शिवका। कुनै बेला विवाद गर्ने तीनै जनालाई यहाँ सँगसँगै सम्मान गरिन्छ।"
+     }
+    },
+    {
+     "img": "c8-p10.jpg",
+     "alt": "Today visitors sit on the steps of a square stone pool surrounded by old arcades; a father shows the water to his daughter and a grandmother dips her hand in.",
+     "text": {
+      "en": "Near the temple is a square stone pool called Kushavarta, where pilgrims greet the young Godavari. A grandmother dips her hand in the water. A father shows his daughter where a great river begins. If you would like the whole story, with all its pictures, open Trimbakeshwar on the Temples shelf.",
+      "mr": "देवळाजवळ कुशावर्त नावाचं एक चौकोनी दगडी कुंड आहे, जिथे यात्रेकरू लहानग्या गोदावरीला भेटतात. एक आजी पाण्यात हात बुडवते. एक बाबा आपल्या मुलीला दाखवतात की एक मोठी नदी कुठून सुरू होते. तुम्हाला सगळी गोष्ट, तिच्या सगळ्या चित्रांसह हवी असेल, तर देवळांच्या कप्प्यातली त्र्यंबकेश्वर ही गोष्ट उघडा.",
+      "gu": "મંદિર પાસે કુશાવર્ત નામનો એક ચોરસ પથ્થરનો કુંડ છે, જ્યાં યાત્રાળુઓ નાનકડી ગોદાવરીને મળે છે. એક દાદી પાણીમાં હાથ બોળે છે. એક પિતા પોતાની દીકરીને બતાવે છે કે એક મોટી નદી ક્યાંથી શરૂ થાય છે. તમારે આખી વાર્તા, તેનાં બધાં ચિત્રો સાથે જોઈતી હોય, તો મંદિરોના ખાનામાંથી ત્ર્યંબકેશ્વર ખોલો.",
+      "ne": "मन्दिर नजिकै कुशावर्त नामको एउटा चारपाटे ढुङ्गाको कुण्ड छ, जहाँ तीर्थयात्रीहरू सानो गोदावरीलाई भेट्छन्। एउटी हजुरआमा पानीमा हात डुबाउँछिन्। एक जना बुबाले आफ्नी छोरीलाई एउटा ठूलो नदी कहाँबाट सुरु हुन्छ भनेर देखाउँछन्। तपाईंलाई पूरै कथा, त्यसका सबै चित्रसहित चाहिन्छ भने मन्दिरहरूको तखताबाट त्र्यम्बकेश्वर खोल्नुहोस्।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Share what you have when others are in need. And when you make a mistake, own it, ask forgiveness, and ask for something good for everyone.",
+    "mr": "इतरांना गरज असताना आपल्याकडचं वाटून द्यावं. आणि चूक झाली तर ती मान्य करावी, क्षमा मागावी, आणि सगळ्यांसाठी काहीतरी चांगलं मागावं.",
+    "gu": "બીજાંને જરૂર હોય ત્યારે આપણી પાસેનું વહેંચવું. અને ભૂલ થાય તો તે સ્વીકારવી, માફી માગવી, અને બધાં માટે કંઈક સારું માગવું.",
+    "ne": "अरूलाई खाँचो पर्दा आफूसँग भएको बाँड्नुपर्छ। र गल्ती भयो भने त्यो स्विकार्नुपर्छ, माफी माग्नुपर्छ, र सबैका लागि केही राम्रो माग्नुपर्छ।"
+   },
+   "wonder": {
+    "en": "Where does the water in your tap come from? Can you find the river, lake or well it begins in?",
+    "mr": "तुमच्या नळाला येणारं पाणी कुठून येतं? ते ज्या नदीतून, तळ्यातून किंवा विहिरीतून सुरू होतं ती तुम्हाला शोधता येईल का?",
+    "gu": "તમારા નળમાં આવતું પાણી ક્યાંથી આવે છે? તે જે નદી, તળાવ કે કૂવામાંથી શરૂ થાય છે તે તમે શોધી શકો?",
+    "ne": "तपाईंको धारामा आउने पानी कहाँबाट आउँछ? त्यो जुन नदी, ताल वा इनारबाट सुरु हुन्छ त्यो तपाईं खोज्न सक्नुहुन्छ?"
+   }
   }
  ]
 };
