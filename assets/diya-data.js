@@ -37,7 +37,7 @@ window.YD_SHELVES = [
    { k:'Guwahati Assam', r:'hindu', n:['Kamakhya, Mother on the Blue Hill','कामाख्या','કામાખ્યા','कामाख्या'] },
    { k:'Almora Uttarakhand', r:'hindu', n:['Kasar Devi, the Quiet Hill','कसार देवी','કસાર દેવી','कसार देवी'] },
    { id:'pashupatinath', cover:'assets/diya/pashupatinath/c3-p2.jpg', k:'Pashupatinath Pashupati Kathmandu Nepal Shiva Parvati Bagmati deer cow Nandi pagoda Shivaratri animals', r:'hindu', n:['Pashupatinath, Lord of All Living Things','पशुपतिनाथ','પશુપતિનાથ','पशुपतिनाथ'] },
-   { k:'Mustang Nepal Vishnu', r:'hindu', n:['Muktinath, the Temple in the Mountains','मुक्तिनाथ','મુક્તિનાથ','मुक्तिनाथ'] } ] },
+   { id:'muktinath', cover:'assets/diya/muktinath/c3-p1.jpg', k:'Muktinath Mustang Nepal Vishnu Kali Gandaki shaligram fossil 108 water spouts Jwala Mai flame Buddhist Chumig Gyatsa Himalaya', r:'hindu', n:['Muktinath, the Temple in the Mountains','मुक्तिनाथ','મુક્તિનાથ','मुक्तिनाथ'] } ] },
  { name: ['Stories of Jesus','येशूच्या गोष्टी','ઈસુની વાર્તાઓ','येशूका कथाहरू'], stories: [
    { k:'Christmas Jesus Mary Joseph Bethlehem Nazareth Bible nativity star shepherds wise men', r:'christian', id:'christmas', cover:'assets/diya/christmas/c2-p5.jpg', n:['The First Christmas','पहिला नाताळ','પહેલી નાતાલ','पहिलो क्रिसमस'] } ] }
 ];
