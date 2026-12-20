@@ -52,7 +52,7 @@ window.YD_SHELVES = [
    { k:'Islam Muslim honesty trade market truthful merchant', r:'muslim', n:["Honest in the Market", "बाजारातला प्रामाणिकपणा", "બજારમાં ઈમાનદારી", "बजारमा इमानदारी"] },
    { k:'Islam Muslim neighbour neighbours kindness sharing', r:'muslim', n:["Good Neighbours", "चांगले शेजारी", "સારા પડોશી", "असल छिमेकी"] } ] },
  { name: ['Buddhist stories','बौद्ध गोष्टी','બૌદ્ધ વાર્તાઓ','बौद्ध कथाहरू'], stories: [
-   { k:'Buddha Siddhartha palace four sights Bodh Gaya enlightenment', r:'buddhist', n:["Siddhartha Leaves the Palace", "सिद्धार्थ राजवाडा सोडतो", "સિદ્ધાર્થ મહેલ છોડે છે", "सिद्धार्थले दरबार छोड्छन्"] },
+   { k:'Buddha Siddhartha palace four sights Bodh Gaya enlightenment Channa Kanthaka Yasodhara Rahula', r:'buddhist', id:'siddhartha', cover:'assets/diya/siddhartha/c2-p5.jpg', n:["Siddhartha Leaves the Palace", "सिद्धार्थ राजवाडा सोडतो", "સિદ્ધાર્થ મહેલ છોડે છે", "सिद्धार्थले दरबार छोड्छन्"] },
    { k:'Jataka tale Buddha banyan deer king kindness animals', r:'buddhist', n:["The Banyan Deer (a Jataka tale)", "वटमृग (जातक कथा)", "વટમૃગ (જાતક કથા)", "न्यग्रोध मृग (जातक कथा)"] } ] },
  { name: ['Stories of the Sikh Gurus','शीख गुरूंच्या गोष्टी','શીખ ગુરુઓની વાર્તાઓ','सिख गुरुहरूका कथा'], stories: [
    { k:'Sikh Guru Nanak Sacha Sauda true bargain feeding hungry Punjab langar seva Nanaki', r:'sikh', id:'truebargain', cover:'assets/diya/truebargain/c1-p9.jpg', n:["Guru Nanak and the True Bargain", "गुरू नानक आणि खरा सौदा", "ગુરુ નાનક અને સાચો સોદો", "गुरु नानक र साँचो सौदा"] },
