@@ -1229,8 +1229,253 @@
     "gu": "તને ડર લાગે ત્યારે શેનાથી હિંમત આવે છે? તું કોને હિંમત આપી શકે?",
     "ne": "तिमीलाई डर लाग्दा के कुराले साहस दिन्छ? तिमी कसलाई साहसी बनाउन मद्दत गर्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Rameshwaram: Two Lingas on the Shore",
+    "mr": "रामेश्वरम: किनाऱ्यावरची दोन लिंगे",
+    "gu": "રામેશ્વરમ: કિનારે બે લિંગ",
+    "ne": "रामेश्वरम: किनारका दुई लिङ्ग"
+   },
+   "pages": [
+    {
+     "img": "c11-p1.jpg",
+     "alt": "A blue-skinned prince with a small golden crown and a bow on his back, a princess in a yellow and red sari, and his younger brother stand on a sandy island beach looking out to sea.",
+     "text": {
+      "en": "Long ago, Prince Rama, Princess Sita and Rama's brother Lakshmana came to a small island at the southern tip of India. Today it is called Rameshwaram. The tellings differ: some say this happened before Rama crossed the sea to Lanka, others say it was on the happy journey home. Either way, Rama wished to pray to Shiva here first.",
+      "mr": "फार पूर्वी, राजकुमार राम, सीता आणि रामाचा भाऊ लक्ष्मण भारताच्या अगदी दक्षिण टोकाला एका छोट्या बेटावर आले. आज त्याला रामेश्वरम म्हणतात. कथा वेगवेगळ्या आहेत: काही सांगतात हे राम समुद्र पार करून लंकेला जाण्यापूर्वी घडले, तर काही सांगतात आनंदाने घरी परतताना. काहीही असो, इथे आधी शिवाची प्रार्थना करावी, अशी रामाची इच्छा होती.",
+      "gu": "ઘણા સમય પહેલાં, રાજકુમાર રામ, સીતા અને રામના ભાઈ લક્ષ્મણ ભારતના છેક દક્ષિણ છેડે એક નાના ટાપુ પર આવ્યા. આજે તેને રામેશ્વરમ કહે છે. કથાઓ જુદી જુદી છે: કેટલીક કહે છે કે આ રામ દરિયો પાર કરીને લંકા જાય તે પહેલાં બન્યું, તો કેટલીક કહે છે આનંદથી ઘરે પાછા ફરતી વખતે. જે હોય તે, અહીં પહેલાં શિવની પ્રાર્થના કરવી, એવી રામની ઇચ્છા હતી.",
+      "ne": "धेरै पहिले, राजकुमार राम, सीता र रामका भाइ लक्ष्मण भारतको ठीक दक्षिणी छेउमा एउटा सानो टापुमा आइपुगे। आज त्यसलाई रामेश्वरम भनिन्छ। कथाहरू फरक छन्: कोही भन्छन् यो रामले समुद्र पार गरेर लङ्का जानुअघि भयो, कोही भन्छन् खुसीसाथ घर फर्कंदा। जे होस्, यहाँ पहिले शिवको प्रार्थना गर्ने रामको इच्छा थियो।"
+     }
+    },
+    {
+     "img": "c11-p2.jpg",
+     "alt": "On the island beach, the blue-skinned prince speaks kindly to Hanuman, a friendly monkey hero in a small gold crown and red waist cloth, who kneels with joined palms.",
+     "text": {
+      "en": "Rama turned to his loyal friend Hanuman. Please fly to Mount Kailash in the far Himalaya, he said, and bring a linga for our prayer. Come back before the special time for worship. Hanuman bowed his head. I will go at once, he said.",
+      "mr": "रामाने आपल्या निष्ठावान मित्र हनुमानाकडे पाहिले. तो म्हणाला, दूर हिमालयातल्या कैलास पर्वतावर उडून जा, आणि आपल्या पूजेसाठी एक लिंग घेऊन ये. पूजेची खास वेळ येण्याआधी परत ये. हनुमानाने मान झुकवली. मी लगेच जातो, तो म्हणाला.",
+      "gu": "રામે પોતાના વફાદાર મિત્ર હનુમાન તરફ જોયું. તેમણે કહ્યું, દૂર હિમાલયના કૈલાસ પર્વત પર ઊડીને જા, અને આપણી પૂજા માટે એક લિંગ લઈ આવ. પૂજાનો ખાસ સમય આવે તે પહેલાં પાછો આવજે. હનુમાને માથું નમાવ્યું. હું હમણાં જ જાઉં છું, તેમણે કહ્યું.",
+      "ne": "रामले आफ्ना वफादार साथी हनुमानतिर हेरे। उनले भने, टाढा हिमालयको कैलास पर्वतमा उडेर जाऊ, र हाम्रो पूजाका लागि एउटा लिङ्ग ल्याऊ। पूजाको विशेष समय आउनुअघि फर्किनू। हनुमानले शिर झुकाए। म अहिल्यै जान्छु, उनले भने।"
+     }
+    },
+    {
+     "img": "c11-p3.jpg",
+     "alt": "Hanuman flies joyfully through a bright blue sky above green hills and a winding river, one arm stretched forward, heading for snowy mountains.",
+     "text": {
+      "en": "Whoosh! Hanuman leapt into the sky. He flew north over rivers, forests and hills, quick as the wind. Far ahead, the snowy peaks of the Himalaya shone in the sun.",
+      "mr": "सुर्र! हनुमानाने आकाशात झेप घेतली. नद्या, जंगले, डोंगर ओलांडत तो वाऱ्याच्या वेगाने उत्तरेकडे उडाला. दूर पुढे हिमालयाची बर्फाळ शिखरे उन्हात चमकत होती.",
+      "gu": "સૂઉઉ! હનુમાને આકાશમાં છલાંગ મારી. નદીઓ, જંગલો ને ડુંગરો પાર કરતા તે પવનવેગે ઉત્તર તરફ ઊડ્યા. દૂર આગળ હિમાલયનાં બરફીલાં શિખરો તડકામાં ચમકતાં હતાં.",
+      "ne": "सर्र! हनुमान आकाशमा उफ्रिए। नदी, जङ्गल र पहाड नाघ्दै उनी हावाको गतिमा उत्तरतिर उडे। टाढा अगाडि हिमालयका हिउँले ढाकिएका चुचुरा घाममा टल्किरहेका थिए।"
+     }
+    },
+    {
+     "img": "c11-p4.jpg",
+     "alt": "The prince, the princess and the younger brother look up at the empty northern sky as the sun sinks, with a prayer place of flowers and a water pot ready on the sand.",
+     "text": {
+      "en": "On the shore, everything was ready: water, flowers and fresh leaves. The sun moved slowly across the sky. Rama shaded his eyes and looked north. No Hanuman. The special time for prayer was coming close.",
+      "mr": "किनाऱ्यावर सगळी तयारी झाली होती: पाणी, फुले आणि ताजी पाने. सूर्य हळूहळू आकाशात पुढे सरकत होता. रामाने डोळ्यांवर हात धरून उत्तरेकडे पाहिले. हनुमान दिसेना. पूजेची खास वेळ जवळ येत होती.",
+      "gu": "કિનારે બધી તૈયારી થઈ ગઈ હતી: પાણી, ફૂલ અને તાજાં પાન. સૂરજ ધીમે ધીમે આકાશમાં આગળ વધતો હતો. રામે આંખો પર હાથ રાખીને ઉત્તર તરફ જોયું. હનુમાન દેખાયા નહીં. પૂજાનો ખાસ સમય નજીક આવતો હતો.",
+      "ne": "किनारमा सबै तयारी भइसकेको थियो: पानी, फूल र ताजा पात। घाम बिस्तारै आकाशमा अघि बढ्दै थियो। रामले आँखामाथि हात राखेर उत्तरतिर हेरे। हनुमान देखिएनन्। पूजाको विशेष समय नजिकिँदै थियो।"
+     }
+    },
+    {
+     "img": "c11-p5.jpg",
+     "alt": "The princess kneels on the beach and shapes a small rounded linga out of wet sand, while the prince kneels beside her and the younger brother brings a brass pot of water.",
+     "text": {
+      "en": "Sita smiled. Let us not miss the time, she said. She knelt by the waves, scooped up the soft wet sand, and shaped a small, smooth linga with her own hands. Some tellings say Rama shaped it himself. Lakshmana brought water from the sea.",
+      "mr": "सीता हसली. आपण वेळ चुकवायला नको, ती म्हणाली. ती लाटांजवळ गुडघे टेकून बसली, मऊ ओली वाळू ओंजळीत घेतली, आणि स्वतःच्या हातांनी एक छोटे, गुळगुळीत लिंग घडवले. काही कथा सांगतात की ते रामाने स्वतः घडवले. लक्ष्मणाने समुद्रातून पाणी आणले.",
+      "gu": "સીતા હસ્યાં. આપણે સમય ચૂકવો નથી, તેમણે કહ્યું. તેઓ મોજાં પાસે ઘૂંટણિયે બેઠાં, નરમ ભીની રેતી ખોબામાં લીધી, અને પોતાના હાથે એક નાનું, લીસું લિંગ ઘડ્યું. કેટલીક કથાઓ કહે છે કે તે રામે જાતે ઘડ્યું હતું. લક્ષ્મણ દરિયામાંથી પાણી લાવ્યા.",
+      "ne": "सीता मुस्कुराइन्। हामीले समय गुमाउनु हुँदैन, उनले भनिन्। उनी छालछेउ घुँडा टेकेर बसिन्, नरम भिजेको बालुवा अञ्जुलीमा लिइन्, र आफ्नै हातले एउटा सानो, चिल्लो लिङ्ग बनाइन्। केही कथा भन्छन्, त्यो रामले आफैँ बनाएका थिए। लक्ष्मणले समुद्रबाट पानी ल्याए।"
+     }
+    },
+    {
+     "img": "c11-p6.jpg",
+     "alt": "At sunset the prince, princess and brother pray before the small sand linga with a lamp beside it, while Shiva appears above in a pillar of golden light, raising a hand in blessing.",
+     "text": {
+      "en": "Rama prayed before the little sand linga with all his love. Then Shiva appeared in a pillar of light and blessed it, and the soft sand became firm as stone. Shiva here is called Ramanathaswamy, which people explain as the Lord of Rama.",
+      "mr": "रामाने त्या छोट्या वाळूच्या लिंगापुढे मनापासून प्रार्थना केली. तेव्हा शिव प्रकाशाच्या स्तंभात प्रकट झाले आणि त्यांनी आशीर्वाद दिला, आणि ती मऊ वाळू दगडासारखी घट्ट झाली. इथे शिवाला रामनाथस्वामी म्हणतात, आणि लोक त्याचा अर्थ रामाचे स्वामी असा सांगतात.",
+      "gu": "રામે એ નાના રેતીના લિંગ સામે પૂરા પ્રેમથી પ્રાર્થના કરી. ત્યારે શિવ પ્રકાશના સ્તંભમાં પ્રગટ થયા અને આશીર્વાદ આપ્યા, અને એ નરમ રેતી પથ્થર જેવી મજબૂત થઈ ગઈ. અહીં શિવને રામનાથસ્વામી કહે છે, અને લોકો તેનો અર્થ રામના સ્વામી એવો સમજાવે છે.",
+      "ne": "रामले त्यो सानो बालुवाको लिङ्गअगाडि पूरा मायाले प्रार्थना गरे। त्यसपछि शिव उज्यालोको खम्बामा प्रकट भए र आशीर्वाद दिए, अनि त्यो नरम बालुवा ढुङ्गाजस्तै बलियो भयो। यहाँ शिवलाई रामनाथस्वामी भनिन्छ, र मानिसहरू त्यसको अर्थ रामका स्वामी भनेर बताउँछन्।"
+     }
+    },
+    {
+     "img": "c11-p7.jpg",
+     "alt": "Hanuman has landed on the beach holding a smooth dark linga and looks sadly at the sand linga already decorated with flowers, while the prince, princess and brother smile kindly at him.",
+     "text": {
+      "en": "Just then Hanuman landed on the sand, holding a beautiful linga from Kailash. He saw that the prayer was already done. His face fell and his tail drooped. I came too late, he thought. All my flying was for nothing.",
+      "mr": "तेवढ्यात हनुमान कैलासाहून आणलेले एक सुंदर लिंग घेऊन वाळूवर उतरला. पूजा आधीच झाली आहे, हे त्याने पाहिले. त्याचा चेहरा उतरला आणि शेपूट खाली झुकले. मला उशीर झाला, त्याला वाटले. माझे इतके उडणे वाया गेले.",
+      "gu": "એટલામાં હનુમાન કૈલાસથી લાવેલું એક સુંદર લિંગ લઈને રેતી પર ઊતર્યા. પૂજા તો થઈ ગઈ છે, તે તેમણે જોયું. તેમનો ચહેરો ઊતરી ગયો અને પૂંછડી નીચી નમી ગઈ. મને મોડું થયું, તેમને થયું. મારું આટલું ઊડવું નકામું ગયું.",
+      "ne": "त्यही बेला हनुमान कैलासबाट ल्याएको एउटा सुन्दर लिङ्ग बोकेर बालुवामा ओर्लिए। पूजा त भइसकेको रहेछ, उनले देखे। उनको अनुहार उदास भयो र पुच्छर झुक्यो। मलाई ढिलो भयो, उनले सोचे। मेरो यत्रो उडान खेर गयो।"
+     }
+    },
+    {
+     "img": "c11-p8.jpg",
+     "alt": "The prince rests a kind hand on Hanuman's shoulder and both smile, while the small sand linga and the dark linga stand side by side with flowers and a lamp.",
+     "text": {
+      "en": "Rama put a gentle hand on Hanuman's shoulder. Nothing you do with love is ever wasted, he said. Your linga will stay here too, and people will worship it first, before the sand one. Hanuman smiled again. To this day, the linga Hanuman brought is honoured first, and then the sand linga.",
+      "mr": "रामाने हनुमानाच्या खांद्यावर प्रेमाने हात ठेवला. प्रेमाने केलेले काहीच कधी वाया जात नाही, तो म्हणाला. तुझे लिंगही इथेच राहील, आणि लोक आधी त्याची पूजा करतील, वाळूच्या लिंगाच्याही आधी. हनुमान पुन्हा हसला. आजही हनुमानाने आणलेल्या लिंगाची आधी पूजा होते, आणि मग वाळूच्या लिंगाची.",
+      "gu": "રામે હનુમાનના ખભા પર પ્રેમથી હાથ મૂક્યો. પ્રેમથી કરેલું કંઈ પણ ક્યારેય નકામું જતું નથી, તેમણે કહ્યું. તારું લિંગ પણ અહીં જ રહેશે, અને લોકો પહેલાં તેની પૂજા કરશે, રેતીના લિંગની પણ પહેલાં. હનુમાન ફરી હસ્યા. આજે પણ હનુમાને લાવેલા લિંગની પહેલાં પૂજા થાય છે, અને પછી રેતીના લિંગની.",
+      "ne": "रामले हनुमानको काँधमा मायाले हात राखे। मायाले गरेको कुनै काम कहिल्यै खेर जाँदैन, उनले भने। तिम्रो लिङ्ग पनि यहीँ रहनेछ, र मानिसहरूले त्यसको पूजा पहिले गर्नेछन्, बालुवाको लिङ्गभन्दा पनि पहिले। हनुमान फेरि मुस्कुराए। आज पनि हनुमानले ल्याएको लिङ्गको पूजा पहिले हुन्छ, अनि बालुवाको लिङ्गको।"
+     }
+    },
+    {
+     "img": "c11-p9.jpg",
+     "alt": "Today, a family walks barefoot along a very long temple corridor lined with hundreds of carved stone pillars, under a ceiling painted with colourful lotus patterns.",
+     "text": {
+      "en": "Today, the Ramanathaswamy temple stands on Rameshwaram island in Tamil Nadu. Its corridors are among the longest of any Hindu temple, lined with well over a thousand carved stone pillars. Families walk them barefoot, looking up in wonder. Inside the temple there are also many holy wells, and pilgrims are splashed with water from each one.",
+      "mr": "आज तमिळनाडूमधील रामेश्वरम बेटावर रामनाथस्वामी मंदिर उभे आहे. त्याच्या ओवऱ्या कोणत्याही हिंदू मंदिरातील सर्वात लांब ओवऱ्यांपैकी आहेत, आणि त्यांच्या दोन्ही बाजूंना हजाराहून अधिक कोरीव दगडी खांब आहेत. कुटुंबे अनवाणी चालत, आश्चर्याने वर बघत जातात. मंदिराच्या आत अनेक पवित्र विहिरीही आहेत, आणि यात्रेकरूंवर प्रत्येक विहिरीचे पाणी शिंपडले जाते.",
+      "gu": "આજે તમિલનાડુના રામેશ્વરમ ટાપુ પર રામનાથસ્વામી મંદિર ઊભું છે. તેની પરસાળો કોઈ પણ હિંદુ મંદિરની સૌથી લાંબી પરસાળોમાંની છે, અને બંને બાજુ હજારથી વધુ કોતરેલા પથ્થરના થાંભલા છે. પરિવારો ઉઘાડા પગે ચાલતાં, નવાઈથી ઉપર જોતાં જાય છે. મંદિરની અંદર ઘણા પવિત્ર કૂવા પણ છે, અને યાત્રાળુઓ પર દરેક કૂવાનું પાણી છાંટવામાં આવે છે.",
+      "ne": "आज तमिलनाडुको रामेश्वरम टापुमा रामनाथस्वामी मन्दिर छ। यसका दलानहरू कुनै पनि हिन्दू मन्दिरका सबैभन्दा लामा दलानमध्ये पर्छन्, र दुवैतिर हजारभन्दा बढी कुँदिएका ढुङ्गे खम्बा छन्। परिवारहरू खाली खुट्टा हिँड्दै, अचम्म मानेर माथि हेर्दै जान्छन्। मन्दिरभित्र धेरै पवित्र इनार पनि छन्, र तीर्थयात्रीमाथि हरेक इनारको पानी छर्किन्छ।"
+     }
+    },
+    {
+     "img": "c11-p10.jpg",
+     "alt": "Early morning on a calm beach in front of a tall cream temple gateway tower, a father pours water over a laughing boy, a grandmother joins her palms to the rising sun and children splash.",
+     "text": {
+      "en": "Many pilgrims also bathe in the calm sea nearby, early in the morning, before they go in to pray. Rameshwaram reminds us of a kind king, a quick-thinking princess and a loyal friend whose hard work was not forgotten.",
+      "mr": "अनेक यात्रेकरू सकाळी लवकर, प्रार्थनेला आत जाण्याआधी, जवळच्या शांत समुद्रातही स्नान करतात. रामेश्वरम आपल्याला एका दयाळू राजाची, चटकन विचार करणाऱ्या राजकन्येची आणि एका निष्ठावान मित्राची आठवण करून देते, ज्याचे कष्ट विसरले गेले नाहीत.",
+      "gu": "ઘણા યાત્રાળુઓ વહેલી સવારે, પ્રાર્થના માટે અંદર જતાં પહેલાં, નજીકના શાંત દરિયામાં પણ સ્નાન કરે છે. રામેશ્વરમ આપણને એક દયાળુ રાજાની, ઝટ વિચારનારી રાજકુમારીની અને એક વફાદાર મિત્રની યાદ અપાવે છે, જેની મહેનત ભુલાઈ નહીં.",
+      "ne": "धेरै तीर्थयात्री बिहान सबेरै, प्रार्थना गर्न भित्र जानुअघि, नजिकैको शान्त समुद्रमा पनि नुहाउँछन्। रामेश्वरमले हामीलाई एक दयालु राजा, छिटो सोच्ने राजकुमारी र एक वफादार साथीको सम्झना गराउँछ, जसको मेहनत बिर्सिइएन।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "When Hanuman was late, Sita did not give up; she used what she had, simple sand, with love. Rama made sure Hanuman's hard work was honoured, so he did not feel his effort was wasted. Being kind to someone who feels they failed is a great gift.",
+    "mr": "हनुमानाला उशीर झाला तेव्हा सीतेने हार मानली नाही; जे होते, ती साधी वाळू, तिने प्रेमाने वापरली. रामाने हनुमानाच्या कष्टांचा मान राखला, म्हणजे आपले प्रयत्न वाया गेले असे त्याला वाटू नये. आपण हरलो असे वाटणाऱ्याशी प्रेमाने वागणे, ही मोठी भेट आहे.",
+    "gu": "હનુમાનને મોડું થયું ત્યારે સીતાએ હાર ન માની; જે હતું, એ સાદી રેતી, તેમણે પ્રેમથી વાપરી. રામે હનુમાનની મહેનતનું માન રાખ્યું, જેથી તેમને પોતાની મહેનત નકામી ગઈ એવું ન લાગે. પોતે નિષ્ફળ ગયા એવું લાગતું હોય તેની સાથે પ્રેમથી વર્તવું, એ મોટી ભેટ છે.",
+    "ne": "हनुमानलाई ढिलो हुँदा सीताले हार मानिनन्; जे थियो, त्यो साधारण बालुवा, उनले मायाले प्रयोग गरिन्। रामले हनुमानको मेहनतको सम्मान गरे, ताकि आफ्नो प्रयास खेर गयो भन्ने उनलाई नलागोस्। आफू असफल भएँ भन्ने लाग्ने व्यक्तिसँग मायालु व्यवहार गर्नु ठूलो उपहार हो।"
+   },
+   "wonder": {
+    "en": "Have you ever been too late for something? What could someone say to help you feel better?",
+    "mr": "तुला कधी कशासाठी उशीर झाला आहे का? तुला बरे वाटावे म्हणून कुणी काय म्हणू शकेल?",
+    "gu": "તને ક્યારેય કશા માટે મોડું થયું છે? તને સારું લાગે તે માટે કોઈ શું કહી શકે?",
+    "ne": "तिमीलाई कहिल्यै कुनै कुराका लागि ढिलो भएको छ? तिमीलाई राम्रो महसुस गराउन कसैले के भन्न सक्थ्यो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Grishneshwar: The Mother Who Forgave",
+    "mr": "घृष्णेश्वर: क्षमा करणारी आई",
+    "gu": "ઘૃષ્ણેશ્વર: માફ કરનારી માતા",
+    "ne": "घृष्णेश्वर: क्षमा गर्ने आमा"
+   },
+   "pages": [
+    {
+     "img": "c12-p1.jpg",
+     "alt": "In a village courtyard near rocky brown hills, a kind woman in a green sari shapes little clay lingas on a wooden plank, while her elder sister in a purple sari watches from the step.",
+     "text": {
+      "en": "Long ago, near the Devagiri hills in Maharashtra, two sisters lived together in one big family house. The younger one, Ghushma, loved Shiva very much. Every day she shaped little lingas out of clay with her own hands. Her elder sister, Sudeha, often sat and watched.",
+      "mr": "फार पूर्वी, महाराष्ट्रातील देवगिरी डोंगरांजवळ दोन बहिणी एकाच मोठ्या कुटुंबाच्या घरात राहत होत्या. धाकटी घुश्मा शिवाची मोठी भक्त होती. रोज ती स्वतःच्या हातांनी मातीची छोटी लिंगे घडवायची. तिची मोठी बहीण सुदेहा अनेकदा बसून पाहत असे.",
+      "gu": "ઘણા સમય પહેલાં, મહારાષ્ટ્રના દેવગિરિ ડુંગરો પાસે બે બહેનો એક જ મોટા પરિવારના ઘરમાં રહેતી હતી. નાની ઘુશ્મા શિવની મોટી ભક્ત હતી. રોજ તે પોતાના હાથે માટીનાં નાનાં લિંગ ઘડતી. તેની મોટી બહેન સુદેહા ઘણી વાર બેસીને જોયા કરતી.",
+      "ne": "धेरै पहिले, महाराष्ट्रको देवगिरि पहाडनजिक दुई दिदीबहिनी एउटै ठूलो परिवारको घरमा बस्थे। कान्छी घुश्मा शिवकी ठूली भक्त थिइन्। हरेक दिन उनी आफ्नै हातले माटोका साना लिङ्ग बनाउँथिन्। उनकी दिदी सुदेहा प्रायः बसेर हेर्थिन्।"
+     }
+    },
+    {
+     "img": "c12-p2.jpg",
+     "alt": "At sunrise the woman in the green sari kneels on stone steps at a calm lake among brown hills and gently lowers a small clay linga into the water, with a basket of more beside her.",
+     "text": {
+      "en": "Each morning Ghushma worshipped her clay lingas and then carried them to the lake. One by one she placed them gently in the water, praying softly. Many tellings say she made more than a hundred every single day.",
+      "mr": "रोज सकाळी घुश्मा आपल्या मातीच्या लिंगांची पूजा करायची आणि मग ती तलावावर घेऊन जायची. एकेक करून ती त्यांना हळुवारपणे पाण्यात सोडायची, आणि हळू आवाजात प्रार्थना करायची. अनेक कथा सांगतात की ती रोज शंभराहून अधिक लिंगे घडवायची.",
+      "gu": "રોજ સવારે ઘુશ્મા પોતાનાં માટીનાં લિંગની પૂજા કરતી અને પછી તેમને તળાવે લઈ જતી. એક પછી એક તે તેમને હળવેથી પાણીમાં મૂકતી, અને ધીમા અવાજે પ્રાર્થના કરતી. ઘણી કથાઓ કહે છે કે તે રોજ સોથી વધુ લિંગ ઘડતી.",
+      "ne": "हरेक बिहान घुश्मा आफ्ना माटोका लिङ्गको पूजा गर्थिन् र तिनलाई तालमा लैजान्थिन्। एकएक गरी उनी तिनलाई बिस्तारै पानीमा राख्थिन्, र मसिनो स्वरमा प्रार्थना गर्थिन्। धेरै कथा भन्छन्, उनी हरेक दिन सयभन्दा बढी लिङ्ग बनाउँथिन्।"
+     }
+    },
+    {
+     "img": "c12-p3.jpg",
+     "alt": "Inside the house, the woman in green holds a newborn baby boy, her elder sister in purple touches the baby's hand, and a bearded man in white joins his palms in thanks.",
+     "text": {
+      "en": "One day Shiva blessed Ghushma with a baby boy. The whole house was filled with joy. Her husband joined his palms in thanks, and at first Sudeha smiled and held the baby's tiny hand too.",
+      "mr": "एके दिवशी शिवाने घुश्मेला एका बाळाचा, एका मुलाचा आशीर्वाद दिला. सगळे घर आनंदाने भरून गेले. तिच्या पतीने कृतज्ञतेने हात जोडले, आणि सुरुवातीला सुदेहासुद्धा हसली आणि तिने बाळाचा इवलासा हात धरला.",
+      "gu": "એક દિવસ શિવે ઘુશ્માને એક બાળક, એક દીકરાના આશીર્વાદ આપ્યા. આખું ઘર આનંદથી ભરાઈ ગયું. તેના પતિએ આભારથી હાથ જોડ્યા, અને શરૂઆતમાં સુદેહા પણ હસી અને બાળકનો નાનકડો હાથ પકડ્યો.",
+      "ne": "एक दिन शिवले घुश्मालाई एउटा छोराको आशीर्वाद दिए। पूरै घर खुसीले भरियो। उनका श्रीमानले धन्यवादमा हात जोडे, र सुरुमा सुदेहा पनि मुस्कुराइन् र बच्चाको सानो हात समातिन्।"
+     }
+    },
+    {
+     "img": "c12-p4.jpg",
+     "alt": "In the courtyard a cheerful boy in a white kurta rolls a hoop while his mother in green claps, and in a doorway the elder sister in purple stands alone with folded arms, looking unhappy.",
+     "text": {
+      "en": "The boy grew up cheerful and kind, and everyone loved him. But slowly, a feeling began to grow inside Sudeha: jealousy. She did not talk about it with anyone, and a feeling we keep hidden can grow bigger and bigger.",
+      "mr": "मुलगा आनंदी आणि प्रेमळ होत मोठा झाला, आणि तो सगळ्यांचा लाडका होता. पण हळूहळू सुदेहाच्या मनात एक भावना वाढू लागली: मत्सर. तिने त्याबद्दल कुणाशीच बोलले नाही, आणि मनात लपवलेली भावना मोठी, आणखी मोठी होत जाऊ शकते.",
+      "gu": "દીકરો આનંદી અને પ્રેમાળ બનીને મોટો થયો, અને બધાંનો લાડકો હતો. પણ ધીમે ધીમે સુદેહાના મનમાં એક લાગણી વધવા લાગી: ઈર્ષ્યા. તેણે એ વિશે કોઈની સાથે વાત ન કરી, અને મનમાં છુપાવેલી લાગણી મોટી, વધુ મોટી થતી જઈ શકે છે.",
+      "ne": "छोरो हँसिलो र दयालु भएर हुर्कियो, र सबैले उसलाई माया गर्थे। तर बिस्तारै सुदेहाको मनमा एउटा भावना बढ्न थाल्यो: ईर्ष्या। उनले त्यसबारे कसैसँग कुरा गरिनन्, र मनमा लुकाएको भावना ठूलो, झन् ठूलो हुँदै जान सक्छ।"
+     }
+    },
+    {
+     "img": "c12-p5.jpg",
+     "alt": "At night under a big pale moon, the elder sister in purple sits alone on the courtyard step hugging her knees, her face troubled, beside a lamp that has gone out.",
+     "text": {
+      "en": "One night, Sudeha's jealousy made her do a terrible wrong, and the boy was lost in the lake. The stories tell no more than that, and neither will we.",
+      "mr": "एका रात्री, सुदेहाच्या मत्सराने तिच्या हातून एक भयंकर चूक घडली, आणि तो मुलगा तलावात हरवला. कथा यापेक्षा जास्त सांगत नाहीत, आणि आम्हीही सांगणार नाही.",
+      "gu": "એક રાતે, સુદેહાની ઈર્ષ્યાએ તેની પાસે એક ભયંકર ભૂલ કરાવી, અને એ દીકરો તળાવમાં ખોવાઈ ગયો. કથાઓ આથી વધુ કશું કહેતી નથી, અને અમે પણ નહીં કહીએ.",
+      "ne": "एक रात, सुदेहाको ईर्ष्याले उनीबाट एउटा भयानक गल्ती गरायो, र त्यो केटो तालमा हरायो। कथाहरू योभन्दा बढी केही भन्दैनन्, र हामी पनि भन्दैनौँ।"
+     }
+    },
+    {
+     "img": "c12-p6.jpg",
+     "alt": "In the morning, the woman in green sits calmly before a small home shrine with palms joined, her sister in purple kneels silently beside her, and the husband and neighbours look worried.",
+     "text": {
+      "en": "In the morning, everyone was crying and searching. But Ghushma sat down for her prayers, as she did every day. The One who gave me my son will look after him, she said quietly. Sudeha sat beside her, silent, unable to speak.",
+      "mr": "सकाळी सगळे रडत होते, शोधत होते. पण घुश्मा रोजच्याप्रमाणे प्रार्थनेला बसली. ज्याने मला माझा मुलगा दिला, तोच त्याची काळजी घेईल, ती शांतपणे म्हणाली. सुदेहा तिच्या शेजारी गप्प बसली होती, तिला काही बोलवेना.",
+      "gu": "સવારે બધાં રડતાં હતાં, શોધતાં હતાં. પણ ઘુશ્મા રોજની જેમ પ્રાર્થનામાં બેઠી. જેણે મને મારો દીકરો આપ્યો, તે જ તેનું ધ્યાન રાખશે, તેણે શાંતિથી કહ્યું. સુદેહા તેની બાજુમાં ચૂપચાપ બેઠી હતી, તેનાથી કશું બોલાતું નહોતું.",
+      "ne": "बिहान सबै रोइरहेका थिए, खोजिरहेका थिए। तर घुश्मा सधैँझैँ प्रार्थनामा बसिन्। जसले मलाई मेरो छोरो दिनुभयो, उहाँले नै उसको हेरचाह गर्नुहुनेछ, उनले शान्त भएर भनिन्। सुदेहा उनको छेउमा चुपचाप बसिन्, उनी केही बोल्न सकिनन्।"
+     }
+    },
+    {
+     "img": "c12-p7.jpg",
+     "alt": "At the calm lake among brown hills, the woman in green bends on the stone steps and gently lowers a small clay linga into the water, a basket of flowers and clay lingas beside her.",
+     "text": {
+      "en": "Then Ghushma carried her clay lingas to the lake, just as she did every morning. Her heart was heavy, but her hands were gentle. One by one, she placed them in the water and prayed.",
+      "mr": "मग घुश्मा रोजच्यासारखी आपली मातीची लिंगे घेऊन तलावावर गेली. तिचे मन जड होते, पण हात हळुवार होते. एकेक करून तिने ती पाण्यात सोडली आणि प्रार्थना केली.",
+      "gu": "પછી ઘુશ્મા રોજની જેમ પોતાનાં માટીનાં લિંગ લઈને તળાવે ગઈ. તેનું મન ભારે હતું, પણ હાથ હળવા હતા. એક પછી એક તેણે તેમને પાણીમાં મૂક્યાં અને પ્રાર્થના કરી.",
+      "ne": "त्यसपछि घुश्मा सधैँझैँ आफ्ना माटोका लिङ्ग बोकेर तालमा गइन्। उनको मन गह्रौँ थियो, तर हात कोमल थिए। एकएक गरी उनले तिनलाई पानीमा राखिन् र प्रार्थना गरिन्।"
+     }
+    },
+    {
+     "img": "c12-p8.jpg",
+     "alt": "The smiling boy in a white kurta walks up the stone steps out of the lake with open arms toward his kneeling mother in green, while Shiva glows above the water, raising a hand in blessing.",
+     "text": {
+      "en": "As she turned to go home, she heard a voice. Mother! There was her son, walking up the steps out of the lake, healthy and smiling! Behind him, in a glow of golden light, stood Shiva. He had brought the boy back to his mother.",
+      "mr": "ती घरी जायला वळली, तेवढ्यात तिला आवाज आला. आई! तिचा मुलगा तलावातून पायऱ्या चढत वर येत होता, सुखरूप आणि हसत! त्याच्या मागे सोनेरी प्रकाशात शिव उभे होते. त्यांनी त्या मुलाला त्याच्या आईकडे परत आणले होते.",
+      "gu": "તે ઘરે જવા વળી, ત્યાં જ તેને અવાજ સંભળાયો. મા! તેનો દીકરો તળાવમાંથી પગથિયાં ચડીને ઉપર આવતો હતો, સાજોસમો અને હસતો! તેની પાછળ સોનેરી પ્રકાશમાં શિવ ઊભા હતા. તેમણે દીકરાને તેની માતા પાસે પાછો લાવી આપ્યો હતો.",
+      "ne": "उनी घर जान फर्किँदै थिइन्, त्यही बेला एउटा आवाज सुनिन्। आमा! उनको छोरो तालबाट खुड्किला चढ्दै माथि आउँदै थियो, स्वस्थ र मुस्कुराउँदै! उसको पछाडि सुनौलो उज्यालोमा शिव उभिएका थिए। उनले छोरालाई आमाकहाँ फर्काइदिएका थिए।"
+     }
+    },
+    {
+     "img": "c12-p9.jpg",
+     "alt": "On the lake steps the woman in green, with her son at her side, gently holds the hands of her weeping sister in purple, while Shiva glows above the water and blesses them.",
+     "text": {
+      "en": "Shiva told Ghushma the truth about what Sudeha had done. But Ghushma folded her hands and said, Please forgive my sister. Sudeha wept and said sorry with all her heart, and the sisters held each other's hands. Then Ghushma asked Shiva to stay in that place forever, for everyone. He agreed, and he is called Ghushmeshwar, or Grishneshwar.",
+      "mr": "शिवाने घुश्मेला सुदेहाने काय केले होते ते खरे सांगितले. पण घुश्मेने हात जोडले आणि म्हणाली, कृपा करून माझ्या बहिणीला क्षमा करा. सुदेहा रडली आणि तिने मनापासून क्षमा मागितली, आणि दोघी बहिणींनी एकमेकींचे हात धरले. मग घुश्मेने शिवाला सगळ्यांसाठी त्या ठिकाणी कायम राहण्याची विनंती केली. त्यांनी ती मान्य केली, आणि त्यांना घुश्मेश्वर किंवा घृष्णेश्वर म्हणतात.",
+      "gu": "શિવે ઘુશ્માને સુદેહાએ શું કર્યું હતું તેનું સત્ય કહ્યું. પણ ઘુશ્માએ હાથ જોડ્યા અને કહ્યું, કૃપા કરીને મારી બહેનને માફ કરો. સુદેહા રડી પડી અને દિલથી માફી માગી, અને બંને બહેનોએ એકબીજાના હાથ પકડ્યા. પછી ઘુશ્માએ શિવને બધાં માટે એ જગ્યાએ હંમેશ માટે રહેવાની વિનંતી કરી. તેમણે તે સ્વીકારી, અને તેમને ઘુશ્મેશ્વર કે ઘૃષ્ણેશ્વર કહે છે.",
+      "ne": "शिवले घुश्मालाई सुदेहाले के गरेकी थिइन् भन्ने सत्य बताए। तर घुश्माले हात जोडिन् र भनिन्, कृपया मेरी दिदीलाई क्षमा गर्नुहोस्। सुदेहा रोइन् र मनैदेखि माफी मागिन्, अनि दुवै दिदीबहिनीले एकअर्काको हात समाते। त्यसपछि घुश्माले शिवलाई सबैका लागि त्यो ठाउँमा सधैँ बस्न बिन्ती गरिन्। उनले स्वीकारे, र उनलाई घुश्मेश्वर वा घृष्णेश्वर भनिन्छ।"
+     }
+    },
+    {
+     "img": "c12-p10.jpg",
+     "alt": "Today, families walk into the courtyard of an old temple of deep red carved stone with a stone bull facing it, and caves carved into a brown hillside can be seen behind.",
+     "text": {
+      "en": "Today the Grishneshwar temple, of deep red carved stone, stands in the village of Verul, about a kilometre and a half from the famous Ellora caves. The temple we see was rebuilt in the 1700s by Queen Ahilyabai Holkar, the same queen who rebuilt the temple in Kashi. It is counted as the last of the twelve Jyotirlingas, and with it our journey to all twelve is complete.",
+      "mr": "आज गडद लाल कोरीव दगडाचे घृष्णेश्वर मंदिर वेरूळ गावात, प्रसिद्ध वेरूळ लेण्यांपासून सुमारे दीड किलोमीटरवर उभे आहे. आज दिसणारे मंदिर १७०० च्या दशकात राणी अहिल्याबाई होळकर यांनी पुन्हा बांधले, त्याच राणीने काशीचे मंदिरही पुन्हा बांधले. हे बारा ज्योतिर्लिंगांपैकी शेवटचे मानले जाते, आणि त्याबरोबर आपला बाराही ज्योतिर्लिंगांचा प्रवास पूर्ण होतो.",
+      "gu": "આજે ઘેરા લાલ કોતરેલા પથ્થરનું ઘૃષ્ણેશ્વર મંદિર વેરુળ ગામમાં, પ્રખ્યાત ઇલોરાની ગુફાઓથી આશરે દોઢ કિલોમીટર દૂર ઊભું છે. આજે દેખાતું મંદિર ૧૭૦૦ના દાયકામાં રાણી અહલ્યાબાઈ હોલકરે ફરી બંધાવ્યું હતું, એ જ રાણીએ કાશીનું મંદિર પણ ફરી બંધાવ્યું હતું. તે બાર જ્યોતિર્લિંગમાં છેલ્લું ગણાય છે, અને તેની સાથે આપણી બારેય જ્યોતિર્લિંગની યાત્રા પૂરી થાય છે.",
+      "ne": "आज गाढा रातो कुँदिएको ढुङ्गाको घृष्णेश्वर मन्दिर वेरुळ गाउँमा, प्रसिद्ध एलोरा गुफाबाट करिब डेढ किलोमिटर टाढा छ। आज देखिने मन्दिर १७०० को दशकमा रानी अहिल्याबाई होल्करले फेरि बनाउनुभएको हो, उहाँले नै काशीको मन्दिर पनि फेरि बनाउनुभएको थियो। यसलाई बाह्र ज्योतिर्लिङ्गमध्ये अन्तिम मानिन्छ, र यससँगै हाम्रो बाह्रै ज्योतिर्लिङ्गको यात्रा पूरा हुन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jealousy is a feeling everyone has sometimes. It grows when we hide it, and gets smaller when we talk about it with someone we trust. Ghushma trusted Shiva even on her saddest day, and then did something very hard and very strong: she forgave.",
+    "mr": "मत्सर ही भावना प्रत्येकाला कधी ना कधी वाटते. आपण ती लपवली की ती वाढते, आणि विश्वासाच्या माणसाशी बोललो की ती कमी होते. घुश्मेने तिच्या सगळ्यात दुःखाच्या दिवशीही शिवावर विश्वास ठेवला, आणि मग एक खूप कठीण आणि खूप धैर्याचे काम केले: तिने क्षमा केली.",
+    "gu": "ઈર્ષ્યા એવી લાગણી છે જે દરેકને ક્યારેક થાય છે. આપણે તેને છુપાવીએ ત્યારે તે વધે છે, અને ભરોસાના માણસ સાથે વાત કરીએ ત્યારે ઓછી થાય છે. ઘુશ્માએ પોતાના સૌથી દુઃખના દિવસે પણ શિવ પર ભરોસો રાખ્યો, અને પછી એક બહુ અઘરું અને બહુ હિંમતભર્યું કામ કર્યું: તેણે માફ કર્યું.",
+    "ne": "ईर्ष्या सबैलाई कहिलेकाहीँ लाग्ने भावना हो। हामीले लुकायौँ भने त्यो बढ्छ, र भरोसाको मान्छेसँग कुरा गर्‍यौँ भने सानो हुन्छ। घुश्माले आफ्नो सबैभन्दा दुःखको दिनमा पनि शिवमा भरोसा राखिन्, र त्यसपछि एउटा निकै गाह्रो र निकै साहसी काम गरिन्: उनले क्षमा गरिन्।"
+   },
+   "wonder": {
+    "en": "Have you ever felt jealous of someone? Who is a person you could talk to when you feel that way?",
+    "mr": "तुला कधी कुणाचा हेवा वाटला आहे का? असे वाटेल तेव्हा तू कुणाशी बोलू शकशील?",
+    "gu": "તને ક્યારેય કોઈની ઈર્ષ્યા થઈ છે? એવું લાગે ત્યારે તું કોની સાથે વાત કરી શકે?",
+    "ne": "तिमीलाई कहिल्यै कसैसँग ईर्ष्या लागेको छ? त्यस्तो लाग्दा तिमी कोसँग कुरा गर्न सक्छौ?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.jyotirlinga = s; })();
