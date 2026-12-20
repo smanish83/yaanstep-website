@@ -4,7 +4,7 @@ window.YD_ORDER = ['en','mr','gu','ne'];
 window.YD_RELIGIONS = { hindu: ['Hindu','हिंदू','હિંદુ','हिन्दू'], buddhist: ['Buddhist','बौद्ध','બૌદ્ધ','बौद्ध'], christian: ['Christian','ख्रिस्ती','ખ્રિસ્તી','इसाई'] };
 window.YD_SHELVES = [
  { name: ['The great epics','महाकाव्ये','મહાકાવ્યો','महाकाव्यहरू'], stories: [
-   { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana', r:'hindu', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
+   { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana Lakshmana Bharata Dasharatha Kaikeyi Guha Ravana bridge squirrel promise sandals golden deer', r:'hindu', id:'rama', cover:'assets/diya/rama/c2-p7.jpg', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
    { k:'Hastinapur Pandava Kurukshetra Mahabharata', r:'hindu', n:['The Five Brothers (Mahabharat)','महाभारत','મહાભારત','महाभारत'] },
    { k:'Krishna Arjuna Kurukshetra Gita Bhagavad Mahabharata chariot Sanjaya Vyasa calm mind duty kindness', r:'hindu', id:'gita', cover:'assets/diya/gita/c1-p2.jpg', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] } ] },
  { name: ['Gods and goddesses','देव आणि देवी','દેવ અને દેવી','देवी-देवता'], stories: [
