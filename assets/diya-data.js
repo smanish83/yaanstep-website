@@ -55,7 +55,7 @@ window.YD_SHELVES = [
    { k:'Buddha Siddhartha palace four sights Bodh Gaya enlightenment', r:'buddhist', n:["Siddhartha Leaves the Palace", "सिद्धार्थ राजवाडा सोडतो", "સિદ્ધાર્થ મહેલ છોડે છે", "सिद्धार्थले दरबार छोड्छन्"] },
    { k:'Jataka tale Buddha banyan deer king kindness animals', r:'buddhist', n:["The Banyan Deer (a Jataka tale)", "वटमृग (जातक कथा)", "વટમૃગ (જાતક કથા)", "न्यग्रोध मृग (जातक कथा)"] } ] },
  { name: ['Stories of the Sikh Gurus','शीख गुरूंच्या गोष्टी','શીખ ગુરુઓની વાર્તાઓ','सिख गुरुहरूका कथा'], stories: [
-   { k:'Sikh Guru Nanak Sacha Sauda true bargain feeding hungry Punjab', r:'sikh', n:["Guru Nanak and the True Bargain", "गुरू नानक आणि खरा सौदा", "ગુરુ નાનક અને સાચો સોદો", "गुरु नानक र साँचो सौदा"] },
+   { k:'Sikh Guru Nanak Sacha Sauda true bargain feeding hungry Punjab langar seva Nanaki', r:'sikh', id:'truebargain', cover:'assets/diya/truebargain/c1-p9.jpg', n:["Guru Nanak and the True Bargain", "गुरू नानक आणि खरा सौदा", "ગુરુ નાનક અને સાચો સોદો", "गुरु नानक र साँचो सौदा"] },
    { k:'Sikh langar free kitchen Golden Temple Amritsar seva equality', r:'sikh', n:["The Langar: One Kitchen for Everyone", "लंगर: सगळ्यांसाठी एकच स्वयंपाकघर", "લંગર: સૌ માટે એક રસોડું", "लङ्गर: सबैका लागि एउटै भान्सा"] },
    { k:'Sikh Bhai Kanhaiya water wounded everyone seva Guru Gobind Singh', r:'sikh', n:["Bhai Kanhaiya, Who Gave Water to All", "सगळ्यांना पाणी देणारे भाई कन्हैया", "સૌને પાણી પાનાર ભાઈ કન્હૈયા", "सबैलाई पानी दिने भाइ कन्हैया"] } ] },
  { name: ['Jain stories','जैन गोष्टी','જૈન વાર્તાઓ','जैन कथाहरू'], stories: [
