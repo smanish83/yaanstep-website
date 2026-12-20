@@ -44,7 +44,8 @@ window.YD_SHELVES = [
    { k:'Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke', r:'christian', id:'lostsheep', cover:'assets/diya/lostsheep/c2-p5.jpg', n:['The Lost Sheep','हरवलेलं मेंढरू','ખોવાયેલું ઘેટું','हराएको भेडा'] } ] },
  { name: ['Stories from Islam','इस्लाममधल्या गोष्टी','ઇસ્લામની વાર્તાઓ','इस्लामका कथाहरू'], stories: [
    { k:'Islam Muslim Prophet Muhammad hadith thirsty dog well shoe camel garden Madinah Medina kindness animals mercy donkey', r:'muslim', id:'kindanimals', cover:'assets/diya/kindanimals/c1-p9.jpg', n:['Kindness to Animals','प्राण्यांवर दया','પ્રાણીઓ પર દયા','जनावरप्रति दया'] },
-   { k:'Islam Muslim Ramadan Ramzan Eid al-Fitr fasting roza sehri suhoor iftar dates moon mosque Eidi sheer khurma sharing neighbours', r:'muslim', id:'ramadan', cover:'assets/diya/ramadan/c1-p1.jpg', n:['Ramadan and Eid','रमजान आणि ईद','રમઝાન અને ઈદ','रमजान र ईद'] } ] }
+   { k:'Islam Muslim Ramadan Ramzan Eid al-Fitr fasting roza sehri suhoor iftar dates moon mosque Eidi sheer khurma sharing neighbours', r:'muslim', id:'ramadan', cover:'assets/diya/ramadan/c1-p1.jpg', n:['Ramadan and Eid','रमजान आणि ईद','રમઝાન અને ઈદ','रमजान र ईद'] },
+   { k:'Islam Muslim Hajj Haj Makkah Mecca Kaaba Zamzam Hajar Safa Marwa Mina Arafat pilgrimage pilgrim white clothes equal journey', r:'muslim', id:'hajj', cover:'assets/diya/hajj/c2-p1.jpg', n:['The Journey to Makkah (Hajj)','मक्केची यात्रा (हज)','મક્કાની યાત્રા (હજ)','मक्काको यात्रा (हज)'] } ] }
 ];
 window.YD_FESTIVALS = [
  { d:'2026-12-23', r:'hindu', story:'datta', n:['Datta Jayanti','दत्त जयंती','દત્ત જયંતી','दत्त जयन्ती'], b:['Families remember the birth of Datta.','या दिवशी दत्तांच्या जन्माची आठवण केली जाते.','આ દિવસે દત્તના જન્મને યાદ કરવામાં આવે છે.','यस दिन दत्तको जन्मको सम्झना गरिन्छ।'] },
