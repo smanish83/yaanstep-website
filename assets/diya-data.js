@@ -19,7 +19,7 @@ window.YD_SHELVES = [
    { k:'Jejuri Pune Maharashtra Malhar Martand Bhairav Mani Malla turmeric bhandara Champa Shashthi', r:'hindu', id:'khandoba', cover:'assets/diya/khandoba/c4-p5.jpg', n:['Khandoba of Jejuri','जेजुरीचा खंडोबा','જેજુરીના ખંડોબા','जेजुरीका खण्डोबा'] },
    { k:'Tirupati Tirumala Venkateswara Andhra Pradesh', r:'hindu', id:'balaji', cover:'assets/diya/balaji/c6-p2.jpg', n:['Balaji of the Seven Hills','तिरुपती बालाजी','તિરુપતિ બાલાજી','तिरुपति बालाजी'] },
    { k:'Tuljapur Dharashiv Maharashtra Navratri Taleju Nepal', r:'hindu', id:'bhavani', cover:'assets/diya/bhavani/c2-p3.jpg', n:['Tulja Bhavani, the Mother Who Protects','तुळजाभवानी','તુળજા ભવાની','तुलजा भवानी'] },
-   { k:'Janakpur Nepal Mithila Ramayan', r:'hindu', n:['Sita of Janakpur','जनकपूरची सीता','જનકપુરની સીતા','जनकपुरकी सीता'] } ] },
+   { k:'Janakpur Nepal Mithila Ramayan Janaki Janaka Rama bow Vivah Panchami Ayodhya', r:'hindu', id:'sita', cover:'assets/diya/sita/c2-p5.jpg', n:['Sita of Janakpur','जनकपूरची सीता','જનકપુરની સીતા','जनकपुरकी सीता'] } ] },
  { name: ['Saints and teachers','संत आणि गुरू','સંતો અને ગુરુ','सन्त र गुरु'], stories: [
    { k:'Pandharpur Vitthal Vithoba Wari Maharashtra', r:'hindu', id:'pundalik', cover:'assets/diya/pundalik/c2-p4.jpg', n:['Pundalik and the Brick','भक्त पुंडलिक','ભક્ત પુંડલિક','भक्त पुण्डलिक'] },
    { k:'Alandi Paithan Nevasa Maharashtra Mauli Wari Jnaneshwar', r:'hindu', id:'dnyaneshwar', cover:'assets/diya/dnyaneshwar/c3-p3.jpg', n:['Dnyaneshwar','संत ज्ञानेश्वर','સંત જ્ઞાનેશ્વર','सन्त ज्ञानेश्वर'] },
