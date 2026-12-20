@@ -13,6 +13,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **4.1.0** (19 Dec 2026): Home page shows two apps that are coming soon: Yaanstep Naad (mantras, chants and calm music) and Yaanstep Wonder ("What if?" questions). Both are working names.
 - **4.0.0** (19 Dec 2026): New home page (design 1, "Picture cards", approved by Manish): a headline with one button, a picture card for each app, and three short points for parents. Headings use the Baloo 2 font, stored on this site. New "For parents" page. The menu no longer shows the Team page; the page is now "Who we are" and shows the two co-founders. The AI team section and the AI notes are hidden, not removed, by switches in assets/site-config.js (decided by Manish).
 - **3.2.0** (18 Dec 2026): Yaanstep Diya and Yaanstep Akshar are open from the home page and the menu as early previews.
 - **3.1.4** (18 Dec 2026): Team page: fuller introduction for Rusha Shrestha; the AI agent Lucas Bennett is now Project Coordinator.

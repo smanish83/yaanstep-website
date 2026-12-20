@@ -41,3 +41,8 @@
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .fan>div.tiles,.pcards .im.tiles{background:linear-gradient(150deg,#DFF3E4,#BFE5C8)}
 .fan>div.tiles.ak,.pcards .im.tiles.ak{background:linear-gradient(150deg,#E3E8FA,#BFC9F0)}
+.pcards.soon{grid-template-columns:repeat(2,1fr)}.pcards.soon li{box-shadow:none;border:1.5px dashed var(--line)}.pcards.soon .im{height:130px}
+.pcards .im.tiles.nd{background:linear-gradient(150deg,#FFF1D2,#FFD98F)}.pcards .im.tiles.nd span{color:#8A4B00;font-family:system-ui,"Noto Sans Devanagari","Segoe UI Symbol",sans-serif}
+.pcards .im.tiles.wn{background:linear-gradient(150deg,#F3E4FA,#D9BDF0)}.pcards .im.tiles.wn span{color:#6A2FA0}
+.pcards.soon .chip{background:var(--tint);color:var(--ink)}
+@media (max-width:720px){.pcards.soon{grid-template-columns:1fr}}
