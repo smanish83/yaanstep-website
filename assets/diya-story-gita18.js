@@ -253,6 +253,250 @@
     "gu": "આ અઠવાડિયે તું કરવાનો હોય એવી કોઈ વાતનો વિચાર કર, જેમ કે પરીક્ષા કે રમત. તે કેવું થશે તેની ચિંતા કર્યા વગર તું તારું શ્રેષ્ઠ કેવી રીતે કરી શકે?",
     "ne": "यो हप्ता तिमीले गर्ने कुनै कुराबारे सोच, जस्तै परीक्षा वा खेल। त्यो कस्तो हुन्छ भन्ने चिन्ता नगरी तिमी आफ्नो सक्दो राम्रो कसरी गर्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 3: The Way of Action",
+    "mr": "अध्याय ३: कर्माचा मार्ग",
+    "gu": "અધ્યાય ૩: કર્મનો માર્ગ",
+    "ne": "अध्याय ३: कर्मको बाटो"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "In the golden chariot with white horses, Arjuna turns to blue Krishna with a puzzled face and both palms up, asking a question, while Krishna smiles patiently.",
+     "text": {
+      "en": "Arjuna was puzzled. Krishna, he said, you say a calm and wise mind is best. Then why should I act at all? Why not just sit quietly? Krishna smiled. This chapter is his answer: Karma Yoga, the way of action.",
+      "mr": "अर्जुन गोंधळला. कृष्णा, तो म्हणाला, तू म्हणतोस शांत आणि ज्ञानी मन सर्वोत्तम. मग मी काही करावेच कशाला? नुसते शांत का बसू नये? कृष्ण हसला. हा अध्याय म्हणजे त्याचे उत्तर: कर्मयोग, कर्माचा मार्ग.",
+      "gu": "અર્જુન મૂંઝાયો. કૃષ્ણ, તેણે કહ્યું, તમે કહો છો શાંત અને જ્ઞાની મન શ્રેષ્ઠ છે. તો મારે કંઈ કરવું જ શા માટે? બસ શાંત કેમ ન બેસું? કૃષ્ણ હસ્યા. આ અધ્યાય એટલે તેમનો જવાબ: કર્મયોગ, કર્મનો માર્ગ.",
+      "ne": "अर्जुन अलमलमा परे। कृष्ण, उनले भने, तपाईं शान्त र ज्ञानी मन सबैभन्दा राम्रो भन्नुहुन्छ। त्यसो भए म किन केही गरूँ? चुपचाप किन नबसूँ? कृष्ण मुस्कुराए। यो अध्याय उनको उत्तर हो: कर्मयोग, कर्मको बाटो।"
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "A bright morning where everything is busy: the sun rising, a river flowing, bees at flowers, ants carrying crumbs, a squirrel with a nut, and a boy on a porch breathing in the fresh air.",
+     "text": {
+      "en": "No one can stay without doing anything, not even for a moment, Krishna said. Even when you sit still, you are breathing. The sun rises, rivers flow, bees gather honey and ants carry food. The whole world is always at work.",
+      "mr": "कोणीही क्षणभरसुद्धा काहीही न करता राहू शकत नाही, कृष्ण म्हणाला. तू स्थिर बसलास तरी श्वास घेत असतोसच. सूर्य उगवतो, नद्या वाहतात, मधमाश्या मध गोळा करतात आणि मुंग्या अन्न वाहतात. सारे जग सतत काम करत असते.",
+      "gu": "કોઈ પણ એક પળ માટે પણ કંઈ કર્યા વગર રહી શકતું નથી, કૃષ્ણે કહ્યું. તું સ્થિર બેસે તોય શ્વાસ તો લે જ છે. સૂરજ ઊગે છે, નદીઓ વહે છે, મધમાખીઓ મધ ભેગું કરે છે અને કીડીઓ ખોરાક ઊંચકે છે. આખું જગત હંમેશાં કામ કરતું રહે છે.",
+      "ne": "कोही पनि एक क्षणका लागि पनि केही नगरी बस्न सक्दैन, कृष्णले भने। तिमी स्थिर बसे पनि सास त फेरिरहेकै हुन्छौ। घाम उदाउँछ, नदी बग्छन्, मौरीले मह जम्मा गर्छन् र कमिलाले खाना बोक्छन्। सारा संसार सधैँ काममा लागिरहन्छ।"
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "In a warm family kitchen, parents and children cook together, and a girl places the first small plate of food and a lit lamp before a small home shrine as a thank-you.",
+     "text": {
+      "en": "So act, Krishna said, but do your work as an offering, not just for yourself. When a family cooks a meal with love and first offers a little with thanks, the cooking becomes more than cooking. Work done with a giving heart is called yajna.",
+      "mr": "म्हणून कर्म कर, कृष्ण म्हणाला, पण तुझे काम फक्त स्वतःसाठी नव्हे, तर अर्पण म्हणून कर. एखादे कुटुंब प्रेमाने जेवण बनवते आणि आधी थोडे कृतज्ञतेने अर्पण करते, तेव्हा स्वयंपाक हा फक्त स्वयंपाक राहत नाही. देण्याच्या भावनेने केलेल्या कामाला यज्ञ म्हणतात.",
+      "gu": "એટલે કર્મ કર, કૃષ્ણે કહ્યું, પણ તારું કામ ફક્ત પોતાના માટે નહીં, અર્પણ તરીકે કર. કોઈ પરિવાર પ્રેમથી ભોજન બનાવે અને પહેલાં થોડું આભારથી અર્પણ કરે, ત્યારે રસોઈ ફક્ત રસોઈ નથી રહેતી. આપવાની ભાવનાથી કરેલા કામને યજ્ઞ કહે છે.",
+      "ne": "त्यसैले कर्म गर, कृष्णले भने, तर आफ्नो काम आफ्नै लागि मात्र होइन, अर्पणका रूपमा गर। कुनै परिवारले मायाले खाना पकाएर पहिले अलिकति धन्यवादसहित चढाउँदा पकाउनु केवल पकाउनु मात्र रहँदैन। दिने भावले गरिएको कामलाई यज्ञ भनिन्छ।"
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "A round landscape shows a circle of giving: rain clouds water fields, fields grow golden grain, a village family eats a meal, and the children plant and water a young tree.",
+     "text": {
+      "en": "The world is like a circle of giving, Krishna said. Rain feeds the fields, the fields feed the people, and the people care for the earth and give thanks. When each one gives, everyone is cared for.",
+      "mr": "जग हे देण्याच्या एका वर्तुळासारखे आहे, कृष्ण म्हणाला. पाऊस शेतांना पोसतो, शेते माणसांना पोसतात, आणि माणसे पृथ्वीची काळजी घेतात आणि कृतज्ञता व्यक्त करतात. प्रत्येक जण देतो, तेव्हा सगळ्यांची काळजी घेतली जाते.",
+      "gu": "જગત આપવાના એક ચક્ર જેવું છે, કૃષ્ણે કહ્યું. વરસાદ ખેતરોને પોષે છે, ખેતરો લોકોને પોષે છે, અને લોકો ધરતીની સંભાળ રાખે છે અને આભાર માને છે. દરેક જણ આપે, ત્યારે સૌની સંભાળ લેવાય છે.",
+      "ne": "संसार दिने एउटा चक्रजस्तै हो, कृष्णले भने। पानीले खेतलाई पोस्छ, खेतले मानिसलाई पोस्छ, र मानिसले धरतीको हेरचाह गर्छन् र धन्यवाद दिन्छन्। हरेकले दिँदा सबैको हेरचाह हुन्छ।"
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "In a palace garden, a wise old king with a grey beard and simple crown kneels to plant a sapling with his gardeners, smiling, while courtiers and children watch and help.",
+     "text": {
+      "en": "Long ago there was a wise king named Janaka, Krishna said. He knew a great deal, yet he did not stop working. He looked after his people with his own hands, calmly, without wanting praise. Wisdom and good work go together.",
+      "mr": "फार पूर्वी जनक नावाचा एक ज्ञानी राजा होता, कृष्ण म्हणाला. त्याला खूप ज्ञान होते, तरीही त्याने काम करणे थांबवले नाही. स्तुतीची अपेक्षा न ठेवता, शांतपणे, तो स्वतःच्या हातांनी आपल्या प्रजेची काळजी घ्यायचा. ज्ञान आणि चांगले काम सोबतच चालतात.",
+      "gu": "ઘણા સમય પહેલાં જનક નામના એક જ્ઞાની રાજા હતા, કૃષ્ણે કહ્યું. તેમને ઘણું જ્ઞાન હતું, છતાં તેમણે કામ કરવાનું છોડ્યું નહીં. વખાણની ઇચ્છા વગર, શાંતિથી, તેઓ પોતાના હાથે પ્રજાની સંભાળ રાખતા. જ્ઞાન અને સારું કામ સાથે જ ચાલે છે.",
+      "ne": "धेरै पहिले जनक नामका एक ज्ञानी राजा थिए, कृष्णले भने। उनीसँग धेरै ज्ञान थियो, तैपनि उनले काम गर्न छाडेनन्। प्रशंसा नचाही, शान्त भएर, उनी आफ्नै हातले प्रजाको हेरचाह गर्थे। ज्ञान र असल काम सँगै हिँड्छन्।"
+     }
+    },
+    {
+     "img": "c3-p6.jpg",
+     "alt": "In a living room, a girl neatly puts away shoes and folds a blanket while three younger children copy her, a toddler carrying one sock very seriously, and a parent smiles from the doorway.",
+     "text": {
+      "en": "People copy what they see others do, Krishna said, especially those they look up to. When a big sister tidies up, the little ones tidy too. So do good work, and you will set a good example for others.",
+      "mr": "लोक इतरांना जे करताना पाहतात, त्याचे अनुकरण करतात, कृष्ण म्हणाला, विशेषतः ज्यांच्याकडे ते आदराने पाहतात त्यांचे. मोठी ताई आवराआवर करते, तेव्हा लहानगेही आवरतात. म्हणून चांगले काम कर, म्हणजे तू इतरांसाठी चांगला आदर्श ठरशील.",
+      "gu": "લોકો બીજાને જે કરતા જુએ, તેનું અનુકરણ કરે છે, કૃષ્ણે કહ્યું, ખાસ કરીને જેમને તેઓ આદરથી જુએ તેમનું. મોટી બહેન બધું ગોઠવે, ત્યારે નાનાં પણ ગોઠવે છે. એટલે સારું કામ કર, તો તું બીજાં માટે સારો દાખલો બનીશ.",
+      "ne": "मानिसहरूले अरूले गरेको देखेको कुराको नक्कल गर्छन्, कृष्णले भने, खासगरी जसलाई उनीहरू आदरले हेर्छन्। ठूली दिदीले मिलाउँदा साना भाइबहिनीले पनि मिलाउँछन्। त्यसैले असल काम गर, तिमी अरूका लागि राम्रो उदाहरण बन्नेछौ।"
+     }
+    },
+    {
+     "img": "c3-p7.jpg",
+     "alt": "Blue Krishna cheerfully gives water to the white chariot horses from a bucket and pats one, while Arjuna watches from the golden chariot in surprise.",
+     "text": {
+      "en": "Look at me, Krishna said with a smile. There is nothing in the world I need, and nothing I must get. Yet I keep working, even caring for these horses. If I stopped, others would stop too.",
+      "mr": "माझ्याकडे पाहा, कृष्ण हसत म्हणाला. जगात मला कशाचीच गरज नाही, आणि मला काहीही मिळवायचे नाही. तरीही मी काम करत राहतो, अगदी या घोड्यांचीसुद्धा काळजी घेतो. मी थांबलो, तर इतरही थांबतील.",
+      "gu": "મને જો, કૃષ્ણે હસીને કહ્યું. જગતમાં મારે કશાની જરૂર નથી, અને મારે કશું મેળવવાનું નથી. છતાં હું કામ કરતો રહું છું, આ ઘોડાઓની પણ સંભાળ રાખું છું. હું અટકું, તો બીજા પણ અટકી જાય.",
+      "ne": "मलाई हेर, कृष्णले मुस्कुराउँदै भने। संसारमा मलाई केही चाहिँदैन, र मैले केही पाउनु छैन। तैपनि म काम गरिरहन्छु, यी घोडाको पनि हेरचाह गर्छु। म रोकिएँ भने अरू पनि रोकिनेछन्।"
+     }
+    },
+    {
+     "img": "c3-p8.jpg",
+     "alt": "In the chariot at late afternoon, Arjuna sits thinking hard with his chin in his hand, and blue Krishna nods with a finger raised, ready to explain.",
+     "text": {
+      "en": "Arjuna thought hard. Then he asked a big question. Krishna, what pushes people to do wrong things, even when they do not want to? It is as if something forces them.",
+      "mr": "अर्जुनाने खूप विचार केला. मग त्याने एक मोठा प्रश्न विचारला. कृष्णा, माणसांना नको असतानाही चुकीच्या गोष्टी करायला काय भाग पाडते? जणू काही तरी त्यांना जबरदस्तीने ढकलते.",
+      "gu": "અર્જુને ઘણો વિચાર કર્યો. પછી તેણે એક મોટો પ્રશ્ન પૂછ્યો. કૃષ્ણ, લોકોને ઇચ્છા ન હોય તોય ખોટું કરવા શું ધકેલે છે? જાણે કંઈક તેમને બળજબરીથી ખેંચે છે.",
+      "ne": "अर्जुनले धेरै सोचे। अनि उनले एउटा ठूलो प्रश्न सोधे। कृष्ण, मानिसलाई नचाहँदा पनि नराम्रो काम गर्न केले धकेल्छ? मानौँ केहीले उनीहरूलाई बलजफ्ती गराउँछ।"
+     }
+    },
+    {
+     "img": "c3-p9.jpg",
+     "alt": "A dusty round mirror is wiped with a cloth to show a smiling child's face, and beside it a little lamp's bright flame is half hidden by a curl of smoke that is blowing away.",
+     "text": {
+      "en": "It is wanting too much, Krishna said, the kind of wanting that turns into anger when we do not get our way. It hides our good sense, like dust hides a mirror or smoke hides a flame. Wipe away the dust, and you can see clearly again.",
+      "mr": "अतिहव्यास, कृष्ण म्हणाला, असा हव्यास जो मनासारखे झाले नाही की रागात बदलतो. तो आपली चांगली बुद्धी झाकून टाकतो, जशी धूळ आरसा झाकते किंवा धूर ज्योत झाकतो. धूळ पुसून टाक, म्हणजे तुला पुन्हा स्पष्ट दिसेल.",
+      "gu": "વધુ પડતી ઇચ્છા, કૃષ્ણે કહ્યું, એવી ઇચ્છા જે આપણું ધાર્યું ન થાય ત્યારે ગુસ્સામાં બદલાઈ જાય. તે આપણી સારી સમજને ઢાંકી દે છે, જેમ ધૂળ અરીસાને કે ધુમાડો જ્યોતને ઢાંકે. ધૂળ લૂછી નાખ, તો તને ફરી ચોખ્ખું દેખાશે.",
+      "ne": "धेरै चाहना, कृष्णले भने, यस्तो चाहना जुन आफूले चाहेको नहुँदा रिसमा बदलिन्छ। यसले हाम्रो असल बुद्धि ढाकिदिन्छ, जसरी धुलोले ऐना वा धुवाँले ज्योति ढाक्छ। धुलो पुछिदेऊ, अनि फेरि सफा देख्नेछौ।"
+     }
+    },
+    {
+     "img": "c3-p10.jpg",
+     "alt": "Today in a toy shop, a boy stamps his foot red-faced for a toy, and beside him the same boy kneels with his mother, eyes closed, taking a big slow breath and calming down.",
+     "text": {
+      "en": "Today: have you ever wanted something so much that you got angry? That is the feeling Krishna spoke about. A slow, deep breath can wipe the dust from your mind. Then you can choose what to do, instead of letting the feeling choose for you.",
+      "mr": "आज: तुला कधी एखादी गोष्ट इतकी हवीशी वाटली आहे का, की तुला राग आला? कृष्ण त्याच भावनेबद्दल बोलला. एक संथ, खोल श्वास तुझ्या मनावरची धूळ पुसू शकतो. मग ती भावना तुझ्यासाठी निवड करण्याऐवजी, काय करायचे ते तू स्वतः निवडू शकतोस.",
+      "gu": "આજે: તને ક્યારેય કશું એટલું જોઈતું હતું કે તને ગુસ્સો આવી ગયો? કૃષ્ણ એ જ લાગણીની વાત કરતા હતા. એક ધીમો, ઊંડો શ્વાસ તારા મનની ધૂળ લૂછી શકે છે. પછી લાગણી તારા માટે પસંદગી કરે તેના બદલે, શું કરવું તે તું જાતે પસંદ કરી શકે.",
+      "ne": "आज: तिमीलाई कहिल्यै कुनै कुरा यति धेरै चाहियो कि रिस उठ्यो? कृष्णले त्यही भावनाबारे भनेका थिए। एउटा बिस्तारै लिइएको गहिरो सासले तिम्रो मनको धुलो पुछ्न सक्छ। अनि त्यो भावनाले तिम्रो लागि छान्नुको सट्टा, के गर्ने तिमी आफैँ छान्न सक्छौ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Everyone acts, all the time, so the question is how. Krishna's way is to do your work well, as a gift rather than only for yourself, and to set a good example. When wanting too much turns into anger, pause and breathe.",
+    "mr": "प्रत्येक जण सतत कर्म करतच असतो, म्हणून प्रश्न आहे ते कसे करावे. कृष्णाचा मार्ग म्हणजे तुझे काम चांगले करणे, फक्त स्वतःसाठी नव्हे तर भेट म्हणून, आणि चांगला आदर्श घालून देणे. अतिहव्यासाचे रागात रूपांतर होऊ लागले, की थांब आणि श्वास घे.",
+    "gu": "દરેક જણ હંમેશાં કર્મ કરે જ છે, એટલે પ્રશ્ન એ છે કે કેવી રીતે. કૃષ્ણનો માર્ગ એટલે તારું કામ સારી રીતે કરવું, ફક્ત પોતાના માટે નહીં પણ ભેટ તરીકે, અને સારો દાખલો બેસાડવો. વધુ પડતી ઇચ્છા ગુસ્સામાં બદલાવા લાગે, ત્યારે થોભ અને શ્વાસ લે.",
+    "ne": "सबैले सधैँ कर्म गरिरहेकै हुन्छन्, त्यसैले प्रश्न कसरी भन्ने हो। कृष्णको बाटो भनेको आफ्नो काम राम्रोसँग गर्नु हो, आफ्नै लागि मात्र नभई उपहारका रूपमा, र राम्रो उदाहरण बसाल्नु हो। धेरै चाहना रिसमा बदलिन थाल्दा, रोकिऊ र सास फेर।"
+   },
+   "wonder": {
+    "en": "Who in your family or school do you copy without even noticing? Who might be copying you?",
+    "mr": "तुझ्या कुटुंबात किंवा शाळेत तू लक्षात न येताच कुणाचे अनुकरण करतोस? तुझे अनुकरण कोण करत असेल?",
+    "gu": "તારા પરિવારમાં કે શાળામાં તું ધ્યાન બહાર જ કોનું અનુકરણ કરે છે? તારું અનુકરણ કોણ કરતું હશે?",
+    "ne": "तिम्रो परिवार वा विद्यालयमा तिमी थाहै नपाई कसको नक्कल गर्छौ? तिम्रो नक्कल को गर्दै होला?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 4: The Lamp of Knowing",
+    "mr": "अध्याय ४: ज्ञानाचा दिवा",
+    "gu": "અધ્યાય ૪: જ્ઞાનનો દીવો",
+    "ne": "अध्याय ४: ज्ञानको दियो"
+   },
+   "pages": [
+    {
+     "img": "c4-p1.jpg",
+     "alt": "A glowing sun shines a soft beam on an ancient sage under a tree, who teaches a young king, who teaches a small prince, all sitting in a row down a hillside by a river.",
+     "text": {
+      "en": "This teaching is very old, Krishna told Arjuna. Long, long ago I gave it to the sun, and from there it passed from teacher to student, from wise kings to young princes. Over time it was forgotten. Today I am giving it to you, because you are my friend.",
+      "mr": "ही शिकवण फार जुनी आहे, कृष्णाने अर्जुनाला सांगितले. फार फार पूर्वी मी ती सूर्याला दिली, आणि तिथून ती गुरूकडून शिष्याकडे, ज्ञानी राजांकडून तरुण राजकुमारांकडे गेली. काळाच्या ओघात ती विसरली गेली. आज मी ती तुला देत आहे, कारण तू माझा मित्र आहेस.",
+      "gu": "આ ઉપદેશ બહુ જૂનો છે, કૃષ્ણે અર્જુનને કહ્યું. ઘણા ઘણા સમય પહેલાં મેં તે સૂર્યને આપ્યો, અને ત્યાંથી તે ગુરુથી શિષ્ય પાસે, જ્ઞાની રાજાઓથી યુવાન રાજકુમારો પાસે ગયો. સમય જતાં તે ભુલાઈ ગયો. આજે હું તે તને આપું છું, કારણ કે તું મારો મિત્ર છે.",
+      "ne": "यो शिक्षा धेरै पुरानो हो, कृष्णले अर्जुनलाई भने। धेरै धेरै पहिले मैले यो सूर्यलाई दिएँ, र त्यहाँबाट यो गुरुबाट शिष्यमा, ज्ञानी राजाबाट युवा राजकुमारमा सर्दै गयो। समयसँगै यो बिर्सियो। आज म यो तिमीलाई दिँदैछु, किनकि तिमी मेरो साथी हौ।"
+     }
+    },
+    {
+     "img": "c4-p2.jpg",
+     "alt": "In the golden chariot, Arjuna scratches his head with a puzzled, curious face as he looks at blue Krishna, who laughs softly with a knowing smile.",
+     "text": {
+      "en": "Arjuna scratched his head. But Krishna, he said, you were born only a few years ago, and the sun is ancient. How could you have taught it? Krishna laughed softly. You and I have both been born many times, he said. I remember all of them; you do not.",
+      "mr": "अर्जुनाने डोके खाजवले. पण कृष्णा, तो म्हणाला, तुझा जन्म तर काही वर्षांपूर्वीच झाला, आणि सूर्य तर फार प्राचीन आहे. मग तू त्याला कसे शिकवलेस? कृष्ण हळूच हसला. तुझे आणि माझे, दोघांचेही अनेक जन्म झाले आहेत, तो म्हणाला. मला ते सगळे आठवतात; तुला नाही.",
+      "gu": "અર્જુને માથું ખંજવાળ્યું. પણ કૃષ્ણ, તેણે કહ્યું, તમારો જન્મ તો થોડાં વર્ષ પહેલાં જ થયો, અને સૂર્ય તો બહુ પ્રાચીન છે. તો તમે તેને કેવી રીતે શીખવ્યું? કૃષ્ણ ધીમેથી હસ્યા. તારા અને મારા, બંનેના ઘણા જન્મ થયા છે, તેમણે કહ્યું. મને તે બધા યાદ છે; તને નથી.",
+      "ne": "अर्जुनले टाउको कन्याए। तर कृष्ण, उनले भने, तपाईंको जन्म त केही वर्षअघि मात्र भयो, र सूर्य त धेरै पुरानो हो। तपाईंले उसलाई कसरी सिकाउनुभयो? कृष्ण बिस्तारै हाँसे। तिम्रो र मेरो, दुवैको धेरै पटक जन्म भएको छ, उनले भने। मलाई ती सबै सम्झना छ; तिमीलाई छैन।"
+     }
+    },
+    {
+     "img": "c4-p3.jpg",
+     "alt": "A grey, gloomy valley with wilted plants and sad people is touched by a soft warm golden light from the sky, and where it reaches, flowers open, trees turn green and people smile.",
+     "text": {
+      "en": "Then Krishna said something very famous. Whenever goodness grows weak in the world and wrong grows strong, I come again, he said, age after age, to protect the good and to set things right. Like a dawn after a long night, goodness always returns.",
+      "mr": "मग कृष्णाने एक फार प्रसिद्ध गोष्ट सांगितली. जेव्हा जेव्हा जगात चांगुलपणा दुबळा होतो आणि वाईट बलवान होते, तो म्हणाला, तेव्हा तेव्हा मी युगानुयुगे पुन्हा येतो, सज्जनांचे रक्षण करायला आणि सगळे पुन्हा नीट करायला. दीर्घ रात्रीनंतरच्या पहाटेसारखा, चांगुलपणा नेहमी परत येतो.",
+      "gu": "પછી કૃષ્ણે એક બહુ પ્રખ્યાત વાત કહી. જ્યારે જ્યારે જગતમાં સારપ નબળી પડે અને ખોટું બળવાન બને, તેમણે કહ્યું, ત્યારે ત્યારે હું યુગે યુગે ફરી આવું છું, સારા લોકોની રક્ષા કરવા અને બધું ફરી ઠીક કરવા. લાંબી રાત પછીની સવારની જેમ, સારપ હંમેશાં પાછી આવે છે.",
+      "ne": "त्यसपछि कृष्णले एउटा धेरै प्रसिद्ध कुरा भने। जब जब संसारमा भलाइ कमजोर हुन्छ र खराबी बलियो हुन्छ, उनले भने, तब तब म युगयुगमा फेरि आउँछु, असलको रक्षा गर्न र सबै फेरि ठीक पार्न। लामो रातपछिको बिहानीझैँ, भलाइ सधैँ फर्किन्छ।"
+     }
+    },
+    {
+     "img": "c4-p4.jpg",
+     "alt": "Under a big tree, a potter shapes a clay pot on his wheel with calm, happy concentration, with finished pots drying in the sun, while a little girl watches and a cat naps.",
+     "text": {
+      "en": "The wise do their work, Krishna said, but they are not tied up in knots by it. Like a potter happily shaping a pot, they give it their full care, then let it go. They do not worry about praise or blame. Their hands are busy, but their hearts are free.",
+      "mr": "ज्ञानी लोक आपले काम करतात, कृष्ण म्हणाला, पण त्यात गुंतून गाठी बांधून घेत नाहीत. आनंदाने मडके घडवणाऱ्या कुंभारासारखे, ते कामाला पूर्ण लक्ष देतात, आणि मग ते सोडून देतात. स्तुती किंवा दोषाची ते चिंता करत नाहीत. त्यांचे हात कामात असतात, पण मन मोकळे असते.",
+      "gu": "જ્ઞાની લોકો પોતાનું કામ કરે છે, કૃષ્ણે કહ્યું, પણ તેમાં ગૂંચવાઈને ગાંઠો નથી બાંધતા. આનંદથી માટલું ઘડતા કુંભારની જેમ, તેઓ કામને પૂરું ધ્યાન આપે છે, અને પછી તેને છોડી દે છે. તેઓ વખાણ કે દોષની ચિંતા નથી કરતા. તેમના હાથ કામમાં હોય છે, પણ મન મુક્ત હોય છે.",
+      "ne": "ज्ञानीहरूले आफ्नो काम गर्छन्, कृष्णले भने, तर त्यसमा अल्झिएर गाँठो पार्दैनन्। खुसीसाथ घैँटो बनाउने कुमालेझैँ, उनीहरू काममा पूरा ध्यान दिन्छन्, अनि त्यसलाई छोडिदिन्छन्। उनीहरू प्रशंसा वा दोषको चिन्ता गर्दैनन्। उनीहरूका हात काममा हुन्छन्, तर मन मुक्त हुन्छ।"
+     }
+    },
+    {
+     "img": "c4-p5.jpg",
+     "alt": "In a village scene, a girl shares her lunch with a friend, a boy studies a palm-leaf book under a tree, an old man breathes slowly with eyes closed, a woman gives grain to a traveller, and a child feeds a cow.",
+     "text": {
+      "en": "There are many ways to make an offering, Krishna said. Some share their food. Some give their time to study. Some quietly calm their breath. Some care for animals and guests. Every good thing done with a giving heart is an offering.",
+      "mr": "अर्पण करण्याचे अनेक मार्ग आहेत, कृष्ण म्हणाला. कुणी आपले अन्न वाटून देतात. कुणी अभ्यासाला वेळ देतात. कुणी शांतपणे आपला श्वास संथ करतात. कुणी प्राण्यांची आणि पाहुण्यांची काळजी घेतात. देण्याच्या भावनेने केलेली प्रत्येक चांगली गोष्ट म्हणजे अर्पणच.",
+      "gu": "અર્પણ કરવાના ઘણા માર્ગ છે, કૃષ્ણે કહ્યું. કોઈ પોતાનો ખોરાક વહેંચે છે. કોઈ અભ્યાસને સમય આપે છે. કોઈ શાંતિથી પોતાનો શ્વાસ ધીમો કરે છે. કોઈ પ્રાણીઓ અને મહેમાનોની સંભાળ રાખે છે. આપવાની ભાવનાથી કરેલી દરેક સારી વાત અર્પણ જ છે.",
+      "ne": "अर्पण गर्ने धेरै तरिका छन्, कृष्णले भने। कोही आफ्नो खाना बाँड्छन्। कोही अध्ययनमा समय दिन्छन्। कोही चुपचाप आफ्नो सास शान्त पार्छन्। कोही जनावर र पाहुनाको हेरचाह गर्छन्। दिने भावले गरिएको हरेक असल काम अर्पण नै हो।"
+     }
+    },
+    {
+     "img": "c4-p6.jpg",
+     "alt": "Under a big banyan tree, a young student bows and sits before a kind old teacher with a white beard, asking a question with folded hands, while other children listen on the grass.",
+     "text": {
+      "en": "How do we learn this wisdom? Find a wise teacher, Krishna said. Go to them humbly, serve them, and ask your questions. A good teacher will gladly show you the way, just as a lamp lights another lamp.",
+      "mr": "हे ज्ञान आपण कसे शिकायचे? एखादा ज्ञानी गुरू शोध, कृष्ण म्हणाला. नम्रपणे त्यांच्याकडे जा, त्यांची सेवा कर, आणि तुझे प्रश्न विचार. एक दिवा दुसरा दिवा लावतो, तसा चांगला गुरू आनंदाने तुला मार्ग दाखवेल.",
+      "gu": "આ જ્ઞાન આપણે કેવી રીતે શીખીએ? કોઈ જ્ઞાની ગુરુ શોધ, કૃષ્ણે કહ્યું. નમ્રતાથી તેમની પાસે જા, તેમની સેવા કર, અને તારા પ્રશ્નો પૂછ. જેમ એક દીવો બીજો દીવો પ્રગટાવે, તેમ સારા ગુરુ આનંદથી તને રસ્તો બતાવશે.",
+      "ne": "यो ज्ञान हामी कसरी सिक्छौँ? कुनै ज्ञानी गुरु खोज, कृष्णले भने। नम्र भएर उहाँकहाँ जाऊ, सेवा गर, र आफ्ना प्रश्न सोध। एउटा दियोले अर्को दियो बालेझैँ, असल गुरुले खुसीसाथ तिमीलाई बाटो देखाउनुहुनेछ।"
+     }
+    },
+    {
+     "img": "c4-p7.jpg",
+     "alt": "A sturdy wooden boat with a family inside glides across a rough grey river toward a sunny green shore, a child pointing ahead with a smile.",
+     "text": {
+      "en": "Knowledge is like a strong boat, Krishna said. Even if your troubles feel as wide as a stormy river, wisdom can carry you safely across to the calm, sunny shore.",
+      "mr": "ज्ञान हे एका मजबूत नावेसारखे आहे, कृष्ण म्हणाला. तुझ्या अडचणी वादळी नदीइतक्या मोठ्या वाटल्या, तरी ज्ञान तुला सुखरूप पलीकडे, शांत आणि उन्हाळलेल्या किनाऱ्यावर पोहोचवू शकते.",
+      "gu": "જ્ઞાન એક મજબૂત હોડી જેવું છે, કૃષ્ણે કહ્યું. તારી મુશ્કેલીઓ તોફાની નદી જેટલી પહોળી લાગે, તોય જ્ઞાન તને સલામત રીતે પેલે પાર, શાંત અને તડકાવાળા કિનારે લઈ જઈ શકે છે.",
+      "ne": "ज्ञान बलियो डुङ्गाजस्तै हो, कृष्णले भने। तिम्रा समस्या आँधीबेहरी चलेको नदीजत्तिकै फराकिला लागे पनि, ज्ञानले तिमीलाई सुरक्षित रूपमा पारि, शान्त र घमाइलो किनारमा पुर्‍याउन सक्छ।"
+     }
+    },
+    {
+     "img": "c4-p8.jpg",
+     "alt": "In a dark cluttered attic, a girl holds up a small lit oil lamp whose warm light fills the whole room, chasing away the shadows and showing a cosy space and a sleeping cat.",
+     "text": {
+      "en": "And knowledge is like a lamp in a dark room, Krishna said. All the shadows of confusion and mistakes disappear when the light comes. You do not have to fight the darkness. You only need to light the lamp.",
+      "mr": "आणि ज्ञान हे अंधाऱ्या खोलीतल्या दिव्यासारखे आहे, कृष्ण म्हणाला. प्रकाश आला की गोंधळ आणि चुकांच्या सगळ्या सावल्या नाहीशा होतात. अंधाराशी लढायची गरज नसते. फक्त दिवा लावायचा असतो.",
+      "gu": "અને જ્ઞાન અંધારા ઓરડામાંના દીવા જેવું છે, કૃષ્ણે કહ્યું. પ્રકાશ આવે ત્યારે મૂંઝવણ અને ભૂલોના બધા પડછાયા ગાયબ થઈ જાય છે. અંધારા સામે લડવાની જરૂર નથી. બસ દીવો પ્રગટાવવાનો છે.",
+      "ne": "अनि ज्ञान अँध्यारो कोठाको दियोजस्तै हो, कृष्णले भने। उज्यालो आउनासाथ अलमल र गल्तीका सबै छायाँ हराउँछन्। अँध्यारोसँग लड्नु पर्दैन। केवल दियो बाल्नु पर्छ।"
+     }
+    },
+    {
+     "img": "c4-p9.jpg",
+     "alt": "Arjuna stands tall in the golden chariot with a clear, confident, peaceful face, his bow resting calmly on his shoulder, while blue Krishna smiles proudly beside him.",
+     "text": {
+      "en": "So cut away your doubt with the sword of knowledge, Krishna said, and stand up. Arjuna rose to his feet. His face was clearer now, and his heart was lighter. He still had questions, but he was no longer lost.",
+      "mr": "म्हणून ज्ञानाच्या तलवारीने तुझी शंका कापून टाक, कृष्ण म्हणाला, आणि उभा राहा. अर्जुन उभा राहिला. त्याचा चेहरा आता अधिक स्पष्ट होता, आणि मन हलके झाले होते. त्याला अजून प्रश्न होते, पण तो आता हरवलेला नव्हता.",
+      "gu": "એટલે જ્ઞાનની તલવારથી તારી શંકા કાપી નાખ, કૃષ્ણે કહ્યું, અને ઊભો થા. અર્જુન ઊભો થયો. તેનો ચહેરો હવે વધુ સ્પષ્ટ હતો, અને મન હળવું થયું હતું. તેને હજી પ્રશ્નો હતા, પણ તે હવે ભટકેલો નહોતો.",
+      "ne": "त्यसैले ज्ञानको तरबारले आफ्नो शङ्का काटिदेऊ, कृष्णले भने, र उठ। अर्जुन उठे। उनको अनुहार अब अझ स्पष्ट थियो, र मन हलुका भएको थियो। उनीसँग अझै प्रश्न थिए, तर उनी अब हराएका थिएनन्।"
+     }
+    },
+    {
+     "img": "c4-p10.jpg",
+     "alt": "Today in a bright classroom, a shy boy raises his hand to ask a question and his kind teacher kneels beside his desk to explain, as his face lights up with understanding.",
+     "text": {
+      "en": "Today: asking questions is how the lamp of knowing gets lit. Arjuna asked and asked, and Krishna never minded. When you do not understand something at school or at home, put up your hand and ask. That is how wisdom passes from one person to the next.",
+      "mr": "आज: प्रश्न विचारले की ज्ञानाचा दिवा पेटतो. अर्जुन पुन्हा पुन्हा विचारत राहिला, आणि कृष्णाला त्याचे कधीच वाईट वाटले नाही. शाळेत किंवा घरी काही समजले नाही, तर हात वर कर आणि विचार. असेच ज्ञान एकाकडून दुसऱ्याकडे जाते.",
+      "gu": "આજે: પ્રશ્નો પૂછવાથી જ જ્ઞાનનો દીવો પ્રગટે છે. અર્જુન ફરી ફરી પૂછતો રહ્યો, અને કૃષ્ણને ક્યારેય ખોટું ન લાગ્યું. શાળામાં કે ઘરે કંઈ ન સમજાય, તો હાથ ઊંચો કર અને પૂછ. આ રીતે જ જ્ઞાન એકથી બીજા સુધી પહોંચે છે.",
+      "ne": "आज: प्रश्न सोध्दा नै ज्ञानको दियो बल्छ। अर्जुनले फेरि फेरि सोधिरहे, र कृष्णलाई कहिल्यै नराम्रो लागेन। विद्यालय वा घरमा केही नबुझे हात उठाऊ र सोध। यसरी नै ज्ञान एकजनाबाट अर्कोमा पुग्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Goodness always returns, like dawn after night. Do your work with care and let your heart stay free. Learn by asking a good teacher, and remember that knowledge is like a boat across rough water and a lamp in a dark room.",
+    "mr": "रात्रीनंतर पहाट येते तसा चांगुलपणा नेहमी परत येतो. तुझे काम काळजीपूर्वक कर आणि मन मोकळे ठेव. चांगल्या गुरूला विचारून शिक, आणि लक्षात ठेव की ज्ञान हे खवळलेल्या पाण्यातली नाव आणि अंधाऱ्या खोलीतला दिवा आहे.",
+    "gu": "રાત પછી સવાર આવે તેમ સારપ હંમેશાં પાછી આવે છે. તારું કામ કાળજીથી કર અને મન મુક્ત રાખ. સારા ગુરુને પૂછીને શીખ, અને યાદ રાખ કે જ્ઞાન તોફાની પાણીમાં હોડી અને અંધારા ઓરડામાં દીવો છે.",
+    "ne": "रातपछि बिहानी आएझैँ भलाइ सधैँ फर्किन्छ। आफ्नो काम ध्यान दिएर गर र मन मुक्त राख। असल गुरुसँग सोधेर सिक, र सम्झ कि ज्ञान उर्लिएको पानीमा डुङ्गा र अँध्यारो कोठामा दियो हो।"
+   },
+   "wonder": {
+    "en": "What is one question you have been wondering about? Who could you ask?",
+    "mr": "तुझ्या मनात घोळत असलेला एखादा प्रश्न कोणता? तो तू कुणाला विचारू शकशील?",
+    "gu": "તારા મનમાં ઘોળાતો કોઈ એક પ્રશ્ન કયો છે? તે તું કોને પૂછી શકે?",
+    "ne": "तिम्रो मनमा घुमिरहेको कुनै एउटा प्रश्न के हो? त्यो तिमी कसलाई सोध्न सक्छौ?"
+   }
   }
  ],
  "complete": false
