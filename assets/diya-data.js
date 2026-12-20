@@ -36,11 +36,13 @@ window.YD_SHELVES = [
    { k:'Guwahati Assam', r:'hindu', n:['Kamakhya, Mother on the Blue Hill','कामाख्या','કામાખ્યા','कामाख्या'] },
    { k:'Almora Uttarakhand', r:'hindu', n:['Kasar Devi, the Quiet Hill','कसार देवी','કસાર દેવી','कसार देवी'] },
    { k:'Kathmandu Nepal Shiva', r:'hindu', n:['Pashupatinath, Lord of All Living Things','पशुपतिनाथ','પશુપતિનાથ','पशुपतिनाथ'] },
-   { k:'Mustang Nepal Vishnu', r:'hindu', n:['Muktinath, the Temple in the Mountains','मुक्तिनाथ','મુક્તિનાથ','मुक्तिनाथ'] } ] }
+   { k:'Mustang Nepal Vishnu', r:'hindu', n:['Muktinath, the Temple in the Mountains','मुक्तिनाथ','મુક્તિનાથ','मुक्तिनाथ'] } ] },
+ { name: ['Stories of Jesus','येशूच्या गोष्टी','ઈસુની વાર્તાઓ','येशूका कथाहरू'], stories: [
+   { k:'Christmas Jesus Mary Joseph Bethlehem Nazareth Bible nativity star shepherds wise men', r:'christian', id:'christmas', cover:'assets/diya/christmas/c2-p5.jpg', n:['The First Christmas','पहिला नाताळ','પહેલી નાતાલ','पहिलो क्रिसमस'] } ] }
 ];
 window.YD_FESTIVALS = [
  { d:'2026-12-23', r:'hindu', story:'datta', n:['Datta Jayanti','दत्त जयंती','દત્ત જયંતી','दत्त जयन्ती'], b:['Families remember the birth of Datta.','या दिवशी दत्तांच्या जन्माची आठवण केली जाते.','આ દિવસે દત્તના જન્મને યાદ કરવામાં આવે છે.','यस दिन दत्तको जन्मको सम्झना गरिन्छ।'] },
- { d:'2026-12-25', r:'christian', n:['Christmas','नाताळ','નાતાલ','क्रिसमस'], b:['Christians celebrate the birth of Jesus.','ख्रिस्ती लोक येशूच्या जन्माचा उत्सव साजरा करतात.','ખ્રિસ્તી લોકો ઈસુના જન્મનો ઉત્સવ ઉજવે છે.','इसाईहरू येशूको जन्मको उत्सव मनाउँछन्।'] },
+ { d:'2026-12-25', r:'christian', story:'christmas', n:['Christmas','नाताळ','નાતાલ','क्रिसमस'], b:['Christians celebrate the birth of Jesus.','ख्रिस्ती लोक येशूच्या जन्माचा उत्सव साजरा करतात.','ખ્રિસ્તી લોકો ઈસુના જન્મનો ઉત્સવ ઉજવે છે.','इसाईहरू येशूको जन्मको उत्सव मनाउँछन्।'] },
  { d:'2027-01-15', r:'hindu', n:['Makar Sankranti (Uttarayan)','मकर संक्रांत','મકરસંક્રાંતિ (ઉત્તરાયણ)','माघे संक्रान्ति'], b:['The sun begins its journey north. People fly kites and share sesame sweets.','सूर्याचा उत्तरेकडे प्रवास सुरू होतो. लोक तिळगूळ वाटतात आणि पतंग उडवतात.','સૂર્ય ઉત્તર તરફ જવા લાગે છે. લોકો પતંગ ચગાવે છે અને તલની મીઠાઈ વહેંચે છે.','सूर्य उत्तरतिर लाग्न थाल्छ। मानिसहरू तिलको लड्डु खान्छन्।'] },
  { d:'2027-03-06', r:'hindu', n:['Maha Shivaratri','महाशिवरात्री','મહાશિવરાત્રી','महाशिवरात्रि'], b:['A night of prayer to Shiva.','भगवान शंकराच्या पूजेची रात्र.','ભગવાન શિવની પૂજાની રાત.','भगवान शिवको पूजा गर्ने रात।'] },
  { d:'2027-03-22', r:'hindu', story:'prahlad', n:['Holi','होळी','હોળી','होली'], b:['The festival of colours. It remembers how the child Prahlad was kept safe.','रंगांचा सण. बाळ प्रल्हाद सुरक्षित राहिला याची आठवण.','રંગોનો તહેવાર. બાળ પ્રહલાદ સલામત રહ્યો તેની યાદ.','रङहरूको चाड। बालक प्रह्लाद सुरक्षित रहेको सम्झना।'] },
