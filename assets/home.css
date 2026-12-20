@@ -1,0 +1,43 @@
+/* Home page, design 1 "Picture cards" (approved by Manish, 19 Dec 2026). Uses the theme colours from style.css. */
+.wrap{max-width:68rem}
+.h-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:2.25rem;align-items:center;padding:1.25rem 0 .5rem}
+.h-hero h1{font-size:3.3rem;line-height:1.05;margin:0}
+.h-hero .lead{color:var(--muted);margin:.9rem 0 1.4rem;max-width:30rem;font-size:1.15rem}
+.h-hero .btn{font-family:var(--font-head);font-size:1.15rem;border-radius:999px;padding:.85rem 1.6rem;box-shadow:0 5px 14px rgba(31,122,109,.3)}
+.h-hero .small{font-size:.88rem;color:var(--muted);margin-top:.9rem}
+.fan{position:relative;height:330px}
+.fan>div{position:absolute;width:200px;height:250px;border-radius:22px;overflow:hidden;box-shadow:0 14px 30px rgba(23,49,45,.25);border:5px solid #fff;background:#ddd center/cover}
+.fan .a{left:4%;top:44px;transform:rotate(-8deg)}.fan .b{left:31%;top:10px;z-index:2}.fan .c{right:2%;top:54px;transform:rotate(8deg)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:16px;align-content:center;background:linear-gradient(150deg,#DFF3E4,#BFE5C8)}
+.tiles span{aspect-ratio:1;border-radius:14px;background:#fff;display:grid;place-items:center;font:700 1.7rem var(--font-head);color:#1F7A6D;box-shadow:0 3px 8px rgba(0,0,0,.08)}
+.tiles span:nth-child(2n){color:#C2552D}.tiles span:nth-child(3n){color:#7A4FC2}
+.tiles.ak{background:linear-gradient(150deg,#E3E8FA,#BFC9F0)}.tiles.ak span{font-family:system-ui,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif;color:#2F4A9A}
+.h-h2{font-size:1.9rem;margin:2.2rem 0 .9rem}
+.pcards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.pcards li{background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 6px 18px rgba(23,49,45,.1);display:flex;flex-direction:column;position:relative}
+.pcards .im{height:190px;background:#ddd center 30%/cover}
+.pcards .im.tiles{grid-template-columns:repeat(6,1fr);padding:22px}
+.pcards .bd{padding:1rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.pcards h3{font-size:1.45rem;line-height:1.1;margin:0}
+.pcards p{margin:0;color:var(--muted);font-size:.98rem}
+.pcards .chip{align-self:flex-start;font-size:.78rem;font-weight:600;padding:.2rem .65rem;border-radius:999px;background:#FFE9C2;color:#5A3B00}
+.pcards .go{margin-top:auto;padding-top:.6rem;display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--teal);text-decoration:none}
+.pcards .go::after{content:"";position:absolute;inset:0}
+.pcards .go i{width:46px;height:46px;border-radius:50%;background:var(--teal);display:grid;place-items:center}
+.pcards .go svg{width:22px;height:22px;stroke:var(--on-primary);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pcards li:focus-within{outline:3px solid var(--focus);outline-offset:3px}
+.pcards .ai{position:relative;z-index:1;font-size:.82rem}
+.trust{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.trust li{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:1rem 1.15rem}
+.trust b{display:block;font:700 1.15rem var(--font-head)}.trust span{color:var(--muted);font-size:.95rem}
+.h-not{margin-top:1.6rem;color:var(--muted);font-size:.95rem}
+@media (max-width:720px){
+  .h-hero{grid-template-columns:1fr;gap:.4rem;padding-top:.25rem}.h-hero h1{font-size:2.5rem}
+  .fan{height:250px;order:-1}.fan>div{width:150px;height:188px}.fan .a{left:0}.fan .b{left:calc(50% - 75px)}.fan .c{right:0}
+  .fan .tiles{padding:10px;gap:5px}.fan .tiles span{font-size:1.2rem;border-radius:10px}
+  .pcards,.trust{grid-template-columns:1fr}.pcards .im{height:200px}
+}
+@media (prefers-reduced-motion:no-preference){.pcards li{transition:transform .15s}.pcards li:hover{transform:translateY(-3px)}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fan>div.tiles,.pcards .im.tiles{background:linear-gradient(150deg,#DFF3E4,#BFE5C8)}
+.fan>div.tiles.ak,.pcards .im.tiles.ak{background:linear-gradient(150deg,#E3E8FA,#BFC9F0)}

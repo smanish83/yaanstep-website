@@ -32,7 +32,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offs
 <main>
 <p><a href="index.html" style="color:#1F7A6D;font-weight:700;text-decoration:none">&larr; Yaanstep</a></p>
 <h1>Yaanstep Akshar: first words</h1>
-<p class="note"><strong>Early preview.</strong> Made by AI agents. The words have not been checked by a speaker of each language yet, and this page has not been tested with children.</p>
+<p data-show="akshar.aiNote" hidden class="note"><strong>Early preview.</strong> Made by AI agents. The words have not been checked by a speaker of each language yet, and this page has not been tested with children.</p>
 <div class="row"><label for="lang">I am learning</label><select id="lang"></select><span id="voicenote" class="e"></span><button id="fix" hidden>How to fix the sound</button></div>
 <div id="fixbox" class="note" hidden><strong>To hear <span id="fixlang"></span> words, this device needs a voice for that language.</strong><ul style="margin:.4rem 0 0 1.1rem;padding:0"><li><strong>Windows computer:</strong> the easiest way is to open this page in Microsoft Edge, which comes with voices for these languages. To use Chrome instead: open Windows Settings, then Time &amp; language, then Language &amp; region, choose Add a language, pick the language, tick Text-to-speech if it is offered, install, then close and reopen the browser.</li><li><strong>Android phone or tablet:</strong> open Settings, search for Text-to-speech, open the Google speech settings, choose Install voice data and download the language. Then reload this page.</li><li><strong>iPhone or iPad:</strong> open Settings, then Accessibility, then Spoken Content, then Voices, and download a voice if the language is listed.</li></ul><p style="margin:.4rem 0 0">Not every device offers every language. Until then, read the word aloud from the English letters under it.</p></div>
 
@@ -62,5 +62,6 @@ button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offs
 <script src="assets/akshar-words.js?v=0.2.0"></script>
 <script src="assets/akshar.js?v=0.2.0"></script>
 <script src="assets/thanks.js" defer></script>
+<script src="assets/site-config.js"></script><script src="assets/site-flags.js"></script>
 </body>
 </html>

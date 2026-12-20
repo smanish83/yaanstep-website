@@ -17,8 +17,11 @@
       "href": "akshar.html"
     },
     {
-      "label": "Team",
-      "href": "team.html"
+      "label": "For parents",
+      "href": "parents.html",
+      "also": [
+        "team.html"
+      ]
     }
   ]
 }
