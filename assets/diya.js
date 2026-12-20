@@ -1,11 +1,11 @@
 (function(){
   var STS=window.YD_STORIES, S=STS.datta, L=window.YD_LANGS, UI=window.YD_UI, U2=window.YD_UI2, ORD=window.YD_ORDER, REL=window.YD_RELIGIONS, SHELVES=window.YD_SHELVES;
   var CFG=(window.YS_CONFIG&&window.YS_CONFIG.diya)||{};
-  var SK='diya-story', LK='diya-lang', RK='diya-religion', ci=0, pi=0, lang=null, rel='all', tab='stories', started=false, shelfSel='all', query='';
-  var X={ en:{sub:'Stories that light the way',hello:'What shall we read today?',start:'Start here',see:'See all',fin:'Finished',fest:'Festivals',vals:'Values',find:'Find a story or a place',none:'Nothing found. Try another word.'},
-          mr:{sub:'वाट उजळणाऱ्या गोष्टी',hello:'आज कोणती गोष्ट वाचूया?',start:'इथून सुरू करा',see:'सर्व पहा',fin:'वाचून झाली',fest:'सण',vals:'संस्कार',find:'गोष्ट किंवा ठिकाण शोधा',none:'काही सापडले नाही. दुसरा शब्द वापरून पहा.'},
-          gu:{sub:'રસ્તો અજવાળતી વાર્તાઓ',hello:'આજે કઈ વાર્તા વાંચીશું?',start:'અહીંથી શરૂ કરો',see:'બધી જુઓ',fin:'વંચાઈ ગઈ',fest:'તહેવારો',vals:'સંસ્કાર',find:'વાર્તા કે સ્થળ શોધો',none:'કંઈ મળ્યું નહીં. બીજો શબ્દ અજમાવો.'},
-          ne:{sub:'बाटो उज्यालो पार्ने कथाहरू',hello:'आज कुन कथा पढौँ?',start:'यहाँबाट सुरु गर्नुहोस्',see:'सबै हेर्नुहोस्',fin:'पढिसकियो',fest:'चाडपर्व',vals:'संस्कार',find:'कथा वा ठाउँ खोज्नुहोस्',none:'केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।'} };
+  var SK='diya-story', LK='diya-lang', RK='diya-religion', ci=0, pi=0, lang=null, rel='all', tab='stories', started=false, shelfSel='all', query='', reading=false, pend=null;
+  var X={ en:{share:'Share this story',copied:'Link copied. Paste it in a message.',sub:'Stories that light the way',hello:'What shall we read today?',start:'Start here',see:'See all',fin:'Finished',fest:'Festivals',vals:'Values',find:'Find a story or a place',none:'Nothing found. Try another word.'},
+          mr:{share:'ही गोष्ट शेअर करा',copied:'लिंक कॉपी झाली. ती संदेशात पेस्ट करा.',sub:'वाट उजळणाऱ्या गोष्टी',hello:'आज कोणती गोष्ट वाचूया?',start:'इथून सुरू करा',see:'सर्व पहा',fin:'वाचून झाली',fest:'सण',vals:'संस्कार',find:'गोष्ट किंवा ठिकाण शोधा',none:'काही सापडले नाही. दुसरा शब्द वापरून पहा.'},
+          gu:{share:'આ વાર્તા શેર કરો',copied:'લિંક કૉપી થઈ. તેને સંદેશમાં પેસ્ટ કરો.',sub:'રસ્તો અજવાળતી વાર્તાઓ',hello:'આજે કઈ વાર્તા વાંચીશું?',start:'અહીંથી શરૂ કરો',see:'બધી જુઓ',fin:'વંચાઈ ગઈ',fest:'તહેવારો',vals:'સંસ્કાર',find:'વાર્તા કે સ્થળ શોધો',none:'કંઈ મળ્યું નહીં. બીજો શબ્દ અજમાવો.'},
+          ne:{share:'यो कथा सेयर गर्नुहोस्',copied:'लिङ्क कपी भयो। यसलाई सन्देशमा पेस्ट गर्नुहोस्।',sub:'बाटो उज्यालो पार्ने कथाहरू',hello:'आज कुन कथा पढौँ?',start:'यहाँबाट सुरु गर्नुहोस्',see:'सबै हेर्नुहोस्',fin:'पढिसकियो',fest:'चाडपर्व',vals:'संस्कार',find:'कथा वा ठाउँ खोज्नुहोस्',none:'केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।'} };
   var $=function(id){return document.getElementById(id);};
   function tr(a){ return a[ORD.indexOf(lang)]||a[0]; }
   function el(tag,cls,txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
@@ -59,7 +59,20 @@
       u.volume=0.9; u.onend=function(){ setTimeout(next,lang==='en'?220:120); }; u.onerror=function(){ if(run===speakRun&&done) done(); };
       speechSynthesis.speak(u); }
     next(); }
-  function stop(){ speakRun++; if(window.speechSynthesis) speechSynthesis.cancel(); $('read').setAttribute('aria-pressed','false'); if(lang) $('readt').textContent=UI[lang].read; }
+  /* Read-aloud mode: once "Read to me" is on it stays on, so each new page is read as it opens, until the reader presses the button again or leaves the story. */
+  var SPK='<path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16.500 8.800a4.500 4.500 0 0 1 0 6.400M19 6.500a8 8 0 0 1 0 11"/>', STP='<rect x="6.500" y="6.500" width="11" height="11" rx="2"/>';
+  function quiet(){ speakRun++; if(window.speechSynthesis) speechSynthesis.cancel(); }
+  function readUI(){ $('read').setAttribute('aria-pressed',reading?'true':'false'); $('readi').innerHTML=reading?STP:SPK; if(lang) $('readt').textContent=UI[lang][reading?'stop':'read']; }
+  function stop(){ quiet(); reading=false; readUI(); }
+  function speak(){
+    if(!window.speechSynthesis){ reading=false; readUI(); $('msg').textContent=UI[lang].noread; return; }
+    var v=pickVoice(); if(!v){ reading=false; readUI(); $('msg').textContent=UI[lang].novoice.replace('{l}',L[lang].name); return; }
+    var c=cards(ci)[pi], run=speakRun;
+    setTimeout(function(){ if(run!==speakRun||!reading) return; say((c.title?c.title[lang]+'. ':'')+c.text[lang],v,null); },90); }
+  function surl(){ return '?story='+encodeURIComponent(S.id)+(ci>0?'&ch='+(ci+1):''); }
+  function setUrl(push){ var st={diya:'story'}, u=location.pathname+surl();
+    try{ if(push) history.pushState(st,'',u); else history.replaceState(st,'',u); }
+    catch(e){ try{ if(push) history.pushState(st,''); }catch(e2){} } }
 
   /* ---------- moving between screens ---------- */
   function closeDlg(id){ var d=$(id); if(d.open){ if(d.close) d.close(); else d.removeAttribute('open'); } }
@@ -68,7 +81,7 @@
     if(name==='home'){ stop(); home(); } else show(); }
   function inStory(){ return history.state&&history.state.diya==='story'; }
   function openStory(id,c,p){ if(id&&STS[id]&&(id!==S.id||!started)) load(id); if(c!=null){ci=c;pi=p||0;} started=true; put(SK,S.id);
-    if(!inStory()){ try{ history.pushState({diya:'story'},''); }catch(e){} } view('story'); }
+    if(!inStory()) setUrl(true); view('story'); }
   function goHome(){ if(inStory()){ try{ history.back(); return; }catch(e){} } view('home'); }
   window.addEventListener('popstate',function(e){ if(!lang) return; closeDlg('chsdlg'); closeDlg('settings');
     if(e.state&&e.state.diya==='story'&&started) view('story'); else view('home'); });
@@ -76,8 +89,8 @@
   /* ---------- story page ---------- */
   function show(){
     var cs=cards(ci), c=cs[pi], u=UI[lang], last=pi===cs.length-1, more=ci<S.chapters.length-1, end=last&&!more;
-    stop(); document.documentElement.lang=lang;
-    $('tohome').setAttribute('aria-label',U2[lang].home); $('openchs').setAttribute('aria-label',U2[lang].timeline);
+    quiet(); document.documentElement.lang=lang;
+    $('tohome').setAttribute('aria-label',U2[lang].home); $('share').setAttribute('aria-label',X[lang].share); $('openchs').setAttribute('aria-label',U2[lang].timeline);
     $('stitle').textContent=S.title[lang];
     $('ctitle').textContent=S.title[lang]+' \u00b7 '+u.chapter+' '+(ci+1)+' \u00b7 '+S.chapters[ci].title[lang];
     var pic=$('pic'), st=$('stage'); pic.hidden=!c.img; $('lcard').hidden=!!c.img;
@@ -90,6 +103,7 @@
     $('msg').textContent=end&&!S.complete?U2[lang].morech:''; $('sheet').scrollTop=0;
     put(key(),JSON.stringify({c:ci,p:pi})); if(end&&S.complete) put('diya-done-'+S.id,'1');
     var nxt=cs[pi+1]||(more?cards(ci+1)[0]:null); if(nxt&&nxt.img){ var pre=new Image(); pre.src=nxt.img; }
+    if(inStory()) setUrl(false); readUI(); if(reading) speak();
   }
   function fillChs(){ $('chlabel').textContent=U2[lang].timeline; $('chstory').textContent=S.title[lang]; var box=$('chs'); box.textContent='';
     S.chapters.forEach(function(ch,k){ var li=el('li'), b=el('button','chb'); b.type='button'; b.appendChild(el('span','no',String(k+1))); b.appendChild(el('span',null,ch.title[lang]));
@@ -167,7 +181,7 @@
   function refresh(){ if(!$('home').hidden) home(); else if(!$('app').hidden) show(); }
 
   /* ---------- language and settings ---------- */
-  function setLang(k){ var first=!lang; lang=k; put(LK,k); if(first) view('home'); else refresh(); }
+  function setLang(k){ var first=!lang; lang=k; put(LK,k); if(first){ view('home'); if(pend){ var q=pend; pend=null; openStory(q.id,q.c,0); } } else refresh(); }
   function langButtons(box,after){ box.textContent=''; Object.keys(L).forEach(function(k){ var b=el('button','btn',L[k].name); b.type='button'; b.lang=k;
       b.setAttribute('aria-pressed',k===lang?'true':'false'); b.onclick=function(){setLang(k); if(after) after();}; box.appendChild(b); }); }
   function fillSettings(){ var u=UI[lang], v=U2[lang];
@@ -204,13 +218,11 @@
   $('setdone').onclick=function(){ stop(); closeDlg('settings'); };
   [['tab-stories','stories'],['tab-calendar','calendar'],['tab-values','values']].forEach(function(t){ $(t[0]).onclick=function(){ tab=t[1]; home(); window.scrollTo(0,0); }; });
   $('q').oninput=function(){ query=$('q').value; shelves(); };
-  $('read').onclick=function(){
-    if(!window.speechSynthesis){ $('msg').textContent=UI[lang].noread; return; }
-    if(speechSynthesis.speaking||$('read').getAttribute('aria-pressed')==='true'){ stop(); return; }
-    var v=pickVoice(); if(!v){ $('msg').textContent=UI[lang].novoice.replace('{l}',L[lang].name); return; }
-    var c=cards(ci)[pi];
-    $('read').setAttribute('aria-pressed','true'); $('readt').textContent=UI[lang].stop; say((c.title?c.title[lang]+'. ':'')+c.text[lang],v,stop);
-  };
+  $('read').onclick=function(){ if(reading){ stop(); return; } reading=true; readUI(); quiet(); speak(); };
+  $('share').onclick=function(){ var url=location.href.split('#')[0].split('?')[0]+surl(), t=S.title[lang], m=$('msg');
+    if(navigator.share){ navigator.share({title:t+' \u00b7 Yaanstep Diya',text:t,url:url}).catch(function(){}); return; }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(function(){ m.textContent=X[lang].copied; },function(){ m.textContent=url; }); }
+    else m.textContent=url; };
   var tx=null, ty=0;
   $('stage').addEventListener('touchstart',function(e){ if(e.touches.length===1){ tx=e.touches[0].clientX; ty=e.touches[0].clientY; } else tx=null; },{passive:true});
   $('stage').addEventListener('touchend',function(e){ if(tx==null) return; var t=e.changedTouches[0], dx=t.clientX-tx, dy=t.clientY-ty; tx=null;
@@ -221,6 +233,8 @@
   if(window.speechSynthesis){ speechSynthesis.getVoices(); if('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged=function(){ if($('settings').open&&lang) fillSettings(); }; }
   Array.prototype.forEach.call(document.querySelectorAll('.ainote'),function(n){ n.hidden=!CFG.aiNote; });
   $('ver').textContent='Yaanstep Diya version '+window.YD_VERSION;
-  if(inStory()){ try{ history.replaceState(null,''); }catch(e){} }
-  if(lang) view('home'); else { $('choose').hidden=false; langButtons($('chooselangs')); }
+  /* A shared link looks like diya.html?story=krishna or diya.html?story=krishna&ch=3 and opens that story. */
+  var qp=null; try{ var sp=new URLSearchParams(location.search), qs=sp.get('story'); if(qs&&STS[qs]){ var qc=parseInt(sp.get('ch'),10); qp={id:qs,c:(qc>=1&&qc<=STS[qs].chapters.length)?qc-1:null}; } }catch(e){}
+  if(inStory()||location.search){ try{ history.replaceState(null,'',location.pathname); }catch(e){ try{ history.replaceState(null,''); }catch(e2){} } }
+  if(lang){ view('home'); if(qp) openStory(qp.id,qp.c,0); } else { pend=qp; $('choose').hidden=false; langButtons($('chooselangs')); }
 })();

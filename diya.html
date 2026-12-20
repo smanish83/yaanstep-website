@@ -113,7 +113,7 @@ svg.i.f{fill:currentColor;stroke:none}
 .segs i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.5);box-shadow:0 0 2px rgba(0,0,0,.3)}.segs i.d{background:#fff}
 .stage.plain .segs i{background:rgba(59,38,0,.2);box-shadow:none}.stage.plain .segs i.d{background:var(--brown)}
 .rb{position:absolute;top:24px;z-index:2;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:var(--ink);display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.28)}
-.rb.l{left:12px}.rb.r{right:12px}
+.rb.l{left:12px}.rb.r{right:12px}.rb.r2{right:70px}
 .sheet{position:relative;flex:1;min-height:0;overflow:auto;margin-top:-22px;background:#fff;border-radius:24px 24px 0 0;padding:16px 20px 10px;display:flex;flex-direction:column}
 .sin{width:100%;max-width:38rem;margin:0 auto}
 .ct{font:700 .76rem/1.4 var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--teal)}
@@ -147,7 +147,7 @@ svg.i.f{fill:currentColor;stroke:none}
   .sheet{grid-column:2;grid-row:1;margin:0;border-radius:0;padding:clamp(18px,5vh,56px) clamp(20px,4vw,56px) 10px}
   .sin{margin:auto}
   .ctrl{grid-column:2;grid-row:2;padding-left:clamp(20px,4vw,56px);padding-right:clamp(20px,4vw,56px)}
-  .rb.r{right:auto;left:calc(50vw - 60px)}
+  .rb.r{right:auto;left:calc(50vw - 60px)}.rb.r2{right:auto;left:calc(50vw - 118px)}
 }
 @media (prefers-reduced-motion:no-preference){.bk .c,.cont{transition:transform .15s}.bk:active .c,.cont:active{transform:scale(.97)}}
 
@@ -207,6 +207,7 @@ dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;bo
 <div class="lcard" id="lcard" hidden><span id="licon"></span><h2 id="ptitle"></h2></div>
 <div class="segs" id="segs" aria-hidden="true"></div>
 <button type="button" class="rb l" id="tohome"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="rb r2" id="share"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="12" r="2.500"/><circle cx="18" cy="18.500" r="2.500"/><path d="M8.200 10.800l7.600-4.100M8.200 13.200l7.600 4.100"/></svg></button>
 <button type="button" class="rb r" id="openchs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.500" cy="6" r=".6"/><circle cx="4.500" cy="12" r=".6"/><circle cx="4.500" cy="18" r=".6"/></svg></button>
 </div>
 <div class="sheet" id="sheet"><div class="sin">
@@ -219,37 +220,37 @@ dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;bo
 </div></div>
 <div class="ctrl"><div>
 <button type="button" class="nav" id="back"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button type="button" class="listen" id="read" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16.500 8.800a4.500 4.500 0 0 1 0 6.400M19 6.500a8 8 0 0 1 0 11"/></svg><span id="readt">Read to me</span></button>
+<button type="button" class="listen" id="read" aria-pressed="false"><svg class="i" id="readi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16.500 8.800a4.500 4.500 0 0 1 0 6.400M19 6.500a8 8 0 0 1 0 11"/></svg><span id="readt">Read to me</span></button>
 <button type="button" class="nav go" id="next"></button>
 </div></div>
 </div>
 
 <dialog id="chsdlg" aria-labelledby="chlabel"><h2 id="chlabel">Chapters</h2><p id="chstory" class="soft" style="margin:0"></p><ol id="chs"></ol><p id="morech" class="soft"></p><div class="row" style="justify-content:space-between"><button type="button" class="btn" id="first">Start again</button><button type="button" class="btn primary" id="chsdone">Done</button></div></dialog>
 <dialog id="settings" aria-labelledby="settitle"><h2 id="settitle">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setvoice">Reading voice</p><div class="row" id="setvoicerow"><select id="setvoices"></select><button id="setvoicetry" type="button" class="btn">Listen</button></div><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row"><button id="dl" type="button" class="btn">Download</button><button id="dlrm" type="button" class="btn">Remove</button></div><p id="dlmsg" class="soft"></p><div class="row" style="justify-content:flex-end"><button id="setdone" type="button" class="btn primary">Done</button></div></dialog>
-<script src="assets/diya-stories.js?v=0.35.0"></script>
-<script src="assets/diya-story-krishna.js?v=0.35.0"></script>
-<script src="assets/diya-story-ganesha.js?v=0.35.0"></script>
-<script src="assets/diya-story-hanuman.js?v=0.35.0"></script>
-<script src="assets/diya-story-prahlad.js?v=0.35.0"></script>
-<script src="assets/diya-story-dhruva.js?v=0.35.0"></script>
-<script src="assets/diya-story-durga.js?v=0.35.0"></script>
-<script src="assets/diya-story-avatars.js?v=0.35.0"></script>
-<script src="assets/diya-story-balaji.js?v=0.35.0"></script>
-<script src="assets/diya-story-bhavani.js?v=0.35.0"></script>
-<script src="assets/diya-story-pundalik.js?v=0.35.0"></script>
-<script src="assets/diya-story-dnyaneshwar.js?v=0.35.0"></script>
-<script src="assets/diya-story-namdev.js?v=0.35.0"></script>
-<script src="assets/diya-story-tukaram.js?v=0.35.0"></script>
-<script src="assets/diya-story-narsinh.js?v=0.35.0"></script>
-<script src="assets/diya-story-christmas.js?v=0.35.0"></script>
-<script src="assets/diya-story-jalaram.js?v=0.35.0"></script>
-<script src="assets/diya-story-mirabai.js?v=0.35.0"></script>
-<script src="assets/diya-story-saibaba.js?v=0.35.0"></script>
-<script src="assets/diya-story-swaminarayan.js?v=0.35.0"></script>
-<script src="assets/diya-story-khandoba.js?v=0.35.0"></script>
-<script src="assets/diya-data.js?v=0.35.0"></script>
+<script src="assets/diya-stories.js?v=0.36.0"></script>
+<script src="assets/diya-story-krishna.js?v=0.36.0"></script>
+<script src="assets/diya-story-ganesha.js?v=0.36.0"></script>
+<script src="assets/diya-story-hanuman.js?v=0.36.0"></script>
+<script src="assets/diya-story-prahlad.js?v=0.36.0"></script>
+<script src="assets/diya-story-dhruva.js?v=0.36.0"></script>
+<script src="assets/diya-story-durga.js?v=0.36.0"></script>
+<script src="assets/diya-story-avatars.js?v=0.36.0"></script>
+<script src="assets/diya-story-balaji.js?v=0.36.0"></script>
+<script src="assets/diya-story-bhavani.js?v=0.36.0"></script>
+<script src="assets/diya-story-pundalik.js?v=0.36.0"></script>
+<script src="assets/diya-story-dnyaneshwar.js?v=0.36.0"></script>
+<script src="assets/diya-story-namdev.js?v=0.36.0"></script>
+<script src="assets/diya-story-tukaram.js?v=0.36.0"></script>
+<script src="assets/diya-story-narsinh.js?v=0.36.0"></script>
+<script src="assets/diya-story-christmas.js?v=0.36.0"></script>
+<script src="assets/diya-story-jalaram.js?v=0.36.0"></script>
+<script src="assets/diya-story-mirabai.js?v=0.36.0"></script>
+<script src="assets/diya-story-saibaba.js?v=0.36.0"></script>
+<script src="assets/diya-story-swaminarayan.js?v=0.36.0"></script>
+<script src="assets/diya-story-khandoba.js?v=0.36.0"></script>
+<script src="assets/diya-data.js?v=0.36.0"></script>
 <script src="assets/site-config.js"></script>
-<script src="assets/diya.js?v=0.35.0"></script>
+<script src="assets/diya.js?v=0.36.0"></script>
 <script src="assets/thanks.js" defer></script>
 </body>
 </html>
