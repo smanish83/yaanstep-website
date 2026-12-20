@@ -2,10 +2,10 @@
   var STS=window.YD_STORIES, S=STS.datta, L=window.YD_LANGS, UI=window.YD_UI, U2=window.YD_UI2, ORD=window.YD_ORDER, REL=window.YD_RELIGIONS, SHELVES=window.YD_SHELVES;
   var CFG=(window.YS_CONFIG&&window.YS_CONFIG.diya)||{};
   var SK='diya-story', LK='diya-lang', RK='diya-religion', ci=0, pi=0, lang=null, rel='all', tab='stories', started=false, shelfSel='all', query='', reading=false, pend=null;
-  var X={ en:{share:'Share this story',copied:'Link copied. Paste it in a message.',sub:'Stories that light the way',hello:'What shall we read today?',start:'Start here',see:'See all',fin:'Finished',fest:'Festivals',vals:'Values',find:'Find a story or a place',none:'Nothing found. Try another word.'},
-          mr:{share:'ही गोष्ट शेअर करा',copied:'लिंक कॉपी झाली. ती संदेशात पेस्ट करा.',sub:'वाट उजळणाऱ्या गोष्टी',hello:'आज कोणती गोष्ट वाचूया?',start:'इथून सुरू करा',see:'सर्व पहा',fin:'वाचून झाली',fest:'सण',vals:'संस्कार',find:'गोष्ट किंवा ठिकाण शोधा',none:'काही सापडले नाही. दुसरा शब्द वापरून पहा.'},
-          gu:{share:'આ વાર્તા શેર કરો',copied:'લિંક કૉપી થઈ. તેને સંદેશમાં પેસ્ટ કરો.',sub:'રસ્તો અજવાળતી વાર્તાઓ',hello:'આજે કઈ વાર્તા વાંચીશું?',start:'અહીંથી શરૂ કરો',see:'બધી જુઓ',fin:'વંચાઈ ગઈ',fest:'તહેવારો',vals:'સંસ્કાર',find:'વાર્તા કે સ્થળ શોધો',none:'કંઈ મળ્યું નહીં. બીજો શબ્દ અજમાવો.'},
-          ne:{share:'यो कथा सेयर गर्नुहोस्',copied:'लिङ्क कपी भयो। यसलाई सन्देशमा पेस्ट गर्नुहोस्।',sub:'बाटो उज्यालो पार्ने कथाहरू',hello:'आज कुन कथा पढौँ?',start:'यहाँबाट सुरु गर्नुहोस्',see:'सबै हेर्नुहोस्',fin:'पढिसकियो',fest:'चाडपर्व',vals:'संस्कार',find:'कथा वा ठाउँ खोज्नुहोस्',none:'केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।'} };
+  var X={ en:{share:'Share this story',copied:'Link copied. Paste it in a message.',sub:'Stories that light the way',hello:'What shall we read today?',start:'A story for today',see:'See all',fin:'Finished',fest:'Festivals',vals:'Values',find:'Find a story or a place',none:'Nothing found. Try another word.'},
+          mr:{share:'ही गोष्ट शेअर करा',copied:'लिंक कॉपी झाली. ती संदेशात पेस्ट करा.',sub:'वाट उजळणाऱ्या गोष्टी',hello:'आज कोणती गोष्ट वाचूया?',start:'आजची गोष्ट',see:'सर्व पहा',fin:'वाचून झाली',fest:'सण',vals:'संस्कार',find:'गोष्ट किंवा ठिकाण शोधा',none:'काही सापडले नाही. दुसरा शब्द वापरून पहा.'},
+          gu:{share:'આ વાર્તા શેર કરો',copied:'લિંક કૉપી થઈ. તેને સંદેશમાં પેસ્ટ કરો.',sub:'રસ્તો અજવાળતી વાર્તાઓ',hello:'આજે કઈ વાર્તા વાંચીશું?',start:'આજની વાર્તા',see:'બધી જુઓ',fin:'વંચાઈ ગઈ',fest:'તહેવારો',vals:'સંસ્કાર',find:'વાર્તા કે સ્થળ શોધો',none:'કંઈ મળ્યું નહીં. બીજો શબ્દ અજમાવો.'},
+          ne:{share:'यो कथा सेयर गर्नुहोस्',copied:'लिङ्क कपी भयो। यसलाई सन्देशमा पेस्ट गर्नुहोस्।',sub:'बाटो उज्यालो पार्ने कथाहरू',hello:'आज कुन कथा पढौँ?',start:'आजको कथा',see:'सबै हेर्नुहोस्',fin:'पढिसकियो',fest:'चाडपर्व',vals:'संस्कार',find:'कथा वा ठाउँ खोज्नुहोस्',none:'केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।'} };
   var $=function(id){return document.getElementById(id);};
   function tr(a){ return a[ORD.indexOf(lang)]||a[0]; }
   function el(tag,cls,txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
@@ -148,17 +148,27 @@
     b.onclick=function(){ openStory(x.id); }; return b; }
   function soon(list,into){ if(!list.length) return; var h=el('div','shelfh'); h.appendChild(el('h2',null,U2[lang].coming)); into.appendChild(h);
     var s=el('div','soon'); list.forEach(function(x){ s.appendChild(el('span',null,tr(x.n))); }); into.appendChild(s); }
-  function hero(all){ var box=$('cont'); box.textContent=''; var id, img, lab, title, sub, c=null, p=null, bar=null;
-    var fresh=started&&!(prog(S.id).done&&ci===0&&pi===0);
-    if(fresh){ var cs=cards(ci); id=S.id; img=cs[pi].img||cs[S.chapters[ci].pages.length-1].img; lab=U2[lang].cont; title=S.title[lang];
-      sub=UI[lang].chapter+' '+(ci+1)+' \u00b7 '+S.chapters[ci].title[lang];
-      if(S.chapters.length<=12){ bar=el('span','bar'); S.chapters.forEach(function(_,k){ var b=el('b'), i=el('i'); i.style.width=(k<ci?100:k===ci?Math.round((pi+1)/cs.length*100):0)+'%'; b.appendChild(i); bar.appendChild(b); }); } }
-    else { var pick=null; all.forEach(function(x){ if(!pick&&isOpen(x)&&!prog(x.id).done) pick=x; }); if(!pick) return;
-      id=pick.id; img=pick.cover; lab=X[lang].start; title=tr(pick.n); sub=count(STS[id]); c=0; p=0; }
-    var b=el('button','cont'); b.type='button'; if(img) b.style.backgroundImage='url("'+img+'")';
+  /* "What shall we read today?": a story the reader has not opened yet, chosen at random. A tradition is drawn first and then a story
+     inside it, so every tradition has the same chance however many stories it has. A story being read keeps a smaller card below. */
+  var todayPick=null;
+  function pickNew(all){ var cur=started?S.id:null;
+    var pool=all.filter(function(x){ if(!isOpen(x)||x.id===cur) return false; var g=prog(x.id); return !g.done&&!g.any; });
+    if(!pool.length) pool=all.filter(function(x){ return isOpen(x)&&x.id!==cur&&!prog(x.id).done; });
+    if(!pool.length) return null;
+    var keep=pool.filter(function(x){ return x.id===todayPick; })[0]; if(keep) return keep;
+    var by={}; pool.forEach(function(x){ (by[x.r]=by[x.r]||[]).push(x); }); var rs=Object.keys(by), l=by[rs[Math.floor(Math.random()*rs.length)]];
+    var x=l[Math.floor(Math.random()*l.length)]; todayPick=x.id; return x; }
+  function heroCard(box,id,img,lab,title,sub,c,p,bar,small){
+    var b=el('button','cont'+(small?' sm':'')); b.type='button'; if(img) b.style.backgroundImage='url("'+img+'")';
     var inn=el('span','in'), tx=el('span','tx'); tx.appendChild(el('span','k',lab)); tx.appendChild(el('span','t',title)); tx.appendChild(el('span','s',sub)); if(bar) tx.appendChild(bar);
     var pl=el('span','play'); pl.innerHTML=ic('play'); inn.appendChild(tx); inn.appendChild(pl); b.appendChild(inn);
-    b.setAttribute('aria-label',lab+': '+title+', '+sub); b.onclick=function(){ if(c===0) openStory(id,0,0); else openStory(id); }; box.appendChild(b); }
+    b.setAttribute('aria-label',lab+': '+title+', '+sub); b.onclick=function(){ todayPick=null; if(c===0) openStory(id,0,0); else openStory(id); }; box.appendChild(b); }
+  function hero(all){ var box=$('cont'); box.textContent='';
+    var pick=pickNew(all); if(pick) heroCard(box,pick.id,pick.cover,X[lang].start,tr(pick.n),count(STS[pick.id]),0,0,null,false);
+    var fresh=started&&!(prog(S.id).done&&ci===0&&pi===0);
+    if(fresh){ var cs=cards(ci), bar=null;
+      if(S.chapters.length<=12){ bar=el('span','bar'); S.chapters.forEach(function(_,k){ var b=el('b'), i=el('i'); i.style.width=(k<ci?100:k===ci?Math.round((pi+1)/cs.length*100):0)+'%'; b.appendChild(i); bar.appendChild(b); }); }
+      heroCard(box,S.id,cs[pi].img||cs[1].img,U2[lang].cont,S.title[lang],UI[lang].chapter+' '+(ci+1)+' \u00b7 '+S.chapters[ci].title[lang],null,null,bar,!!pick); } }
   function match(x,sh,words){ var hay=(x.n.join(' ')+' '+(x.k||'')+' '+sh.name.join(' ')+' '+REL[x.r].join(' ')).toLowerCase(); return words.every(function(w){ return hay.indexOf(w)>=0; }); }
   function shelves(){
     var u=U2[lang], sh=$('shelves'), groups=[], all=[]; sh.textContent='';
