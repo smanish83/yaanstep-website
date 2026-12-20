@@ -369,6 +369,294 @@
     "gu": "તારો એવો કોઈ મિત્ર છે જેનું કુટુંબ તમારાથી જુદી રીતે પ્રાર્થના કે તહેવાર કરે છે? તેમના કયા તહેવાર વિશે તને જાણવું ગમે?",
     "ne": "तिम्रो कोही यस्तो साथी छ जसको परिवार तिमीहरूभन्दा फरक तरिकाले प्रार्थना वा चाड मनाउँछ? उनीहरूको कुन चाडबारे तिमी जान्न चाहन्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "The Grinding Stone",
+    "mr": "जातं",
+    "gu": "ઘંટી",
+    "ne": "जाँतो"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "Inside a plain stone building the holy man in white sits on a sack, turning a stone hand-mill and pouring in wheat.",
+     "text": {
+      "en": "One morning Sai Baba spread a sack on the floor and set a stone hand-mill on it. He rolled up his sleeves, poured in wheat, and began to turn the handle. Round and round went the stone.",
+      "mr": "एका सकाळी साईबाबांनी जमिनीवर एक पोतं अंथरलं आणि त्यावर दगडी जातं ठेवलं. त्यांनी बाह्या सरसावल्या, जात्यात गहू घातले आणि खुंटा फिरवायला सुरुवात केली. जातं गरगर फिरू लागलं.",
+      "gu": "એક સવારે સાંઈબાબાએ જમીન પર કોથળો પાથર્યો અને તેના પર પથ્થરની ઘંટી મૂકી. તેમણે બાંયો ચડાવી, ઘંટીમાં ઘઉં નાખ્યા અને હાથો ફેરવવા લાગ્યા. ઘંટી ગોળ ગોળ ફરવા લાગી.",
+      "ne": "एक बिहान साईंबाबाले भुइँमा बोरा ओछ्याउनुभयो र त्यसमाथि ढुङ्गाको जाँतो राख्नुभयो। उहाँले बाहुला सार्नुभयो, जाँतोमा गहुँ हाल्नुभयो र हातो घुमाउन थाल्नुभयो। जाँतो घुम्न थाल्यो।"
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "Surprised villagers crowd at the door and window, watching the holy man grind.",
+     "text": {
+      "en": "The news ran through Shirdi. People came hurrying to look. Baba lived on the food people gave him and had no kitchen of his own. So why was he grinding so much wheat? Nobody dared to ask.",
+      "mr": "ही बातमी शिर्डीभर पसरली. लोक धावत बघायला आले. बाबा लोकांनी दिलेल्या भिक्षेवर राहत, त्यांचं स्वतःचं स्वयंपाकघर नव्हतं. मग एवढे गहू ते का दळत होते? विचारायचं धाडस कुणालाच झालं नाही.",
+      "gu": "આ સમાચાર આખા શિરડીમાં ફેલાઈ ગયા. લોકો દોડતા જોવા આવ્યા. બાબા લોકોએ આપેલી ભિક્ષા પર રહેતા, તેમનું પોતાનું રસોડું નહોતું. તો પછી આટલા બધા ઘઉં તેઓ કેમ દળતા હતા? પૂછવાની હિંમત કોઈની ન ચાલી.",
+      "ne": "यो खबर शिर्डीभरि फैलियो। मानिसहरू हतार हतार हेर्न आए। बाबा मानिसहरूले दिएको भिक्षामा बाँच्नुहुन्थ्यो, उहाँको आफ्नै भान्सा थिएन। त्यसो भए यति धेरै गहुँ किन पिस्दै हुनुहुन्थ्यो? सोध्ने आँट कसैले गरेन।"
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "Four cheerful women in bright saris turn the hand-mill together while the holy man watches with a smile.",
+     "text": {
+      "en": "Then four women stepped forward. Kindly but firmly they took the handle from his hands. They sang as they worked, and soon there was a great white heap of flour. Baba sat and watched them, smiling.",
+      "mr": "मग चार बायका पुढे आल्या. प्रेमाने पण हक्काने त्यांनी बाबांच्या हातातला खुंटा घेतला. ओव्या गात त्यांनी दळण दळलं, आणि थोड्याच वेळात पिठाचा मोठा पांढरा ढीग झाला. बाबा हसत बघत बसले.",
+      "gu": "પછી ચાર સ્ત્રીઓ આગળ આવી. પ્રેમથી પણ હકથી તેમણે બાબાના હાથમાંથી હાથો લઈ લીધો. ગીત ગાતાં ગાતાં તેમણે દળ્યું, અને થોડી વારમાં લોટનો મોટો સફેદ ઢગલો થઈ ગયો. બાબા હસતા હસતા જોતા રહ્યા.",
+      "ne": "त्यसपछि चार जना महिला अगाडि आए। मायाले तर हकले उनीहरूले बाबाको हातबाट हातो लिए। गीत गाउँदै उनीहरूले पिसे, र केही बेरमै पिठोको ठूलो सेतो थुप्रो भयो। बाबा मुस्कुराउँदै हेरिरहनुभयो।"
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "The women have made four piles of flour to take home; the holy man raises a hand and points out to the fields.",
+     "text": {
+      "en": "When the grinding was done, the women thought, 'Baba does not cook. Surely this flour is for us.' They made four shares to carry home. Baba stopped them. 'This flour is not for one house,' he said. 'Take it and scatter it along the edge of the village.'",
+      "mr": "दळण संपल्यावर बायकांना वाटलं, 'बाबा तर स्वयंपाक करत नाहीत. हे पीठ नक्की आपल्यासाठीच असेल.' त्यांनी घरी न्यायला चार वाटे केले. बाबांनी त्यांना थांबवलं. ते म्हणाले, 'हे पीठ एका घरासाठी नाही. ते घेऊन जा आणि गावाच्या शिवेवर टाका.'",
+      "gu": "દળવાનું પૂરું થયું એટલે સ્ત્રીઓને થયું, 'બાબા તો રસોઈ કરતા નથી. આ લોટ ચોક્કસ આપણા માટે જ હશે.' તેમણે ઘરે લઈ જવા ચાર ભાગ કર્યા. બાબાએ તેમને રોક્યાં. તેમણે કહ્યું, 'આ લોટ એક ઘર માટે નથી. તેને લઈ જાઓ અને ગામની સીમ પર વેરી દો.'",
+      "ne": "पिस्ने काम सकिएपछि महिलाहरूले सोचे, 'बाबा त खाना पकाउनुहुन्न। यो पिठो पक्कै हाम्रै लागि होला।' उनीहरूले घर लैजान चार भाग लगाए। बाबाले रोक्नुभयो। उहाँले भन्नुभयो, 'यो पिठो एउटा घरको लागि होइन। यसलाई लगेर गाउँको सिमानामा छरिदेऊ।'"
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "Women walk along the edge of the village by a stream, sprinkling a line of white flour; children follow.",
+     "text": {
+      "en": "The women felt a little ashamed. They walked right round Shirdi and sprinkled the flour along its edge. At that time many people in the village were ill. People tell that after that day the sickness faded, and they say Baba had been grinding the trouble itself.",
+      "mr": "बायकांना थोडी लाज वाटली. त्यांनी शिर्डीला वळसा घातला आणि शिवेवर पीठ टाकलं. त्या दिवसांत गावात बरेच लोक आजारी होते. लोक सांगतात की त्या दिवसानंतर साथ ओसरली, आणि म्हणतात की बाबा गहू नाही, गावावरचं संकटच दळत होते.",
+      "gu": "સ્ત્રીઓને થોડી શરમ આવી. તેમણે આખા શિરડી ફરતે ચાલીને સીમ પર લોટ વેર્યો. તે દિવસોમાં ગામમાં ઘણા લોકો બીમાર હતા. લોકો કહે છે કે તે દિવસ પછી માંદગી ઓછી થઈ ગઈ, અને કહે છે કે બાબા ઘઉં નહીં, ગામ પરનું સંકટ જ દળતા હતા.",
+      "ne": "महिलाहरूलाई अलि लाज लाग्यो। उनीहरूले शिर्डीलाई फन्को मारेर सिमानामा पिठो छरे। ती दिनमा गाउँमा धेरै मानिस बिरामी थिए। मानिसहरू भन्छन् कि त्यस दिनपछि रोग घट्दै गयो, र भन्छन् कि बाबाले गहुँ होइन, गाउँमाथिको सङ्कट नै पिस्दै हुनुहुन्थ्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Some good things are for everyone, not for one house. Baba cared for the whole village, and he asked others to share in that care.",
+    "mr": "काही चांगल्या गोष्टी एका घरासाठी नसतात, सगळ्यांसाठी असतात. बाबांनी अख्ख्या गावाची काळजी घेतली, आणि इतरांनाही त्या काळजीत सहभागी केलं.",
+    "gu": "કેટલીક સારી વસ્તુઓ એક ઘર માટે નહીં, બધા માટે હોય છે. બાબાએ આખા ગામની કાળજી લીધી, અને બીજાઓને પણ તે કાળજીમાં જોડ્યા.",
+    "ne": "केही राम्रा कुरा एउटा घरका लागि होइन, सबैका लागि हुन्छन्। बाबाले पूरै गाउँको ख्याल गर्नुभयो, र अरूलाई पनि त्यो ख्यालमा सहभागी गराउनुभयो।"
+   },
+   "wonder": {
+    "en": "What is one thing you could do that helps your whole street or class, not only you?",
+    "mr": "फक्त तुला नाही, तर तुझ्या अख्ख्या गल्लीला किंवा वर्गाला मदत होईल अशी कोणती एक गोष्ट तू करू शकशील?",
+    "gu": "ફક્ત તને નહીં, પણ તારી આખી શેરી કે વર્ગને મદદ થાય એવી કઈ એક વાત તું કરી શકે?",
+    "ne": "तिमीलाई मात्र होइन, तिम्रो पूरै टोल वा कक्षालाई सहयोग हुने कुन एउटा काम तिमी गर्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "The Visitor in a Hurry",
+    "mr": "घाईतला पाहुणा",
+    "gu": "ઉતાવળિયો મહેમાન",
+    "ne": "हतारको पाहुना"
+   },
+   "pages": [
+    {
+     "img": "c7-p1.jpg",
+     "alt": "A rich merchant in silk and a fine turban jumps down from a horse cart in a village lane, waving at the driver to wait.",
+     "text": {
+      "en": "One day a rich merchant came to Shirdi in a hired horse cart. 'Wait here,' he told the driver. 'I shall not be long.' He had heard that Baba could teach the deepest wisdom, and he wanted it today.",
+      "mr": "एके दिवशी एक श्रीमंत व्यापारी भाड्याच्या टांग्यातून शिर्डीला आला. तो टांगेवाल्याला म्हणाला, 'इथेच थांब. मला फार वेळ लागणार नाही.' बाबा सर्वात खोल ज्ञान शिकवतात असं त्याने ऐकलं होतं, आणि ते त्याला आजच हवं होतं.",
+      "gu": "એક દિવસ એક ધનવાન વેપારી ભાડાની ઘોડાગાડીમાં શિરડી આવ્યો. તેણે ગાડીવાળાને કહ્યું, 'અહીં જ ઊભો રહે. મને વાર નહીં લાગે.' તેણે સાંભળ્યું હતું કે બાબા સૌથી ઊંડું જ્ઞાન શીખવે છે, અને તેને તે આજે જ જોઈતું હતું.",
+      "ne": "एक दिन एक जना धनी व्यापारी भाडाको टाँगामा शिर्डी आए। उनले टाँगावालालाई भने, 'यहीँ पर्ख। मलाई धेरै बेर लाग्दैन।' बाबाले सबैभन्दा गहिरो ज्ञान सिकाउनुहुन्छ भन्ने उनले सुनेका थिए, र त्यो उनलाई आजै चाहिएको थियो।"
+     }
+    },
+    {
+     "img": "c7-p2.jpg",
+     "alt": "The merchant leans forward impatiently on a mat, hands spread, facing the calm holy man beside a small fire.",
+     "text": {
+      "en": "He sat down before Baba. 'Please teach me quickly,' he said. 'My cart is waiting, and the fare grows by the hour.' Baba's eyes twinkled. 'Sit, my friend,' he said. 'I will show you today.'",
+      "mr": "तो बाबांसमोर बसला आणि म्हणाला, 'कृपा करून मला पटकन शिकवा. माझा टांगा थांबला आहे, आणि भाडं वाढत चाललं आहे.' बाबांचे डोळे चमकले. ते म्हणाले, 'बस, मित्रा. आजच दाखवतो.'",
+      "gu": "તે બાબાની સામે બેઠો અને બોલ્યો, 'કૃપા કરીને મને જલદી શીખવો. મારી ગાડી ઊભી છે, અને ભાડું વધતું જાય છે.' બાબાની આંખો ચમકી. તેમણે કહ્યું, 'બેસ, મિત્ર. આજે જ બતાવું છું.'",
+      "ne": "उनी बाबाको अगाडि बसे र भने, 'कृपया मलाई छिटो सिकाउनुहोस्। मेरो टाँगा पर्खिरहेको छ, र भाडा बढ्दै छ।' बाबाका आँखा चम्किए। उहाँले भन्नुभयो, 'बस, साथी। आजै देखाउँछु।'"
+     }
+    },
+    {
+     "img": "c7-p3.jpg",
+     "alt": "A barefoot boy runs back to the stone building with empty hands, shaking his head; the holy man waits in the doorway.",
+     "text": {
+      "en": "Baba called a boy. 'Run and borrow five rupees for me,' he said. The boy ran to one house. Nobody was home. Baba sent him to another, and another. Each time the boy came back with empty hands.",
+      "mr": "बाबांनी एका मुलाला बोलावलं. ते म्हणाले, 'पळत जा आणि माझ्यासाठी पाच रुपये उसने घेऊन ये.' मुलगा एका घरी गेला. तिथे कोणीच नव्हतं. बाबांनी त्याला दुसऱ्या घरी पाठवलं, मग तिसऱ्या. प्रत्येक वेळी मुलगा रिकाम्या हातांनी परत आला.",
+      "gu": "બાબાએ એક છોકરાને બોલાવ્યો. તેમણે કહ્યું, 'દોડતો જા અને મારા માટે પાંચ રૂપિયા ઉછીના લઈ આવ.' છોકરો એક ઘરે ગયો. ત્યાં કોઈ નહોતું. બાબાએ તેને બીજા ઘરે મોકલ્યો, પછી ત્રીજા. દર વખતે છોકરો ખાલી હાથે પાછો આવ્યો.",
+      "ne": "बाबाले एउटा केटालाई बोलाउनुभयो। उहाँले भन्नुभयो, 'दौडेर जाऊ र मेरो लागि पाँच रुपैयाँ सापटी ल्याऊ।' केटो एउटा घरमा गयो। त्यहाँ कोही थिएन। बाबाले उसलाई अर्को घरमा पठाउनुभयो, फेरि अर्कोमा। हरेक पटक केटो रित्तो हात फर्कियो।"
+     }
+    },
+    {
+     "img": "c7-p4.jpg",
+     "alt": "The merchant sits fidgeting with one hand pressed over a fat purse hidden in his sash; the holy man watches with a knowing smile.",
+     "text": {
+      "en": "All this while the merchant sat fidgeting. In his pocket was a fat roll of money, many times five rupees. 'If I lend it, will I get it back?' he thought. 'And my cart is waiting!' He kept his hand on his purse and said nothing.",
+      "mr": "हा सगळा वेळ व्यापारी चुळबुळ करत बसला होता. त्याच्या खिशात नोटांचं जाडजूड बंडल होतं, पाच रुपयांच्या कितीतरी पट. तो मनात म्हणाला, 'उसने दिले तर परत मिळतील का? आणि माझा टांगा थांबला आहे!' त्याने थैलीवर हात ठेवला आणि गप्प बसला.",
+      "gu": "આ બધો સમય વેપારી અધીરો થઈને બેઠો હતો. તેના ખિસ્સામાં નોટોનું જાડું બંડલ હતું, પાંચ રૂપિયા કરતાં ઘણું વધારે. તેણે મનમાં વિચાર્યું, 'ઉછીના આપું તો પાછા મળશે? અને મારી ગાડી ઊભી છે!' તેણે થેલી પર હાથ રાખ્યો અને ચૂપ રહ્યો.",
+      "ne": "यो सबै बेला व्यापारी छटपटाउँदै बसिरहेका थिए। उनको खल्तीमा पैसाको बाक्लो मुठो थियो, पाँच रुपैयाँभन्दा कैयौँ गुणा बढी। उनले मनमनै सोचे, 'सापटी दिएँ भने फिर्ता पाउँला? अनि मेरो टाँगा पर्खिरहेको छ!' उनले थैलीमाथि हात राखे र चुप लागे।"
+     }
+    },
+    {
+     "img": "c7-p5.jpg",
+     "alt": "At sunset the merchant, now humble, bows to the holy man; a poor old woman smiles in surprise, holding his purse.",
+     "text": {
+      "en": "Then Baba spoke gently. 'Friend, you could not open your hand for five rupees, or wait one hour. The deepest wisdom needs a patient heart and an open hand.' The merchant bowed his head. People tell that he went home slower, and kinder.",
+      "mr": "मग बाबा हळुवारपणे म्हणाले, 'मित्रा, पाच रुपयांसाठी तुझी मूठ उघडली नाही, आणि एक तास तुला थांबवलं नाही. सर्वात खोल ज्ञानासाठी सबुरीचं मन आणि मोकळा हात लागतो.' व्यापाऱ्याने मान खाली घातली. लोक सांगतात की तो घरी गेला तेव्हा अधिक शांत आणि अधिक दयाळू झाला होता.",
+      "gu": "પછી બાબા હળવેથી બોલ્યા, 'મિત્ર, પાંચ રૂપિયા માટે તારી મુઠ્ઠી ન ખૂલી, અને એક કલાક તારાથી રાહ ન જોવાઈ. સૌથી ઊંડા જ્ઞાન માટે ધીરજવાળું મન અને ખુલ્લો હાથ જોઈએ.' વેપારીએ માથું નમાવ્યું. લોકો કહે છે કે તે ઘરે ગયો ત્યારે વધુ શાંત અને વધુ દયાળુ બન્યો હતો.",
+      "ne": "त्यसपछि बाबाले बिस्तारै भन्नुभयो, 'साथी, पाँच रुपैयाँका लागि तिम्रो मुठी खुलेन, र एक घण्टा पर्खन सकेनौ। सबैभन्दा गहिरो ज्ञानका लागि धैर्यवान् मन र खुला हात चाहिन्छ।' व्यापारीले शिर निहुराए। मानिसहरू भन्छन् कि उनी घर फर्कँदा अझ शान्त र अझ दयालु भएका थिए।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Good things cannot be rushed or bought. Learning needs patience, and a heart that is ready to share.",
+    "mr": "चांगल्या गोष्टी घाईने मिळत नाहीत आणि विकतही मिळत नाहीत. शिकण्यासाठी सबुरी लागते, आणि वाटून घ्यायला तयार असलेलं मन लागतं.",
+    "gu": "સારી વસ્તુઓ ઉતાવળથી મળતી નથી અને ખરીદી પણ શકાતી નથી. શીખવા માટે ધીરજ જોઈએ, અને વહેંચવા તૈયાર હોય એવું મન જોઈએ.",
+    "ne": "राम्रा कुरा हतारमा पाइँदैनन् र किन्न पनि सकिँदैन। सिक्नका लागि धैर्य चाहिन्छ, र बाँड्न तयार मन चाहिन्छ।"
+   },
+   "wonder": {
+    "en": "What is something you learned slowly, a little each day?",
+    "mr": "रोज थोडं थोडं करत, हळूहळू तू काय शिकलास?",
+    "gu": "રોજ થોડું થોડું કરીને, ધીમે ધીમે તું શું શીખ્યો?",
+    "ne": "दिनदिनै अलिअलि गर्दै, बिस्तारै तिमीले के सिक्यौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Friends with Fur and Feathers",
+    "mr": "चार पायांचे आणि पंखांचे मित्र",
+    "gu": "ચાર પગવાળા અને પાંખોવાળા મિત્રો",
+    "ne": "चार खुट्टे र प्वाँख भएका साथी"
+   },
+   "pages": [
+    {
+     "img": "c8-p1.jpg",
+     "alt": "The holy man sits by a wall sharing flatbread with two dogs, a cat, crows and sparrows.",
+     "text": {
+      "en": "Every day Baba walked to a few houses and was given a little bread. He never ate it all himself. He put it in a clay bowl, and dogs, cats and crows came and helped themselves. He never chased them away.",
+      "mr": "रोज बाबा काही घरी जात आणि त्यांना थोडी भाकरी मिळे. ती ते कधीच एकटे खात नसत. ते ती मातीच्या भांड्यात ठेवत, आणि कुत्री, मांजरं, कावळे येऊन त्यातून खात. बाबांनी त्यांना कधीच हाकललं नाही.",
+      "gu": "રોજ બાબા થોડાં ઘરે જતા અને તેમને થોડો રોટલો મળતો. તે તેઓ કદી એકલા ખાતા નહોતા. તેઓ તેને માટીના વાસણમાં મૂકતા, અને કૂતરાં, બિલાડી, કાગડા આવીને તેમાંથી ખાતાં. બાબાએ તેમને કદી હાંક્યાં નહીં.",
+      "ne": "हरेक दिन बाबा केही घरमा जानुहुन्थ्यो र अलिकति रोटी पाउनुहुन्थ्यो। त्यो उहाँ कहिल्यै एक्लै खानुहुन्नथ्यो। उहाँ त्यसलाई माटोको भाँडामा राख्नुहुन्थ्यो, र कुकुर, बिरालो, काग आएर त्यसबाट खान्थे। बाबाले तिनलाई कहिल्यै धपाउनुभएन।"
+     }
+    },
+    {
+     "img": "c8-p2.jpg",
+     "alt": "The holy man strokes the nose of a brown horse and offers it grain while a small boy watches.",
+     "text": {
+      "en": "There was a horse in Shirdi that loved Baba, and Baba loved it. He stroked its nose and fed it from his hand. Cows, goats and sparrows were not afraid of him. To Baba, every living thing was a friend.",
+      "mr": "शिर्डीत एक घोडा होता. त्याचा बाबांवर जीव होता, आणि बाबांचा त्याच्यावर. बाबा त्याच्या तोंडावरून हात फिरवत आणि हाताने त्याला खाऊ घालत. गायी, शेळ्या, चिमण्या त्यांना घाबरत नसत. बाबांसाठी प्रत्येक जीव मित्र होता.",
+      "gu": "શિરડીમાં એક ઘોડો હતો. તેને બાબા બહુ વહાલા હતા, અને બાબાને તે. બાબા તેના મોં પર હાથ ફેરવતા અને હાથથી તેને ખવડાવતા. ગાયો, બકરીઓ, ચકલીઓ તેમનાથી ડરતી નહોતી. બાબા માટે દરેક જીવ મિત્ર હતો.",
+      "ne": "शिर्डीमा एउटा घोडा थियो। त्यसलाई बाबा असाध्यै मन पर्थ्यो, र बाबालाई त्यो। बाबा त्यसको नाक सुमसुम्याउनुहुन्थ्यो र हातैले खुवाउनुहुन्थ्यो। गाई, बाख्रा, भँगेरा उहाँसँग डराउँदैनथे। बाबाका लागि हरेक प्राणी साथी थियो।"
+     }
+    },
+    {
+     "img": "c8-p3.jpg",
+     "alt": "A kind woman in a green sari crouches at her doorstep and holds out bread to a thin brown dog.",
+     "text": {
+      "en": "One midday a woman staying in Shirdi sat down to eat. A thin, hungry dog came to her door. She did not shoo it away. She broke off a piece of her own bread and gave it to the dog, and it ate happily.",
+      "mr": "एका दुपारी शिर्डीत राहायला आलेली एक बाई जेवायला बसली. एक हडकुळा, भुकेला कुत्रा तिच्या दारात आला. तिने त्याला हाकललं नाही. तिने आपल्याच भाकरीचा तुकडा मोडून त्याला दिला, आणि त्याने तो आनंदाने खाल्ला.",
+      "gu": "એક બપોરે શિરડીમાં રહેવા આવેલી એક સ્ત્રી જમવા બેઠી. એક દૂબળો, ભૂખ્યો કૂતરો તેના બારણે આવ્યો. તેણે તેને હાંક્યો નહીં. તેણે પોતાના જ રોટલાનો ટુકડો તોડીને તેને આપ્યો, અને તેણે તે ખુશીથી ખાધો.",
+      "ne": "एक दिउँसो शिर्डीमा बस्न आएकी एक महिला खाना खान बसिन्। एउटा दुब्लो, भोको कुकुर उनको ढोकामा आयो। उनले त्यसलाई धपाइनन्। उनले आफ्नै रोटीको टुक्रा भाँचेर त्यसलाई दिइन्, र त्यसले खुसी हुँदै खायो।"
+     }
+    },
+    {
+     "img": "c8-p4.jpg",
+     "alt": "The holy man sits smiling with a hand on his stomach, speaking to the surprised woman in the green sari; a dog sleeps by the door.",
+     "text": {
+      "en": "That afternoon she went to see Baba. He smiled at her. 'Mother, you fed me well today,' he said. 'I am quite full.' She was puzzled. 'But I gave you nothing, Baba!' People tell that he answered, 'The dog you fed at your door and I are one. Feed the hungry first, and you have fed me.'",
+      "mr": "त्या दुपारी ती बाबांना भेटायला गेली. बाबा तिच्याकडे बघून हसले. ते म्हणाले, 'आई, आज तू मला पोटभर जेवू घातलंस. माझं पोट भरलं.' ती गोंधळली. 'पण बाबा, मी तुम्हाला काहीच दिलं नाही!' लोक सांगतात की बाबा म्हणाले, 'दारात तू ज्या कुत्र्याला खाऊ घातलंस, तो आणि मी एकच. आधी भुकेल्याला खाऊ घाल, म्हणजे ते मला पोचतं.'",
+      "gu": "તે બપોરે તે બાબાને મળવા ગઈ. બાબા તેની સામે જોઈને હસ્યા. તેમણે કહ્યું, 'મા, આજે તેં મને પેટ ભરીને જમાડ્યો. હું ધરાઈ ગયો.' તે મૂંઝાઈ. 'પણ બાબા, મેં તમને કંઈ આપ્યું જ નથી!' લોકો કહે છે કે બાબાએ કહ્યું, 'બારણે તેં જે કૂતરાને ખવડાવ્યું, તે અને હું એક જ છીએ. પહેલાં ભૂખ્યાને ખવડાવ, એટલે તે મને પહોંચે છે.'",
+      "ne": "त्यो दिउँसो उनी बाबालाई भेट्न गइन्। बाबा उनलाई हेरेर मुस्कुराउनुभयो। उहाँले भन्नुभयो, 'आमा, आज तिमीले मलाई अघाउन्जेल खुवायौ। म अघाएँ।' उनी अलमलिइन्। 'तर बाबा, मैले तपाईंलाई केही दिएकै छैन!' मानिसहरू भन्छन् कि बाबाले भन्नुभयो, 'ढोकामा तिमीले खुवाएको कुकुर र म एउटै हौँ। पहिले भोकालाई खुवाऊ, त्यो मलाई पुग्छ।'"
+     }
+    },
+    {
+     "img": "c8-p5.jpg",
+     "alt": "Village children put out water and grain for birds and give bread to a dog; the holy man watches from a doorway.",
+     "text": {
+      "en": "The story went from house to house. Children began to put out water for the birds and to save a piece of bread for the dog in the lane. Baba watched them, and he was glad.",
+      "mr": "ही गोष्ट घराघरात पोचली. मुलं पक्ष्यांसाठी पाणी ठेवू लागली आणि गल्लीतल्या कुत्र्यासाठी भाकरीचा तुकडा राखून ठेवू लागली. बाबा त्यांच्याकडे बघत, आणि त्यांना आनंद होई.",
+      "gu": "આ વાત ઘરે ઘરે પહોંચી. બાળકો પંખીઓ માટે પાણી મૂકવા લાગ્યાં અને શેરીના કૂતરા માટે રોટલાનો ટુકડો રાખવા લાગ્યાં. બાબા તેમને જોતા, અને રાજી થતા.",
+      "ne": "यो कुरा घरघरमा पुग्यो। केटाकेटीहरू चराका लागि पानी राख्न थाले र गल्लीको कुकुरका लागि रोटीको टुक्रा जोगाउन थाले। बाबा उनीहरूलाई हेर्नुहुन्थ्यो, र खुसी हुनुहुन्थ्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Animals feel hunger and thirst just as we do. Being kind to them is one of the best ways to be kind.",
+    "mr": "प्राण्यांनाही आपल्यासारखीच भूक आणि तहान लागते. त्यांच्याशी दयेने वागणं हा दयाळू होण्याचा एक उत्तम मार्ग आहे.",
+    "gu": "પ્રાણીઓને પણ આપણી જેમ જ ભૂખ અને તરસ લાગે છે. તેમની સાથે દયાથી વર્તવું એ દયાળુ બનવાની એક ઉત્તમ રીત છે.",
+    "ne": "जनावरहरूलाई पनि हामीलाई जस्तै भोक र तिर्खा लाग्छ। उनीहरूप्रति दयालु हुनु दयालु बन्ने एउटा उत्तम तरिका हो।"
+   },
+   "wonder": {
+    "en": "Which animal or bird near your home could you help, and how?",
+    "mr": "तुझ्या घराजवळच्या कोणत्या प्राण्याला किंवा पक्ष्याला तू मदत करू शकशील, आणि कशी?",
+    "gu": "તારા ઘર પાસેના કયા પ્રાણી કે પંખીને તું મદદ કરી શકે, અને કેવી રીતે?",
+    "ne": "तिम्रो घर नजिकको कुन जनावर वा चरालाई तिमी सहयोग गर्न सक्छौ, र कसरी?"
+   }
+  },
+  {
+   "title": {
+    "en": "The Handful of Ash",
+    "mr": "मूठभर उदी",
+    "gu": "મુઠ્ઠીભર ઉદી",
+    "ne": "एक मुठी उदी"
+   },
+   "pages": [
+    {
+     "img": "c9-p1.jpg",
+     "alt": "At night the holy man kneels by a square stone hearth and lays a piece of wood on a small steady fire.",
+     "text": {
+      "en": "In the old building where Baba lived, a fire was always burning. He lit it himself, and every day he added wood so that it never went out. Day and night its small warm light filled the room.",
+      "mr": "बाबा राहत त्या जुन्या इमारतीत एक धुनी नेहमी पेटलेली असे. ती त्यांनी स्वतः पेटवली होती, आणि ती विझू नये म्हणून ते रोज तिच्यात लाकडं घालत. दिवसरात्र तिचा उबदार प्रकाश खोलीभर पसरलेला असे.",
+      "gu": "બાબા રહેતા તે જૂના મકાનમાં એક ધૂણી હંમેશાં સળગતી રહેતી. તે તેમણે જાતે પ્રગટાવી હતી, અને તે ઓલવાય નહીં એટલે તેઓ રોજ તેમાં લાકડાં મૂકતા. દિવસરાત તેનો હૂંફાળો પ્રકાશ ઓરડામાં ફેલાયેલો રહેતો.",
+      "ne": "बाबा बस्नुहुने पुरानो भवनमा एउटा धुनी सधैँ बलिरहन्थ्यो। त्यो उहाँले आफैँ बाल्नुभएको थियो, र ननिभोस् भनेर हरेक दिन त्यसमा दाउरा थप्नुहुन्थ्यो। दिनरात त्यसको न्यानो उज्यालो कोठाभरि फैलिरहन्थ्यो।"
+     }
+    },
+    {
+     "img": "c9-p2.jpg",
+     "alt": "The holy man sits by the hearth holding out a little heap of soft grey ash on his open palm.",
+     "text": {
+      "en": "A fire leaves soft grey ash. Baba called it udi. He had no gold and no silver to give. So when people came to see him, he gave them what he had: a pinch of ash from his fire, and a kind word.",
+      "mr": "धुनीतून मऊ राखाडी राख उरते. बाबा तिला उदी म्हणत. त्यांच्याकडे द्यायला सोनं नव्हतं, चांदी नव्हती. म्हणून लोक भेटायला आले की ते जे होतं ते देत: धुनीतली चिमूटभर उदी, आणि एक प्रेमाचा शब्द.",
+      "gu": "ધૂણીમાંથી નરમ રાખોડી રાખ બચે છે. બાબા તેને ઉદી કહેતા. તેમની પાસે આપવા માટે સોનું નહોતું, ચાંદી નહોતી. તેથી લોકો મળવા આવે ત્યારે તેઓ જે હતું તે આપતા: ધૂણીની ચપટી ઉદી, અને પ્રેમનો એક શબ્દ.",
+      "ne": "धुनीबाट नरम खरानी बाँकी रहन्छ। बाबा त्यसलाई उदी भन्नुहुन्थ्यो। उहाँसँग दिनका लागि सुन थिएन, चाँदी थिएन। त्यसैले मानिसहरू भेट्न आउँदा उहाँ आफूसँग जे थियो त्यही दिनुहुन्थ्यो: धुनीको एक चिम्टी उदी, र मायाको एउटा बोली।"
+     }
+    },
+    {
+     "img": "c9-p3.jpg",
+     "alt": "A family ready to travel stands before the holy man; he puts ash into the mother's hands and blesses the little girl.",
+     "text": {
+      "en": "When a family was leaving Shirdi, Baba would put a little udi in their hands and bless the children. 'Go well,' he would say. 'I am with you.' They set off on the long road with lighter hearts.",
+      "mr": "एखादं कुटुंब शिर्डीहून निघालं की बाबा त्यांच्या हातात थोडी उदी ठेवत आणि मुलांना आशीर्वाद देत. ते म्हणत, 'सुखरूप जा. मी तुमच्याबरोबर आहे.' मग ते लांबच्या वाटेला हलक्या मनाने निघत.",
+      "gu": "કોઈ કુટુંબ શિરડીથી નીકળે ત્યારે બાબા તેમના હાથમાં થોડી ઉદી મૂકતા અને બાળકોને આશીર્વાદ આપતા. તેઓ કહેતા, 'સુખેથી જાઓ. હું તમારી સાથે છું.' પછી તેઓ લાંબા રસ્તે હળવા મને નીકળતા.",
+      "ne": "कुनै परिवार शिर्डीबाट बिदा हुँदा बाबा उनीहरूको हातमा अलिकति उदी राखिदिनुहुन्थ्यो र केटाकेटीलाई आशीर्वाद दिनुहुन्थ्यो। उहाँ भन्नुहुन्थ्यो, 'राम्ररी जाऊ। म तिमीहरूसँगै छु।' अनि उनीहरू लामो बाटोमा हलुका मनले हिँड्थे।"
+     }
+    },
+    {
+     "img": "c9-p4.jpg",
+     "alt": "In a lamp-lit home a mother with her daughter on her lap opens a small cloth pouch of ash; the father smiles beside them.",
+     "text": {
+      "en": "Far away, in their own homes, families kept the udi in a little pouch. When a child was worried or missed someone, they opened it and remembered Baba's words. It reminded them that someone cared for them, and that they should care for others.",
+      "mr": "दूर, आपापल्या घरी, लोक ती उदी एका छोट्या पुरचुंडीत जपून ठेवत. एखादं मूल काळजीत असलं किंवा कुणाची आठवण येत असली की ते ती उघडत आणि बाबांचे शब्द आठवत. कोणीतरी आपली काळजी करतं, आणि आपणही इतरांची काळजी घ्यायची, याची ती आठवण करून देई.",
+      "gu": "દૂર, પોતપોતાના ઘરે, લોકો તે ઉદી એક નાની પોટલીમાં સાચવી રાખતા. કોઈ બાળક ચિંતામાં હોય કે કોઈની યાદ આવતી હોય ત્યારે તેઓ તેને ખોલતા અને બાબાના શબ્દો યાદ કરતા. કોઈ આપણી કાળજી રાખે છે, અને આપણે પણ બીજાની કાળજી રાખવાની છે, તેની તે યાદ અપાવતી.",
+      "ne": "टाढा, आआफ्नो घरमा, मानिसहरू त्यो उदी एउटा सानो पोकोमा जोगाएर राख्थे। कुनै बच्चा चिन्तित हुँदा वा कसैको याद आउँदा उनीहरू त्यो खोल्थे र बाबाका शब्द सम्झन्थे। कसैले हाम्रो ख्याल गर्छ, र हामीले पनि अरूको ख्याल गर्नुपर्छ भन्ने त्यसले सम्झाउँथ्यो।"
+     }
+    },
+    {
+     "img": "c9-p5.jpg",
+     "alt": "Today: a small fire burns in a square stone hearth behind a low railing while visitors of many kinds stand quietly around it.",
+     "text": {
+      "en": "Baba's fire is still kept burning in Shirdi today. People of many faiths come to see it, and many carry a little udi home. The ash also has a quiet lesson. One day everything we own becomes dust. The kindness we gave is what stays.",
+      "mr": "बाबांची धुनी आजही शिर्डीत पेटती ठेवली आहे. अनेक धर्मांचे लोक ती पाहायला येतात, आणि बरेच जण थोडी उदी घरी नेतात. उदीत एक शांत शिकवणही आहे. आपल्याकडे जे काही आहे त्याची एक दिवस माती होते. आपण दिलेलं प्रेम मात्र मागे उरतं.",
+      "gu": "બાબાની ધૂણી આજે પણ શિરડીમાં સળગતી રાખવામાં આવે છે. ઘણા ધર્મના લોકો તેને જોવા આવે છે, અને ઘણા થોડી ઉદી ઘરે લઈ જાય છે. ઉદીમાં એક શાંત શીખ પણ છે. આપણી પાસે જે કંઈ છે તે એક દિવસ ધૂળ થઈ જાય છે. આપણે આપેલો પ્રેમ પાછળ રહી જાય છે.",
+      "ne": "बाबाको धुनी आज पनि शिर्डीमा बालिराखिएको छ। धेरै धर्मका मानिसहरू त्यो हेर्न आउँछन्, र धेरैले अलिकति उदी घर लैजान्छन्। उदीमा एउटा शान्त शिक्षा पनि छ। हामीसँग भएका सबै कुरा एक दिन धुलो हुन्छन्। हामीले दिएको माया भने बाँकी रहन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "A gift does not have to cost anything. A kind word and a blessing given with love can stay with someone for years.",
+    "mr": "भेट महाग असायला हवी असं नाही. प्रेमाने दिलेला एक चांगला शब्द आणि आशीर्वाद माणसाच्या मनात वर्षानुवर्षे राहतो.",
+    "gu": "ભેટ મોંઘી હોવી જરૂરી નથી. પ્રેમથી આપેલો એક સારો શબ્દ અને આશીર્વાદ માણસના મનમાં વર્ષો સુધી રહે છે.",
+    "ne": "उपहार महँगो हुनैपर्छ भन्ने छैन। मायाले दिएको एउटा राम्रो बोली र आशीर्वाद मानिसको मनमा वर्षौँसम्म रहन्छ।"
+   },
+   "wonder": {
+    "en": "What is a small thing someone gave you that you still keep? Why is it special?",
+    "mr": "कोणी दिलेली कोणती छोटीशी वस्तू तू अजून जपून ठेवली आहेस? ती खास का आहे?",
+    "gu": "કોઈએ આપેલી કઈ નાનકડી વસ્તુ તેં હજી સાચવી રાખી છે? તે ખાસ કેમ છે?",
+    "ne": "कसैले दिएको कुन सानो कुरा तिमीले अझै जोगाएर राखेका छौ? त्यो किन विशेष छ?"
+   }
   }
  ],
  "complete": true

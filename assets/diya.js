@@ -35,11 +35,13 @@
   var LTAG={en:'en-GB',mr:'mr-IN',gu:'gu-IN',ne:'ne-NP'}, ALT={mr:'hi',ne:'hi'};
   function allVoices(){ try{ return window.speechSynthesis?speechSynthesis.getVoices()||[]:[]; }catch(e){ return []; } }
   function byLang(code){ return allVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().replace('_','-').indexOf(code)===0;}); }
-  function voicesFor(k){ if(!window.speechSynthesis) return [];
+  /* Decided by Manish, 19 Dec 2026: on iPhone and iPad, read aloud is offered in English only. */
+  var IOS=/iPad|iPhone|iPod/.test(navigator.userAgent||'')||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  function voicesFor(k){ if(!window.speechSynthesis||(IOS&&k!=='en')) return [];
     var vs=byLang(L[k].voice); if(!vs.length&&ALT[k]) vs=byLang(ALT[k]); return vs; }
   function voices(){ return voicesFor(lang); }
   /* Can this device read language k aloud? true or false once the device has listed its voices; null while the list is still empty (then we try anyway). */
-  function canRead(k){ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance) return false; if(!allVoices().length) return null; return voicesFor(k).length>0; }
+  function canRead(k){ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance) return false; if(IOS&&k!=='en') return false; if(!allVoices().length) return null; return voicesFor(k).length>0; }
   /* English: prefer the device's natural (neural or online) voices, and an Indian English voice for the names in these stories. */
   function score(v){ var n=v.name.toLowerCase(), g=v.lang.toLowerCase().replace('_','-'), s=0;
     if(/natural|neural|online|enhanced|premium|wavenet|siri/.test(n)) s+=40;
@@ -76,7 +78,7 @@
   function speak(wasBusy){
     if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){ reading=false; readUI(); $('msg').textContent=UI[lang].noread; return; }
     var v=pickVoice();
-    if(!v&&allVoices().length){ reading=false; readUI(); $('msg').textContent=UI[lang].novoice.replace('{l}',L[lang].name); return; }
+    if(canRead(lang)===false||(!v&&allVoices().length)){ reading=false; readUI(); $('msg').textContent=UI[lang].novoice.replace('{l}',L[lang].name); return; }
     var c=cards(ci)[pi], text=(c.title?c.title[lang]+'. ':'')+c.text[lang];
     if(!wasBusy){ say(text,v,null); return; }
     var run=speakRun; setTimeout(function(){ if(run!==speakRun||!reading) return; say(text,v,null); },90); }
@@ -207,7 +209,7 @@
     var none=Object.keys(L).filter(function(k){return canRead(k)===false;}).map(function(k){return L[k].name;});
     $('setlangnote').hidden=!none.length||!window.speechSynthesis; $('setlangnote').textContent=none.length?vt[4].replace('{l}',none.join(', ')):'';
     sel.onchange=function(){ try{ if(sel.value) localStorage.setItem('diya-voice-'+lang,sel.value); else localStorage.removeItem('diya-voice-'+lang); }catch(e){} };
-    $('setvoicetry').onclick=function(){ stop(); var pv=pickVoice(); if(pv||!allVoices().length) say(vt[3],pv,null); };
+    $('setvoicetry').onclick=function(){ stop(); var pv=pickVoice(); if(canRead(lang)!==false&&(pv||!allVoices().length)) say(vt[3],pv,null); };
     var rb=$('setrels'); rb.textContent=''; [['all',v.all]].concat(Object.keys(REL).map(function(k){return [k,tr(REL[k])];})).forEach(function(o){
       var b=el('button','btn',o[1]); b.type='button'; b.setAttribute('aria-pressed',rel===o[0]?'true':'false'); b.onclick=function(){ rel=o[0]; put(RK,rel); fillSettings(); refresh(); }; rb.appendChild(b); }); }
   function files(){ var V='?v='+window.YD_VERSION, a=['diya.html','assets/diya-stories.js'+V,'assets/diya-data.js'+V,'assets/diya.js'+V,
