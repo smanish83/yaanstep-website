@@ -741,6 +741,250 @@
     "gu": "હવે પછી તારાથી ભૂલ થાય, ત્યારે તું પોતાને કયા પ્રેમાળ શબ્દો કહી શકે?",
     "ne": "अर्को पटक तिमीबाट गल्ती हुँदा, तिमी आफैँलाई कस्ता मायालु शब्द भन्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 7: One Thread Through Everything",
+    "mr": "अध्याय ७: सगळ्यांतून जाणारा एक धागा",
+    "gu": "અધ્યાય ૭: બધામાંથી પસાર થતો એક દોરો",
+    "ne": "अध्याय ७: सबैमा गाँसिएको एउटै धागो"
+   },
+   "pages": [
+    {
+     "img": "c7-p1.jpg",
+     "alt": "In the golden chariot with white horses, blue Krishna opens one hand wide toward the sky and fields as if to show Arjuna the whole world, and Arjuna leans in eagerly.",
+     "text": {
+      "en": "Listen, Arjuna, Krishna said. Now I will help you know me fully, not only with your head but with your heart. Once you understand this, there is little left to learn.",
+      "mr": "ऐक, अर्जुना, कृष्ण म्हणाला. आता मी तुला मला पूर्णपणे ओळखायला मदत करतो, फक्त बुद्धीने नव्हे तर मनानेही. हे समजले की शिकण्यासारखे फारसे काही उरत नाही.",
+      "gu": "સાંભળ, અર્જુન, કૃષ્ણે કહ્યું. હવે હું તને મને પૂરેપૂરો ઓળખવામાં મદદ કરું, ફક્ત બુદ્ધિથી નહીં પણ હૃદયથી પણ. આ સમજાઈ જાય, પછી શીખવાનું બહુ ઓછું બાકી રહે છે.",
+      "ne": "सुन, अर्जुन, कृष्णले भने। अब म तिमीलाई मलाई पूरै चिन्न मद्दत गर्छु, दिमागले मात्र होइन, मनले पनि। यो बुझेपछि सिक्न बाँकी थोरै मात्र रहन्छ।"
+     }
+    },
+    {
+     "img": "c7-p2.jpg",
+     "alt": "A child sits on a rock looking around in wonder at a landscape with earth and hills, a river, a small fire, wind lifting a kite and a wide sky with clouds.",
+     "text": {
+      "en": "Everything you see is made from my nature, Krishna said: the earth, the water, the fire, the air and the open sky, and even the mind and thinking inside you. And deeper than all of these is the life that makes them alive.",
+      "mr": "तुला दिसणारे सगळे माझ्या स्वभावातूनच बनले आहे, कृष्ण म्हणाला: पृथ्वी, पाणी, अग्नी, वारा आणि मोकळे आकाश, आणि तुझ्या आतले मन आणि विचारसुद्धा. आणि या सगळ्यांहून खोल आहे ते जीवन, जे त्यांना जिवंत करते.",
+      "gu": "તને દેખાય છે તે બધું મારા સ્વભાવમાંથી બન્યું છે, કૃષ્ણે કહ્યું: પૃથ્વી, પાણી, અગ્નિ, પવન અને ખુલ્લું આકાશ, અને તારી અંદરનું મન અને વિચાર પણ. અને આ બધાથી ઊંડું છે એ જીવન, જે તેમને જીવંત બનાવે છે.",
+      "ne": "तिमीले देखेका सबै मेरो स्वभावबाटै बनेका छन्, कृष्णले भने: पृथ्वी, पानी, आगो, हावा र खुला आकाश, अनि तिमीभित्रको मन र सोच पनि। अनि यी सबैभन्दा गहिरो त्यो जीवन हो, जसले यिनलाई जीवित बनाउँछ।"
+     }
+    },
+    {
+     "img": "c7-p3.jpg",
+     "alt": "A necklace of round white and pale pink pearls lies in a soft curve on dark blue cloth, with a fine shining golden thread running through every pearl.",
+     "text": {
+      "en": "Look at a pearl necklace, Krishna said. You see the pearls, but there is a thread you hardly notice, running through every one and holding them all together. I am like that thread. Everything in the world is held together in me.",
+      "mr": "मोत्यांच्या माळेकडे पाहा, कृष्ण म्हणाला. तुला मोती दिसतात, पण एक धागा असतो जो सहज लक्षात येत नाही, प्रत्येक मोत्यातून जाणारा आणि सगळ्यांना एकत्र धरणारा. मी त्या धाग्यासारखा आहे. जगातले सगळे माझ्यात एकत्र गुंफलेले आहे.",
+      "gu": "મોતીની માળાને જો, કૃષ્ણે કહ્યું. તને મોતી દેખાય છે, પણ એક દોરો હોય છે જે ભાગ્યે જ ધ્યાનમાં આવે, દરેક મોતીમાંથી પસાર થતો અને બધાંને સાથે પકડી રાખતો. હું એ દોરા જેવો છું. જગતમાં બધું મારામાં સાથે ગૂંથાયેલું છે.",
+      "ne": "मोतीको माला हेर, कृष्णले भने। तिमी मोती देख्छौ, तर एउटा धागो हुन्छ जुन सजिलै देखिँदैन, हरेक मोतीबाट छिरेर सबैलाई सँगै समातेर राख्ने। म त्यो धागोजस्तै हुँ। संसारका सबै कुरा ममा सँगै गाँसिएका छन्।"
+     }
+    },
+    {
+     "img": "c7-p4.jpg",
+     "alt": "On a hot day, a tired boy in the shade of a village porch drinks cool water from a clay cup with his eyes closed in relief, while his little sister waits with her cup.",
+     "text": {
+      "en": "I am the cool, fresh taste of water when you are very thirsty, Krishna said. That good feeling that makes you sigh and smile: that is me, hidden inside an ordinary cup of water.",
+      "mr": "खूप तहान लागली असताना पाण्याची थंड, ताजी चव मी आहे, कृष्ण म्हणाला. तुला सुस्कारा सोडायला आणि हसायला लावणारी ती छान भावना: तो मीच आहे, पाण्याच्या एका साध्या पेल्यात लपलेला.",
+      "gu": "બહુ તરસ લાગી હોય ત્યારે પાણીનો ઠંડો, તાજો સ્વાદ હું છું, કૃષ્ણે કહ્યું. તને નિસાસો નાખવા અને હસવા મજબૂર કરતી એ સરસ લાગણી: એ હું જ છું, પાણીના એક સાદા પ્યાલામાં છુપાયેલો.",
+      "ne": "धेरै तिर्खा लागेको बेला पानीको चिसो, ताजा स्वाद म हुँ, कृष्णले भने। तिमीलाई लामो सास फेर्न र मुस्कुराउन लगाउने त्यो राम्रो अनुभूति: त्यो म नै हुँ, एउटा साधारण गिलास पानीभित्र लुकेको।"
+     }
+    },
+    {
+     "img": "c7-p5.jpg",
+     "alt": "One wide sky changes gently from a bright golden sun over green fields with a waving farmer on one side to a silver full moon in a starry night over the same fields on the other.",
+     "text": {
+      "en": "I am the light of the sun that wakes the fields, Krishna said, and the soft glow of the moon that watches over sleeping villages. Wherever there is light, look for me there.",
+      "mr": "शेते जागी करणारा सूर्याचा प्रकाश मी आहे, कृष्ण म्हणाला, आणि झोपलेल्या गावांवर लक्ष ठेवणारे चंद्राचे सौम्य चांदणे मीच आहे. जिथे जिथे प्रकाश आहे, तिथे मला शोध.",
+      "gu": "ખેતરોને જગાડતો સૂરજનો પ્રકાશ હું છું, કૃષ્ણે કહ્યું, અને સૂતેલાં ગામો પર નજર રાખતી ચંદ્રની હળવી ચાંદની પણ હું જ છું. જ્યાં જ્યાં પ્રકાશ છે, ત્યાં મને શોધ.",
+      "ne": "खेतलाई ब्युँझाउने घामको उज्यालो म हुँ, कृष्णले भने, र सुतेका गाउँको रेखदेख गर्ने जूनको कोमल उज्यालो पनि म नै हुँ। जहाँ जहाँ उज्यालो छ, त्यहाँ मलाई खोज।"
+     }
+    },
+    {
+     "img": "c7-p6.jpg",
+     "alt": "Just after the first summer rain, a girl kneels in a village garden with eyes closed, happily breathing in the smell of wet earth, with a shining puddle and a faint rainbow.",
+     "text": {
+      "en": "I am the sweet smell of the earth after the first rain, Krishna said, the warmth in fire, the strength of the strong when it is used for good, and the life in every living thing. Once you start looking, you find me everywhere.",
+      "mr": "पहिल्या पावसानंतरचा मातीचा गोड सुगंध मी आहे, कृष्ण म्हणाला, अग्नीतली ऊब, चांगल्यासाठी वापरलेली बलवानांची ताकद, आणि प्रत्येक सजीवातले जीवन. एकदा शोधायला लागलास, की मी तुला सगळीकडे सापडतो.",
+      "gu": "પહેલા વરસાદ પછીની માટીની મીઠી સુગંધ હું છું, કૃષ્ણે કહ્યું, અગ્નિની હૂંફ, સારા કામ માટે વપરાતી બળવાનની તાકાત, અને દરેક જીવમાંનું જીવન. એક વાર શોધવાનું શરૂ કર, પછી હું તને બધે જડું છું.",
+      "ne": "पहिलो वर्षापछिको माटोको मीठो बास्ना म हुँ, कृष्णले भने, आगोको न्यानोपन, राम्रो काममा प्रयोग हुने बलियोको बल, र हरेक जीवित प्राणीको जीवन। एक पटक खोज्न थालेपछि तिमी मलाई जताततै भेट्छौ।"
+     }
+    },
+    {
+     "img": "c7-p7.jpg",
+     "alt": "Four people climb stone steps to a small village temple in the morning: a worried mother with a child, a curious boy, a farmer with a basket and a calm old woman with folded hands.",
+     "text": {
+      "en": "Four kinds of good people turn to me, Krishna said. Some come when they are in trouble. Some come because they need help with something. Some come because they are curious and want to understand. And some come because they seek true wisdom.",
+      "mr": "चार प्रकारचे चांगले लोक माझ्याकडे वळतात, कृष्ण म्हणाला. काही संकटात असताना येतात. काहींना कशासाठी तरी मदत हवी असते म्हणून येतात. काही जिज्ञासू असतात आणि समजून घ्यायचे असते म्हणून येतात. आणि काही खरे ज्ञान शोधत येतात.",
+      "gu": "ચાર પ્રકારના સારા લોકો મારી તરફ વળે છે, કૃષ્ણે કહ્યું. કેટલાક મુશ્કેલીમાં હોય ત્યારે આવે છે. કેટલાકને કશા માટે મદદ જોઈતી હોય છે એટલે આવે છે. કેટલાક જિજ્ઞાસુ હોય છે અને સમજવા માગે છે એટલે આવે છે. અને કેટલાક સાચું જ્ઞાન શોધતા આવે છે.",
+      "ne": "चार प्रकारका असल मानिस मतिर फर्किन्छन्, कृष्णले भने। कोही दुःखमा पर्दा आउँछन्। कोहीलाई कुनै कुरामा मद्दत चाहिएकाले आउँछन्। कोही जिज्ञासु हुन्छन् र बुझ्न चाहन्छन्, त्यसैले आउँछन्। अनि कोही साँचो ज्ञान खोज्दै आउँछन्।"
+     }
+    },
+    {
+     "img": "c7-p8.jpg",
+     "alt": "Inside a small village temple with flowers and lamps, the four people sit together before a softly glowing shrine, the old woman in front with closed eyes and a loving smile.",
+     "text": {
+      "en": "All of them are welcome, Krishna said, every single one. But dearest of all is the one who loves God simply for love, not for anything they want to get. Like a child who hugs their mother just because they love her.",
+      "mr": "ते सगळे स्वागतार्ह आहेत, कृष्ण म्हणाला, प्रत्येक जण. पण सगळ्यात प्रिय तो, जो काहीतरी मिळवण्यासाठी नव्हे, तर फक्त प्रेमासाठी देवावर प्रेम करतो. आईवर प्रेम आहे म्हणूनच तिला मिठी मारणाऱ्या मुलासारखा.",
+      "gu": "તે બધાંનું સ્વાગત છે, કૃષ્ણે કહ્યું, દરેકેદરેકનું. પણ સૌથી વહાલો એ છે, જે કશું મેળવવા માટે નહીં, ફક્ત પ્રેમ માટે ઈશ્વરને પ્રેમ કરે છે. માને પ્રેમ કરે છે એટલે જ તેને ભેટતા બાળકની જેમ.",
+      "ne": "ती सबैलाई स्वागत छ, कृष्णले भने, हरेकलाई। तर सबैभन्दा प्यारो त्यो हो, जसले केही पाउनका लागि होइन, केवल मायाका लागि ईश्वरलाई माया गर्छ। आमालाई माया गर्ने भएरै उनलाई अँगालो हाल्ने बच्चाझैँ।"
+     }
+    },
+    {
+     "img": "c7-p9.jpg",
+     "alt": "Arjuna sits back in the golden chariot gazing up at the sky with a soft, amazed smile, while blue Krishna watches him kindly and birds fly overhead.",
+     "text": {
+      "en": "Arjuna looked up at the sky, then at the fields, then at his own hands. He began to feel that Krishna was not far away at all. He was in the light, the water, the earth, and inside Arjuna himself.",
+      "mr": "अर्जुनाने वर आकाशाकडे पाहिले, मग शेतांकडे, मग स्वतःच्या हातांकडे. त्याला वाटू लागले की कृष्ण मुळीच दूर नाही. तो प्रकाशात आहे, पाण्यात आहे, मातीत आहे, आणि अर्जुनाच्या स्वतःच्या आतही आहे.",
+      "gu": "અર્જુને ઉપર આકાશ તરફ જોયું, પછી ખેતરો તરફ, પછી પોતાના હાથ તરફ. તેને લાગવા માંડ્યું કે કૃષ્ણ જરાય દૂર નથી. તેઓ પ્રકાશમાં છે, પાણીમાં છે, માટીમાં છે, અને અર્જુનની પોતાની અંદર પણ છે.",
+      "ne": "अर्जुनले माथि आकाशतिर हेरे, अनि खेततिर, अनि आफ्नै हाततिर। उनलाई लाग्न थाल्यो, कृष्ण पटक्कै टाढा छैनन्। उनी उज्यालोमा छन्, पानीमा छन्, माटोमा छन्, र अर्जुनभित्र पनि छन्।"
+     }
+    },
+    {
+     "img": "c7-p10.jpg",
+     "alt": "Today at a low table in a sunny room, three children thread colourful wooden beads onto one long string together, the string running through every bead.",
+     "text": {
+      "en": "Today: next time you make a bead necklace, notice the string. The beads are all different colours and shapes, but one string holds them together. People are like that too: different on the outside, held together by the same light inside.",
+      "mr": "आज: पुढच्या वेळी मण्यांची माळ बनवशील, तेव्हा दोऱ्याकडे लक्ष दे. मणी वेगवेगळ्या रंगांचे आणि आकारांचे असतात, पण एकच दोरा त्यांना एकत्र धरतो. माणसेही अशीच असतात: बाहेरून वेगवेगळी, आतल्या एकाच प्रकाशाने जोडलेली.",
+      "gu": "આજે: હવે પછી તું મણકાની માળા બનાવે, ત્યારે દોરા પર ધ્યાન આપજે. મણકા જુદા જુદા રંગ અને આકારના હોય છે, પણ એક જ દોરો તેમને સાથે પકડી રાખે છે. માણસો પણ આવા જ હોય છે: બહારથી જુદા, અંદરના એક જ પ્રકાશથી જોડાયેલા.",
+      "ne": "आज: अर्को पटक मालाका दाना उनेर माला बनाउँदा, धागोमा ध्यान देऊ। दानाहरू फरकफरक रङ र आकारका हुन्छन्, तर एउटै धागोले तिनलाई सँगै समात्छ। मानिस पनि यस्तै हुन्: बाहिरबाट फरक, भित्रको उही ज्योतिले जोडिएका।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "God can be found in ordinary things: the taste of cool water, the light of the sun and moon, the smell of rain on earth. Like a thread through pearls, one loving presence holds everything together. People come to God in many ways, and all are welcome.",
+    "mr": "देव साध्या गोष्टींतही सापडतो: थंड पाण्याची चव, सूर्य आणि चंद्राचा प्रकाश, पावसानंतरचा मातीचा सुगंध. मोत्यांतून जाणाऱ्या धाग्यासारखे, एकच प्रेमळ अस्तित्व सगळ्यांना एकत्र धरते. लोक अनेक मार्गांनी देवाकडे येतात, आणि सगळ्यांचे स्वागत आहे.",
+    "gu": "ઈશ્વર સાદી વસ્તુઓમાં પણ મળે છે: ઠંડા પાણીનો સ્વાદ, સૂરજ અને ચંદ્રનો પ્રકાશ, વરસાદ પછીની માટીની સુગંધ. મોતીમાંથી પસાર થતા દોરાની જેમ, એક જ પ્રેમાળ હાજરી બધાને સાથે પકડી રાખે છે. લોકો ઘણી રીતે ઈશ્વર પાસે આવે છે, અને બધાંનું સ્વાગત છે.",
+    "ne": "ईश्वर साधारण कुरामा पनि भेटिन्छन्: चिसो पानीको स्वाद, घाम र जूनको उज्यालो, वर्षापछिको माटोको बास्ना। मोतीमा छिरेको धागोझैँ, एउटै मायालु उपस्थितिले सबैलाई सँगै समात्छ। मानिस धेरै तरिकाले ईश्वरकहाँ आउँछन्, र सबैलाई स्वागत छ।"
+   },
+   "wonder": {
+    "en": "Where did you notice something wonderful today, like cool water, sunshine or the smell of rain?",
+    "mr": "आज तुला थंड पाणी, ऊन किंवा पावसाचा सुगंध अशी कोणती सुंदर गोष्ट जाणवली?",
+    "gu": "આજે તને ઠંડું પાણી, તડકો કે વરસાદની સુગંધ જેવી કઈ સુંદર વાત અનુભવાઈ?",
+    "ne": "आज तिमीले चिसो पानी, घाम वा पानीको बास्नाजस्तो कुन सुन्दर कुरा महसुस गर्‍यौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 8: The Light That Never Ends",
+    "mr": "अध्याय ८: कधीही न संपणारा प्रकाश",
+    "gu": "અધ્યાય ૮: ક્યારેય ન પૂરો થતો પ્રકાશ",
+    "ne": "अध्याय ८: कहिल्यै नसकिने ज्योति"
+   },
+   "pages": [
+    {
+     "img": "c8-p1.jpg",
+     "alt": "In the golden chariot with white horses, Arjuna counts on his fingers with a very curious face, asking question after question, while blue Krishna laughs gently and raises a hand to answer.",
+     "text": {
+      "en": "Arjuna had a whole list of questions. What is the highest of all? What is the true self? What is action? Krishna laughed gently. Such good questions, he said. Let me answer them one by one.",
+      "mr": "अर्जुनाकडे प्रश्नांची पूर्ण यादीच होती. सर्वश्रेष्ठ काय आहे? खरा स्व म्हणजे काय? कर्म म्हणजे काय? कृष्ण हळूच हसला. किती छान प्रश्न, तो म्हणाला. मी एकेक करून उत्तर देतो.",
+      "gu": "અર્જુન પાસે પ્રશ્નોની આખી યાદી હતી. સૌથી ઊંચું શું છે? સાચો સ્વ એટલે શું? કર્મ એટલે શું? કૃષ્ણ ધીમેથી હસ્યા. કેટલા સરસ પ્રશ્નો, તેમણે કહ્યું. હું એક પછી એક જવાબ આપું.",
+      "ne": "अर्जुनसँग प्रश्नहरूको पूरै सूची थियो। सबैभन्दा उच्च के हो? साँचो स्व के हो? कर्म के हो? कृष्ण बिस्तारै हाँसे। कति राम्रा प्रश्न, उनले भने। म एकएक गरी उत्तर दिन्छु।"
+     }
+    },
+    {
+     "img": "c8-p2.jpg",
+     "alt": "High above the land, clouds of many shapes drift below a deep, calm blue sky that stays clear and unchanged, while a child lies on a grassy hill looking up.",
+     "text": {
+      "en": "The highest is the one that never ends, Krishna said. It is like the wide blue sky. Clouds come and go, rain clouds and white clouds, but the sky behind them is always there, calm and unchanged.",
+      "mr": "सर्वश्रेष्ठ ते आहे जे कधीच संपत नाही, कृष्ण म्हणाला. ते विशाल निळ्या आकाशासारखे आहे. ढग येतात आणि जातात, पावसाचे ढग आणि पांढरे ढग, पण त्यांच्यामागचे आकाश नेहमी तिथेच असते, शांत आणि न बदलणारे.",
+      "gu": "સૌથી ઊંચું એ છે જે ક્યારેય પૂરું થતું નથી, કૃષ્ણે કહ્યું. તે વિશાળ ભૂરા આકાશ જેવું છે. વાદળો આવે છે ને જાય છે, વરસાદનાં વાદળો અને ધોળાં વાદળો, પણ તેમની પાછળનું આકાશ હંમેશાં ત્યાં જ હોય છે, શાંત અને ન બદલાતું.",
+      "ne": "सबैभन्दा उच्च त्यो हो जुन कहिल्यै सकिँदैन, कृष्णले भने। त्यो फराकिलो नीलो आकाशजस्तै हो। बादल आउँछन् र जान्छन्, पानीका बादल र सेता बादल, तर तिनका पछाडिको आकाश सधैँ त्यहीँ हुन्छ, शान्त र नबदलिने।"
+     }
+    },
+    {
+     "img": "c8-p3.jpg",
+     "alt": "At dawn on a quiet riverbank, a family of three generations sits comfortably with eyes closed, softly humming together, as ripples spread across the still water.",
+     "text": {
+      "en": "The sacred sound Om is a way to remember this endless one, Krishna said. Families have hummed it softly for thousands of years, at dawn, by rivers, in quiet rooms, letting it fill them with calm.",
+      "mr": "ओम हा पवित्र ध्वनी या अनंताची आठवण करण्याचा एक मार्ग आहे, कृष्ण म्हणाला. हजारो वर्षांपासून कुटुंबे पहाटे, नदीकाठी, शांत खोल्यांत तो हळुवारपणे गुणगुणत आली आहेत, आणि त्यातून मन शांततेने भरून घेतले आहे.",
+      "gu": "ઓમ પવિત્ર ધ્વનિ આ અનંતને યાદ કરવાનો એક માર્ગ છે, કૃષ્ણે કહ્યું. હજારો વર્ષથી પરિવારો સવારે, નદીકિનારે, શાંત ઓરડાઓમાં તેને હળવેથી ગણગણતા આવ્યા છે, અને મનને શાંતિથી ભરતા આવ્યા છે.",
+      "ne": "ॐ पवित्र ध्वनि यो अनन्तलाई सम्झने एउटा तरिका हो, कृष्णले भने। हजारौँ वर्षदेखि परिवारहरूले बिहान सबेरै, नदीकिनारमा, शान्त कोठामा यसलाई बिस्तारै गुनगुनाउँदै आएका छन्, र मनलाई शान्तिले भरेका छन्।"
+     }
+    },
+    {
+     "img": "c8-p4.jpg",
+     "alt": "At a school camp in the evening, a boy sits on his bed holding a small photo frame of his family and smiling, as warm, dreamy images of his mother, father and sister glow around him.",
+     "text": {
+      "en": "What you think about often becomes part of your heart, Krishna said. When you are away from home and think of your family, you feel close to them even though they are far. In the same way, remembering God often keeps God close.",
+      "mr": "ज्याचा तू सतत विचार करतोस, ते तुझ्या मनाचा भाग बनते, कृष्ण म्हणाला. घरापासून दूर असताना तू कुटुंबाचा विचार करतोस, तेव्हा ते दूर असूनही तुला जवळ वाटतात. तसेच, देवाची सतत आठवण ठेवली की देव जवळ राहतो.",
+      "gu": "જેનો તું વારંવાર વિચાર કરે, તે તારા હૃદયનો ભાગ બની જાય છે, કૃષ્ણે કહ્યું. ઘરથી દૂર હોય ત્યારે તું પરિવારનો વિચાર કરે, તો તેઓ દૂર હોવા છતાં નજીક લાગે છે. એ જ રીતે, ઈશ્વરને વારંવાર યાદ કરવાથી ઈશ્વર નજીક રહે છે.",
+      "ne": "जसको बारेमा तिमी प्रायः सोच्छौ, त्यो तिम्रो मनको भाग बन्छ, कृष्णले भने। घरबाट टाढा हुँदा परिवारलाई सम्झियौ भने उनीहरू टाढा भए पनि नजिक लाग्छन्। त्यसै गरी, ईश्वरलाई बारम्बार सम्झँदा ईश्वर नजिक रहन्छन्।"
+     }
+    },
+    {
+     "img": "c8-p5.jpg",
+     "alt": "On a sunny balcony, a girl waters a row of potted plants while humming happily, with a small framed picture of Krishna with a flute and a little lamp on the wall behind her.",
+     "text": {
+      "en": "So remember me always, Krishna said, and keep doing your work. You do not have to stop everything to pray. Like a girl humming a prayer while she waters her plants, you can keep God in your heart all through the day.",
+      "mr": "म्हणून माझी नेहमी आठवण ठेव, कृष्ण म्हणाला, आणि तुझे काम करत राहा. प्रार्थनेसाठी सगळे थांबवायची गरज नाही. रोपांना पाणी घालताना प्रार्थना गुणगुणणाऱ्या मुलीसारखे, तू दिवसभर देवाला मनात ठेवू शकतोस.",
+      "gu": "એટલે મને હંમેશાં યાદ રાખ, કૃષ્ણે કહ્યું, અને તારું કામ કરતો રહે. પ્રાર્થના માટે બધું અટકાવવાની જરૂર નથી. છોડને પાણી પાતાં પ્રાર્થના ગણગણતી છોકરીની જેમ, તું આખો દિવસ ઈશ્વરને હૃદયમાં રાખી શકે.",
+      "ne": "त्यसैले मलाई सधैँ सम्झ, कृष्णले भने, र आफ्नो काम गरिरह। प्रार्थनाका लागि सबै रोक्नु पर्दैन। बिरुवामा पानी हाल्दै प्रार्थना गुनगुनाउने केटीझैँ, तिमी दिनभरि ईश्वरलाई मनमा राख्न सक्छौ।"
+     }
+    },
+    {
+     "img": "c8-p6.jpg",
+     "alt": "In deep blue space full of swirling galaxies and stars, a giant soft lotus flower opens and tiny glowing worlds, planets and stars rise out of it like bubbles.",
+     "text": {
+      "en": "Then Krishna told of something so big it is hard to imagine. The whole universe has a day and a night too, he said, each one longer than all the years you could ever count. When the great day dawns, the stars and worlds come out, like a lotus opening.",
+      "mr": "मग कृष्णाने कल्पनाही करता येणार नाही इतक्या मोठ्या गोष्टीबद्दल सांगितले. संपूर्ण विश्वालाही दिवस आणि रात्र असते, तो म्हणाला, त्यातला प्रत्येक तू मोजू शकशील त्या सगळ्या वर्षांहूनही लांब. तो महान दिवस उजाडतो, तेव्हा कमळ उमलावे तसे तारे आणि विश्वे प्रकटतात.",
+      "gu": "પછી કૃષ્ણે કલ્પના પણ ન થાય એટલી મોટી વાત કહી. આખા બ્રહ્માંડને પણ દિવસ અને રાત હોય છે, તેમણે કહ્યું, તેમાંનો દરેક તું ગણી શકે એ બધાં વર્ષો કરતાંય લાંબો. એ મહાન દિવસ ઊગે, ત્યારે કમળ ખીલે તેમ તારા અને જગતો પ્રગટે છે.",
+      "ne": "त्यसपछि कृष्णले कल्पना गर्नै गाह्रो हुने ठूलो कुरा सुनाए। सारा ब्रह्माण्डको पनि दिन र रात हुन्छ, उनले भने, तीमध्ये हरेक तिमीले गन्न सक्ने सबै वर्षभन्दा लामो। त्यो महान् दिन उदाउँदा, कमल फुलेझैँ तारा र संसारहरू प्रकट हुन्छन्।"
+     }
+    },
+    {
+     "img": "c8-p7.jpg",
+     "alt": "A pond shown from morning to night: on one side pink lotus flowers are wide open in the sun with bees, and on the other the same flowers have closed into buds under the moon with fireflies.",
+     "text": {
+      "en": "And when the great night comes, everything rests again, Krishna said, like lotus flowers that open in the morning sun and gently close at night. Then, after the rest, a new day begins, again and again.",
+      "mr": "आणि महान रात्र येते, तेव्हा सगळे पुन्हा विसावते, कृष्ण म्हणाला, सकाळच्या उन्हात उमलणारी आणि रात्री हळुवारपणे मिटणारी कमळे असतात तसे. मग विसाव्यानंतर पुन्हा पुन्हा नवा दिवस सुरू होतो.",
+      "gu": "અને મહાન રાત આવે, ત્યારે બધું ફરી આરામ કરે છે, કૃષ્ણે કહ્યું, સવારના તડકામાં ખીલતાં અને રાતે હળવેથી બિડાઈ જતાં કમળની જેમ. પછી આરામ પછી ફરી ફરી નવો દિવસ શરૂ થાય છે.",
+      "ne": "अनि महान् रात आउँदा सबै फेरि विश्राम गर्छन्, कृष्णले भने, बिहानको घाममा फुल्ने र राति बिस्तारै बन्द हुने कमलझैँ। त्यसपछि विश्रामपछि फेरि फेरि नयाँ दिन सुरु हुन्छ।"
+     }
+    },
+    {
+     "img": "c8-p8.jpg",
+     "alt": "Far beyond all the stars and galaxies, a calm, endless, soft golden-white light glows peacefully, like a sunrise that never fades.",
+     "text": {
+      "en": "But beyond all days and nights, Krishna said, there is a place of light that never ends and never fades. It does not open and close like the lotus. It simply is, always peaceful. Those who love God with their whole heart come to rest there.",
+      "mr": "पण सगळ्या दिवस-रात्रींच्या पलीकडे, कृष्ण म्हणाला, कधीही न संपणारा, कधीही न मावळणारा प्रकाशाचा एक प्रदेश आहे. तो कमळासारखा उमलत आणि मिटत नाही. तो फक्त असतो, सदैव शांत. पूर्ण मनाने देवावर प्रेम करणारे तिथे विसावतात.",
+      "gu": "પણ બધા દિવસ-રાતની પેલે પાર, કૃષ્ણે કહ્યું, ક્યારેય ન પૂરો થતો, ક્યારેય ન આથમતો પ્રકાશનો એક પ્રદેશ છે. તે કમળની જેમ ખીલતો અને બિડાતો નથી. તે બસ છે, હંમેશાં શાંત. પૂરા હૃદયથી ઈશ્વરને પ્રેમ કરનારા ત્યાં આરામ પામે છે.",
+      "ne": "तर सबै दिन र रातभन्दा पर, कृष्णले भने, कहिल्यै नसकिने र कहिल्यै नअस्ताउने उज्यालोको एउटा ठाउँ छ। त्यो कमलझैँ फुल्दैन र बन्द हुँदैन। त्यो केवल छ, सधैँ शान्त। पूरा मनले ईश्वरलाई माया गर्नेहरू त्यहाँ विश्राम पाउँछन्।"
+     }
+    },
+    {
+     "img": "c8-p9.jpg",
+     "alt": "At a calm golden sunset, Arjuna and blue Krishna sit quietly side by side in the golden chariot, looking at the glowing horizon, Arjuna's palms softly joined.",
+     "text": {
+      "en": "Arjuna sat very still, watching the sunset. It felt good to know that behind all the changes in the world, there is a light that never ends, and that it is not far away but close, in his own heart.",
+      "mr": "अर्जुन सूर्यास्त पाहत अगदी स्थिर बसला. जगातल्या सगळ्या बदलांमागे कधीही न संपणारा एक प्रकाश आहे, आणि तो दूर नव्हे तर जवळ, त्याच्या स्वतःच्या मनात आहे, हे जाणून त्याला छान वाटले.",
+      "gu": "અર્જુન સૂર્યાસ્ત જોતો એકદમ સ્થિર બેઠો. જગતના બધા ફેરફારો પાછળ ક્યારેય ન પૂરો થતો એક પ્રકાશ છે, અને તે દૂર નહીં પણ નજીક, તેના પોતાના હૃદયમાં છે, એ જાણીને તેને સારું લાગ્યું.",
+      "ne": "अर्जुन सूर्यास्त हेर्दै एकदम स्थिर बसे। संसारका सबै परिवर्तनको पछाडि कहिल्यै नसकिने एउटा ज्योति छ, र त्यो टाढा होइन, नजिकै, आफ्नै मनमा छ भन्ने थाहा पाउँदा उनलाई राम्रो लाग्यो।"
+     }
+    },
+    {
+     "img": "c8-p10.jpg",
+     "alt": "Today at bedtime, a boy sits up in bed with palms joined and eyes closed saying a quiet good-night prayer, while his grandfather sits beside him smiling and the moon shines in the window.",
+     "text": {
+      "en": "Today: many families say a short prayer at bedtime, thinking of God and of everyone they love. It is a gentle way to end the day, like the lotus closing at night, feeling safe and close to the light that never ends.",
+      "mr": "आज: अनेक कुटुंबे झोपताना देवाचा आणि आपल्या सगळ्या प्रियजनांचा विचार करत छोटीशी प्रार्थना करतात. रात्री मिटणाऱ्या कमळासारखा, सुरक्षित आणि कधीही न संपणाऱ्या प्रकाशाच्या जवळ वाटत दिवस संपवण्याचा हा एक सौम्य मार्ग आहे.",
+      "gu": "આજે: ઘણા પરિવારો સૂતી વખતે ઈશ્વરનો અને પોતાનાં બધાં વહાલાંનો વિચાર કરતાં નાની પ્રાર્થના કરે છે. રાતે બિડાતા કમળની જેમ, સલામત અને ક્યારેય ન પૂરા થતા પ્રકાશની નજીક અનુભવતાં દિવસ પૂરો કરવાનો આ એક હળવો રસ્તો છે.",
+      "ne": "आज: धेरै परिवारले सुत्ने बेला ईश्वर र आफूले माया गर्ने सबैलाई सम्झँदै छोटो प्रार्थना गर्छन्। राति बन्द हुने कमलझैँ, सुरक्षित र कहिल्यै नसकिने ज्योतिको नजिक महसुस गर्दै दिन टुङ्ग्याउने यो एउटा कोमल तरिका हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Clouds come and go, but the sky stays. Everything in the world changes, but there is a light that never ends. What we think about often grows close to our heart, so remembering God through the day, even while we work, keeps that light near.",
+    "mr": "ढग येतात आणि जातात, पण आकाश राहते. जगातले सगळे बदलते, पण कधीही न संपणारा एक प्रकाश आहे. ज्याचा आपण सतत विचार करतो, ते आपल्या मनाच्या जवळ येते, म्हणून काम करतानाही दिवसभर देवाची आठवण ठेवली की तो प्रकाश जवळ राहतो.",
+    "gu": "વાદળો આવે છે ને જાય છે, પણ આકાશ રહે છે. જગતમાં બધું બદલાય છે, પણ ક્યારેય ન પૂરો થતો એક પ્રકાશ છે. જેનો આપણે વારંવાર વિચાર કરીએ, તે આપણા હૃદયની નજીક આવે છે, એટલે કામ કરતાં પણ આખો દિવસ ઈશ્વરને યાદ રાખવાથી એ પ્રકાશ નજીક રહે છે.",
+    "ne": "बादल आउँछन् र जान्छन्, तर आकाश रहन्छ। संसारका सबै कुरा बदलिन्छन्, तर कहिल्यै नसकिने एउटा ज्योति छ। हामी प्रायः जसको बारेमा सोच्छौँ, त्यो हाम्रो मनको नजिक आउँछ, त्यसैले काम गर्दा पनि दिनभरि ईश्वरलाई सम्झँदा त्यो ज्योति नजिक रहन्छ।"
+   },
+   "wonder": {
+    "en": "What or who do you think about most often? How does thinking of them make you feel?",
+    "mr": "तू सगळ्यात जास्त कशाचा किंवा कुणाचा विचार करतोस? त्यांचा विचार केल्यावर तुला कसे वाटते?",
+    "gu": "તું સૌથી વધુ શેનો કે કોનો વિચાર કરે છે? તેમનો વિચાર કરવાથી તને કેવું લાગે છે?",
+    "ne": "तिमी सबैभन्दा बढी केको वा कसको बारेमा सोच्छौ? उनीहरूलाई सम्झँदा तिमीलाई कस्तो लाग्छ?"
+   }
   }
  ],
  "complete": false
