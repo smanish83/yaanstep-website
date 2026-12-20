@@ -37,6 +37,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.66.0** (20 Dec 2026): Two more shrines in The Twelve Jyotirlingas: Kedarnath, where five brothers climb the Himalaya to say sorry and find Shiva hiding as a bull, and Bhimashankar, where a quiet king and queen stand up to a bully and a river begins.
 - **0.65.0** (20 Dec 2026): New Buddhist story in Diya: Siddhartha Leaves the Palace, in two picture books. The prince sees old age, illness, a farewell and a peaceful seeker, and rides out at night to look for an answer that will help everyone.
 - **0.64.0** (20 Dec 2026): Two more shrines in The Twelve Jyotirlingas: Mahakaleshwar, where a village boy who was sent away from the palace prays for the whole city, and Omkareshwar, where a proud mountain learns to stop comparing himself with others.
 - **0.63.0** (20 Dec 2026): First Sikh story in Diya: Guru Nanak and the True Bargain, in two picture books. Young Nanak spends his father's twenty silver coins on feeding hungry people, and the shared meal called langar grows from it. Also fixed: the chapter title page no longer covers the picture or cuts off the line under it; the title now sits below the picture.

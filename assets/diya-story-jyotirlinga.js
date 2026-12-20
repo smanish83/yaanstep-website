@@ -497,6 +497,250 @@
     "gu": "વિંધ્યના ધોધ જેવી, તમારી પાસે પહેલેથી હોય તેવી ત્રણ સારી વસ્તુઓ કહો. બીજા પાસે શું છે તે જોતી વખતે તે ક્યારેક દેખાતી બંધ થાય છે?",
     "ne": "विन्ध्यका झरनाजस्तै, तपाईंसँग पहिल्यै भएका तीन राम्रा कुरा भन्नुहोस्। अरूसँग के छ भनेर हेर्दा ती कहिलेकाहीँ देखिन छोड्छन्?"
    }
+  },
+  {
+   "title": {
+    "en": "Kedarnath: The Bull in the Mountains",
+    "mr": "केदारनाथ: डोंगरातला बैल",
+    "gu": "કેદારનાથ: પર્વતોમાંનો બળદ",
+    "ne": "केदारनाथ: पहाडको गोरु"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "At dusk five brothers in white dhotis sit close together on a river bank with bowed heads and sad faces; the eldest rests a hand on a brother's shoulder.",
+     "text": {
+      "en": "Long ago five brothers, the Pandavas, came through a great and terrible war. They had won, but they did not feel like winners. Too many people had been hurt, and some were their own family. Their hearts were heavy. We must ask Shiva to forgive us, said the eldest, Yudhishthira.",
+      "mr": "फार पूर्वी पाच भाऊ, पांडव, एका मोठ्या आणि भयंकर युद्धातून बाहेर आले. ते जिंकले होते, पण त्यांना जिंकल्यासारखं वाटत नव्हतं. खूप लोकांना दुःख झालं होतं, आणि त्यातले काही त्यांच्याच घरातले होते. त्यांचं मन जड झालं होतं. सगळ्यात मोठा भाऊ युधिष्ठिर म्हणाला, आपण शंकराकडे क्षमा मागायला हवी.",
+      "gu": "ઘણા સમય પહેલાં પાંચ ભાઈ, પાંડવો, એક મોટા અને ભયંકર યુદ્ધમાંથી બહાર આવ્યા. તેઓ જીત્યા હતા, પણ તેમને જીત્યા જેવું લાગતું નહોતું. ઘણા લોકોને દુઃખ પહોંચ્યું હતું, અને તેમાંના કેટલાક તેમના પોતાના પરિવારના હતા. તેમનું મન ભારે હતું. સૌથી મોટા ભાઈ યુધિષ્ઠિરે કહ્યું, આપણે શિવ પાસે માફી માગવી જોઈએ.",
+      "ne": "धेरै पहिले पाँच दाजुभाइ, पाण्डवहरू, एउटा ठूलो र डरलाग्दो युद्धबाट निस्किए। उनीहरूले जितेका थिए, तर उनीहरूलाई जितेजस्तो लागेको थिएन। धेरै मानिसलाई दुःख पुगेको थियो, र तीमध्ये केही उनीहरूकै परिवारका थिए। उनीहरूको मन गह्रौँ थियो। जेठा दाजु युधिष्ठिरले भने, हामीले शिवसँग माफी माग्नुपर्छ।"
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "On the stone steps of a holy city of temples beside a wide river, the five brothers ask an old boatman, who points away toward distant mountains.",
+     "text": {
+      "en": "First they went to the holy city of Kashi, where Shiva is said to live. They searched every lane and every temple. But Shiva was not there. He was not ready to meet them. He had gone away to the high mountains, said an old boatman, and he pointed to the far north.",
+      "mr": "आधी ते काशी या पवित्र नगरीत गेले, जिथे शंकर राहतात असं म्हणतात. त्यांनी प्रत्येक गल्ली आणि प्रत्येक देऊळ शोधलं. पण शंकर तिथे नव्हते. त्यांना भेटायला ते अजून तयार नव्हते. एक म्हातारा नावाडी म्हणाला, ते उंच डोंगरांकडे निघून गेले आहेत, आणि त्याने दूर उत्तरेकडे बोट दाखवलं.",
+      "gu": "પહેલાં તેઓ કાશી નામની પવિત્ર નગરીમાં ગયા, જ્યાં શિવ રહે છે એમ કહેવાય છે. તેમણે દરેક ગલી અને દરેક મંદિર શોધ્યું. પણ શિવ ત્યાં નહોતા. તેમને મળવા તેઓ હજી તૈયાર નહોતા. એક વૃદ્ધ નાવિકે કહ્યું, તેઓ ઊંચા પર્વતો તરફ ચાલ્યા ગયા છે, અને તેણે દૂર ઉત્તર તરફ આંગળી ચીંધી.",
+      "ne": "पहिले उनीहरू काशी नामको पवित्र नगरमा गए, जहाँ शिव बस्छन् भनिन्छ। उनीहरूले हरेक गल्ली र हरेक मन्दिर खोजे। तर शिव त्यहाँ थिएनन्। उनीहरूलाई भेट्न उनी अझै तयार थिएनन्। एक जना वृद्ध माझीले भने, उहाँ अग्ला पहाडतिर जानुभएको छ, र उनले टाढा उत्तरतिर औँल्याए।"
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "Wrapped in woollen blankets, the five brothers climb a steep stony path beside a rushing river under huge snowy peaks; the big brother helps a younger one over a rock.",
+     "text": {
+      "en": "So the brothers wrapped themselves in woollen blankets and began to climb. Up and up they went, beside rushing rivers and under snowy peaks. The path was steep and the air was thin and cold. Bhima, the strongest, carried the bundles and helped his younger brothers over the rocks. Not one of them said, Let us turn back.",
+      "mr": "मग भावांनी लोकरीच्या घोंगड्या पांघरल्या आणि ते चढू लागले. खळखळत्या नद्यांच्या काठाने आणि बर्फाच्छादित शिखरांखालून ते वर वर जात राहिले. वाट उभी होती, हवा विरळ आणि थंड होती. सगळ्यात बलवान भीमाने सामान उचललं आणि धाकट्या भावांना खडकांवरून पुढे जायला मदत केली. चला परत फिरू, असं एकानेही म्हटलं नाही.",
+      "gu": "પછી ભાઈઓએ ઊનના ધાબળા ઓઢ્યા અને ચડવાનું શરૂ કર્યું. ખળખળ વહેતી નદીઓના કિનારે અને બરફીલાં શિખરો નીચેથી તેઓ ઉપર ને ઉપર જતા રહ્યા. રસ્તો સીધો ચડાણવાળો હતો, હવા પાતળી અને ઠંડી હતી. સૌથી બળવાન ભીમે સામાન ઊંચક્યો અને નાના ભાઈઓને ખડકો પરથી આગળ જવામાં મદદ કરી. ચાલો પાછા વળીએ, એવું એકેય ભાઈએ ન કહ્યું.",
+      "ne": "अनि दाजुभाइले ऊनका राडी ओढे र उकालो चढ्न थाले। सुसाउँदै बग्ने नदी किनारै किनार र हिउँका टाकुरामुनि उनीहरू माथि माथि जाँदै गए। बाटो ठाडो थियो, हावा पातलो र चिसो थियो। सबैभन्दा बलिया भीमले भारी बोके र साना भाइहरूलाई ढुङ्गा पार गर्न मद्दत गरे। फर्कौँ, भनेर एक जनाले पनि भनेन।"
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "In a green mountain meadow a herd of brown and white cattle grazes; among them stands one large dark grey bull with a great hump and a faint glow around him.",
+     "text": {
+      "en": "Now Shiva knew they were coming. To stay hidden, he took the shape of a bull and joined a herd of cattle grazing in a mountain meadow. He looked almost like the others. Almost, but not quite. He was a little bigger, a little calmer, and there was a soft glow about him.",
+      "mr": "शंकरांना ते येत आहेत हे माहीत होतं. लपून राहण्यासाठी त्यांनी बैलाचं रूप घेतलं आणि डोंगरातल्या कुरणात चरणाऱ्या गुरांच्या कळपात ते मिसळले. ते जवळजवळ बाकीच्यांसारखेच दिसत होते. जवळजवळ, पण अगदी तसेच नाही. ते थोडे मोठे होते, थोडे जास्त शांत होते, आणि त्यांच्याभोवती एक मंद तेज होतं.",
+      "gu": "શિવ જાણતા હતા કે તેઓ આવી રહ્યા છે. છુપાઈ રહેવા તેમણે બળદનું રૂપ લીધું અને પર્વતના ચરામાં ચરતા ઢોરના ટોળામાં ભળી ગયા. તેઓ લગભગ બીજાં જેવા જ દેખાતા હતા. લગભગ, પણ સાવ તેવા નહીં. તેઓ થોડા મોટા હતા, થોડા વધારે શાંત હતા, અને તેમની આસપાસ એક આછું તેજ હતું.",
+      "ne": "शिवलाई उनीहरू आउँदै छन् भन्ने थाहा थियो। लुकिरहन उनले गोरुको रूप लिए र पहाडको चौरमा चरिरहेका गाईवस्तुको बथानमा मिसिए। उनी लगभग अरूजस्तै देखिन्थे। लगभग, तर ठ्याक्कै उस्तै होइन। उनी अलि ठूला थिए, अलि बढी शान्त थिए, र उनको वरिपरि एउटा मधुरो तेज थियो।"
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "In a narrow mountain pass the big brother stands with one foot on each of two rocks while cattle walk through beneath him; one large dark bull has stopped and will not pass; the other brothers watch.",
+     "text": {
+      "en": "Bhima had an idea. That evening, as the herd walked home through a narrow pass, he stood with one foot on each side, like a gateway. One by one the cattle walked under him. But one great bull stopped. He would not walk beneath a man's feet. Bhima looked at him and smiled. I know who you are, he said softly.",
+      "mr": "भीमाला एक युक्ती सुचली. त्या संध्याकाळी कळप एका अरुंद खिंडीतून घरी परतत असताना, तो दोन्ही बाजूंना एकेक पाय ठेवून उभा राहिला, एखाद्या दरवाजासारखा. एकेक करत गुरं त्याच्या खालून निघून गेली. पण एक मोठा बैल थांबला. माणसाच्या पायाखालून जायला तो तयार नव्हता. भीमाने त्याच्याकडे पाहिलं आणि तो हसला. तो हळूच म्हणाला, तुम्ही कोण आहात ते मला माहीत आहे.",
+      "gu": "ભીમને એક યુક્તિ સૂઝી. તે સાંજે ટોળું એક સાંકડા ઘાટમાંથી ઘરે પાછું ફરતું હતું ત્યારે તે બંને બાજુ એક એક પગ મૂકીને ઊભો રહ્યો, દરવાજાની જેમ. એક પછી એક ઢોર તેની નીચેથી નીકળી ગયાં. પણ એક મોટો બળદ અટકી ગયો. માણસના પગ નીચેથી જવા તે તૈયાર નહોતો. ભીમે તેની સામે જોયું અને હસ્યો. તે ધીમેથી બોલ્યો, તમે કોણ છો તે હું જાણું છું.",
+      "ne": "भीमलाई एउटा उपाय सुझ्यो। त्यो साँझ बथान एउटा साँघुरो भन्ज्याङ हुँदै घर फर्कंदै गर्दा, उनी दुवैतिर एक एक खुट्टा राखेर उभिए, ढोकाजस्तै। एक एक गर्दै गाईवस्तु उनको मुनिबाट गए। तर एउटा ठूलो गोरु रोकियो। मानिसको खुट्टामुनिबाट जान ऊ तयार थिएन। भीमले उसलाई हेरे र मुस्कुराए। उनले बिस्तारै भने, तपाईं को हुनुहुन्छ मलाई थाहा छ।"
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "In a mountain meadow the dark grey bull sinks gently into the earth, glowing, while the big brother kneels with his arms round its hump and the other brothers hurry up behind with joined palms.",
+     "text": {
+      "en": "The bull began to sink into the earth, as gently as a stone sinks into water. Bhima ran and threw his arms around the bull's great hump. Please do not go, he begged. We have come so far. We only want to say that we are sorry. The other brothers came running with folded hands.",
+      "mr": "बैल जमिनीत खाली जाऊ लागला, पाण्यात दगड बुडावा तितक्या हळुवारपणे. भीम धावला आणि त्याने बैलाच्या मोठ्या वशिंडाला मिठी मारली. तो विनवू लागला, कृपा करून जाऊ नका. आम्ही खूप लांबून आलो आहोत. आम्हाला फक्त एवढंच सांगायचं आहे की आम्हाला पश्चात्ताप होतो आहे. बाकीचे भाऊ हात जोडून धावत आले.",
+      "gu": "બળદ જમીનમાં ઊતરવા લાગ્યો, પાણીમાં પથ્થર ડૂબે તેટલી હળવાશથી. ભીમ દોડ્યો અને તેણે બળદની મોટી ખૂંધને બાથ ભરી લીધી. તે વિનંતી કરવા લાગ્યો, કૃપા કરીને ન જાઓ. અમે બહુ દૂરથી આવ્યા છીએ. અમારે ફક્ત એટલું જ કહેવું છે કે અમને પસ્તાવો છે. બાકીના ભાઈઓ હાથ જોડીને દોડતા આવ્યા.",
+      "ne": "गोरु जमिनभित्र पस्न थाल्यो, पानीमा ढुङ्गा डुबेजस्तै बिस्तारै। भीम दौडिए र उनले गोरुको ठूलो जुरोलाई अँगालो हाले। उनले बिन्ती गरे, कृपया नजानुहोस्। हामी धेरै टाढाबाट आएका हौँ। हामी यत्ति मात्र भन्न चाहन्छौँ कि हामीलाई पछुतो छ। अरू दाजुभाइ हात जोडेर दौडँदै आए।"
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "In the meadow a rough rounded grey rock shaped like a bull's hump glows faintly; the five brothers kneel around it with bowed heads and joined palms, and wild flowers lie beside it.",
+     "text": {
+      "en": "When they looked again, the bull was gone. Only his hump was left, standing in the grass as a rough grey rock. The five brothers knelt around it. They did not make excuses. They laid wild flowers beside the rock, bowed their heads to the ground, and stayed there, quiet and sorry.",
+      "mr": "त्यांनी पुन्हा पाहिलं तेव्हा बैल दिसेनासा झाला होता. फक्त त्याचं वशिंड उरलं होतं, गवतात एका खडबडीत करड्या खडकाच्या रूपात. पाचही भाऊ त्याच्याभोवती गुडघे टेकून बसले. त्यांनी सबबी सांगितल्या नाहीत. त्यांनी खडकाजवळ रानफुलं ठेवली, जमिनीला डोकं टेकवलं, आणि ते तिथेच थांबले, शांत आणि पश्चात्तापाने भरलेले.",
+      "gu": "તેમણે ફરી જોયું ત્યારે બળદ અદૃશ્ય થઈ ગયો હતો. ફક્ત તેની ખૂંધ રહી ગઈ હતી, ઘાસમાં એક ખરબચડા રાખોડી ખડક રૂપે. પાંચેય ભાઈ તેની આસપાસ ઘૂંટણિયે બેઠા. તેમણે બહાનાં ન કાઢ્યાં. તેમણે ખડક પાસે જંગલી ફૂલ મૂક્યાં, જમીન પર માથું નમાવ્યું, અને ત્યાં જ રહ્યા, શાંત અને પસ્તાવાથી ભરેલા.",
+      "ne": "उनीहरूले फेरि हेर्दा गोरु हराइसकेको थियो। उसको जुरो मात्र बाँकी थियो, घाँसमा एउटा खस्रो खैरो चट्टानको रूपमा। पाँचै दाजुभाइ त्यसको वरिपरि घुँडा टेकेर बसे। उनीहरूले बहाना बनाएनन्। उनीहरूले चट्टानछेउ जङ्गली फूल राखे, भुइँमा शिर निहुराए, र त्यहीँ बसिरहे, शान्त र पछुतोले भरिएका।"
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "Above the grey rock Shiva stands in a pillar of golden light with a hand raised in blessing, smiling gently; the five brothers kneel before him looking up with relief.",
+     "text": {
+      "en": "Then light rose from the rock, and Shiva stood before them. He was not hiding any more. You did not give up, he said. You climbed all this way, and you did not pretend you had done nothing wrong. That is what I was waiting for. I forgive you. The heavy stone in the brothers' hearts melted away like snow in the sun.",
+      "mr": "मग खडकातून प्रकाश उमटला, आणि शंकर त्यांच्यासमोर उभे राहिले. आता ते लपत नव्हते. ते म्हणाले, तुम्ही हार मानली नाही. एवढा मोठा डोंगर चढून आलात, आणि आपण काहीच चूक केली नाही असं भासवलं नाही. मी याचीच वाट पाहत होतो. मी तुम्हाला क्षमा करतो. भावांच्या मनावरचं जड ओझं उन्हातल्या बर्फासारखं वितळून गेलं.",
+      "gu": "પછી ખડકમાંથી પ્રકાશ નીકળ્યો, અને શિવ તેમની સામે ઊભા રહ્યા. હવે તેઓ છુપાતા નહોતા. તેઓ બોલ્યા, તમે હાર ન માની. આટલો મોટો પર્વત ચડીને આવ્યા, અને પોતે કંઈ ખોટું નથી કર્યું એવો ડોળ ન કર્યો. હું એની જ રાહ જોતો હતો. હું તમને માફ કરું છું. ભાઈઓના મન પરનો ભારે બોજ તડકામાં બરફની જેમ ઓગળી ગયો.",
+      "ne": "अनि चट्टानबाट प्रकाश निस्कियो, र शिव उनीहरूको अगाडि उभिए। अब उनी लुकिरहेका थिएनन्। उनले भने, तिमीहरूले हार मानेनौ। यति ठूलो पहाड चढेर आयौ, र आफूले केही गल्ती गरेकै छैन भनेर नाटक गरेनौ। म त्यसैलाई पर्खिरहेको थिएँ। म तिमीहरूलाई माफ गर्छु। दाजुभाइको मनको गह्रौँ भारी घाममा हिउँजस्तै पग्लियो।"
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "In a high valley the five brothers build a small temple of big grey stone blocks around the rounded rock; the big brother lifts a huge block and the twins carry a smaller one together.",
+     "text": {
+      "en": "The brothers wanted to give thanks. Stone by stone they built a small strong temple around the rock. Bhima lifted the biggest blocks. The twins carried the smaller ones between them. People say Shiva showed himself at five places in these mountains, and together they are called the Panch Kedar, the five Kedars.",
+      "mr": "भावांना आभार मानायचे होते. एकेक दगड रचत त्यांनी त्या खडकाभोवती एक छोटं, भक्कम देऊळ बांधलं. भीमाने सगळ्यात मोठे दगड उचलले. जुळ्या भावांनी लहान दगड दोघांत मिळून वाहिले. लोक सांगतात की शंकरांनी या डोंगरांत पाच ठिकाणी दर्शन दिलं, आणि त्या पाचांना मिळून पंचकेदार म्हणतात.",
+      "gu": "ભાઈઓને આભાર માનવો હતો. એક એક પથ્થર ગોઠવીને તેમણે એ ખડકની આસપાસ એક નાનું, મજબૂત મંદિર બાંધ્યું. ભીમે સૌથી મોટા પથ્થર ઊંચક્યા. જોડિયા ભાઈઓએ નાના પથ્થર બે જણે મળીને ઉપાડ્યા. લોકો કહે છે કે શિવે આ પર્વતોમાં પાંચ જગ્યાએ દર્શન આપ્યાં, અને એ પાંચને મળીને પંચકેદાર કહે છે.",
+      "ne": "दाजुभाइलाई धन्यवाद दिन मन थियो। एक एक ढुङ्गा राख्दै उनीहरूले त्यो चट्टानको वरिपरि एउटा सानो, बलियो मन्दिर बनाए। भीमले सबैभन्दा ठूला ढुङ्गा उचाले। जुम्ल्याहा भाइहरूले साना ढुङ्गा दुई जना मिलेर बोके। मानिसहरू भन्छन् कि शिवले यी पहाडमा पाँच ठाउँमा दर्शन दिए, र ती पाँचलाई मिलाएर पञ्चकेदार भनिन्छ।"
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "A drawing of an old grey stone temple with a pointed tower and a flag in a high valley below a huge snowy peak; present-day pilgrims in warm jackets arrive, one on a pony, a father carrying a girl on his shoulders.",
+     "text": {
+      "en": "Today that place is Kedarnath, in Uttarakhand, more than three and a half thousand metres up in the Himalaya. Inside the old stone temple the rock shaped like a bull's hump is still honoured. In winter deep snow closes the path, and in the warm months people climb up on foot or on ponies. It is a long, hard walk. The Pandavas would understand.",
+      "mr": "आज ते ठिकाण म्हणजे उत्तराखंडमधलं केदारनाथ, हिमालयात साडेतीन हजार मीटरहून जास्त उंचीवर. जुन्या दगडी देवळात बैलाच्या वशिंडासारख्या आकाराच्या त्या खडकाची आजही पूजा होते. हिवाळ्यात खोल बर्फामुळे वाट बंद होते, आणि उबदार महिन्यांत लोक पायी किंवा खेचरांवरून वर चढतात. ही वाट लांब आणि अवघड आहे. पांडवांना ते नक्की समजलं असतं.",
+      "gu": "આજે એ જગ્યા એટલે ઉત્તરાખંડનું કેદારનાથ, હિમાલયમાં સાડા ત્રણ હજાર મીટરથી વધારે ઊંચાઈએ. જૂના પથ્થરના મંદિરમાં બળદની ખૂંધ જેવા આકારના એ ખડકની આજે પણ પૂજા થાય છે. શિયાળામાં ઊંડા બરફથી રસ્તો બંધ થઈ જાય છે, અને હૂંફાળા મહિનાઓમાં લોકો પગપાળા કે ખચ્ચર પર ઉપર ચડે છે. આ રસ્તો લાંબો અને અઘરો છે. પાંડવોને તે જરૂર સમજાયું હોત.",
+      "ne": "आज त्यो ठाउँ उत्तराखण्डको केदारनाथ हो, हिमालयमा साढे तीन हजार मिटरभन्दा माथि। पुरानो ढुङ्गाको मन्दिरमा गोरुको जुरोजस्तो आकारको त्यो चट्टानको आज पनि पूजा हुन्छ। हिउँदमा बाक्लो हिउँले बाटो बन्द हुन्छ, र न्याना महिनामा मानिसहरू पैदल वा खच्चडमा चढेर माथि जान्छन्। यो बाटो लामो र गाह्रो छ। पाण्डवहरूले यो कुरा पक्कै बुझ्थे।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Being sorry is more than a word. The brothers kept going, made no excuses and stayed humble, and then forgiveness came.",
+    "mr": "पश्चात्ताप म्हणजे फक्त एक शब्द नाही. भावांनी प्रयत्न सोडला नाही, सबबी सांगितल्या नाहीत आणि ते नम्र राहिले, आणि मग क्षमा मिळाली.",
+    "gu": "પસ્તાવો એ ફક્ત એક શબ્દ નથી. ભાઈઓએ પ્રયત્ન ન છોડ્યો, બહાનાં ન કાઢ્યાં અને નમ્ર રહ્યા, અને પછી માફી મળી.",
+    "ne": "पछुतो भनेको एउटा शब्द मात्र होइन। दाजुभाइले प्रयास छोडेनन्, बहाना बनाएनन् र नम्र रहे, अनि माफी पाए।"
+   },
+   "wonder": {
+    "en": "When you have hurt someone, what do you do after you say sorry, to help put things right?",
+    "mr": "तुमच्याकडून कुणी दुखावलं गेलं, तर क्षमा मागितल्यानंतर गोष्टी पुन्हा नीट करण्यासाठी तुम्ही काय करता?",
+    "gu": "તમારાથી કોઈને દુઃખ પહોંચ્યું હોય, તો માફી માગ્યા પછી વાત ફરી સારી કરવા તમે શું કરો છો?",
+    "ne": "तपाईंबाट कसैलाई दुःख पुगेको छ भने माफी मागेपछि कुरा फेरि ठीक पार्न तपाईं के गर्नुहुन्छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Bhimashankar: The Forest Where a River Begins",
+    "mr": "भीमाशंकर: जिथे नदी उगम पावते ते जंगल",
+    "gu": "ભીમાશંકર: જ્યાંથી નદી નીકળે છે તે જંગલ",
+    "ne": "भीमाशंकर: नदी सुरु हुने जङ्गल"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "Dawn over steep misty forest-covered hills with waterfalls; a big red-brown squirrel sits on a branch, hornbills fly past and deer drink at a stream.",
+     "text": {
+      "en": "Along the western side of India runs a line of green mountains called the Sahyadri. In the rains they are wrapped in mist, and waterfalls pour down every cliff. Deep in these forests, the old stories say, there once lived a giant. His name was Bhima. He is not the Bhima of the five Pandava brothers. He is somebody quite different.",
+      "mr": "भारताच्या पश्चिम बाजूला हिरव्या डोंगरांची एक रांग आहे, तिला सह्याद्री म्हणतात. पावसाळ्यात ती धुक्यात लपेटलेली असते, आणि प्रत्येक कड्यावरून धबधबे कोसळतात. जुन्या कथा सांगतात की या जंगलात खोलवर एकेकाळी एक राक्षस राहायचा. त्याचं नाव भीम. हा पाच पांडवांमधला भीम नव्हे. हा अगदी वेगळा कुणीतरी आहे.",
+      "gu": "ભારતની પશ્ચિમ બાજુએ લીલા પર્વતોની એક હાર છે, તેને સહ્યાદ્રિ કહે છે. ચોમાસામાં તે ધુમ્મસમાં લપેટાયેલી હોય છે, અને દરેક ભેખડ પરથી ધોધ પડે છે. જૂની કથાઓ કહે છે કે આ જંગલોમાં ઊંડે એક સમયે એક રાક્ષસ રહેતો હતો. તેનું નામ ભીમ. આ પાંચ પાંડવોમાંનો ભીમ નથી. આ સાવ જુદો કોઈક છે.",
+      "ne": "भारतको पश्चिम भागमा हरिया पहाडहरूको एउटा लहर छ, त्यसलाई सह्याद्रि भनिन्छ। बर्खामा त्यो कुहिरोले ढाकिएको हुन्छ, र हरेक भीरबाट झरना झर्छन्। पुराना कथाले भन्छन् कि यी जङ्गलको भित्री भागमा कुनै बेला एउटा राक्षस बस्थ्यो। उसको नाम भीम थियो। यो पाँच पाण्डवमध्येको भीम होइन। यो बिलकुल अर्कै कोही हो।"
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "Outside a forest hut a giant boy in a dark red tunic sits on a log beside his mother in a brown sari, who is telling him something; his face is turning angry and his fists are closing.",
+     "text": {
+      "en": "Bhima grew up in the forest with his mother. One day he asked, Mother, who was my father? She told him. His father had been a famous giant named Kumbhakarna, who had fallen in a great battle long before. As Bhima listened, sadness turned into anger inside him. Someone must pay for this, he said. He did not stop to ask who was right and who was wrong.",
+      "mr": "भीम आपल्या आईसोबत जंगलात वाढला. एके दिवशी त्याने विचारलं, आई, माझे वडील कोण होते? तिने त्याला सांगितलं. त्याचे वडील कुंभकर्ण नावाचे एक प्रसिद्ध राक्षस होते, जे खूप पूर्वी एका मोठ्या युद्धात पडले होते. ऐकता ऐकता भीमाच्या मनातलं दुःख रागात बदललं. तो म्हणाला, याची किंमत कुणालातरी चुकवावी लागेल. कोण बरोबर होतं आणि कोण चूक, हे विचारायला तो थांबलाच नाही.",
+      "gu": "ભીમ પોતાની માતા સાથે જંગલમાં મોટો થયો. એક દિવસ તેણે પૂછ્યું, મા, મારા પિતા કોણ હતા? તેણે તેને કહ્યું. તેના પિતા કુંભકર્ણ નામના એક પ્રખ્યાત રાક્ષસ હતા, જે ઘણા સમય પહેલાં એક મોટા યુદ્ધમાં પડ્યા હતા. સાંભળતાં સાંભળતાં ભીમના મનનું દુઃખ ગુસ્સામાં ફેરવાઈ ગયું. તે બોલ્યો, આની કિંમત કોઈકે ચૂકવવી પડશે. કોણ સાચું હતું અને કોણ ખોટું, તે પૂછવા તે રોકાયો જ નહીં.",
+      "ne": "भीम आफ्नी आमासँग जङ्गलमा हुर्कियो। एक दिन उसले सोध्यो, आमा, मेरा बुबा को हुनुहुन्थ्यो? उनले उसलाई भनिन्। उसका बुबा कुम्भकर्ण नामका एक प्रसिद्ध राक्षस थिए, जो धेरै पहिले एउटा ठूलो युद्धमा ढलेका थिए। सुन्दै जाँदा भीमको मनको दुःख रिसमा बदलियो। उसले भन्यो, यसको मोल कसैले तिर्नुपर्छ। को ठीक थियो र को गलत, भनेर सोध्न ऊ रोकिएन।"
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "The giant, now grown, sits cross-legged and still on a high rock in the misty forest with joined palms and closed eyes; vines grow over his knees and a bird has nested beside him.",
+     "text": {
+      "en": "To become strong, Bhima sat on a high rock and did not move. He sat through wind and rain for so long that vines grew over his knees and a bird built her nest beside him. At last he was granted a wish, and he asked for strength that nobody could match. He got it. But he had asked for strength without asking for kindness to go with it.",
+      "mr": "बलवान होण्यासाठी भीम एका उंच खडकावर बसला आणि जराही हलला नाही. वारा आणि पावसात तो इतका काळ बसून राहिला की त्याच्या गुडघ्यांवर वेली चढल्या आणि एका पक्ष्याने त्याच्या शेजारी घरटं बांधलं. शेवटी त्याला एक वर मिळाला, आणि त्याने कुणालाही तोड नसलेली ताकद मागितली. ती त्याला मिळाली. पण त्याने ताकद मागितली, तिच्यासोबत दयाळूपणा मागितला नाही.",
+      "gu": "બળવાન થવા માટે ભીમ એક ઊંચા ખડક પર બેઠો અને જરાય હલ્યો નહીં. પવન અને વરસાદમાં તે એટલો લાંબો સમય બેસી રહ્યો કે તેના ઘૂંટણ પર વેલા ચડી ગયા અને એક પંખીએ તેની બાજુમાં માળો બાંધ્યો. છેવટે તેને એક વરદાન મળ્યું, અને તેણે કોઈ બરાબરી ન કરી શકે તેવી તાકાત માગી. તે તેને મળી. પણ તેણે તાકાત માગી, તેની સાથે દયા ન માગી.",
+      "ne": "बलियो हुन भीम एउटा अग्लो चट्टानमा बस्यो र अलिकति पनि हल्लिएन। हावा र पानीमा ऊ यति लामो समय बसिरह्यो कि उसका घुँडामा लहरा चढे र एउटा चराले उसको छेउमा गुँड बनायो। अन्त्यमा उसले एउटा वरदान पायो, र उसले कसैले बराबरी गर्न नसक्ने बल माग्यो। त्यो उसले पायो। तर उसले बल माग्यो, त्यससँगै दया मागेन।"
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "In a town square the giant strides along with a club on his shoulder while townspeople step back and hold their children; a slim king with a grey beard and his queen in a blue sari stand calmly in front of him.",
+     "text": {
+      "en": "Now Bhima became a bully. He marched from town to town with his club on his shoulder, and everyone stepped out of his way. He took what he wanted. He told people, From now on you will bow only to me. Most people were too frightened to say no. But one good king, named Sudakshina, and his queen did not run.",
+      "mr": "आता भीम दादागिरी करू लागला. खांद्यावर गदा घेऊन तो गावोगाव फिरायचा, आणि सगळे त्याच्या वाटेतून बाजूला व्हायचे. त्याला हवं ते तो घ्यायचा. तो लोकांना सांगायचा, आजपासून तुम्ही फक्त मलाच नमस्कार करायचा. बहुतेक लोक नाही म्हणायला फार घाबरायचे. पण सुदक्षिण नावाचा एक चांगला राजा आणि त्याची राणी पळून गेले नाहीत.",
+      "gu": "હવે ભીમ દાદાગીરી કરવા લાગ્યો. ખભે ગદા લઈને તે ગામેગામ ફરતો, અને બધા તેના રસ્તામાંથી ખસી જતા. તેને જે જોઈએ તે તે લઈ લેતો. તે લોકોને કહેતો, આજથી તમારે ફક્ત મને જ નમવાનું. મોટા ભાગના લોકો ના પાડતાં બહુ ડરતા. પણ સુદક્ષિણ નામનો એક સારો રાજા અને તેની રાણી ભાગ્યાં નહીં.",
+      "ne": "अब भीम दादागिरी गर्न थाल्यो। काँधमा गदा बोकेर ऊ गाउँगाउँ घुम्थ्यो, र सबै उसको बाटोबाट पन्छिन्थे। उसलाई जे मन लाग्थ्यो त्यो लिन्थ्यो। ऊ मानिसहरूलाई भन्थ्यो, आजदेखि तिमीहरूले मलाई मात्र ढोग्नू। धेरैजसो मानिस हुँदैन भन्न धेरै डराउँथे। तर सुदक्षिण नामका एक असल राजा र उनकी रानी भागेनन्।"
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "In a bare stone room with one small barred window the king and queen kneel side by side, shaping a small linga out of damp clay.",
+     "text": {
+      "en": "So Bhima shut the king and queen in a bare stone room. They had no temple there, no lamps and no flowers. But there was a little damp clay on the floor. With their own hands they shaped a small linga, and every day they sat before it and prayed to Shiva. They were not afraid, and they were not angry.",
+      "mr": "म्हणून भीमाने राजा आणि राणीला एका रिकाम्या दगडी खोलीत कोंडलं. तिथे देऊळ नव्हतं, दिवे नव्हते, फुलंही नव्हती. पण जमिनीवर थोडी ओली माती होती. आपल्या हातांनी त्यांनी एक छोटं शिवलिंग घडवलं, आणि रोज त्याच्यासमोर बसून ते शंकराची प्रार्थना करू लागले. ते घाबरले नव्हते, आणि रागावलेही नव्हते.",
+      "gu": "તેથી ભીમે રાજા અને રાણીને એક ખાલી પથ્થરના ઓરડામાં પૂરી દીધાં. ત્યાં મંદિર નહોતું, દીવા નહોતા, ફૂલ પણ નહોતાં. પણ જમીન પર થોડી ભીની માટી હતી. પોતાના હાથે તેમણે એક નાનું શિવલિંગ ઘડ્યું, અને દરરોજ તેની સામે બેસીને તેઓ શિવની પ્રાર્થના કરવા લાગ્યાં. તેઓ ડર્યાં નહોતાં, અને ગુસ્સે પણ નહોતાં.",
+      "ne": "त्यसैले भीमले राजा र रानीलाई एउटा रित्तो ढुङ्गाको कोठामा थुन्यो। त्यहाँ मन्दिर थिएन, बत्ती थिएन, फूल पनि थिएन। तर भुइँमा अलिकति भिजेको माटो थियो। आफ्नै हातले उनीहरूले एउटा सानो शिवलिङ्ग बनाए, र हरेक दिन त्यसको अगाडि बसेर शिवको प्रार्थना गर्न थाले। उनीहरू डराएका थिएनन्, र रिसाएका पनि थिएनन्।"
+     }
+    },
+    {
+     "img": "c6-p6.jpg",
+     "alt": "In the stone room the giant stands over the kneeling king and queen with his club on his shoulder and a cross face; they stay beside the small clay linga with joined palms and calm faces.",
+     "text": {
+      "en": "When Bhima heard of it, he came stamping in. Stop that at once! he roared. Pray to me! The king looked up at him calmly. You are very strong, Bhima, he said. But being strong does not make you right. We will go on praying. And the king and queen folded their hands again.",
+      "mr": "भीमाला हे कळलं तेव्हा तो पाय आपटत आत आला. तो गरजला, हे आत्ताच्या आत्ता थांबवा! माझी प्रार्थना करा! राजाने शांतपणे त्याच्याकडे वर पाहिलं. तो म्हणाला, भीमा, तू खूप बलवान आहेस. पण बलवान असल्याने तू बरोबर ठरत नाहीस. आम्ही प्रार्थना करतच राहू. आणि राजा-राणीने पुन्हा हात जोडले.",
+      "gu": "ભીમને આની જાણ થઈ ત્યારે તે પગ પછાડતો અંદર આવ્યો. તે ગર્જ્યો, આ હમણાં ને હમણાં બંધ કરો! મારી પ્રાર્થના કરો! રાજાએ શાંતિથી તેની સામે ઉપર જોયું. તે બોલ્યો, ભીમ, તું બહુ બળવાન છે. પણ બળવાન હોવાથી તું સાચો નથી થઈ જતો. અમે પ્રાર્થના કરતાં જ રહીશું. અને રાજા-રાણીએ ફરી હાથ જોડ્યા.",
+      "ne": "भीमले यो थाहा पाएपछि ऊ खुट्टा बजार्दै भित्र आयो। ऊ गर्ज्यो, यो अहिल्यै बन्द गर! मेरो प्रार्थना गर! राजाले शान्त भएर उसलाई माथि हेरे। उनले भने, भीम, तिमी धेरै बलिया छौ। तर बलियो हुँदैमा तिमी ठीक हुँदैनौ। हामी प्रार्थना गरिरहन्छौँ। र राजा-रानीले फेरि हात जोडे।"
+     }
+    },
+    {
+     "img": "c6-p7.jpg",
+     "alt": "The small clay linga shines with strong golden light; the king and queen kneel beside it with glad faces while the giant shields his eyes with his arm and his club lies on the floor.",
+     "text": {
+      "en": "Bhima lifted his club to smash the little clay linga. But before it could fall, the clay began to shine. The light grew brighter and brighter until it filled the whole room. Bhima had to cover his eyes. The club slipped out of his hand and thudded on the floor.",
+      "mr": "ते छोटं मातीचं शिवलिंग फोडण्यासाठी भीमाने गदा उगारली. पण ती खाली येण्याआधीच माती उजळू लागली. प्रकाश वाढत वाढत गेला आणि त्याने सगळी खोली भरून टाकली. भीमाला डोळे झाकावे लागले. गदा त्याच्या हातातून निसटली आणि धाडकन जमिनीवर पडली.",
+      "gu": "એ નાના માટીના શિવલિંગને તોડવા ભીમે ગદા ઉગામી. પણ તે નીચે આવે તે પહેલાં જ માટી ઝળકવા લાગી. પ્રકાશ વધતો ને વધતો ગયો અને તેણે આખો ઓરડો ભરી દીધો. ભીમે આંખો ઢાંકવી પડી. ગદા તેના હાથમાંથી સરકી ગઈ અને ધડામ દઈને જમીન પર પડી.",
+      "ne": "त्यो सानो माटोको शिवलिङ्ग फुटाउन भीमले गदा उचाल्यो। तर त्यो तल झर्नुअघि नै माटो चम्कन थाल्यो। प्रकाश बढ्दै बढ्दै गयो र त्यसले पूरै कोठा भर्‍यो। भीमले आँखा छोप्नुपर्‍यो। गदा उसको हातबाट चिप्लियो र ड्याम्म भुइँमा खस्यो।"
+     }
+    },
+    {
+     "img": "c6-p8.jpg",
+     "alt": "Shiva stands in a pillar of light above the clay linga with one palm raised to say stop; the giant kneels with bowed head and open hands, his club on the floor, and the king and queen stand safely behind Shiva.",
+     "text": {
+      "en": "Out of the light stepped Shiva. He stood between the giant and the two who were praying, and he raised one hand. Enough, he said. That day Shiva put an end to Bhima's cruelty for ever, and the giant never troubled anyone again. The king and queen were safe.",
+      "mr": "प्रकाशातून शंकर बाहेर आले. ते राक्षस आणि प्रार्थना करणाऱ्या दोघांच्या मध्ये उभे राहिले, आणि त्यांनी एक हात वर केला. ते म्हणाले, पुरे. त्या दिवशी शंकरांनी भीमाच्या क्रूरतेचा कायमचा शेवट केला, आणि त्या राक्षसाने पुन्हा कधीच कुणाला त्रास दिला नाही. राजा आणि राणी सुखरूप होते.",
+      "gu": "પ્રકાશમાંથી શિવ બહાર આવ્યા. તેઓ રાક્ષસ અને પ્રાર્થના કરતાં બે જણની વચ્ચે ઊભા રહ્યા, અને તેમણે એક હાથ ઊંચો કર્યો. તેઓ બોલ્યા, બસ. તે દિવસે શિવે ભીમની ક્રૂરતાનો હંમેશ માટે અંત આણ્યો, અને એ રાક્ષસે ફરી ક્યારેય કોઈને હેરાન ન કર્યા. રાજા અને રાણી સલામત હતાં.",
+      "ne": "प्रकाशबाट शिव बाहिर आए। उनी राक्षस र प्रार्थना गरिरहेका दुई जनाको बीचमा उभिए, र उनले एउटा हात उठाए। उनले भने, पुग्यो। त्यो दिन शिवले भीमको क्रूरताको सधैँका लागि अन्त्य गरे, र त्यो राक्षसले फेरि कहिल्यै कसैलाई दुःख दिएन। राजा र रानी सुरक्षित थिए।"
+     }
+    },
+    {
+     "img": "c6-p9.jpg",
+     "alt": "In a misty forest clearing a dark stone linga glows among ferns while a spring bubbles up beside it and runs off as a stream; the king, the queen, sages in saffron, townspeople, deer, a peacock and a squirrel gather round.",
+     "text": {
+      "en": "The gods and the sages asked Shiva to stay in that forest and watch over it. He agreed, and there he is honoured as Bhimashankar. The story also says that drops fell from Shiva's brow that day, and where they touched the earth a spring bubbled up. That spring became the river Bhima, which still flows across the land.",
+      "mr": "देवांनी आणि ऋषींनी शंकरांना त्या जंगलात राहून त्याचं रक्षण करण्याची विनंती केली. त्यांनी ती मान्य केली, आणि तिथे त्यांची भीमाशंकर म्हणून पूजा होते. गोष्ट असंही सांगते की त्या दिवशी शंकरांच्या कपाळावरून थेंब ओघळले, आणि ते जिथे जमिनीला लागले तिथे एक झरा फुटला. तोच झरा पुढे भीमा नदी झाला, जी आजही वाहते आहे.",
+      "gu": "દેવોએ અને ઋષિઓએ શિવને એ જંગલમાં રહીને તેની રક્ષા કરવા વિનંતી કરી. તેમણે તે સ્વીકારી, અને ત્યાં તેઓ ભીમાશંકર તરીકે પૂજાય છે. વાર્તા એમ પણ કહે છે કે તે દિવસે શિવના કપાળ પરથી ટીપાં પડ્યાં, અને તે જ્યાં જમીનને અડ્યાં ત્યાં એક ઝરણું ફૂટ્યું. એ ઝરણું આગળ જતાં ભીમા નદી બન્યું, જે આજે પણ વહે છે.",
+      "ne": "देवता र ऋषिहरूले शिवलाई त्यो जङ्गलमा बसेर त्यसको रक्षा गर्न बिन्ती गरे। उनले माने, र त्यहाँ उनलाई भीमाशंकरको रूपमा पुजिन्छ। कथाले यो पनि भन्छ कि त्यो दिन शिवको निधारबाट थोपा झरे, र ती जहाँ जमिनमा परे त्यहाँ एउटा मूल फुट्यो। त्यही मूल पछि भीमा नदी बन्यो, जुन आज पनि बगिरहेको छ।"
+     }
+    },
+    {
+     "img": "c6-p10.jpg",
+     "alt": "A drawing of an old dark stone temple with a carved tower in a misty forest hollow, a bronze bell hanging near it, and present-day visitors on wet stone steps, a child in a yellow raincoat jumping a puddle.",
+     "text": {
+      "en": "Today most pilgrims visit Bhimashankar in the Sahyadri forest near Pune, in Maharashtra, where the river Bhima begins. But the old verse says only that Bhimashankar is in a place called Dakini, and people do not all agree where Dakini was. So temples in Assam, near Guwahati, and in Odisha are honoured as Bhimashankar too. Each place is loved by the people who pray there.",
+      "mr": "आज बहुतेक यात्रेकरू महाराष्ट्रात पुण्याजवळच्या सह्याद्रीच्या जंगलातल्या भीमाशंकरला जातात, जिथे भीमा नदीचा उगम आहे. पण जुन्या श्लोकात फक्त एवढंच म्हटलं आहे की भीमाशंकर डाकिनी नावाच्या ठिकाणी आहे, आणि डाकिनी नेमकं कुठे होतं याबद्दल सगळ्यांचं एकमत नाही. म्हणून आसाममध्ये गुवाहाटीजवळची आणि ओडिशामधली देवळंही भीमाशंकर म्हणून पूजली जातात. प्रत्येक ठिकाण तिथे प्रार्थना करणाऱ्या लोकांना प्रिय आहे.",
+      "gu": "આજે મોટા ભાગના યાત્રાળુઓ મહારાષ્ટ્રમાં પુણે પાસેના સહ્યાદ્રિના જંગલમાં આવેલા ભીમાશંકર જાય છે, જ્યાંથી ભીમા નદી નીકળે છે. પણ જૂના શ્લોકમાં ફક્ત એટલું જ કહ્યું છે કે ભીમાશંકર ડાકિની નામની જગ્યાએ છે, અને ડાકિની ક્યાં હતું તે વિશે બધા એકમત નથી. તેથી આસામમાં ગુવાહાટી પાસેનાં અને ઓડિશામાંનાં મંદિરો પણ ભીમાશંકર તરીકે પૂજાય છે. દરેક જગ્યા ત્યાં પ્રાર્થના કરતા લોકોને વહાલી છે.",
+      "ne": "आज धेरैजसो तीर्थयात्री महाराष्ट्रमा पुणे नजिकको सह्याद्रिको जङ्गलमा रहेको भीमाशंकर जान्छन्, जहाँबाट भीमा नदी सुरु हुन्छ। तर पुरानो श्लोकले भीमाशंकर डाकिनी भन्ने ठाउँमा छ भनेर मात्र भन्छ, र डाकिनी कहाँ थियो भन्नेमा सबैको एउटै मत छैन। त्यसैले आसाममा गुवाहाटी नजिकका र ओडिशाका मन्दिरहरू पनि भीमाशंकरको रूपमा पुजिन्छन्। हरेक ठाउँ त्यहाँ प्रार्थना गर्ने मानिसहरूलाई प्यारो छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Being strong does not make someone right. Strength is for protecting others, and quiet courage can stand up to a bully.",
+    "mr": "बलवान असल्याने कुणी बरोबर ठरत नाही. ताकद दुसऱ्यांचं रक्षण करण्यासाठी असते, आणि शांत धैर्य दादागिरीसमोर ठाम उभं राहू शकतं.",
+    "gu": "બળવાન હોવાથી કોઈ સાચું નથી થઈ જતું. તાકાત બીજાંની રક્ષા માટે હોય છે, અને શાંત હિંમત દાદાગીરી સામે અડગ ઊભી રહી શકે છે.",
+    "ne": "बलियो हुँदैमा कोही ठीक हुँदैन। बल अरूको रक्षा गर्नका लागि हो, र शान्त साहसले दादागिरीको सामना गर्न सक्छ।"
+   },
+   "wonder": {
+    "en": "If you see someone being bullied, what could you do? Which grown-up could you tell?",
+    "mr": "कुणावर दादागिरी होताना दिसली, तर तुम्ही काय करू शकाल? तुम्ही कोणत्या मोठ्या माणसाला सांगाल?",
+    "gu": "કોઈના પર દાદાગીરી થતી જુઓ, તો તમે શું કરી શકો? તમે કયા મોટા માણસને કહેશો?",
+    "ne": "कसैमाथि दादागिरी भइरहेको देख्नुभयो भने तपाईं के गर्न सक्नुहुन्छ? तपाईं कुन ठूलो मान्छेलाई भन्नुहुन्छ?"
+   }
   }
  ]
 };
