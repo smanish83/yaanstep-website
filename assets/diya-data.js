@@ -6,7 +6,14 @@ window.YD_SHELVES = [
  { name: ['The great epics','महाकाव्ये','મહાકાવ્યો','महाकाव्यहरू'], stories: [
    { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana Lakshmana Bharata Dasharatha Kaikeyi Guha Ravana bridge squirrel promise sandals golden deer', r:'hindu', id:'rama', cover:'assets/diya/rama/c2-p7.jpg', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
    { k:'Hastinapur Pandava Pandavas Kurukshetra Mahabharata Yudhishthira Bhima Arjuna Nakula Sahadeva Kunti Draupadi Drona Krishna Duryodhana bird eye sharing brothers forest pot crane', r:'hindu', id:'pandavas', cover:'assets/diya/pandavas/c1-p1.jpg', n:['The Five Brothers (Mahabharat)','महाभारत','મહાભારત','महाभारत'] },
-   { k:'Krishna Arjuna Kurukshetra Gita Bhagavad Mahabharata chariot Sanjaya Vyasa calm mind duty kindness', r:'hindu', id:'gita', cover:'assets/diya/gita/c1-p2.jpg', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] } ] },
+   { k:'Krishna Arjuna Kurukshetra Gita Bhagavad Mahabharata chariot Sanjaya Vyasa calm mind duty kindness', r:'hindu', id:'gita', cover:'assets/diya/gita/c1-p2.jpg', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] },
+   { k:"Ramayana Bala Kand childhood Rama birth Vishwamitra Sita swayamvar bow Janaka", r:'hindu', n:["Ramayan: Bala Kand (Rama's Childhood)", "रामायण: बालकांड", "રામાયણ: બાલકાંડ", "रामायण: बालकाण्ड"] },
+   { k:"Ramayana Ayodhya Kand Dasharatha Kaikeyi exile Bharata sandals Guha", r:'hindu', n:["Ramayan: Ayodhya Kand (Leaving Ayodhya)", "रामायण: अयोध्याकांड", "રામાયણ: અયોધ્યાકાંડ", "रामायण: अयोध्याकाण्ड"] },
+   { k:"Ramayana Aranya Kand forest Panchavati golden deer Jatayu Shabari", r:'hindu', n:["Ramayan: Aranya Kand (The Forest)", "रामायण: अरण्यकांड", "રામાયણ: અરણ્યકાંડ", "रामायण: अरण्यकाण्ड"] },
+   { k:"Ramayana Kishkindha Kand Hanuman Sugriva friendship monkeys search", r:'hindu', n:["Ramayan: Kishkindha Kand (New Friends)", "रामायण: किष्किंधाकांड", "રામાયણ: કિષ્કિંધાકાંડ", "रामायण: किष्किन्धाकाण्ड"] },
+   { k:"Ramayana Sundar Kand Sundara Hanuman leap ocean Lanka Sita ring Ashoka grove", r:'hindu', n:["Ramayan: Sundar Kand (Hanuman's Leap)", "रामायण: सुंदरकांड", "રામાયણ: સુંદરકાંડ", "रामायण: सुन्दरकाण्ड"] },
+   { k:"Ramayana Yuddha Kand Lanka Kand bridge squirrel Vibhishana Sanjeevani return", r:'hindu', n:["Ramayan: Yuddha Kand (The Bridge to Lanka)", "रामायण: युद्धकांड", "રામાયણ: યુદ્ધકાંડ", "रामायण: युद्धकाण्ड"] },
+   { k:"Ramayana Uttar Kand Uttara homecoming Ayodhya Diwali crowning Rama Rajya Lava Kusha", r:'hindu', n:["Ramayan: Uttar Kand (Home Again)", "रामायण: उत्तरकांड", "રામાયણ: ઉત્તરકાંડ", "रामायण: उत्तरकाण्ड"] } ] },
  { name: ['Gods and goddesses','देव आणि देवी','દેવ અને દેવી','देवी-देवता'], stories: [
    { k:'Ganpati Ganesh Chaturthi Kailash Shiva Parvati Maharashtra', r:'hindu', id:'ganesha', cover:'assets/diya/ganesha/c2-p5.jpg', n:['Ganesha','गणपती','ગણેશ','गणेश'] },
    { k:'Gokul Vrindavan Mathura Janmashtami butter', r:'hindu', id:'krishna', cover:'assets/diya/krishna/c2-p3.jpg', n:['Little Krishna','बाळकृष्ण','બાળકૃષ્ણ','बालकृष्ण'] },
