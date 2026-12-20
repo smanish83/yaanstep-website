@@ -27,7 +27,7 @@ window.YD_SHELVES = [
    { k:'Junagadh Gujarat Dwarka Krishna', r:'hindu', id:'narsinh', cover:'assets/diya/narsinh/c2-p3.jpg', n:['Narsinh Mehta','नरसी मेहता','નરસિંહ મહેતા','नरसिंह मेहता'] },
    { k:'Rajasthan Mewar Krishna Meera Merta Chittor Vrindavan Dwarka songs bhajan', r:'hindu', id:'mirabai', cover:'assets/diya/mirabai/c2-p3.jpg', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
    { k:'Dehu Pune Maharashtra Wari Vitthal', r:'hindu', id:'tukaram', cover:'assets/diya/tukaram/c2-p4.jpg', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
-   { k:'Gujarat Chhapaiya', r:'hindu', n:['Swaminarayan: Ghanshyam and Nilkanth','स्वामिनारायण','સ્વામિનારાયણ','स्वामिनारायण'] },
+   { k:'Gujarat Chhapaiya Ayodhya Muktinath Loj Gadhada Sahajanand Nilkanth Ghanshyam', r:'hindu', id:'swaminarayan', cover:'assets/diya/swaminarayan/c4-p2.jpg', n:['Swaminarayan: Ghanshyam and Nilkanth','स्वामिनारायण','સ્વામિનારાયણ','स्वामिनारायण'] },
    { k:'Virpur Gujarat Virbai sadavrat khichdi Jalaram Jayanti', r:'hindu', id:'jalaram', cover:'assets/diya/jalaram/c2-p3.jpg', n:['Jalaram Bapa','जलाराम बापा','જલારામ બાપા','जलाराम बापा'] },
    { k:'Shirdi Maharashtra Sai neem lamps shraddha saburi faith patience', r:'hindu', id:'saibaba', cover:'assets/diya/saibaba/c2-p4.jpg', n:['Sai Baba of Shirdi','शिर्डीचे साईबाबा','શિરડીના સાંઈબાબા','शिरडीका साईबाबा'] },
    { k:'Lumbini Nepal Buddha', r:'buddhist', n:['The Buddha Is Born at Lumbini','लुंबिनीत बुद्धांचा जन्म','લુમ્બિનીમાં બુદ્ધનો જન્મ','लुम्बिनीमा बुद्धको जन्म'] } ] },
