@@ -13,6 +13,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **4.1.2** (19 Dec 2026): The coming-soon "What if" product is now named Yaanstep Imagine If (name chosen by Manish); the "working name" note is removed.
 - **4.1.1** (19 Dec 2026): The coming-soon mantra and meditation app is now named Yaanstep Dhyan (was the working name Yaanstep Naad), as Manish chose.
 - **4.1.0** (19 Dec 2026): Home page shows two apps that are coming soon: Yaanstep Naad (mantras, chants and calm music) and Yaanstep Wonder ("What if?" questions). Both are working names.
 - **4.0.0** (19 Dec 2026): New home page (design 1, "Picture cards", approved by Manish): a headline with one button, a picture card for each app, and three short points for parents. Headings use the Baloo 2 font, stored on this site. New "For parents" page. The menu no longer shows the Team page; the page is now "Who we are" and shows the two co-founders. The AI team section and the AI notes are hidden, not removed, by switches in assets/site-config.js (decided by Manish).
@@ -35,6 +36,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.42.0** (19 Dec 2026): New story, complete: Neem Karoli Baba (4 chapters, 20 pictures): the train that would not move, feed everyone, the friend of Hanuman, and the temple in the valley at Kainchi Dham. Opens from Saints and teachers. Drawn as an invented storybook figure, not a likeness.
 - **0.41.0** (19 Dec 2026): Sai Baba of Shirdi: four more chapters (now 9 chapters, 45 pictures): The Grinding Stone, The Visitor in a Hurry, Friends with Fur and Feathers, and The Handful of Ash. Also, on iPhone and iPad, Read to me is now offered in English only; in Marathi, Gujarati and Nepali the button is greyed out there with a message, and the story text still shows.
 - **0.40.0** (19 Dec 2026): When a device has no voice for the chosen story language (for example Gujarati on an iPhone or iPad), the Read to me button is now greyed out, tapping it says read aloud is not available in that language on this device yet and that we are working on it, and Settings lists the languages this device cannot read aloud. The story text still shows in every language. Not tested on a real iPhone.
 - **0.39.0** (19 Dec 2026): Read to me on iPhone and iPad (Safari): speech now starts straight from the tap, is not cancelled first, works even before the phone has listed its voices, and uses the Hindi voice for Marathi and Nepali, which iPhones do not have. Not yet confirmed on a real iPhone. Neem Karoli Baba added to "Coming later".

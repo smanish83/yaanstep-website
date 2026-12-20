@@ -30,7 +30,7 @@ window.YD_SHELVES = [
    { k:'Gujarat Chhapaiya Ayodhya Muktinath Loj Gadhada Sahajanand Nilkanth Ghanshyam', r:'hindu', id:'swaminarayan', cover:'assets/diya/swaminarayan/c4-p2.jpg', n:['Swaminarayan: Ghanshyam and Nilkanth','स्वामिनारायण','સ્વામિનારાયણ','स्वामिनारायण'] },
    { k:'Virpur Gujarat Virbai sadavrat khichdi Jalaram Jayanti', r:'hindu', id:'jalaram', cover:'assets/diya/jalaram/c2-p3.jpg', n:['Jalaram Bapa','जलाराम बापा','જલારામ બાપા','जलाराम बापा'] },
    { k:'Shirdi Maharashtra Sai neem lamps shraddha saburi faith patience', r:'hindu', id:'saibaba', cover:'assets/diya/saibaba/c2-p4.jpg', n:['Sai Baba of Shirdi','शिर्डीचे साईबाबा','શિરડીના સાંઈબાબા','शिरडीका साईबाबा'] },
-   { k:'Neem Karoli Baba Kainchi Nainital Uttarakhand Hanuman Maharaj-ji', r:'hindu', n:['Neem Karoli Baba','नीम करोली बाबा','નીમ કરોલી બાબા','नीम करोली बाबा'] },
+   { id:'neemkaroli', cover:'assets/diya/neemkaroli/c2-p5.jpg', k:'Neem Karoli Baba Neeb Karori Kainchi Dham Nainital Uttarakhand Hanuman Maharaj-ji train blanket feed everyone', r:'hindu', n:['Neem Karoli Baba','नीम करोली बाबा','નીમ કરોલી બાબા','नीम करोली बाबा'] },
    { k:'Lumbini Nepal Buddha Siddhartha Maya Kapilavastu swan Ashoka peace', r:'buddhist', id:'buddha', cover:'assets/diya/buddha/c2-p3.jpg', n:['The Buddha Is Born at Lumbini','लुंबिनीत बुद्धांचा जन्म','લુમ્બિનીમાં બુદ્ધનો જન્મ','लुम्बिनीमा बुद्धको जन्म'] } ] },
  { name: ['Temples and holy places','मंदिरे आणि तीर्थक्षेत्रे','મંદિરો અને તીર્થસ્થાનો','मन्दिर र तीर्थस्थल'], stories: [
    { k:'Nashik Maharashtra Godavari Shiva jyotirlinga', r:'hindu', n:['Trimbakeshwar, Where the Godavari Begins','त्र्यंबकेश्वर','ત્ર્યંબકેશ્વર','त्र्यम्बकेश्वर'] },
