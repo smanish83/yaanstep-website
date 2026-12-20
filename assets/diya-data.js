@@ -33,7 +33,7 @@ window.YD_SHELVES = [
    { id:'neemkaroli', cover:'assets/diya/neemkaroli/c2-p5.jpg', k:'Neem Karoli Baba Neeb Karori Kainchi Dham Nainital Uttarakhand Hanuman Maharaj-ji train blanket feed everyone', r:'hindu', n:['Neem Karoli Baba','नीम करोली बाबा','નીમ કરોલી બાબા','नीम करोली बाबा'] },
    { k:'Lumbini Nepal Buddha Siddhartha Maya Kapilavastu swan Ashoka peace', r:'buddhist', id:'buddha', cover:'assets/diya/buddha/c2-p3.jpg', n:['The Buddha Is Born at Lumbini','लुंबिनीत बुद्धांचा जन्म','લુમ્બિનીમાં બુદ્ધનો જન્મ','लुम्बिनीमा बुद्धको जन्म'] } ] },
  { name: ['Temples and holy places','मंदिरे आणि तीर्थक्षेत्रे','મંદિરો અને તીર્થસ્થાનો','मन्दिर र तीर्थस्थल'], stories: [
-   { k:'Nashik Maharashtra Godavari Shiva jyotirlinga', r:'hindu', n:['Trimbakeshwar, Where the Godavari Begins','त्र्यंबकेश्वर','ત્ર્યંબકેશ્વર','त्र्यम्बकेश्वर'] },
+   { id:'trimbakeshwar', cover:'assets/diya/trimbakeshwar/c5-p1.jpg', k:'Trimbakeshwar Trimbak Nashik Maharashtra Godavari Gautama Ahalya Brahmagiri Kushavarta Shiva jyotirlinga Kumbh river', r:'hindu', n:['Trimbakeshwar, Where the Godavari Begins','त्र्यंबकेश्वर','ત્ર્યંબકેશ્વર','त्र्यम्बकेश्वर'] },
    { k:'Guwahati Assam', r:'hindu', n:['Kamakhya, Mother on the Blue Hill','कामाख्या','કામાખ્યા','कामाख्या'] },
    { k:'Almora Uttarakhand', r:'hindu', n:['Kasar Devi, the Quiet Hill','कसार देवी','કસાર દેવી','कसार देवी'] },
    { k:'Kathmandu Nepal Shiva', r:'hindu', n:['Pashupatinath, Lord of All Living Things','पशुपतिनाथ','પશુપતિનાથ','पशुपतिनाथ'] },
