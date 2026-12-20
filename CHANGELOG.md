@@ -36,6 +36,8 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.51.0** (20 Dec 2026): New story, complete: The Lost Sheep (3 chapters, 15 pictures): one hundred sheep, the search, and home on his shoulders. On the Stories of Jesus shelf.
+- **0.50.0** (20 Dec 2026): New story, complete: The Good Samaritan (4 chapters, 20 pictures): who is my neighbour, the road to Jericho, the stranger who stopped, and go and do the same. On the Stories of Jesus shelf. Told gently; nobody is shown being hurt.
 - **0.49.0** (20 Dec 2026): New story, complete: Krishna's Advice to Arjuna, from the Bhagavad Gita (6 chapters, 30 pictures): the chariot in the middle, do your work with care, the quiet mind, the same light in everyone, the great vision, and Arjuna stands up. Told as a talk between two friends; no fighting is shown or described.
 - **0.48.1** (20 Dec 2026): Read aloud sounds calmer: natural pitch in every language (Marathi, Gujarati and Nepali were raised slightly before), a little less slowing, and a longer breath between sentences. The voice itself still comes from the device.
 - **0.48.0** (20 Dec 2026): Settings on Android phones and tablets now has a short guide, "Make the voice sound better": five steps to choose the Google speech engine and install a voice for the story language, in all four languages. The voice comes from the phone, so each family does this once on their own device.
