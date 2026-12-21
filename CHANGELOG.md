@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.121.0** (21 Dec 2026): Festival calendar: every festival now has a "Learn about it" button that opens a pop-up in the colour of its faith, with short answers to why and how people celebrate it, what they say to each other and what it means, and the names of traditional songs. Nine festivals added: Saphala, Ashadhi and Kartiki Ekadashi, Losar, the start of Ramadan, Passover, Khordad Sal, Samvatsari and Rosh Hashanah, so every faith now has at least two festivals.
 - **0.120.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 23 and 24 (half a loaf and four mangoes; remember your own teacher)
 - **0.119.1** (21 Dec 2026): The Life of Jesus is no longer in the library. Christmas, Good Friday and Easter stay in the calendar without a story button.
 - **0.119.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 21 and 22 (the onion and the ready heart; Baba's jokes and the chickpeas in the sleeve)
