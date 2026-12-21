@@ -2105,6 +2105,250 @@
     "gu": "કંઈ નવું ન હોય તો પણ કઈ સાદી વસ્તુ તને આનંદ આપે છે?",
     "ne": "केही नयाँ नभए पनि कुन सरल कुराले तिमीलाई खुसी बनाउँछ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 19: Nine Gifts of Devotion",
+    "mr": "अध्याय १९: भक्तीची नऊ दानं",
+    "gu": "અધ્યાય ૧૯: ભક્તિની નવ ભેટ",
+    "ne": "अध्याय १९: भक्तिका नौ उपहार"
+   },
+   "pages": [
+    {
+     "img": "c19-p1.jpg",
+     "alt": "In an office in Bandra, Hemadpant in spectacles and a black cap sits at a desk piled with files, waving a hand to say later, while a friend at the door points outward urging him to visit a saint.",
+     "text": {
+      "en": "Before he ever came to Shirdi, Hemadpant worked as a magistrate in Bandra. Friends kept telling him to visit a holy man nearby, but he was always too busy and never went. Hemadpant later wrote that we meet saints only when the right time comes.",
+      "mr": "शिर्डीला येण्याआधी हेमाडपंत वांद्र्याला न्यायाधीश म्हणून काम करत. मित्र त्यांना जवळच्या एका संतांना भेटायला सांगत, पण ते नेहमी कामात गुंतलेले असत आणि कधीच गेले नाहीत. हेमाडपंतांनी नंतर लिहिलं की योग्य वेळ आली की आपली संतांशी भेट होते.",
+      "gu": "શિરડી આવ્યા પહેલાં હેમાડપંત બાંદ્રામાં ન્યાયાધીશ તરીકે કામ કરતા. મિત્રો તેમને પાસેના એક સંતને મળવા કહેતા, પણ તેઓ હંમેશાં કામમાં વ્યસ્ત રહેતા અને ક્યારેય ગયા નહીં. હેમાડપંતે પછી લખ્યું કે યોગ્ય સમય આવે ત્યારે જ આપણને સંત મળે છે.",
+      "ne": "शिरडी आउनुअघि हेमाडपन्त बान्द्रामा न्यायाधीशको काम गर्थे। साथीहरूले उनलाई नजिकैका एक सन्तलाई भेट्न भनिरहन्थे, तर उनी सधैँ कामले व्यस्त हुन्थे र कहिल्यै गएनन्। हेमाडपन्तले पछि लेखे, सही समय आएपछि मात्र सन्तसँग भेट हुन्छ।"
+     }
+    },
+    {
+     "img": "c19-p2.jpg",
+     "alt": "In a southern village courtyard, a young clerk in a yellow turban bows to a calm saint in an orange cloth and beads, who hands him a book wrapped in yellow cloth and points north.",
+     "text": {
+      "en": "A young clerk named Mr Thakur once met a good saint called Appa in a village in the south. Appa gave him a holy book to read and said: One day you will go north and meet a great saint. He will show you the way.",
+      "mr": "ठाकूर नावाच्या एका तरुण कारकुनाला एकदा दक्षिणेकडच्या एका गावात अप्पा नावाचे एक चांगले संत भेटले. अप्पांनी त्यांना वाचायला एक पवित्र ग्रंथ दिला आणि म्हणाले: एक दिवस तू उत्तरेकडे जाशील आणि एका महान संतांना भेटशील. ते तुला मार्ग दाखवतील.",
+      "gu": "ઠાકુર નામના એક યુવાન કારકુનને એક વાર દક્ષિણના એક ગામમાં અપ્પા નામના એક સારા સંત મળ્યા. અપ્પાએ તેમને વાંચવા એક પવિત્ર ગ્રંથ આપ્યો અને કહ્યું: એક દિવસ તું ઉત્તરમાં જઈશ અને એક મહાન સંતને મળીશ. તેઓ તને માર્ગ બતાવશે.",
+      "ne": "ठाकुर नामका एक युवा कारिन्दाले एक पटक दक्षिणको एउटा गाउँमा अप्पा नामका एक असल सन्तलाई भेटे। अप्पाले उनलाई पढ्न एउटा पवित्र ग्रन्थ दिए र भने: एक दिन तिमी उत्तरतिर जानेछौ र एक महान् सन्तलाई भेट्नेछौ। उहाँले तिमीलाई बाटो देखाउनुहुनेछ।"
+     }
+    },
+    {
+     "img": "c19-p3.jpg",
+     "alt": "A young clerk in a yellow turban rides a big, slow water buffalo up a steep, rocky mountain pass with misty valleys, clinging on with a nervous, comic face.",
+     "text": {
+      "en": "Later his work took him over a steep mountain pass. There was no cart, so he had to ride a big, slow buffalo up the rocky path! It was a long, bumpy, funny journey. Soon after, he was sent to work in Kalyan, where friends told him about Sai Baba.",
+      "mr": "नंतर कामानिमित्त त्यांना एक उंच घाट ओलांडावा लागला. गाडी नव्हती, म्हणून त्यांना एका मोठ्या, संथ रेड्यावर बसून खडकाळ वाट चढावी लागली! तो लांब, धक्के देणारा, गमतीदार प्रवास होता. लवकरच त्यांची कल्याणला बदली झाली, जिथे मित्रांनी त्यांना साईबाबांबद्दल सांगितलं.",
+      "gu": "પછી કામ માટે તેમને એક ઊંચો ઘાટ ઓળંગવો પડ્યો. ગાડી નહોતી, એટલે તેમણે એક મોટી, ધીમી ભેંસ પર બેસીને પથરાળ રસ્તો ચડવો પડ્યો! તે લાંબી, ધક્કા ખવડાવતી, મજેદાર મુસાફરી હતી. થોડા સમયમાં તેમની કલ્યાણ બદલી થઈ, જ્યાં મિત્રોએ તેમને સાંઈબાબા વિશે કહ્યું.",
+      "ne": "पछि कामका लागि उनले एउटा ठाडो घाटी पार गर्नुपर्‍यो। गाडा थिएन, त्यसैले उनले एउटा ठूलो, ढिलो राँगामा चढेर ढुङ्गेनी बाटो उक्लनुपर्‍यो! त्यो लामो, हल्लिने, रमाइलो यात्रा थियो। चाँडै उनको कल्याणमा सरुवा भयो, जहाँ साथीहरूले उनलाई साईंबाबाबारे सुनाए।"
+     }
+    },
+    {
+     "img": "c19-p4.jpg",
+     "alt": "In the mosque, the clerk in a yellow turban offers Sai Baba the yellow-wrapped book, and Baba smiles warmly, raising one finger as if to say the real journey needs effort.",
+     "text": {
+      "en": "When Thakur finally met Baba, Baba smiled and said: Appa's book was good, and the buffalo ride was hard. But the path here is harder still. Reading books is not enough. You must practise every day with your whole heart.",
+      "mr": "ठाकूर शेवटी बाबांना भेटले, तेव्हा बाबा हसून म्हणाले: अप्पांचा ग्रंथ चांगला होता, आणि रेड्यावरचा प्रवास कठीण होता. पण इथली वाट त्याहूनही कठीण आहे. फक्त पुस्तकं वाचून भागत नाही. रोज मनापासून सराव करावा लागतो.",
+      "gu": "ઠાકુર છેવટે બાબાને મળ્યા, ત્યારે બાબાએ હસીને કહ્યું: અપ્પાનો ગ્રંથ સારો હતો, અને ભેંસની સવારી અઘરી હતી. પણ અહીંનો રસ્તો તેનાથી પણ અઘરો છે. ફક્ત પુસ્તકો વાંચવાથી ન ચાલે. રોજ દિલથી અભ્યાસ કરવો પડે.",
+      "ne": "ठाकुरले अन्त्यमा बाबालाई भेट्दा बाबाले मुस्कुराउँदै भन्नुभयो: अप्पाको ग्रन्थ राम्रो थियो, र राँगाको सवारी कठिन थियो। तर यहाँको बाटो त्योभन्दा पनि कठिन छ। किताब पढेर मात्र पुग्दैन। हरेक दिन मनैदेखि अभ्यास गर्नुपर्छ।"
+     }
+    },
+    {
+     "img": "c19-p5.jpg",
+     "alt": "In the mosque, a troubled learned man in a red Puneri turban and long coat, with a pile of books beside him, sits with folded hands and a sad, restless face, asking Sai Baba for peace.",
+     "text": {
+      "en": "A very learned man from Pune, Anantrao Patankar, had read many holy books. Still his mind was restless and unhappy. He came to Baba and said: Baba, I have studied so much, but I have no peace. Please help me.",
+      "mr": "पुण्याचे अनंतराव पाटणकर हे खूप विद्वान होते. त्यांनी अनेक धर्मग्रंथ वाचले होते. तरीही त्यांचं मन अस्वस्थ आणि दुःखी होतं. ते बाबांकडे आले आणि म्हणाले: बाबा, मी इतका अभ्यास केला, पण मला शांती नाही. कृपया मला मदत करा.",
+      "gu": "પુણેના અનંતરાવ પાટણકર ખૂબ વિદ્વાન હતા. તેમણે ઘણા ધર્મગ્રંથો વાંચ્યા હતા. છતાં તેમનું મન અશાંત અને દુઃખી હતું. તેઓ બાબા પાસે આવ્યા અને કહ્યું: બાબા, મેં આટલો અભ્યાસ કર્યો, પણ મને શાંતિ નથી. કૃપા કરીને મને મદદ કરો.",
+      "ne": "पुणेका अनन्तराव पाटणकर निकै विद्वान् थिए। उनले धेरै धर्मग्रन्थ पढेका थिए। तैपनि उनको मन अशान्त र दुःखी थियो। उनी बाबाकहाँ आए र भने: बाबा, मैले यति धेरै पढेँ, तर मलाई शान्ति छैन। कृपया मलाई मदत गर्नुहोस्।"
+     }
+    },
+    {
+     "img": "c19-p6.jpg",
+     "alt": "On a country road, a merchant in a bright orange turban happily kneels behind a trotting white mare and gathers nine small round brown balls she left on the road into a cloth, beaming as if they were treasure.",
+     "text": {
+      "en": "Baba told a funny little story: A merchant was walking behind a mare. She dropped nine small round balls on the road. The merchant happily gathered all nine in his cloth as if they were treasure, and from then on he had peace.",
+      "mr": "बाबांनी एक गमतीदार छोटीशी गोष्ट सांगितली: एक व्यापारी एका घोडीच्या मागे चालत होता. तिने रस्त्यावर नऊ छोटे गोळे टाकले. व्यापाऱ्याने ते नऊच्या नऊ आनंदाने आपल्या कापडात गोळा केले, जणू तो खजिनाच होता, आणि तेव्हापासून त्याला शांती मिळाली.",
+      "gu": "બાબાએ એક મજેદાર નાની વાર્તા કહી: એક વેપારી એક ઘોડીની પાછળ ચાલતો હતો. તેણે રસ્તા પર નવ નાના ગોળા નાખ્યા. વેપારીએ તે નવેનવ આનંદથી પોતાના કપડામાં ભેગા કર્યા, જાણે તે ખજાનો હોય, અને ત્યારથી તેને શાંતિ મળી.",
+      "ne": "बाबाले एउटा रमाइलो सानो कथा सुनाउनुभयो: एक व्यापारी एउटी घोडीको पछि पछि हिँड्दै थियो। घोडीले बाटोमा नौवटा साना गोला खसाली। व्यापारीले नौवटै गोला खजानाजस्तै गरी खुसीसाथ आफ्नो कपडामा बटुल्यो, र त्यसपछि उसलाई शान्ति मिल्यो।"
+     }
+    },
+    {
+     "img": "c19-p7.jpg",
+     "alt": "In the mosque courtyard, a friendly elder in a white turban counts on his fingers to the man in the red Puneri turban, while nine small glowing lamps float around them, each showing a tiny scene of devotion.",
+     "text": {
+      "en": "Patankar was puzzled, so a wise devotee, Dada Kelkar, explained. The mare is God's kindness, and the nine balls are nine ways to love God: listening to holy stories, singing, remembering, serving, worship, bowing, helping, being a friend to God, and trusting completely.",
+      "mr": "पाटणकर गोंधळले, म्हणून दादा केळकर नावाच्या एका शहाण्या भक्ताने समजावलं. घोडी म्हणजे देवाची कृपा, आणि नऊ गोळे म्हणजे देवावर प्रेम करण्याचे नऊ मार्ग: पवित्र कथा ऐकणं, गाणं, स्मरण करणं, सेवा, पूजा, नमस्कार, मदत, देवाचा मित्र होणं आणि पूर्ण विश्वास ठेवणं.",
+      "gu": "પાટણકર મૂંઝાયા, એટલે દાદા કેળકર નામના એક ડાહ્યા ભક્તે સમજાવ્યું. ઘોડી એટલે ભગવાનની કૃપા, અને નવ ગોળા એટલે ભગવાનને પ્રેમ કરવાના નવ માર્ગ: પવિત્ર કથાઓ સાંભળવી, ગાવું, સ્મરણ કરવું, સેવા, પૂજા, નમસ્કાર, મદદ, ભગવાનના મિત્ર બનવું અને પૂરો વિશ્વાસ રાખવો.",
+      "ne": "पाटणकर अलमलिए, त्यसैले दादा केळकर नामका एक बुद्धिमान् भक्तले बुझाए। घोडी भनेको भगवान्‌को कृपा हो, र नौवटा गोला भगवान्‌लाई माया गर्ने नौ तरिका हुन्: पवित्र कथा सुन्नु, गाउनु, सम्झनु, सेवा, पूजा, नमस्कार, मदत, भगवान्‌को साथी बन्नु र पूरा भरोसा गर्नु।"
+     }
+    },
+    {
+     "img": "c19-p8.jpg",
+     "alt": "Next day in the mosque, Sai Baba places his hand on the head of the man in the red Puneri turban, whose face glows with delight and peace, hands folded.",
+     "text": {
+      "en": "The next day Baba asked Patankar with a twinkle: Did you collect the nine balls? Patankar answered humbly: Only with your blessing can I. Baba placed his hand on his head and blessed him, and at last Patankar felt peace.",
+      "mr": "दुसऱ्या दिवशी बाबांनी डोळे मिचकावत पाटणकरांना विचारलं: नऊ गोळे गोळा केलेस का? पाटणकरांनी नम्रपणे उत्तर दिलं: तुमच्या आशीर्वादानेच ते जमेल. बाबांनी त्यांच्या डोक्यावर हात ठेवून आशीर्वाद दिला, आणि शेवटी पाटणकरांना शांती मिळाली.",
+      "gu": "બીજા દિવસે બાબાએ આંખ મીંચકારીને પાટણકરને પૂછ્યું: નવ ગોળા ભેગા કર્યા? પાટણકરે નમ્રતાથી જવાબ આપ્યો: તમારા આશીર્વાદથી જ તે થઈ શકે. બાબાએ તેમના માથે હાથ મૂકીને આશીર્વાદ આપ્યા, અને છેવટે પાટણકરને શાંતિ મળી.",
+      "ne": "भोलिपल्ट बाबाले आँखा झिम्क्याउँदै पाटणकरलाई सोध्नुभयो: नौवटा गोला बटुल्यौ? पाटणकरले नम्र भएर जवाफ दिए: तपाईंको आशीर्वादले मात्र सक्छु। बाबाले उनको टाउकोमा हात राखेर आशीर्वाद दिनुभयो, र अन्त्यमा पाटणकरलाई शान्ति मिल्यो।"
+     }
+    },
+    {
+     "img": "c19-p9.jpg",
+     "alt": "In the mosque, a lawyer in a black coat and white turban sits with his head lowered and red cheeks after bowing, as Sai Baba speaks gently to the devotees with one finger raised.",
+     "text": {
+      "en": "A lawyer from Pandharpur came, bowed and gave an offering. Baba said to everyone: Some people bow at my feet, but behind people's backs they say unkind things about them. The lawyer went red. He had done exactly that, far away in Pandharpur! He promised to stop.",
+      "mr": "पंढरपूरचे एक वकील आले, त्यांनी नमस्कार केला आणि दक्षिणा दिली. बाबा सगळ्यांना म्हणाले: काही लोक माझ्या पाया पडतात, पण लोकांच्या पाठीमागे त्यांच्याबद्दल वाईट बोलतात. वकील लाल झाले. दूर पंढरपूरला त्यांनी नेमकं असंच केलं होतं! त्यांनी ते थांबवण्याचं वचन दिलं.",
+      "gu": "પંઢરપુરના એક વકીલ આવ્યા, તેમણે નમસ્કાર કર્યા અને દક્ષિણા આપી. બાબાએ બધાને કહ્યું: કેટલાક લોકો મારા પગે પડે છે, પણ લોકોની પીઠ પાછળ તેમના વિશે ખરાબ બોલે છે. વકીલ શરમથી લાલ થઈ ગયા. દૂર પંઢરપુરમાં તેમણે બરાબર આવું જ કર્યું હતું! તેમણે તે બંધ કરવાનું વચન આપ્યું.",
+      "ne": "पण्ढरपुरका एक वकिल आए, नमस्कार गरे र दक्षिणा दिए। बाबाले सबैलाई भन्नुभयो: कोही मानिस मेरो खुट्टामा ढोग्छन्, तर अरूको पिठ्युँपछाडि उनीहरूबारे नराम्रो बोल्छन्। वकिल लाजले राता भए। टाढा पण्ढरपुरमा उनले ठ्याक्कै त्यस्तै गरेका थिए! उनले त्यसो नगर्ने वाचा गरे।"
+     }
+    },
+    {
+     "img": "c19-p10.jpg",
+     "alt": "Today: in a school corridor, two girls whisper and giggle while pointing at a shy new girl; a girl with two braids and a purple cardigan walks away from them and goes to the new girl with a warm smile.",
+     "text": {
+      "en": "Today, two girls in Myra's class were whispering mean things about the new girl. Myra remembered the lawyer whom Baba gently corrected. She did not join in. Instead she walked over to the new girl and said: Hi, I am Myra. Want to walk to class with me?",
+      "mr": "आज मायराच्या वर्गातल्या दोन मुली नव्या मुलीबद्दल वाईट कुजबुजत होत्या. बाबांनी हळुवारपणे सुधारलेले वकील मायराला आठवले. ती त्यात सामील झाली नाही. उलट ती नव्या मुलीकडे गेली आणि म्हणाली: नमस्कार, मी मायरा. माझ्यासोबत वर्गात चलशील का?",
+      "gu": "આજે માયરાના વર્ગની બે છોકરીઓ નવી છોકરી વિશે ખરાબ ગુસપુસ કરતી હતી. બાબાએ નમ્રતાથી સુધારેલા વકીલ માયરાને યાદ આવ્યા. તે તેમાં જોડાઈ નહીં. ઊલટું તે નવી છોકરી પાસે ગઈ અને કહ્યું: નમસ્તે, હું માયરા. મારી સાથે વર્ગમાં ચાલીશ?",
+      "ne": "आज मायराको कक्षाका दुई केटीहरू नयाँ केटीबारे नराम्रो खासखुस गर्दै थिए। बाबाले नम्र भएर सुधार्नुभएका वकिल मायरालाई याद आए। ऊ त्यसमा सामेल भइन। बरु ऊ नयाँ केटीकहाँ गई र भनी: नमस्ते, म मायरा। मसँगै कक्षामा जाने?"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Reading holy books is good, but real peace comes from daily practice and loving God in simple ways like listening, singing, remembering and helping. Baba also taught that we should never say unkind things about people behind their backs.",
+    "mr": "धर्मग्रंथ वाचणं चांगलं आहे, पण खरी शांती रोजच्या सरावातून आणि ऐकणं, गाणं, स्मरण करणं आणि मदत करणं अशा साध्या मार्गांनी देवावर प्रेम केल्याने मिळते. लोकांच्या पाठीमागे त्यांच्याबद्दल कधीही वाईट बोलू नये, असंही बाबांनी शिकवलं.",
+    "gu": "ધર્મગ્રંથો વાંચવા સારા છે, પણ સાચી શાંતિ રોજના અભ્યાસથી અને સાંભળવું, ગાવું, સ્મરણ કરવું અને મદદ કરવી જેવા સાદા માર્ગે ભગવાનને પ્રેમ કરવાથી મળે છે. લોકોની પીઠ પાછળ તેમના વિશે ક્યારેય ખરાબ ન બોલવું, એવું પણ બાબાએ શીખવ્યું.",
+    "ne": "धर्मग्रन्थ पढ्नु राम्रो हो, तर साँचो शान्ति दैनिक अभ्यास र सुन्ने, गाउने, सम्झने र मदत गर्नेजस्ता सरल तरिकाले भगवान्‌लाई माया गर्दा मिल्छ। मानिसको पिठ्युँपछाडि उनीहरूबारे कहिल्यै नराम्रो नबोल्नू भनेर पनि बाबाले सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "Which of the nine ways of loving God do you like best: listening, singing, helping or another?",
+    "mr": "देवावर प्रेम करण्याच्या नऊ मार्गांपैकी तुला कोणता सगळ्यात आवडतो: ऐकणं, गाणं, मदत करणं की दुसरा?",
+    "gu": "ભગવાનને પ્રેમ કરવાના નવ માર્ગોમાંથી તને કયો સૌથી વધુ ગમે છે: સાંભળવું, ગાવું, મદદ કરવી કે બીજો?",
+    "ne": "भगवान्‌लाई माया गर्ने नौ तरिकामध्ये तिमीलाई कुन सबैभन्दा मन पर्छ: सुन्नु, गाउनु, मदत गर्नु वा अर्को?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 20: God Lives in Every Creature",
+    "mr": "अध्याय २०: प्रत्येक जीवात देव आहे",
+    "gu": "અધ્યાય ૨૦: દરેક જીવમાં ભગવાન છે",
+    "ne": "अध्याय २०: हरेक जीवमा भगवान् हुनुहुन्छ"
+   },
+   "pages": [
+    {
+     "img": "c20-p1.jpg",
+     "alt": "A peaceful night picture: a thin silver crescent moon seen through the gap between two dark tree branches, with soft stars.",
+     "text": {
+      "en": "Hemadpant loved to sit quietly and gaze at Baba's foot. He wrote that it was like seeing the thin new moon through the gap between two branches of a tree: a small glimpse, but full of light and joy.",
+      "mr": "हेमाडपंतांना शांत बसून बाबांच्या पावलाकडे पाहत राहायला आवडे. त्यांनी लिहिलं की ते झाडाच्या दोन फांद्यांमधल्या फटीतून बीजेची चंद्रकोर पाहण्यासारखं होतं: छोटीशी झलक, पण प्रकाश आणि आनंदाने भरलेली.",
+      "gu": "હેમાડપંતને શાંતિથી બેસીને બાબાના ચરણ તરફ જોયા કરવું ગમતું. તેમણે લખ્યું કે તે ઝાડની બે ડાળીઓ વચ્ચેની જગ્યામાંથી બીજનો પાતળો ચંદ્ર જોવા જેવું હતું: નાની ઝલક, પણ પ્રકાશ અને આનંદથી ભરેલી.",
+      "ne": "हेमाडपन्तलाई शान्त बसेर बाबाको चरणतिर हेरिरहन मन पर्थ्यो। उनले लेखे, त्यो रूखका दुई हाँगाबीचको खाडलबाट नयाँ जुनको पातलो कला देखेजस्तै थियो: सानो झलक, तर उज्यालो र आनन्दले भरिएको।"
+     }
+    },
+    {
+     "img": "c20-p2.jpg",
+     "alt": "In the mosque, Sai Baba speaks warmly with open arms to a visiting official in a white turban and dark coat, then points to Shama in a saffron turban, telling him to travel along.",
+     "text": {
+      "en": "An officer named Balasaheb Mirikar came to see Baba before a journey. Baba said: This mosque is a mother. She keeps her children safe on her lap. Then he told Shama: Go with him. Mirikar politely said there was no need.",
+      "mr": "बाळासाहेब मिरीकर नावाचे एक अधिकारी प्रवासाला जाण्याआधी बाबांना भेटायला आले. बाबा म्हणाले: ही मशीद आई आहे. ती आपल्या मुलांना मांडीवर सुरक्षित ठेवते. मग ते शामांना म्हणाले: याच्यासोबत जा. मिरीकरांनी नम्रपणे सांगितलं की त्याची गरज नाही.",
+      "gu": "બાળાસાહેબ મિરીકર નામના એક અધિકારી મુસાફરીએ જતાં પહેલાં બાબાને મળવા આવ્યા. બાબાએ કહ્યું: આ મસ્જિદ મા છે. તે પોતાનાં બાળકોને ખોળામાં સલામત રાખે છે. પછી તેમણે શામાને કહ્યું: એની સાથે જા. મિરીકરે નમ્રતાથી કહ્યું કે તેની જરૂર નથી.",
+      "ne": "बाळासाहेब मिरीकर नामका एक अधिकारी यात्रामा जानुअघि बाबालाई भेट्न आए। बाबाले भन्नुभयो: यो मस्जिद आमा हो। उनले आफ्ना बच्चालाई काखमा सुरक्षित राख्छिन्। त्यसपछि उहाँले शामालाई भन्नुभयो: यिनीसँग जाऊ। मिरीकरले नम्र भएर त्यसको आवश्यकता नभएको बताए।"
+     }
+    },
+    {
+     "img": "c20-p3.jpg",
+     "alt": "On a dusty road at evening, the official in a white turban sits in a horse cart and beckons Shama in a saffron turban to climb in, and Shama smiles and steps up.",
+     "text": {
+      "en": "But as he set off, Mirikar changed his mind. He called Shama: Please come with me after all. Shama happily climbed into the cart, and they travelled together to a village called Chitali.",
+      "mr": "पण निघताना मिरीकरांनी विचार बदलला. त्यांनी शामांना हाक मारली: कृपया तुम्ही माझ्यासोबत याच. शामा आनंदाने गाडीत चढले, आणि दोघं मिळून चितळी नावाच्या गावाला गेले.",
+      "gu": "પણ નીકળતી વખતે મિરીકરે વિચાર બદલ્યો. તેમણે શામાને બોલાવ્યા: કૃપા કરીને તમે મારી સાથે આવો જ. શામા આનંદથી ગાડીમાં ચડ્યા, અને બંને સાથે મળીને ચિતળી નામના ગામે ગયા.",
+      "ne": "तर निस्कँदा मिरीकरले विचार बदले। उनले शामालाई बोलाए: कृपया मसँगै आउनुहोस्। शामा खुसीसाथ गाडीमा चढे, र दुवै जना सँगै चितळी नामको गाउँ गए।"
+     }
+    },
+    {
+     "img": "c20-p4.jpg",
+     "alt": "At night in a small village temple, the official sits very still, surprised, as a small snake lies calmly on a folded white shawl beside him, while a servant with a lantern points and calls out and Shama stands calmly nearby.",
+     "text": {
+      "en": "That night, as they rested in a small temple, a servant suddenly shouted. A snake was lying quietly on Mirikar's folded shawl, right beside him! Everyone jumped, but nobody was hurt. Mirikar remembered Baba's words about the mother who keeps her children safe.",
+      "mr": "त्या रात्री ते एका छोट्या मंदिरात विश्रांती घेत असताना एक नोकर अचानक ओरडला. मिरीकरांच्या घडी केलेल्या उपरण्यावर, अगदी त्यांच्याजवळ, एक साप शांतपणे पडला होता! सगळे दचकले, पण कुणालाच इजा झाली नाही. मुलांना सुरक्षित ठेवणाऱ्या आईबद्दलचे बाबांचे शब्द मिरीकरांना आठवले.",
+      "gu": "તે રાતે તેઓ એક નાના મંદિરમાં આરામ કરતા હતા ત્યારે એક નોકર અચાનક બૂમ પાડી ઊઠ્યો. મિરીકરના વાળેલા ખેસ પર, બરાબર તેમની પાસે, એક સાપ શાંતિથી પડ્યો હતો! બધા ચોંકી ગયા, પણ કોઈને ઈજા ન થઈ. બાળકોને સલામત રાખતી મા વિશેના બાબાના શબ્દો મિરીકરને યાદ આવ્યા.",
+      "ne": "त्यो रात उनीहरू एउटा सानो मन्दिरमा आराम गर्दै गर्दा एक नोकर अचानक करायो। मिरीकरको पट्याइएको पछ्यौरामा, ठ्याक्कै उनको छेउमा, एउटा सर्प चुपचाप बसिरहेको थियो! सबै झस्के, तर कसैलाई चोट लागेन। बच्चालाई सुरक्षित राख्ने आमाबारे बाबाका शब्द मिरीकरलाई याद आए।"
+     }
+    },
+    {
+     "img": "c20-p5.jpg",
+     "alt": "In the mosque, a worried wealthy devotee in a gold-bordered turban listens as an astrologer in a white cap warns him with a raised finger, while Sai Baba smiles calmly and gestures not to be afraid.",
+     "text": {
+      "en": "Another time, an astrologer warned Bapusaheb Booty: Today is a dangerous day for you! Booty felt frightened and went to Baba. Baba said calmly: Do not be afraid. Whatever comes, face it bravely. I am with you.",
+      "mr": "आणखी एकदा एका ज्योतिषाने बापूसाहेब बुटींना सावध केलं: आजचा दिवस तुमच्यासाठी धोक्याचा आहे! बुटी घाबरले आणि बाबांकडे गेले. बाबा शांतपणे म्हणाले: घाबरू नकोस. जे येईल त्याला धैर्याने सामोरा जा. मी तुझ्यासोबत आहे.",
+      "gu": "બીજી એક વાર એક જ્યોતિષીએ બાપુસાહેબ બુટીને ચેતવ્યા: આજનો દિવસ તમારા માટે જોખમી છે! બુટી ગભરાયા અને બાબા પાસે ગયા. બાબાએ શાંતિથી કહ્યું: ગભરાઈશ નહીં. જે આવે તેનો હિંમતથી સામનો કર. હું તારી સાથે છું.",
+      "ne": "अर्को पटक एक ज्योतिषीले बापुसाहेब बुटीलाई सावधान गराए: आजको दिन तपाईंका लागि खतरनाक छ! बुटी डराए र बाबाकहाँ गए। बाबाले शान्त भएर भन्नुभयो: नडराऊ। जे आउँछ, साहसका साथ सामना गर। म तिमीसँग छु।"
+     }
+    },
+    {
+     "img": "c20-p6.jpg",
+     "alt": "Evening in a lodging yard: a small snake glides away through the grass and under a fence while the wealthy devotee stands safely at a distance, relieved, and his servant arrives too late with a stick.",
+     "text": {
+      "en": "That evening, a snake did appear near Booty's lodging. His servant ran to fetch a stick, but before he returned, the snake slid quietly away under the fence. Booty was perfectly safe, just as Baba had promised.",
+      "mr": "त्या संध्याकाळी खरंच बुटींच्या मुक्कामाजवळ एक साप दिसला. त्यांचा नोकर काठी आणायला धावला, पण तो परत येण्याआधीच साप शांतपणे कुंपणाखालून निघून गेला. बाबांनी दिलेल्या वचनाप्रमाणे बुटी पूर्णपणे सुरक्षित होते.",
+      "gu": "તે સાંજે ખરેખર બુટીના ઉતારા પાસે એક સાપ દેખાયો. તેમનો નોકર લાકડી લેવા દોડ્યો, પણ તે પાછો આવે તે પહેલાં સાપ શાંતિથી વાડ નીચેથી સરકી ગયો. બાબાએ આપેલા વચન પ્રમાણે બુટી સંપૂર્ણ સલામત હતા.",
+      "ne": "त्यो साँझ साँच्चै बुटीको बासनजिक एउटा सर्प देखियो। उनको नोकर लट्ठी ल्याउन दौडियो, तर ऊ फर्किनुअघि नै सर्प चुपचाप बारमुनिबाट सर्दै गयो। बाबाले वचन दिनुभएझैँ बुटी पूर्ण रूपमा सुरक्षित थिए।"
+     }
+    },
+    {
+     "img": "c20-p7.jpg",
+     "alt": "At night in the village rest-house lit by a lantern, Sai Baba sits up and points, and a devotee with a lantern finds a small snake coiled beside the cushion of a man in a white skullcap, who wakes up startled but unhurt.",
+     "text": {
+      "en": "One night in the village rest-house, Baba suddenly called out and pointed. The devotees brought a lantern and found a snake curled up right beside the pillow of a devotee named Amir Shakkar! Baba's warning had come just in time, and Amir was safe.",
+      "mr": "एका रात्री गावातल्या चावडीत बाबांनी अचानक हाक मारून बोट दाखवलं. भक्तांनी कंदील आणला, तेव्हा अमीर शक्कर नावाच्या एका भक्ताच्या उशीजवळच एक साप वेटोळं घालून बसलेला दिसला! बाबांनी अगदी वेळेवर सावध केलं, आणि अमीर सुरक्षित राहिले.",
+      "gu": "એક રાતે ગામના ચાવડીમાં બાબાએ અચાનક બૂમ પાડીને આંગળી ચીંધી. ભક્તો ફાનસ લાવ્યા, ત્યારે અમીર શક્કર નામના એક ભક્તના ઓશીકા પાસે જ એક સાપ ગૂંચળું વળીને બેઠેલો દેખાયો! બાબાએ બરાબર સમયસર ચેતવ્યા, અને અમીર સલામત રહ્યા.",
+      "ne": "एक रात गाउँको चौतारो घरमा बाबाले अचानक कराएर औँला देखाउनुभयो। भक्तहरूले लालटिन ल्याए, र अमीर शक्कर नामका एक भक्तको सिरानीको छेउमै एउटा सर्प कुण्डली मारेर बसेको भेटे! बाबाले ठ्याक्कै समयमै सावधान गराउनुभयो, र अमीर सुरक्षित रहे।"
+     }
+    },
+    {
+     "img": "c20-p8.jpg",
+     "alt": "During a gathering where a man reads from a red-wrapped book, Hemadpant calmly folds his cloth around a small scorpion from his shoulder and gently tosses it out of the door into a garden, unhurt.",
+     "text": {
+      "en": "Once, while listening to a holy story, Hemadpant felt a scorpion on his shoulder. He did not panic or hurt it. Quietly he folded his cloth around it and gently tossed it out into the garden. Nobody was stung, and the scorpion was free.",
+      "mr": "एकदा पवित्र कथा ऐकत असताना हेमाडपंतांना आपल्या खांद्यावर एक विंचू जाणवला. ते घाबरले नाहीत आणि त्यांनी त्याला इजाही केली नाही. शांतपणे त्यांनी आपल्या उपरण्यात त्याला गुंडाळलं आणि हळूच बागेत टाकलं. कुणालाही डंख बसला नाही, आणि विंचूही मोकळा झाला.",
+      "gu": "એક વાર પવિત્ર કથા સાંભળતી વખતે હેમાડપંતને પોતાના ખભા પર એક વીંછી લાગ્યો. તેઓ ગભરાયા નહીં અને તેને ઈજા પણ ન કરી. શાંતિથી તેમણે પોતાના ખેસમાં તેને લપેટ્યો અને ધીમેથી બગીચામાં નાખ્યો. કોઈને ડંખ ન લાગ્યો, અને વીંછી પણ મુક્ત થયો.",
+      "ne": "एक पटक पवित्र कथा सुन्दै गर्दा हेमाडपन्तले आफ्नो काँधमा बिच्छी महसुस गरे। उनी आत्तिएनन् र त्यसलाई चोट पनि पुर्‍याएनन्। चुपचाप उनले आफ्नो पछ्यौरामा त्यसलाई बेरे र बिस्तारै बगैँचामा फ्याँकिदिए। कसैलाई डसेन, र बिच्छी पनि स्वतन्त्र भयो।"
+     }
+    },
+    {
+     "img": "c20-p9.jpg",
+     "alt": "In the mosque, Hemadpant and a young monk in a saffron robe debate with raised hands, while Sai Baba raises his palm kindly to settle it, and behind him a glowing image shows a snake, a bird, a dog and a cow peacefully together.",
+     "text": {
+      "en": "Some devotees argued: Should snakes always be killed? Baba gave the answer: God lives in every creature, even in a snake. Nothing can harm us unless God allows it. So be kind to all living things, and do not hurt them without need.",
+      "mr": "काही भक्तांमध्ये वाद झाला: सापांना नेहमी मारावं का? बाबांनी उत्तर दिलं: देव प्रत्येक जीवात राहतो, अगदी सापातसुद्धा. देवाच्या इच्छेशिवाय कोणीही आपल्याला इजा करू शकत नाही. म्हणून सगळ्या जीवांवर दया करा, आणि गरज नसताना कुणालाही इजा करू नका.",
+      "gu": "કેટલાક ભક્તો વચ્ચે ચર્ચા થઈ: શું સાપને હંમેશાં મારી નાખવા જોઈએ? બાબાએ જવાબ આપ્યો: ભગવાન દરેક જીવમાં વસે છે, સાપમાં પણ. ભગવાનની ઇચ્છા વગર કોઈ આપણને ઈજા કરી શકતું નથી. એટલે બધા જીવો પર દયા રાખો, અને જરૂર વગર કોઈને ઈજા ન કરો.",
+      "ne": "केही भक्तहरूबीच बहस भयो: के सर्पलाई सधैँ मार्नुपर्छ? बाबाले जवाफ दिनुभयो: भगवान् हरेक जीवमा बस्नुहुन्छ, सर्पमा पनि। भगवान्‌को इच्छाबिना कसैले हामीलाई हानि गर्न सक्दैन। त्यसैले सबै जीवप्रति दयालु होऊ, र आवश्यकताबिना कसैलाई चोट नपुर्‍याऊ।"
+     }
+    },
+    {
+     "img": "c20-p10.jpg",
+     "alt": "Today: in a bright kitchen, a boy with wavy brown hair in a blue hoodie carries a small spider trapped under a glass on a card toward an open window, while his little sister watches wide-eyed and his father smiles.",
+     "text": {
+      "en": "Today, Reyansh's little sister screamed: A spider! Dad reached for a slipper, but Reyansh said: Wait! Baba said God lives in every creature. He gently trapped the spider under a glass, slid a card underneath, and set it free outside the window.",
+      "mr": "आज रेयांशची छोटी बहीण किंचाळली: कोळी! पप्पा चप्पल घ्यायला गेले, पण रेयांश म्हणाला: थांबा! साईबाबा म्हणाले होते की देव प्रत्येक जीवात राहतो. त्याने हळुवारपणे कोळ्याला काचेच्या ग्लासखाली पकडलं, खाली एक कार्ड सरकवलं, आणि खिडकीबाहेर त्याला सोडून दिलं.",
+      "gu": "આજે રેયાંશની નાની બહેન ચીસ પાડી ઊઠી: કરોળિયો! પપ્પા ચંપલ લેવા ગયા, પણ રેયાંશે કહ્યું: રોકાઓ! સાંઈબાબાએ કહ્યું હતું કે ભગવાન દરેક જીવમાં વસે છે. તેણે ધીમેથી કરોળિયાને કાચના ગ્લાસ નીચે પકડ્યો, નીચે એક કાર્ડ સરકાવ્યું, અને બારીની બહાર તેને છોડી દીધો.",
+      "ne": "आज रेयांशकी सानी बहिनी चिच्याई: माकुरो! बुबा चप्पल लिन लाग्नुभयो, तर रेयांशले भन्यो: पर्खनुहोस्! साईंबाबाले भगवान् हरेक जीवमा बस्नुहुन्छ भन्नुभएको थियो। उसले बिस्तारै माकुरोलाई सिसाको गिलासमुनि छोप्यो, मुनि एउटा कार्ड घुसायो, र झ्यालबाहिर छोडिदियो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba watched over his devotees like a mother keeps children safe on her lap, so they need not live in fear. He taught that God lives in every creature, so we should be kind to all living things and not hurt them without need.",
+    "mr": "आई जशी मुलांना मांडीवर सुरक्षित ठेवते, तशी बाबा आपल्या भक्तांची काळजी घेत, म्हणून त्यांना भीतीत जगावं लागत नसे. देव प्रत्येक जीवात राहतो, म्हणून आपण सगळ्या जीवांवर दया करावी आणि गरज नसताना त्यांना इजा करू नये, असं बाबांनी शिकवलं.",
+    "gu": "મા જેમ બાળકોને ખોળામાં સલામત રાખે છે, તેમ બાબા પોતાના ભક્તોની સંભાળ રાખતા, એટલે તેમને ડરમાં જીવવું પડતું નહીં. ભગવાન દરેક જીવમાં વસે છે, એટલે આપણે બધા જીવો પર દયા રાખવી અને જરૂર વગર તેમને ઈજા ન કરવી, એવું બાબાએ શીખવ્યું.",
+    "ne": "आमाले बच्चालाई काखमा सुरक्षित राखेझैँ बाबाले आफ्ना भक्तहरूको हेरचाह गर्नुहुन्थ्यो, त्यसैले उनीहरू डरमा बाँच्नुपर्दैनथ्यो। भगवान् हरेक जीवमा बस्नुहुन्छ, त्यसैले हामीले सबै जीवप्रति दया गर्नुपर्छ र आवश्यकताबिना तिनलाई चोट पुर्‍याउनुहुँदैन भनेर बाबाले सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "What small creature have you helped or kept safe?",
+    "mr": "तू कोणत्या छोट्या जीवाला मदत केली आहेस किंवा सुरक्षित ठेवलं आहेस?",
+    "gu": "તેં કયા નાના જીવને મદદ કરી છે અથવા સલામત રાખ્યો છે?",
+    "ne": "तिमीले कुन सानो जीवलाई मदत गरेका छौ वा सुरक्षित राखेका छौ?"
+   }
   }
  ],
  "complete": false
