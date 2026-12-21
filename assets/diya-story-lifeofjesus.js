@@ -497,6 +497,250 @@
     "gu": "આ અઠવાડિયે તું તારા જીવનની કઈ વડીલ વ્યક્તિને મળી શકે કે તેમની વાત સાંભળી શકે?",
     "ne": "यो हप्ता तिमी आफ्नो जीवनका कुन वृद्ध व्यक्तिलाई भेट्न वा उहाँको कुरा सुन्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: A Long Journey to Egypt, and Home to Nazareth",
+    "mr": "अध्याय ५: इजिप्तचा लांब प्रवास, आणि नासरेथला परत",
+    "gu": "અધ્યાય ૫: ઇજિપ્તની લાંબી મુસાફરી, અને નાઝરેથ પાછા",
+    "ne": "अध्याय ५: मिश्रको लामो यात्रा, र नासरत फर्काइ"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "Night in a small stone house: Joseph sleeps on a mat as a gentle angel of soft white-gold light bends close in his dream, pointing toward the doorway; Mary and the toddler sleep nearby.",
+     "text": {
+      "en": "After the wise men left, King Herod was angry and jealous that another king had been born. One night an angel came to Joseph in a dream. Get up! the angel said. Take the child and his mother to Egypt, where you will be safe.",
+      "mr": "ज्ञानी लोक गेल्यावर, दुसऱ्या राजाचा जन्म झाला म्हणून हेरोद राजा रागावला आणि मत्सराने भरला. एका रात्री एक देवदूत स्वप्नात योसेफकडे आला. ऊठ! देवदूत म्हणाला. बाळाला आणि त्याच्या आईला घेऊन इजिप्तला जा, तिथे तुम्ही सुरक्षित राहाल.",
+      "gu": "જ્ઞાનીઓ ગયા પછી, બીજા રાજાનો જન્મ થયો હોવાથી હેરોદ રાજા ગુસ્સે થયો અને ઈર્ષ્યાથી ભરાઈ ગયો. એક રાતે એક દેવદૂત સપનામાં યૂસફ પાસે આવ્યો. ઊઠ! દેવદૂતે કહ્યું. બાળક અને તેની માતાને લઈને ઇજિપ્ત જા, ત્યાં તમે સલામત રહેશો.",
+      "ne": "ज्ञानीहरू गएपछि, अर्का राजा जन्मेको कारण राजा हेरोद रिसाए र डाहले भरिए। एक रात सपनामा एक स्वर्गदूत योसेफकहाँ आए। उठ! स्वर्गदूतले भने। बालक र उनकी आमालाई लिएर मिश्र जाऊ, त्यहाँ तिमीहरू सुरक्षित हुनेछौ।"
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "Under a quiet moonlit sky, Joseph ties bundles onto the grey donkey while Mary carries the sleepy toddler wrapped in a blanket in the still lane.",
+     "text": {
+      "en": "Joseph woke Mary at once. Quietly, in the middle of the night, they packed a few things, lifted the sleepy little boy, and set off while the town slept.",
+      "mr": "योसेफने लगेच मरियेला उठवलं. मध्यरात्री शांतपणे त्यांनी थोडं सामान बांधलं, झोपाळलेल्या छोट्याला उचललं, आणि गाव झोपलेलं असतानाच ते निघाले.",
+      "gu": "યૂસફે તરત મરિયમને જગાડી. અડધી રાતે શાંતિથી તેમણે થોડો સામાન બાંધ્યો, ઊંઘરેટા નાના છોકરાને ઊંચક્યો, અને ગામ સૂતું હતું ત્યારે જ તેઓ નીકળી પડ્યાં.",
+      "ne": "योसेफले तुरुन्तै मरियमलाई उठाए। मध्यरातमा चुपचाप उनीहरूले केही सामान बाँधे, निदाउँदै गरेको सानो बालकलाई उचाले, र सहर सुतिरहेकै बेला निस्किए।"
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "A long hot journey south through a sandy desert: Joseph leads the grey donkey with Mary and the toddler riding under a shade cloth, palm trees of an oasis ahead.",
+     "text": {
+      "en": "The road to Egypt was long and hot. They crossed dry deserts and rocky hills. Joseph led the donkey carefully, and they rested in the shade of palm trees at every oasis they found.",
+      "mr": "इजिप्तचा रस्ता लांब आणि उष्ण होता. त्यांनी कोरडी वाळवंटं आणि खडकाळ डोंगर पार केले. योसेफने काळजीपूर्वक गाढव चालवलं, आणि वाटेत लागलेल्या प्रत्येक हिरवळीच्या ठिकाणी ते खजुराच्या झाडांच्या सावलीत विसावले.",
+      "gu": "ઇજિપ્તનો રસ્તો લાંબો અને ગરમ હતો. તેમણે સૂકાં રણ અને પથરાળ પહાડો પાર કર્યા. યૂસફે ધ્યાનથી ગધેડો દોર્યો, અને રસ્તામાં મળેલા દરેક રણદ્વીપે તેઓ ખજૂરીની છાયામાં આરામ કરતા.",
+      "ne": "मिश्रको बाटो लामो र तातो थियो। उनीहरूले सुक्खा मरुभूमि र चट्टानी पहाड पार गरे। योसेफले होसियारीसाथ गधा डोर्याए, र बाटोमा भेटिएका हरेक मरुद्यानमा उनीहरूले खजुरका रूखको छायामा आराम गरे।"
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "Arriving in Egypt at golden evening: the family looks down at the wide green Nile with sailing boats, date palms and a mud-brick village, pyramids small on the horizon.",
+     "text": {
+      "en": "At last they saw the great river Nile, green fields and palm trees, and far away the pointed shapes of the pyramids. They had reached Egypt. Here, in a strange new land, the little family was safe.",
+      "mr": "शेवटी त्यांना नाईल ही मोठी नदी, हिरवी शेतं आणि खजुराची झाडं दिसली, आणि दूरवर पिरॅमिडचे टोकदार आकार. ते इजिप्तला पोहोचले होते. इथे, या अनोळखी नव्या देशात, ते छोटंसं कुटुंब सुरक्षित होतं.",
+      "gu": "આખરે તેમને નાઇલ નામની મોટી નદી, લીલાં ખેતરો અને ખજૂરીનાં ઝાડ દેખાયાં, અને દૂર પિરામિડના અણીદાર આકાર. તેઓ ઇજિપ્ત પહોંચી ગયાં હતાં. અહીં, આ અજાણ્યા નવા દેશમાં, એ નાનો પરિવાર સલામત હતો.",
+      "ne": "अन्त्यमा उनीहरूले नील नामको ठूलो नदी, हरिया खेत र खजुरका रूख देखे, र टाढा पिरामिडका चुच्चा आकार। उनीहरू मिश्र पुगेका थिए। यहाँ, यो अनौठो नयाँ देशमा, त्यो सानो परिवार सुरक्षित थियो।"
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "In a sunny Egyptian village yard, Joseph makes a wooden stool for a friendly neighbour while little Jesus plays with two local children and a small wooden boat in a basin of water.",
+     "text": {
+      "en": "In Egypt, Joseph found work as a carpenter, making stools and tables for the neighbours. They were kind to the newcomers. Little Jesus made friends with the village children, sailing toy boats in a basin of water.",
+      "mr": "इजिप्तमध्ये योसेफला सुताराचं काम मिळालं, तो शेजाऱ्यांसाठी स्टूल आणि टेबलं बनवायचा. ते नव्याने आलेल्यांशी प्रेमाने वागले. छोट्या येशूने गावातल्या मुलांशी मैत्री केली, आणि ते पाण्याच्या पसरट भांड्यात खेळण्यातल्या होड्या सोडत.",
+      "gu": "ઇજિપ્તમાં યૂસફને સુથારનું કામ મળ્યું, તે પડોશીઓ માટે સ્ટૂલ અને ટેબલ બનાવતો. તેઓ નવા આવનારાઓ સાથે પ્રેમથી વર્ત્યા. નાના ઈસુએ ગામનાં બાળકો સાથે મિત્રતા કરી, અને તેઓ પાણીના મોટા વાસણમાં રમકડાની હોડીઓ તરાવતા.",
+      "ne": "मिश्रमा योसेफले सिकर्मीको काम पाए, उनी छिमेकीका लागि मुढा र टेबल बनाउँथे। उनीहरू नयाँ आउनेहरूसँग दयालु भए। सानो येशूले गाउँका केटाकेटीसँग साथी बनाए, र उनीहरू पानीको ठूलो भाँडामा खेलौना डुङ्गा चलाउँथे।"
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "On the green bank of the Nile among reeds and papyrus at morning, Mary kneels with open arms as little Jesus takes wobbly steps toward her, white ibis birds wading nearby.",
+     "text": {
+      "en": "By the river, among the tall reeds, Mary watched her little boy grow. He took his first wobbly steps toward her arms, laughing, while white birds waded in the water. Even far from home, there was much joy.",
+      "mr": "नदीकाठी उंच लव्हाळ्यांमध्ये मरिया आपल्या छोट्याला मोठं होताना पाहत होती. हसत हसत त्याने तिच्या मिठीकडे आपली पहिली डगमगती पावलं टाकली, आणि पांढरे पक्षी पाण्यात फिरत होते. घरापासून दूर असूनही खूप आनंद होता.",
+      "gu": "નદીકિનારે ઊંચાં ઘાસ વચ્ચે મરિયમ પોતાના નાનકડાને મોટો થતો જોતી હતી. હસતાં હસતાં તેણે તેની બાહોં તરફ પોતાનાં પહેલાં ડગમગતાં પગલાં ભર્યાં, અને સફેદ પક્ષીઓ પાણીમાં ફરતાં હતાં. ઘરથી દૂર હોવા છતાં ઘણો આનંદ હતો.",
+      "ne": "नदी किनारमा अग्ला नलबीच मरियमले आफ्नो सानो छोरालाई हुर्कंदै गरेको हेरिन्। हाँस्दै उनले आमाको काखतिर आफ्ना पहिला लरबराउँदा पाइला चाले, र सेता चराहरू पानीमा हिँडिरहेका थिए। घरबाट टाढा भए पनि धेरै आनन्द थियो।"
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "Dawn in a simple Egyptian room: Joseph sits up on his mat smiling with relief as a soft white-gold glow fades by the window; Mary stirs beside the sleeping child.",
+     "text": {
+      "en": "After some time, King Herod died. Then the angel came to Joseph in a dream once more. It is safe now, the angel said. You can take the child and his mother home. Joseph woke up smiling.",
+      "mr": "काही काळानंतर हेरोद राजाचा मृत्यू झाला. तेव्हा देवदूत पुन्हा एकदा स्वप्नात योसेफकडे आला. आता सुरक्षित आहे, देवदूत म्हणाला. तू बाळाला आणि त्याच्या आईला घरी नेऊ शकतोस. योसेफ हसतच जागा झाला.",
+      "gu": "થોડા સમય પછી હેરોદ રાજાનું મૃત્યુ થયું. ત્યારે દેવદૂત ફરી એક વાર સપનામાં યૂસફ પાસે આવ્યો. હવે સલામત છે, દેવદૂતે કહ્યું. તું બાળક અને તેની માતાને ઘરે લઈ જઈ શકે છે. યૂસફ હસતો હસતો જાગ્યો.",
+      "ne": "केही समयपछि राजा हेरोदको मृत्यु भयो। त्यसपछि स्वर्गदूत फेरि एक पटक सपनामा योसेफकहाँ आए। अब सुरक्षित छ, स्वर्गदूतले भने। तिमी बालक र उनकी आमालाई घर लैजान सक्छौ। योसेफ मुस्कुराउँदै ब्युँझिए।"
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "The family travels north along a road through green hills with olive trees: four-year-old Jesus walks holding Joseph's hand while Mary leads the grey donkey.",
+     "text": {
+      "en": "So the family made the long journey back. This time, little Jesus was big enough to walk part of the way, holding Joseph's strong hand and pointing at every flower and bird along the road.",
+      "mr": "अशा प्रकारे कुटुंबाने परतीचा लांबचा प्रवास केला. या वेळी छोटा येशू काही अंतर चालण्याइतका मोठा झाला होता, तो योसेफचा मजबूत हात धरून वाटेतल्या प्रत्येक फुलाकडे आणि पक्ष्याकडे बोट दाखवत होता.",
+      "gu": "આમ પરિવારે પાછા ફરવાની લાંબી મુસાફરી કરી. આ વખતે નાનો ઈસુ થોડું ચાલી શકે એટલો મોટો થયો હતો, તે યૂસફનો મજબૂત હાથ પકડીને રસ્તાના દરેક ફૂલ અને પક્ષી તરફ આંગળી ચીંધતો હતો.",
+      "ne": "यसरी परिवारले फर्कने लामो यात्रा गर्यो। यस पटक सानो येशू केही बाटो हिँड्न सक्ने भइसकेका थिए, योसेफको बलियो हात समातेर बाटोका हरेक फूल र चरालाई औँल्याउँदै।"
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "Arriving home in Nazareth, neighbours welcome the family with hugs and baskets of bread and figs; a laughing old neighbour woman lifts up four-year-old Jesus.",
+     "text": {
+      "en": "They went home to the little village of Nazareth. The neighbours ran out with bread and figs and hugs. Welcome home! they cried. And so Jesus grew up in Nazareth, which is why people later called him Jesus of Nazareth.",
+      "mr": "ते नासरेथ या छोट्याशा गावी घरी परतले. शेजारी भाकरी, अंजीर आणि मिठ्या घेऊन धावत आले. घरी स्वागत आहे! ते ओरडले. आणि अशा प्रकारे येशू नासरेथमध्ये मोठा झाला, म्हणूनच पुढे लोक त्याला नासरेथचा येशू म्हणू लागले.",
+      "gu": "તેઓ નાઝરેથ નામના નાના ગામમાં ઘરે પાછાં ફર્યાં. પડોશીઓ રોટલી, અંજીર અને આલિંગન લઈને દોડી આવ્યા. ઘરે સ્વાગત છે! તેમણે બૂમ પાડી. અને આમ ઈસુ નાઝરેથમાં મોટો થયો, એટલે જ પછી લોકો તેને નાઝરેથના ઈસુ કહેવા લાગ્યા.",
+      "ne": "उनीहरू नासरत नामको सानो गाउँमा घर फर्के। छिमेकीहरू रोटी, नेभारा र अँगालो लिएर दौडिँदै आए। घरमा स्वागत छ! उनीहरू कराए। अनि यसरी येशू नासरतमा हुर्कनुभयो, त्यसैले पछि मानिसहरूले उहाँलाई नासरतका येशू भन्न थाले।"
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today in a half-empty apartment full of moving boxes, a girl in a purple hoodie comforts her worried little brother with his teddy bear and a picture book while their parents carry boxes.",
+     "text": {
+      "en": "Today, Nia's family is moving to a new city. Her little brother Jay is scared. What if I don't like it there? Nia gives him his teddy and sits close. We'll be together, she says. Home is wherever our family is.",
+      "mr": "आज नियाचं कुटुंब नव्या शहरात राहायला जात आहे. तिचा धाकटा भाऊ जे घाबरलेला आहे. मला तिथे आवडलं नाही तर? निया त्याला त्याचं टेडी देते आणि जवळ बसते. आपण सगळे एकत्र असू, ती म्हणते. आपलं कुटुंब जिथे असेल, तेच आपलं घर.",
+      "gu": "આજે નિયાનો પરિવાર નવા શહેરમાં રહેવા જાય છે. તેનો નાનો ભાઈ જે ડરેલો છે. મને ત્યાં નહીં ગમે તો? નિયા તેને તેનું ટેડી આપે છે અને પાસે બેસે છે. આપણે બધાં સાથે હોઈશું, તે કહે છે. આપણો પરિવાર જ્યાં હોય, ત્યાં જ આપણું ઘર.",
+      "ne": "आज नियाको परिवार नयाँ सहरमा बसाइँ सर्दैछ। उसको सानो भाइ जे डराएको छ। मलाई त्यहाँ मन परेन भने? नियाले उसलाई टेडी दिन्छे र नजिकै बस्छे। हामी सँगै हुनेछौँ, ऊ भन्छे। हाम्रो परिवार जहाँ छ, त्यहीँ हाम्रो घर हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus's family had to leave home and live in a foreign land for a while. Joseph listened, acted quickly and kept them safe. Families who move far away deserve kindness and a warm welcome.",
+    "mr": "येशूच्या कुटुंबाला घर सोडून काही काळ परदेशात राहावं लागलं. योसेफने ऐकलं, लगेच कृती केली आणि त्यांना सुरक्षित ठेवलं. दूर स्थलांतर करणाऱ्या कुटुंबांना दया आणि प्रेमळ स्वागत मिळायला हवं.",
+    "gu": "ઈસુના પરિવારને ઘર છોડીને થોડો સમય પરદેશમાં રહેવું પડ્યું. યૂસફે સાંભળ્યું, તરત પગલું ભર્યું અને તેમને સલામત રાખ્યાં. દૂર સ્થળાંતર કરતા પરિવારો દયા અને પ્રેમાળ સ્વાગતને પાત્ર છે.",
+    "ne": "येशूको परिवारले घर छोडेर केही समय विदेशमा बस्नुपर्यो। योसेफले सुने, तुरुन्तै काम गरे र उनीहरूलाई सुरक्षित राखे। टाढा बसाइँ सर्ने परिवारहरू दया र न्यानो स्वागतका योग्य छन्।"
+   },
+   "wonder": {
+    "en": "If a new family moved near you from far away, how could you help them feel at home?",
+    "mr": "दूरवरून एखादं नवं कुटुंब तुझ्या जवळ राहायला आलं, तर त्यांना आपलंसं वाटावं म्हणून तू कशी मदत करशील?",
+    "gu": "દૂરથી કોઈ નવો પરિવાર તારી પાસે રહેવા આવે, તો તેમને પોતાનાપણું લાગે એ માટે તું કેવી રીતે મદદ કરે?",
+    "ne": "टाढाबाट कुनै नयाँ परिवार तिम्रो नजिक बसाइँ आयो भने, उनीहरूलाई घरजस्तो महसुस गराउन तिमी कसरी सघाउँछौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 6: The Boy Jesus in the Temple",
+    "mr": "अध्याय ६: मंदिरातला बालक येशू",
+    "gu": "અધ્યાય ૬: મંદિરમાં બાળ ઈસુ",
+    "ne": "अध्याय ६: मन्दिरमा बालक येशू"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "Spring morning in Nazareth: twelve-year-old Jesus with dark curly hair and a cream tunic helps load the donkey while Mary hands him a water skin; relatives gather in the lane.",
+     "text": {
+      "en": "Every year, Mary and Joseph travelled to Jerusalem for the great festival of Passover. When Jesus was twelve years old, he went with them. He helped Joseph load the donkey, excited for the journey.",
+      "mr": "दर वर्षी मरिया आणि योसेफ वल्हांडण सणाच्या मोठ्या उत्सवासाठी जेरुसलेमला जात. येशू बारा वर्षांचा झाला तेव्हा तोही त्यांच्यासोबत गेला. प्रवासाच्या उत्साहात त्याने योसेफला गाढवावर सामान लादायला मदत केली.",
+      "gu": "દર વર્ષે મરિયમ અને યૂસફ પાસ્ખાના મોટા તહેવાર માટે જેરુસલેમ જતાં. ઈસુ બાર વર્ષનો થયો ત્યારે તે પણ તેમની સાથે ગયો. મુસાફરીના ઉત્સાહમાં તેણે યૂસફને ગધેડા પર સામાન લાદવામાં મદદ કરી.",
+      "ne": "हरेक वर्ष मरियम र योसेफ निस्तार चाडको ठूलो उत्सवका लागि जेरुसलेम जान्थे। येशू बाह्र वर्षका हुँदा उहाँ पनि उनीहरूसँग जानुभयो। यात्राको उत्साहमा उहाँले योसेफलाई गधामा सामान लाद्न सघाउनुभयो।"
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "A long happy caravan of families walks the hill road toward Jerusalem with donkeys, singing; twelve-year-old Jesus walks with a group of children his age, laughing.",
+     "text": {
+      "en": "Many families from Nazareth travelled together in one big, happy group. They sang songs as they walked. Jesus walked with his cousins and friends, laughing and talking all the way.",
+      "mr": "नासरेथमधली अनेक कुटुंबं एका मोठ्या, आनंदी गटाने एकत्र प्रवास करत. चालताना ते गाणी म्हणत. येशू आपल्या चुलत भावंडांसोबत आणि मित्रांसोबत संपूर्ण रस्ता हसत-बोलत चालला.",
+      "gu": "નાઝરેથના ઘણા પરિવારો એક મોટા, આનંદી જૂથમાં સાથે મુસાફરી કરતા. ચાલતાં ચાલતાં તેઓ ગીતો ગાતા. ઈસુ પોતાનાં પિતરાઈ ભાઈ-બહેનો અને મિત્રો સાથે આખો રસ્તો હસતો-બોલતો ચાલ્યો.",
+      "ne": "नासरतका धेरै परिवारहरू एउटा ठूलो, खुसी समूहमा सँगै यात्रा गर्थे। हिँड्दै उनीहरू गीत गाउँथे। येशू आफ्ना दाजुभाइ-दिदीबहिनी र साथीहरूसँग पूरै बाटो हाँस्दै-बोल्दै हिँड्नुभयो।"
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "Festival time in crowded Jerusalem: the family stands on a terrace looking up at the huge pale-stone Temple glowing in the evening sun, and twelve-year-old Jesus gazes at it in wonder.",
+     "text": {
+      "en": "Jerusalem was full of pilgrims from everywhere. When Jesus saw the great Temple glowing in the evening sun, he stood very still and gazed at it for a long time. He felt as if he belonged there.",
+      "mr": "जेरुसलेम सगळीकडून आलेल्या यात्रेकरूंनी भरलेलं होतं. संध्याकाळच्या उन्हात झळाळणारं ते मोठं मंदिर पाहून येशू अगदी स्तब्ध उभा राहिला आणि बराच वेळ त्याकडे पाहत राहिला. आपण इथलेच आहोत, असं त्याला वाटलं.",
+      "gu": "જેરુસલેમ બધેથી આવેલા યાત્રાળુઓથી ભરેલું હતું. સાંજના તડકામાં ઝળહળતું એ મોટું મંદિર જોઈને ઈસુ સાવ સ્થિર ઊભો રહ્યો અને લાંબો સમય તેને જોતો રહ્યો. તેને લાગ્યું કે તે અહીંનો જ છે.",
+      "ne": "जेरुसलेम जताततैबाट आएका तीर्थयात्रीले भरिएको थियो। साँझको घाममा चम्किरहेको त्यो ठूलो मन्दिर देखेर येशू एकदमै स्थिर उभिनुभयो र धेरैबेर त्यसलाई हेरिरहनुभयो। उहाँलाई आफू यहीँको हुँ जस्तो लाग्यो।"
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "Late afternoon on the road home: the long caravan walks away from the city walls as Mary and Joseph chat with relatives, unaware; Jesus is nowhere in the crowd.",
+     "text": {
+      "en": "When the festival was over, the big group set off for home. Mary and Joseph thought Jesus was walking with his cousins somewhere in the crowd. But Jesus had stayed behind in Jerusalem, and nobody noticed.",
+      "mr": "सण संपल्यावर तो मोठा गट घरी निघाला. येशू गर्दीत कुठेतरी चुलत भावंडांसोबत चालत असेल, असं मरिया आणि योसेफला वाटलं. पण येशू जेरुसलेममध्येच मागे थांबला होता, आणि कोणाच्याच लक्षात आलं नाही.",
+      "gu": "તહેવાર પૂરો થયો ત્યારે મોટું જૂથ ઘરે જવા નીકળ્યું. મરિયમ અને યૂસફને લાગ્યું કે ઈસુ ભીડમાં ક્યાંક પિતરાઈઓ સાથે ચાલતો હશે. પણ ઈસુ જેરુસલેમમાં જ પાછળ રહી ગયો હતો, અને કોઈના ધ્યાનમાં આવ્યું નહીં.",
+      "ne": "चाड सकिएपछि त्यो ठूलो समूह घर फर्कन हिँड्यो। येशू भीडमा कतै आफ्ना दाजुभाइसँग हिँडिरहेका होलान् भनेर मरियम र योसेफले सोचे। तर येशू जेरुसलेममै पछाडि बस्नुभएको थियो, र कसैले याद गरेन।"
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "Evening at the travellers' camp with small fires and tents: Mary and Joseph hurry from tent to tent with a lamp, worried, asking relatives who shake their heads.",
+     "text": {
+      "en": "That evening at the camp, Mary and Joseph looked for Jesus among the tents. Have you seen Jesus? they asked everyone. Nobody had. Mary's heart began to pound with worry.",
+      "mr": "त्या संध्याकाळी मुक्कामाच्या ठिकाणी मरिया आणि योसेफ तंबूंमध्ये येशूला शोधू लागले. तुम्ही येशूला पाहिलं का? त्यांनी सगळ्यांना विचारलं. कोणीच पाहिलं नव्हतं. काळजीने मरियेचं हृदय धडधडू लागलं.",
+      "gu": "એ સાંજે પડાવ પર મરિયમ અને યૂસફ તંબુઓમાં ઈસુને શોધવા લાગ્યાં. તમે ઈસુને જોયો? તેમણે બધાને પૂછ્યું. કોઈએ જોયો નહોતો. ચિંતાથી મરિયમનું હૃદય ધબકવા લાગ્યું.",
+      "ne": "त्यो साँझ बासस्थानमा मरियम र योसेफले पालहरूबीच येशूलाई खोजे। तपाईंहरूले येशूलाई देख्नुभयो? उनीहरूले सबैलाई सोधे। कसैले देखेका थिएनन्। चिन्ताले मरियमको मुटु धड्कन थाल्यो।"
+     }
+    },
+    {
+     "img": "c6-p6.jpg",
+     "alt": "Morning in the narrow streets of Jerusalem: Mary and Joseph hurry back searching, asking a bread seller and a woman at a well, the Temple rising at the end of the street.",
+     "text": {
+      "en": "Mary and Joseph hurried all the way back to Jerusalem. For three days they searched the busy streets and markets, asking everyone they met. Where could he be?",
+      "mr": "मरिया आणि योसेफ घाईघाईने जेरुसलेमला परत गेले. तीन दिवस त्यांनी गजबजलेले रस्ते आणि बाजार शोधले, भेटेल त्या प्रत्येकाला विचारलं. तो कुठे असेल?",
+      "gu": "મરિયમ અને યૂસફ ઉતાવળે જેરુસલેમ પાછાં ગયાં. ત્રણ દિવસ સુધી તેમણે ભીડવાળા રસ્તા અને બજારો ફેંદ્યાં, જે મળ્યું તેને પૂછ્યું. તે ક્યાં હશે?",
+      "ne": "मरियम र योसेफ हतार हतार जेरुसलेम फर्के। तीन दिनसम्म उनीहरूले भीडभाडका सडक र बजार खोजे, भेटेका सबैलाई सोधे। उहाँ कहाँ हुनुहोला?"
+     }
+    },
+    {
+     "img": "c6-p7.jpg",
+     "alt": "In a shady Temple colonnade, twelve-year-old Jesus sits among old bearded teachers holding closed scrolls, listening and asking an eager question; the teachers lean in, amazed.",
+     "text": {
+      "en": "At last they went into the Temple. There sat Jesus among the wise teachers, listening to them and asking questions. Everyone who heard him was amazed at how well he understood, and at his answers.",
+      "mr": "शेवटी ते मंदिरात गेले. तिथे येशू ज्ञानी गुरूंमध्ये बसलेला होता, त्यांचं ऐकत होता आणि प्रश्न विचारत होता. त्याचं ऐकणारा प्रत्येकजण त्याच्या समजुतीने आणि उत्तरांनी थक्क झाला होता.",
+      "gu": "આખરે તેઓ મંદિરમાં ગયાં. ત્યાં ઈસુ જ્ઞાની શિક્ષકો વચ્ચે બેઠો હતો, તેમને સાંભળતો હતો અને પ્રશ્નો પૂછતો હતો. તેને સાંભળનાર દરેક જણ તેની સમજ અને જવાબોથી નવાઈ પામ્યો હતો.",
+      "ne": "अन्त्यमा उनीहरू मन्दिरभित्र गए। त्यहाँ येशू ज्ञानी गुरुहरूबीच बसेर उनीहरूको कुरा सुन्दै र प्रश्न सोध्दै हुनुहुन्थ्यो। उहाँलाई सुन्ने सबै उहाँको बुझाइ र जवाफले छक्क परेका थिए।"
+     }
+    },
+    {
+     "img": "c6-p8.jpg",
+     "alt": "In the Temple colonnade, Mary hugs twelve-year-old Jesus tightly with relief, Joseph behind with a hand on his heart; Jesus looks up at his mother calmly and kindly.",
+     "text": {
+      "en": "Mary ran and hugged him. Son, we have been so worried looking for you! Jesus answered gently, Why were you searching? Didn't you know I had to be in my Father's house? Mary did not fully understand, but she kept his words in her heart.",
+      "mr": "मरिया धावत गेली आणि तिने त्याला मिठी मारली. बाळा, तुला शोधताना आम्हाला किती काळजी वाटत होती! येशूने हळुवारपणे उत्तर दिलं, तुम्ही मला का शोधत होता? मला माझ्या पित्याच्या घरात असायला हवं, हे तुम्हाला माहीत नव्हतं का? मरियेला ते पूर्ण समजलं नाही, पण तिने त्याचे शब्द मनात जपून ठेवले.",
+      "gu": "મરિયમ દોડીને તેને ભેટી પડી. દીકરા, તને શોધતાં અમને કેટલી ચિંતા થતી હતી! ઈસુએ હળવેથી જવાબ આપ્યો, તમે મને કેમ શોધતાં હતાં? મારે મારા પિતાના ઘરમાં હોવું જોઈએ એ તમને ખબર નહોતી? મરિયમને પૂરું સમજાયું નહીં, પણ તેણે તેના શબ્દો હૃદયમાં સાચવી રાખ્યા.",
+      "ne": "मरियम दौडेर गइन् र उहाँलाई अँगालो हालिन्। छोरा, तिमीलाई खोज्दा हामीलाई कति चिन्ता लागेको थियो! येशूले कोमलसँग जवाफ दिनुभयो, तपाईंहरूले मलाई किन खोज्नुभयो? म मेरा पिताको घरमा हुनुपर्छ भनेर तपाईंहरूलाई थाहा थिएन र? मरियमले पूरै बुझिनन्, तर उनले उहाँका शब्द मनमा सुरक्षित राखिन्।"
+     }
+    },
+    {
+     "img": "c6-p9.jpg",
+     "alt": "Back home in the sunny Nazareth workshop, twelve-year-old Jesus carefully sands a wooden table leg beside Joseph, who shows him how, while Mary brings a jug of water.",
+     "text": {
+      "en": "Then Jesus went home to Nazareth with Mary and Joseph and was obedient to them. He worked beside Joseph in the workshop and learned to be a carpenter. The Bible says Jesus grew in wisdom and in height, and was loved by God and by people.",
+      "mr": "मग येशू मरिया आणि योसेफसोबत नासरेथला घरी गेला आणि त्यांच्या आज्ञेत राहिला. त्याने कार्यशाळेत योसेफसोबत काम केलं आणि सुतारकाम शिकला. बायबल सांगतं की येशू ज्ञानात आणि उंचीत वाढत गेला, आणि देवाला आणि लोकांना तो प्रिय होता.",
+      "gu": "પછી ઈસુ મરિયમ અને યૂસફ સાથે નાઝરેથ ઘરે ગયો અને તેમની આજ્ઞામાં રહ્યો. તેણે કાર્યશાળામાં યૂસફ સાથે કામ કર્યું અને સુથારીકામ શીખ્યો. બાઇબલ કહે છે કે ઈસુ ડહાપણમાં અને કદમાં વધતો ગયો, અને ભગવાન અને લોકોનો પ્રિય હતો.",
+      "ne": "त्यसपछि येशू मरियम र योसेफसँग नासरत घर फर्कनुभयो र उनीहरूको आज्ञामा रहनुभयो। उहाँले कार्यशालामा योसेफसँग काम गर्नुभयो र सिकर्मी काम सिक्नुभयो। बाइबल भन्छ, येशू बुद्धि र कदमा बढ्दै जानुभयो, र परमेश्वर र मानिस दुवैका प्रिय हुनुभयो।"
+     }
+    },
+    {
+     "img": "c6-p10.jpg",
+     "alt": "Today at a natural history museum, a curious boy with round glasses in a red t-shirt eagerly raises his hand to ask a museum guide a question in front of a big dinosaur skeleton.",
+     "text": {
+      "en": "Today, Kiran's class visits the museum. Kiran has so many questions! How old are these bones? How do we know? The guide smiles. Great questions are how we learn, she says. Asking and listening is a kind of wisdom too.",
+      "mr": "आज किरणचा वर्ग संग्रहालय पाहायला जातो. किरणकडे खूप प्रश्न आहेत! ही हाडं किती जुनी आहेत? आपल्याला कसं कळतं? मार्गदर्शक हसतात. चांगल्या प्रश्नांमधूनच आपण शिकतो, त्या म्हणतात. विचारणं आणि ऐकणं हेसुद्धा एक प्रकारचं शहाणपण आहे.",
+      "gu": "આજે કિરણનો વર્ગ સંગ્રહાલય જોવા જાય છે. કિરણ પાસે ઘણા પ્રશ્નો છે! આ હાડકાં કેટલાં જૂનાં છે? આપણને કેવી રીતે ખબર પડે? માર્ગદર્શક હસે છે. સારા પ્રશ્નોથી જ આપણે શીખીએ છીએ, તેઓ કહે છે. પૂછવું અને સાંભળવું એ પણ એક પ્રકારનું ડહાપણ છે.",
+      "ne": "आज किरणको कक्षा सङ्ग्रहालय घुम्न जान्छ। किरणसँग धेरै प्रश्न छन्! यी हड्डी कति पुराना हुन्? हामीलाई कसरी थाहा हुन्छ? गाइड मुस्कुराउँछिन्। राम्रा प्रश्नबाटै हामी सिक्छौँ, उनी भन्छिन्। सोध्नु र सुन्नु पनि एक किसिमको बुद्धि हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus loved to learn. He listened carefully and asked good questions, even to the wisest teachers. Curiosity and listening help us grow in wisdom, at any age.",
+    "mr": "येशूला शिकायला आवडायचं. तो लक्षपूर्वक ऐकायचा आणि अगदी ज्ञानी गुरूंनाही चांगले प्रश्न विचारायचा. जिज्ञासा आणि ऐकणं कोणत्याही वयात आपल्याला शहाणं होण्यास मदत करतं.",
+    "gu": "ઈસુને શીખવું ગમતું. તે ધ્યાનથી સાંભળતો અને સૌથી જ્ઞાની શિક્ષકોને પણ સારા પ્રશ્નો પૂછતો. જિજ્ઞાસા અને સાંભળવું કોઈ પણ ઉંમરે આપણને ડહાપણમાં વધવા મદદ કરે છે.",
+    "ne": "येशूलाई सिक्न मन पर्थ्यो। उहाँ ध्यान दिएर सुन्नुहुन्थ्यो र सबैभन्दा ज्ञानी गुरुहरूलाई पनि राम्रा प्रश्न सोध्नुहुन्थ्यो। जिज्ञासा र सुन्ने बानीले जुनसुकै उमेरमा पनि हामीलाई बुद्धिमा बढ्न सघाउँछ।"
+   },
+   "wonder": {
+    "en": "What is a big question you wonder about? Who could you ask?",
+    "mr": "तुला पडलेला एखादा मोठा प्रश्न कोणता? तो तू कोणाला विचारू शकतोस?",
+    "gu": "તને થતો કોઈ મોટો પ્રશ્ન કયો છે? તું તે કોને પૂછી શકે?",
+    "ne": "तिमीलाई लागेको कुनै ठूलो प्रश्न के हो? त्यो तिमी कसलाई सोध्न सक्छौ?"
+   }
   }
  ],
  "complete": false
