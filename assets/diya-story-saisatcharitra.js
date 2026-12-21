@@ -2349,6 +2349,250 @@
     "gu": "તેં કયા નાના જીવને મદદ કરી છે અથવા સલામત રાખ્યો છે?",
     "ne": "तिमीले कुन सानो जीवलाई मदत गरेका छौ वा सुरक्षित राखेका छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 21: The Onion and the Ready Heart",
+    "mr": "अध्याय २१: कांदा आणि तयार मन",
+    "gu": "અધ્યાય ૨૧: ડુંગળી અને તૈયાર મન",
+    "ne": "अध्याय २१: प्याज र तयार मन"
+   },
+   "pages": [
+    {
+     "img": "c21-p1.jpg",
+     "alt": "In the Shirdi mosque, Sai Baba sits by the dhuni with one hand raised gently toward the sky while Hemadpant listens with folded hands.",
+     "text": {
+      "en": "Sai Baba never called himself great. He said he was only God's humble servant, and he often said: God is the true owner of everything. Hemadpant wrote that loving the Guru with a humble heart is what sets us free.",
+      "mr": "साईबाबांनी स्वतःला कधीच मोठं म्हटलं नाही. ते म्हणत की मी फक्त देवाचा नम्र सेवक आहे, आणि ते नेहमी म्हणत: सगळ्याचा खरा मालक देव आहे. हेमाडपंतांनी लिहिलं की नम्र मनाने गुरूंवर प्रेम केलं की आपण मोकळे होतो.",
+      "gu": "સાંઈબાબાએ પોતાને ક્યારેય મોટા ન કહ્યા. તેઓ કહેતા કે હું તો ભગવાનનો નમ્ર સેવક છું, અને તેઓ વારંવાર કહેતા: બધાના સાચા માલિક ભગવાન છે. હેમાડપંતે લખ્યું કે નમ્ર હૃદયથી ગુરુને પ્રેમ કરવાથી આપણે મુક્ત થઈએ છીએ.",
+      "ne": "साईंबाबाले आफूलाई कहिल्यै ठूलो भन्नुभएन। उहाँ भन्नुहुन्थ्यो, म त भगवान्‌को नम्र सेवक मात्र हुँ, र प्रायः भन्नुहुन्थ्यो: सबै कुराको साँचो मालिक भगवान् हुनुहुन्छ। हेमाडपन्तले लेखे, नम्र मनले गुरुलाई माया गर्दा हामी मुक्त हुन्छौँ।"
+     }
+    },
+    {
+     "img": "c21-p2.jpg",
+     "alt": "In a Shirdi lane, Nanasaheb Chandorkar in a dark coat and cap walks beside a thin visitor in a saffron turban carrying a bundle of books.",
+     "text": {
+      "en": "One day Nanasaheb Chandorkar brought a visitor to Shirdi. This man had read many books about yoga, but he had never been able to make his mind perfectly still. He hoped Baba could help him.",
+      "mr": "एकदा नानासाहेब चांदोरकर एका पाहुण्याला शिर्डीला घेऊन आले. त्या माणसाने योगावरची अनेक पुस्तकं वाचली होती, पण त्याला आपलं मन कधीच पूर्ण शांत करता आलं नव्हतं. बाबा आपल्याला मदत करतील, अशी त्याला आशा होती.",
+      "gu": "એક વાર નાનાસાહેબ ચાંદોરકર એક મહેમાનને શિરડી લઈ આવ્યા. તે માણસે યોગ વિશેનાં ઘણાં પુસ્તકો વાંચ્યાં હતાં, પણ તે પોતાનું મન ક્યારેય પૂરેપૂરું શાંત કરી શક્યો નહોતો. બાબા તેને મદદ કરશે, એવી તેને આશા હતી.",
+      "ne": "एक दिन नानासाहेब चांदोरकर एक पाहुनालाई शिरडी लिएर आए। ती मानिसले योगबारे धेरै किताब पढेका थिए, तर उनले आफ्नो मनलाई कहिल्यै पूरा शान्त पार्न सकेका थिएनन्। बाबाले मदत गर्नुहुन्छ भन्ने उनलाई आशा थियो।"
+     }
+    },
+    {
+     "img": "c21-p3.jpg",
+     "alt": "In the mosque, Sai Baba eats plain dry bread with a raw onion, while the visitor in a saffron turban stands apart with folded arms and a doubtful face.",
+     "text": {
+      "en": "When they reached the mosque, Baba was eating plain dry bread with a raw onion. The visitor thought to himself: How can a man who eats dry bread and onion help me with my deep questions?",
+      "mr": "ते मशिदीत पोहोचले, तेव्हा बाबा साधी कोरडी भाकरी आणि कच्चा कांदा खात होते. पाहुण्याने मनात विचार केला: कोरडी भाकरी आणि कांदा खाणारा माणूस माझ्या खोल प्रश्नांना कशी मदत करणार?",
+      "gu": "તેઓ મસ્જિદે પહોંચ્યા, ત્યારે બાબા સાદો સૂકો રોટલો અને કાચી ડુંગળી ખાતા હતા. મહેમાને મનમાં વિચાર્યું: સૂકો રોટલો અને ડુંગળી ખાનારો માણસ મારા ઊંડા પ્રશ્નોમાં કેવી રીતે મદદ કરશે?",
+      "ne": "उनीहरू मस्जिद पुग्दा बाबा सादा सुक्खा रोटी र काँचो प्याज खाँदै हुनुहुन्थ्यो। पाहुनाले मनमनै सोचे: सुक्खा रोटी र प्याज खाने मानिसले मेरा गहिरा प्रश्नमा कसरी मदत गर्ला?"
+     }
+    },
+    {
+     "img": "c21-p4.jpg",
+     "alt": "Sai Baba holds up an onion with a playful, knowing smile, while the visitor in a saffron turban kneels and bows with folded hands, amazed.",
+     "text": {
+      "en": "Baba looked at Nana with a smile and said: Only someone who can digest the onion should eat it. The visitor gasped. Baba had read his thoughts! He bowed, asked his questions humbly, and Baba answered every one.",
+      "mr": "बाबांनी हसत नानांकडे पाहिलं आणि म्हणाले: ज्याला कांदा पचतो, त्यानेच तो खावा. पाहुणा थक्क झाला. बाबांनी त्याचं मन ओळखलं होतं! त्याने नमस्कार केला, नम्रपणे प्रश्न विचारले, आणि बाबांनी प्रत्येकाचं उत्तर दिलं.",
+      "gu": "બાબાએ હસીને નાના તરફ જોયું અને કહ્યું: જેને ડુંગળી પચે, તેણે જ તે ખાવી. મહેમાન ચકિત થઈ ગયો. બાબાએ તેનું મન વાંચી લીધું હતું! તેણે નમસ્કાર કર્યા, નમ્રતાથી પ્રશ્નો પૂછ્યા, અને બાબાએ દરેકનો જવાબ આપ્યો.",
+      "ne": "बाबाले मुस्कुराउँदै नानातिर हेरेर भन्नुभयो: जसलाई प्याज पच्छ, उसले मात्र खानुपर्छ। पाहुना छक्क परे। बाबाले उनको मनको कुरा पढिसक्नुभएको थियो! उनले नमस्कार गरे, नम्र भएर प्रश्न सोधे, र बाबाले हरेकको जवाफ दिनुभयो।"
+     }
+    },
+    {
+     "img": "c21-p5.jpg",
+     "alt": "Shama in a saffron turban hurries up the mosque steps holding his hand with a worried face, while Sai Baba stands at the top with a stern face and arm stretched out commandingly.",
+     "text": {
+      "en": "One day a snake bit Shama on his little finger, and he felt very ill. He ran straight to the mosque. But Baba shouted loudly: Go away! Do not climb up! Shama was shocked and stood silent. Baba was really ordering the poison to go away.",
+      "mr": "एकदा शामांच्या करंगळीला साप चावला, आणि त्यांना खूप त्रास होऊ लागला. ते थेट मशिदीकडे धावले. पण बाबा मोठ्याने ओरडले: जा! वर चढू नकोस! शामा चकित होऊन गप्प उभे राहिले. खरं तर बाबा विषाला निघून जायला सांगत होते.",
+      "gu": "એક વાર શામાની ટચલી આંગળીએ સાપ કરડ્યો, અને તેમને ખૂબ તકલીફ થવા લાગી. તેઓ સીધા મસ્જિદે દોડ્યા. પણ બાબાએ જોરથી બૂમ પાડી: જા! ઉપર ન ચડ! શામા ચોંકીને ચૂપ ઊભા રહ્યા. ખરેખર તો બાબા ઝેરને ચાલ્યા જવા કહેતા હતા.",
+      "ne": "एक दिन शामाको कान्छी औँलामा सर्पले टोक्यो, र उनलाई निकै गाह्रो हुन थाल्यो। उनी सिधै मस्जिदतिर दौडे। तर बाबा ठूलो स्वरमा कराउनुभयो: जाऊ! माथि नचढ! शामा छक्क परेर चुप उभिए। वास्तवमा बाबा विषलाई जान आदेश दिँदै हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c21-p6.jpg",
+     "alt": "At night in a Shirdi lane, Shama in an orange turban walks slowly and steadily between two friends, one holding a lantern, under a starry sky.",
+     "text": {
+      "en": "Soon Baba became calm and kind again. He said: Do not be afraid. Go home, stay awake and keep moving. Tatya and Kakasaheb Dixit walked beside Shama all night, just as Baba said. By morning Shama was well again.",
+      "mr": "लवकरच बाबा पुन्हा शांत आणि प्रेमळ झाले. ते म्हणाले: घाबरू नकोस. घरी जा, जागा राहा आणि हालचाल करत राहा. बाबांनी सांगितल्याप्रमाणे तात्या आणि काकासाहेब दीक्षित रात्रभर शामांसोबत चालत राहिले. सकाळपर्यंत शामा पुन्हा बरे झाले.",
+      "gu": "થોડી વારમાં બાબા ફરી શાંત અને પ્રેમાળ થઈ ગયા. તેમણે કહ્યું: ગભરાઈશ નહીં. ઘરે જા, જાગતો રહે અને હાલતો-ચાલતો રહે. બાબાએ કહ્યું તેમ તાત્યા અને કાકાસાહેબ દીક્ષિત આખી રાત શામાની સાથે ચાલતા રહ્યા. સવાર સુધીમાં શામા ફરી સાજા થઈ ગયા.",
+      "ne": "छिट्टै बाबा फेरि शान्त र मायालु हुनुभयो। उहाँले भन्नुभयो: नडराऊ। घर जाऊ, जागा बस र हिँडिरहू। बाबाले भन्नुभएझैँ तात्या र काकासाहेब दीक्षित रातभर शामासँगै हिँडिरहे। बिहानसम्म शामा फेरि निको भए।"
+     }
+    },
+    {
+     "img": "c21-p7.jpg",
+     "alt": "At the edge of Shirdi, villagers wave away a bullock cart loaded with firewood, while Sai Baba walks out kindly and beckons the cart-man toward the mosque, where the dhuni glows.",
+     "text": {
+      "en": "Once a sickness spread in Shirdi. Out of fear, the village elders made strict rules, and they would not even let carts of firewood come in. When a wood cart was turned away, Baba called the cart-man to the mosque and bought all the wood for his ever-burning fire, the dhuni.",
+      "mr": "एकदा शिर्डीत एक आजार पसरला. भीतीपोटी गावच्या पंचांनी कडक नियम केले, आणि लाकडाच्या गाड्यांनाही गावात येऊ दिलं नाही. लाकडाची एक गाडी परत पाठवली गेली, तेव्हा बाबांनी गाडीवाल्याला मशिदीत बोलावलं आणि आपल्या सतत जळणाऱ्या धुनीसाठी सगळं लाकूड विकत घेतलं.",
+      "gu": "એક વાર શિરડીમાં એક બીમારી ફેલાઈ. ડરના માર્યા ગામના પંચોએ કડક નિયમો બનાવ્યા, અને લાકડાંની ગાડીઓને પણ ગામમાં આવવા ન દીધી. લાકડાંની એક ગાડી પાછી વાળવામાં આવી, ત્યારે બાબાએ ગાડીવાળાને મસ્જિદે બોલાવ્યો અને પોતાની સતત બળતી ધૂની માટે બધાં લાકડાં ખરીદી લીધાં.",
+      "ne": "एक पटक शिरडीमा एउटा रोग फैलियो। डरले गाउँका पञ्चहरूले कडा नियम बनाए, र दाउराका गाडालाई पनि गाउँमा पस्न दिएनन्। दाउराको एउटा गाडा फर्काइँदा बाबाले गाडावालालाई मस्जिदमा बोलाउनुभयो र सधैँ बलिरहने आफ्नो धुनीका लागि सबै दाउरा किन्नुभयो।"
+     }
+    },
+    {
+     "img": "c21-p8.jpg",
+     "alt": "In the evening at the open mosque, a poor woman and a small boy quietly carry a few sticks from the woodpile, while Sai Baba watches them from beside the dhuni with a gentle smile.",
+     "text": {
+      "en": "The mosque had no lock on its door. Sometimes poor people quietly took a little firewood from Baba's pile. Baba never stopped them and never got angry. He saw God in everyone, so he was happy to share.",
+      "mr": "मशिदीच्या दाराला कुलूप नव्हतं. कधीकधी गरीब लोक बाबांच्या ढिगातून हळूच थोडं लाकूड घेऊन जात. बाबांनी त्यांना कधी अडवलं नाही आणि कधी रागावलेही नाहीत. त्यांना प्रत्येकात देव दिसत असे, म्हणून वाटून देण्यात त्यांना आनंद होता.",
+      "gu": "મસ્જિદના બારણે તાળું નહોતું. ક્યારેક ગરીબ લોકો બાબાના ઢગલામાંથી ચૂપચાપ થોડાં લાકડાં લઈ જતા. બાબાએ તેમને ક્યારેય રોક્યા નહીં અને ક્યારેય ગુસ્સે થયા નહીં. તેમને દરેકમાં ભગવાન દેખાતા, એટલે વહેંચવામાં તેમને આનંદ થતો.",
+      "ne": "मस्जिदको ढोकामा ताल्चा थिएन। कहिलेकाहीँ गरिब मानिसहरू बाबाको थुप्रोबाट चुपचाप अलिकति दाउरा लैजान्थे। बाबाले उनीहरूलाई कहिल्यै रोक्नुभएन र कहिल्यै रिसाउनुभएन। उहाँ सबैमा भगवान् देख्नुहुन्थ्यो, त्यसैले बाँड्न पाउँदा खुसी हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c21-p9.jpg",
+     "alt": "In the mosque, a devotee in a maroon turban bows with folded hands, ready to obey, as Sai Baba raises his palm to say stop with a warm smile, and an old grey goat rests safely beside them.",
+     "text": {
+      "en": "One day Baba tested how ready his devotees were to listen. An old, weak goat was brought in, and Baba asked for something very hard to be done. Some hesitated, but Kakasaheb Dixit said: Baba, your word is enough for me. At once Baba said: Stop! You have passed. No one harmed the goat.",
+      "mr": "एके दिवशी बाबांनी भक्त किती ऐकायला तयार आहेत याची परीक्षा घेतली. एक म्हातारी, अशक्त बकरी आणली गेली, आणि बाबांनी एक खूप कठीण काम करायला सांगितलं. काहीजण अडखळले, पण काकासाहेब दीक्षित म्हणाले: बाबा, मला तुमचा शब्द पुरेसा आहे. लगेच बाबा म्हणाले: थांब! तू उत्तीर्ण झालास. बकरीला कुणीही इजा केली नाही.",
+      "gu": "એક દિવસ બાબાએ ભક્તો કેટલું સાંભળવા તૈયાર છે તેની પરીક્ષા લીધી. એક ઘરડી, નબળી બકરી લાવવામાં આવી, અને બાબાએ એક ખૂબ અઘરું કામ કરવા કહ્યું. કેટલાક અચકાયા, પણ કાકાસાહેબ દીક્ષિતે કહ્યું: બાબા, મારે માટે તમારો શબ્દ પૂરતો છે. તરત જ બાબાએ કહ્યું: થોભ! તું પાસ થયો. બકરીને કોઈએ ઈજા ન કરી.",
+      "ne": "एक दिन बाबाले भक्तहरू सुन्न कति तयार छन् भनेर परीक्षा लिनुभयो। एउटी बूढी, कमजोर बाख्री ल्याइयो, र बाबाले एउटा निकै कठिन काम गर्न भन्नुभयो। कोही हिचकिचाए, तर काकासाहेब दीक्षितले भने: बाबा, मेरा लागि तपाईंको वचन नै पर्याप्त छ। तुरुन्तै बाबाले भन्नुभयो: रोक! तिमी उत्तीर्ण भयौ। बाख्रीलाई कसैले चोट पुर्‍याएन।"
+     }
+    },
+    {
+     "img": "c21-p10.jpg",
+     "alt": "Today: in a cosy hallway, a boy with curly black hair in a green t-shirt neatly lines up the family's shoes on a rack, while his mother comes in with a shopping bag and smiles in happy surprise.",
+     "text": {
+      "en": "Today, Dhruv heard that Baba said the best students do the right thing even before they are told. When he came home, he saw everyone's shoes in a messy pile. Without being asked, he put them neatly on the rack. Mum came in and smiled the biggest smile.",
+      "mr": "आज ध्रुवने ऐकलं की बाबा म्हणत, सगळ्यात चांगले शिष्य सांगण्याआधीच योग्य गोष्ट करतात. घरी आल्यावर त्याने सगळ्यांच्या चपला-बुटांचा अस्ताव्यस्त ढीग पाहिला. कुणी न सांगता त्याने ते नीट रॅकवर ठेवले. आई आत आली आणि खूप छान हसली.",
+      "gu": "આજે ધ્રુવે સાંભળ્યું કે બાબા કહેતા, સૌથી સારા શિષ્યો કહ્યા પહેલાં જ સાચું કામ કરે છે. ઘરે આવીને તેણે બધાનાં જૂતાં-ચંપલનો અવ્યવસ્થિત ઢગલો જોયો. કોઈના કહ્યા વગર તેણે તે વ્યવસ્થિત રેક પર મૂકી દીધાં. મમ્મી અંદર આવી અને ખૂબ સરસ હસી.",
+      "ne": "आज ध्रुवले सुन्यो, बाबा भन्नुहुन्थ्यो कि सबैभन्दा असल शिष्यले भन्नुअघि नै सही काम गर्छ। घर आउँदा उसले सबैका जुत्ता-चप्पल छरपस्ट थुप्रो देख्यो। कसैले नभनी उसले ती राम्ररी र्‍याकमा राख्यो। आमा भित्र आउनुभयो र खुबै मीठो मुस्कुराउनुभयो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba stayed humble and said God owns everything. He knew what people were thinking, cared for them in danger, and shared freely with the poor. He taught that the best students listen with trust and even do the right thing before they are told.",
+    "mr": "बाबा नम्र राहिले आणि म्हणाले की सगळ्याचा मालक देव आहे. त्यांना लोकांच्या मनातलं कळत असे, संकटात ते त्यांची काळजी घेत आणि गरिबांना मोकळ्या मनाने देत. सगळ्यात चांगले शिष्य विश्वासाने ऐकतात आणि सांगण्याआधीच योग्य गोष्ट करतात, असं त्यांनी शिकवलं.",
+    "gu": "બાબા નમ્ર રહ્યા અને કહ્યું કે બધાના માલિક ભગવાન છે. તેમને લોકોના મનની વાત ખબર પડતી, મુશ્કેલીમાં તેઓ તેમની સંભાળ રાખતા અને ગરીબોને ઉદાર દિલે આપતા. સૌથી સારા શિષ્યો વિશ્વાસથી સાંભળે છે અને કહ્યા પહેલાં જ સાચું કામ કરે છે, એવું તેમણે શીખવ્યું.",
+    "ne": "बाबा नम्र रहनुभयो र सबैको मालिक भगवान् हुनुहुन्छ भन्नुभयो। उहाँलाई मानिसको मनको कुरा थाहा हुन्थ्यो, सङ्कटमा उहाँ उनीहरूको हेरचाह गर्नुहुन्थ्यो र गरिबलाई खुला मनले दिनुहुन्थ्यो। सबैभन्दा असल शिष्यले भरोसा गरेर सुन्छ र भन्नुअघि नै सही काम गर्छ भनेर उहाँले सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "What helpful thing could you do at home today before anyone asks you?",
+    "mr": "आज घरी कुणी सांगण्याआधीच तू कोणतं मदतीचं काम करू शकतोस?",
+    "gu": "આજે ઘરે કોઈ કહે તે પહેલાં તું કયું મદદનું કામ કરી શકે?",
+    "ne": "आज घरमा कसैले भन्नुअघि नै तिमी कुन सहयोगी काम गर्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 22: Baba's Jokes and the Hidden Chickpeas",
+    "mr": "अध्याय २२: बाबांची गंमत आणि लपलेले हरभरे",
+    "gu": "અધ્યાય ૨૨: બાબાની મજાક અને છુપાયેલા ચણા",
+    "ne": "अध्याय २२: बाबाको ठट्टा र लुकेका चना"
+   },
+   "pages": [
+    {
+     "img": "c22-p1.jpg",
+     "alt": "On a crowded market day, Sai Baba laughs warmly with a playful gesture in the packed Shirdi mosque, and the devotees laugh with him.",
+     "text": {
+      "en": "Baba loved to joke and tease, always with a twinkle in his eye. Nobody minded, because every joke hid a lesson. One Sunday, the market day, the mosque was packed with devotees.",
+      "mr": "बाबांना गंमत करायला आणि चिडवायला खूप आवडे, आणि त्यांच्या डोळ्यांत नेहमी चमक असे. कुणालाच वाईट वाटत नसे, कारण प्रत्येक गमतीत एक धडा लपलेला असे. एका रविवारी, बाजाराच्या दिवशी, मशीद भक्तांनी गच्च भरली होती.",
+      "gu": "બાબાને મજાક કરવી અને ચીડવવું ખૂબ ગમતું, અને તેમની આંખોમાં હંમેશાં ચમક રહેતી. કોઈને ખોટું ન લાગતું, કારણ કે દરેક મજાકમાં એક પાઠ છુપાયેલો રહેતો. એક રવિવારે, બજારના દિવસે, મસ્જિદ ભક્તોથી ભરચક હતી.",
+      "ne": "बाबालाई ठट्टा गर्न र जिस्काउन खुबै मन पर्थ्यो, र उहाँका आँखामा सधैँ चमक हुन्थ्यो। कसैलाई नराम्रो लाग्दैनथ्यो, किनकि हरेक ठट्टामा एउटा पाठ लुकेको हुन्थ्यो। एक आइतबार, बजारको दिन, मस्जिद भक्तहरूले खचाखच भरिएको थियो।"
+     }
+    },
+    {
+     "img": "c22-p2.jpg",
+     "alt": "Hemadpant gently presses Sai Baba's legs, while Shama in a saffron turban leans in with a mischievous grin and points at grains stuck on his sleeve.",
+     "text": {
+      "en": "Hemadpant was gently pressing Baba's legs. Suddenly Shama grinned and pointed at Hemadpant's coat sleeve. Look! Some little grains are stuck there!",
+      "mr": "हेमाडपंत हळुवारपणे बाबांचे पाय चेपत होते. अचानक शामा हसले आणि हेमाडपंतांच्या कोटाच्या बाहीकडे बोट दाखवलं. बघा! इथे काही छोटे दाणे चिकटलेत!",
+      "gu": "હેમાડપંત હળવેથી બાબાના પગ દબાવતા હતા. અચાનક શામા હસ્યા અને હેમાડપંતના કોટની બાંય તરફ આંગળી ચીંધી. જુઓ! અહીં કેટલાક નાના દાણા ચોંટ્યા છે!",
+      "ne": "हेमाडपन्त बिस्तारै बाबाको खुट्टा थिच्दै थिए। अचानक शामा मुस्कुराए र हेमाडपन्तको कोटको बाहुलातिर औँला देखाए। हेर्नुहोस्! यहाँ केही साना दाना टाँसिएका छन्!"
+     }
+    },
+    {
+     "img": "c22-p3.jpg",
+     "alt": "Hemadpant straightens his arm in surprise as a stream of small chickpeas tumbles out of his coat sleeve and rolls across the floor, while devotees laugh kindly.",
+     "text": {
+      "en": "Hemadpant straightened his arm, and out of his sleeve rolled a whole stream of chickpeas, scattering across the floor! Everyone burst out laughing. Hemadpant was amazed. He had no idea how they got there!",
+      "mr": "हेमाडपंतांनी हात सरळ केला, आणि त्यांच्या बाहीतून हरभऱ्यांची एक धारच बाहेर पडली आणि जमिनीवर पसरली! सगळे खळखळून हसले. हेमाडपंत थक्क झाले. ते तिथे कसे आले, हे त्यांना कळेचना!",
+      "gu": "હેમાડપંતે હાથ સીધો કર્યો, અને તેમની બાંયમાંથી ચણાની આખી ધાર નીકળીને જમીન પર વેરાઈ ગઈ! બધા ખડખડાટ હસી પડ્યા. હેમાડપંત ચકિત થઈ ગયા. તે ત્યાં કેવી રીતે આવ્યા, તે તેમને સમજાયું જ નહીં!",
+      "ne": "हेमाडपन्तले हात सिधा गरे, र उनको बाहुलाबाट चनाको पूरै धारा निस्कियो र भुइँभरि छरियो! सबै जना खुलेर हाँसे। हेमाडपन्त छक्क परे। ती त्यहाँ कसरी आए, उनलाई थाहै भएन!"
+     }
+    },
+    {
+     "img": "c22-p4.jpg",
+     "alt": "Hemadpant holds his palms open, protesting, while Sai Baba smiles gently and taps his own heart with two fingers.",
+     "text": {
+      "en": "Baba teased: Our friend here eats alone! Hemadpant said: Baba, I never eat alone. I always share with the people near me. Baba smiled: Yes, but when you eat, do you remember me first?",
+      "mr": "बाबा चिडवत म्हणाले: आपला हा मित्र एकटाच खातो! हेमाडपंत म्हणाले: बाबा, मी कधीच एकटा खात नाही. मी नेहमी जवळच्या लोकांना वाटून देतो. बाबा हसले: हो, पण खाताना तू आधी माझी आठवण करतोस का?",
+      "gu": "બાબાએ ચીડવતાં કહ્યું: આપણો આ મિત્ર એકલો જ ખાય છે! હેમાડપંતે કહ્યું: બાબા, હું ક્યારેય એકલો નથી ખાતો. હું હંમેશાં પાસેના લોકો સાથે વહેંચું છું. બાબા હસ્યા: હા, પણ ખાતી વખતે તું પહેલાં મને યાદ કરે છે?",
+      "ne": "बाबाले जिस्काउँदै भन्नुभयो: हाम्रा यी साथी एक्लै खान्छन्! हेमाडपन्तले भने: बाबा, म कहिल्यै एक्लै खाँदिनँ। म सधैँ नजिकका मानिससँग बाँड्छु। बाबा मुस्कुराउनुभयो: हो, तर खाँदा तिमी पहिले मलाई सम्झन्छौ?"
+     }
+    },
+    {
+     "img": "c22-p5.jpg",
+     "alt": "At home in the evening, Hemadpant sits before a plate of food with eyes closed and hands folded beside a small glowing oil lamp.",
+     "text": {
+      "en": "Hemadpant understood. Baba meant: before you enjoy anything, remember God and the Guru first and offer it with thanks. When we do this, greed and anger grow smaller, and even an ordinary meal becomes something holy.",
+      "mr": "हेमाडपंतांना समजलं. बाबांना म्हणायचं होतं: कोणत्याही गोष्टीचा आनंद घेण्याआधी देव आणि गुरूंची आठवण करा आणि कृतज्ञतेने ती अर्पण करा. असं केलं की लोभ आणि राग कमी होतात, आणि साधं जेवणही पवित्र होतं.",
+      "gu": "હેમાડપંતને સમજાયું. બાબા કહેવા માગતા હતા: કોઈ પણ વસ્તુનો આનંદ લેતાં પહેલાં ભગવાન અને ગુરુને યાદ કરો અને આભાર સાથે તે અર્પણ કરો. આવું કરવાથી લોભ અને ગુસ્સો ઓછા થાય છે, અને સાદું ભોજન પણ પવિત્ર બની જાય છે.",
+      "ne": "हेमाडपन्तले बुझे। बाबाको भनाइ थियो: कुनै पनि कुराको आनन्द लिनुअघि पहिले भगवान् र गुरुलाई सम्झ र धन्यवादसहित अर्पण गर। यसो गर्दा लोभ र रिस सानो हुन्छ, र साधारण खाना पनि पवित्र बन्छ।"
+     }
+    },
+    {
+     "img": "c22-p6.jpg",
+     "alt": "In an ancient forest hermitage, young Krishna, his brother Balarama and their friend Sudama set off with small bundles, while the teacher's wife waves from a hut.",
+     "text": {
+      "en": "Baba's lesson reminded people of an old story. Long ago, young Krishna, his brother Balarama and their friend Sudama studied at a teacher's forest school. One day they went to gather firewood, and the teacher's wife gave Sudama some roasted chickpeas to share.",
+      "mr": "बाबांच्या धड्याने लोकांना एक जुनी गोष्ट आठवली. फार पूर्वी लहानगे कृष्ण, त्यांचे भाऊ बलराम आणि त्यांचा मित्र सुदामा एका गुरूंच्या वनातल्या आश्रमात शिकत होते. एके दिवशी ते लाकूड गोळा करायला गेले, आणि गुरुपत्नीने सुदाम्याला वाटून खाण्यासाठी काही भाजलेले हरभरे दिले.",
+      "gu": "બાબાના પાઠથી લોકોને એક જૂની વાર્તા યાદ આવી. ઘણા સમય પહેલાં નાના કૃષ્ણ, તેમના ભાઈ બલરામ અને તેમનો મિત્ર સુદામા એક ગુરુના વનના આશ્રમમાં ભણતા હતા. એક દિવસ તેઓ લાકડાં ભેગાં કરવા ગયા, અને ગુરુપત્નીએ સુદામાને વહેંચીને ખાવા થોડા શેકેલા ચણા આપ્યા.",
+      "ne": "बाबाको पाठले मानिसलाई एउटा पुरानो कथा सम्झायो। धेरै पहिले साना कृष्ण, उनका दाजु बलराम र उनीहरूका साथी सुदामा एक गुरुको वनको आश्रममा पढ्थे। एक दिन उनीहरू दाउरा बटुल्न गए, र गुरुपत्नीले सुदामालाई बाँडेर खान केही भुटेका चना दिइन्।"
+     }
+    },
+    {
+     "img": "c22-p7.jpg",
+     "alt": "Under a big forest tree in light rain, young Krishna rests his head on Sudama's lap with a knowing smile, while Sudama secretly nibbles chickpeas and looks guilty.",
+     "text": {
+      "en": "It began to rain, and Krishna rested his head on Sudama's lap. Sudama quietly began eating the chickpeas all by himself. Krishna asked: What is that crunching sound? Sudama said: Oh, my teeth are just chattering from the cold! Krishna knew, but only smiled.",
+      "mr": "पाऊस सुरू झाला, आणि कृष्णाने सुदाम्याच्या मांडीवर डोकं ठेवलं. सुदामा हळूच एकटाच हरभरे खाऊ लागला. कृष्णाने विचारलं: हा कुरकुर आवाज कसला? सुदामा म्हणाला: अरे, थंडीमुळे माझे दात वाजतायत! कृष्णाला सगळं कळलं होतं, पण ते फक्त हसले.",
+      "gu": "વરસાદ શરૂ થયો, અને કૃષ્ણે સુદામાના ખોળામાં માથું મૂક્યું. સુદામા ચૂપચાપ એકલા ચણા ખાવા લાગ્યો. કૃષ્ણે પૂછ્યું: આ કડકડ અવાજ શાનો? સુદામાએ કહ્યું: અરે, ઠંડીને લીધે મારા દાંત કકડે છે! કૃષ્ણ બધું જાણતા હતા, પણ ફક્ત હસ્યા.",
+      "ne": "पानी पर्न थाल्यो, र कृष्णले सुदामाको काखमा टाउको राखे। सुदामा चुपचाप एक्लै चना खान थाले। कृष्णले सोधे: यो कुटुकुटु आवाज केको हो? सुदामाले भने: अँ, जाडोले मेरो दाँत कटकटाएको! कृष्णलाई सबै थाहा थियो, तर उनी मुस्कुराए मात्र।"
+     }
+    },
+    {
+     "img": "c22-p8.jpg",
+     "alt": "In a splendid palace hall, King Krishna joyfully embraces his poor old friend Sudama and holds up his small bundle of flattened rice, while a golden town glows through the window.",
+     "text": {
+      "en": "Years later, Sudama became very poor. His wife sent him to see his old friend Krishna, now a great king, with a tiny gift of flattened rice. Krishna hugged him with joy and ate the rice lovingly. When Sudama went home, his hut had become a shining golden house!",
+      "mr": "अनेक वर्षांनी सुदामा खूप गरीब झाला. त्याच्या पत्नीने त्याला थोडे पोहे भेट म्हणून देऊन, आता मोठे राजा झालेल्या आपल्या जुन्या मित्राकडे, कृष्णाकडे पाठवलं. कृष्णाने आनंदाने त्याला मिठी मारली आणि प्रेमाने ते पोहे खाल्ले. सुदामा घरी परतला, तेव्हा त्याची झोपडी सोन्यासारख्या चमकणाऱ्या घरात बदलली होती!",
+      "gu": "ઘણાં વર્ષો પછી સુદામા ખૂબ ગરીબ થઈ ગયા. તેમની પત્નીએ તેમને થોડા પૌંઆની ભેટ આપીને, હવે મોટા રાજા બનેલા જૂના મિત્ર કૃષ્ણ પાસે મોકલ્યા. કૃષ્ણે આનંદથી તેમને ભેટી પડ્યા અને પ્રેમથી તે પૌંઆ ખાધા. સુદામા ઘરે પાછા ફર્યા, ત્યારે તેમની ઝૂંપડી સોનાની જેમ ચમકતા ઘરમાં બદલાઈ ગઈ હતી!",
+      "ne": "धेरै वर्षपछि सुदामा निकै गरिब भए। उनकी पत्नीले उनलाई थोरै चिउरा कोसेली दिएर अहिले ठूलो राजा बनेका पुराना साथी कृष्णकहाँ पठाइन्। कृष्णले खुसीले उनलाई अँगालो हाले र मायाले चिउरा खाए। सुदामा घर फर्कंदा उनको झुपडी सुनजस्तै चम्किलो घरमा बदलिएको थियो!"
+     }
+    },
+    {
+     "img": "c22-p9.jpg",
+     "alt": "In the mosque, Sai Baba laughs heartily between a stocky man with a black moustache and red turban who has comically rolled up his sleeves, and an elderly lady in a white sari laughing behind her hand.",
+     "text": {
+      "en": "Another day, two devotees were serving Baba side by side: plain-spoken Anna and an elderly lady everyone called Mavsibai, or Auntie. Mavsibai teased Anna, and Anna got cross and rolled up his sleeves! Baba laughed and said: She is like a mother. Why quarrel with your mother? Everyone laughed, and peace returned.",
+      "mr": "आणखी एके दिवशी दोन भक्त बाजूबाजूला बसून बाबांची सेवा करत होते: स्पष्टवक्ते अण्णा आणि सगळे ज्यांना मावशीबाई म्हणत त्या एक वयस्कर बाई. मावशीबाईंनी अण्णांची थट्टा केली, आणि अण्णा चिडले आणि त्यांनी बाह्या सरसावल्या! बाबा हसून म्हणाले: त्या आईसारख्या आहेत. आईशी कशाला भांडायचं? सगळे हसले, आणि पुन्हा शांतता झाली.",
+      "gu": "બીજા એક દિવસે બે ભક્તો બાજુ-બાજુમાં બેસીને બાબાની સેવા કરતા હતા: સ્પષ્ટવક્તા અણ્ણા અને બધા જેમને માસીબાઈ કહેતા તે એક વૃદ્ધ બહેન. માસીબાઈએ અણ્ણાની મજાક કરી, અને અણ્ણા ચિડાયા અને બાંયો ચડાવી! બાબાએ હસીને કહ્યું: તે મા જેવાં છે. મા સાથે શા માટે ઝઘડવું? બધા હસી પડ્યા, અને ફરી શાંતિ થઈ.",
+      "ne": "अर्को एक दिन दुई भक्त छेउछेउमा बसेर बाबाको सेवा गर्दै थिए: स्पष्टवक्ता अण्णा र सबैले मावशीबाई भन्ने एक वृद्धा। मावशीबाईले अण्णालाई जिस्काइन्, र अण्णा रिसाएर बाहुला सुर्के! बाबाले हाँस्दै भन्नुभयो: उहाँ आमाजस्तै हुनुहुन्छ। आमासँग किन झगडा गर्ने? सबै हाँसे, र फेरि शान्ति छायो।"
+     }
+    },
+    {
+     "img": "c22-p10.jpg",
+     "alt": "Today: under a tree at school lunchtime, a girl with a short black bob in a yellow sweater breaks her sweet in half to share with a friend who has no snack, while another child smiles.",
+     "text": {
+      "en": "Today at lunch, Avni noticed her friend had forgotten his snack. Before she took a bite, she remembered the hidden chickpeas and quietly said thank you for her food in her heart. Then she broke her sweet in half and said: Here, let us share!",
+      "mr": "आज दुपारच्या जेवणाच्या वेळी अवनीच्या लक्षात आलं की तिचा मित्र आपला खाऊ विसरला आहे. घास घेण्याआधी तिला लपलेले हरभरे आठवले, आणि तिने मनातल्या मनात जेवणासाठी धन्यवाद म्हटले. मग तिने आपला लाडू अर्धा मोडला आणि म्हणाली: घे, आपण वाटून खाऊ!",
+      "gu": "આજે બપોરના જમવાના સમયે અવનીએ જોયું કે તેનો મિત્ર પોતાનો નાસ્તો ભૂલી ગયો છે. કોળિયો લેતાં પહેલાં તેને છુપાયેલા ચણા યાદ આવ્યા, અને તેણે મનમાં જ ભોજન માટે આભાર કહ્યો. પછી તેણે પોતાનો લાડુ અડધો તોડ્યો અને કહ્યું: લે, આપણે વહેંચીને ખાઈએ!",
+      "ne": "आज दिउँसो खाजाको बेला अवनीले आफ्नो साथीले खाजा बिर्सेको देखी। गाँस खानुअघि उसले लुकेका चना सम्झी, र मनमनै खानाका लागि धन्यवाद भनी। त्यसपछि उसले आफ्नो लड्डु आधा भाँची र भनी: लेऊ, हामी बाँडेर खाऔँ!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba used funny moments to teach. Before we enjoy anything, we should remember God first and say thank you, and we should share instead of eating alone, just as Krishna's friend Sudama learned. Baba also helped quarrelling friends laugh and make peace.",
+    "mr": "बाबा गमतीदार प्रसंगांतून शिकवत. कोणत्याही गोष्टीचा आनंद घेण्याआधी आधी देवाची आठवण करून धन्यवाद म्हणावे, आणि कृष्णाचा मित्र सुदामा शिकला तसं, एकट्याने न खाता वाटून खावं. भांडणाऱ्या मित्रांनाही बाबांनी हसवून त्यांच्यात शांतता आणली.",
+    "gu": "બાબા મજેદાર પ્રસંગો દ્વારા શીખવતા. કોઈ પણ વસ્તુનો આનંદ લેતાં પહેલાં ભગવાનને યાદ કરીને આભાર કહેવો, અને કૃષ્ણના મિત્ર સુદામા શીખ્યા તેમ, એકલા ન ખાતાં વહેંચીને ખાવું. ઝઘડતા મિત્રોને પણ બાબાએ હસાવીને તેમની વચ્ચે શાંતિ લાવી.",
+    "ne": "बाबा रमाइला घटनाबाट सिकाउनुहुन्थ्यो। कुनै पनि कुराको आनन्द लिनुअघि पहिले भगवान्‌लाई सम्झेर धन्यवाद भन्नुपर्छ, र कृष्णका साथी सुदामाले सिकेझैँ एक्लै नखाई बाँडेर खानुपर्छ। झगडा गर्ने साथीहरूलाई पनि बाबाले हँसाएर मिलाउनुभयो।"
+   },
+   "wonder": {
+    "en": "Who could you share your snack with, and how will you say thank you before you eat?",
+    "mr": "तू तुझा खाऊ कोणासोबत वाटून खाऊ शकतोस, आणि खाण्याआधी धन्यवाद कसा म्हणशील?",
+    "gu": "તું તારો નાસ્તો કોની સાથે વહેંચી શકે, અને ખાતાં પહેલાં આભાર કેવી રીતે કહીશ?",
+    "ne": "तिमी आफ्नो खाजा कोसँग बाँड्न सक्छौ, र खानुअघि कसरी धन्यवाद भन्छौ?"
+   }
   }
  ],
  "complete": false
