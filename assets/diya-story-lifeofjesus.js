@@ -2693,6 +2693,250 @@
     "gu": "રોજ દેખાતી પણ કદાચ તારું ધ્યાન ન જતું હોય એવી કઈ સુંદર વસ્તુ છે?",
     "ne": "हरेक दिन देखिने तर सायद तिमीले ध्यान नदिने कुन सुन्दर कुरा छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 23: Lazarus",
+    "mr": "अध्याय २३: लाजर",
+    "gu": "અધ્યાય ૨૩: લાજરસ",
+    "ne": "अध्याय २३: लाजरस"
+   },
+   "pages": [
+    {
+     "img": "c23-p1.jpg",
+     "alt": "Outside their house with the blue door, Martha and Mary hold hands with worried faces as Martha sends a young messenger boy running down the road.",
+     "text": {
+      "en": "Martha and Mary's brother Lazarus became very ill. The sisters were so worried. They sent a messenger running to find Jesus. Lord, your dear friend Lazarus is sick. Please come!",
+      "mr": "मार्था आणि मरीयेचा भाऊ लाजर खूप आजारी पडला. दोघी बहिणी फार काळजीत होत्या. त्यांनी येशूला शोधायला एका निरोप्याला धावत पाठवलं. प्रभू, तुमचा प्रिय मित्र लाजर आजारी आहे. कृपया या!",
+      "gu": "માર્થા અને મરિયમનો ભાઈ લાજરસ ખૂબ બીમાર પડ્યો. બંને બહેનો બહુ ચિંતામાં હતી. તેમણે ઈસુને શોધવા એક સંદેશવાહકને દોડતો મોકલ્યો. પ્રભુ, તમારો વહાલો મિત્ર લાજરસ બીમાર છે. કૃપા કરીને આવો!",
+      "ne": "मार्था र मरियमका भाइ लाजरस धेरै बिरामी परे। दुवै दिदीबहिनी निकै चिन्तित थिइन्। उनीहरूले येशूलाई खोज्न एक जना सन्देशवाहकलाई दौडाएर पठाए। प्रभु, तपाईंको प्रिय साथी लाजरस बिरामी छन्। कृपया आउनुहोस्!"
+     }
+    },
+    {
+     "img": "c23-p2.jpg",
+     "alt": "Beside the green river Jordan, the panting messenger boy tells Jesus the news as Jesus listens calmly with a hand on his shoulder.",
+     "text": {
+      "en": "The messenger found Jesus far away beside the river Jordan. Jesus listened calmly. This will bring glory to God, he said. He loved Martha, Mary and Lazarus very much. After two days, he said to his disciples, Let us go to Bethany.",
+      "mr": "निरोप्याला येशू दूर यार्देन नदीकाठी सापडला. येशूने शांतपणे ऐकलं. यातून देवाचा गौरव होईल, तो म्हणाला. मार्था, मरीया आणि लाजर यांच्यावर त्याचं खूप प्रेम होतं. दोन दिवसांनी तो शिष्यांना म्हणाला, चला, बेथानीला जाऊ.",
+      "gu": "સંદેશવાહકને ઈસુ દૂર યર્દન નદીને કાંઠે મળ્યા. ઈસુએ શાંતિથી સાંભળ્યું. આનાથી ભગવાનનો મહિમા થશે, તેમણે કહ્યું. તેઓ માર્થા, મરિયમ અને લાજરસને ખૂબ પ્રેમ કરતા હતા. બે દિવસ પછી તેમણે શિષ્યોને કહ્યું, ચાલો, બેથાનિયા જઈએ.",
+      "ne": "सन्देशवाहकले येशूलाई टाढा यर्दन नदीको किनारमा भेटे। येशूले शान्तसँग सुन्नुभयो। यसबाट परमेश्वरको महिमा हुनेछ, उहाँले भन्नुभयो। उहाँ मार्था, मरियम र लाजरसलाई धेरै माया गर्नुहुन्थ्यो। दुई दिनपछि उहाँले चेलाहरूलाई भन्नुभयो, आओ, बेथानिया जाऔँ।"
+     }
+    },
+    {
+     "img": "c23-p3.jpg",
+     "alt": "On the road outside Bethany, Martha with teary eyes holds Jesus's hands as he looks at her with deep kindness.",
+     "text": {
+      "en": "By the time Jesus came near Bethany, Lazarus had already died, four days before. Martha ran out to meet Jesus. Lord, if you had been here, my brother would not have died, she said through her tears. Your brother will rise again, Jesus told her gently.",
+      "mr": "येशू बेथानीजवळ आला तोपर्यंत चार दिवसांपूर्वीच लाजरचा मृत्यू झाला होता. मार्था येशूला भेटायला धावत बाहेर आली. प्रभू, तुम्ही इथे असता तर माझा भाऊ गेला नसता, ती डोळ्यांत पाणी आणून म्हणाली. तुझा भाऊ पुन्हा उठेल, येशूने तिला हळुवारपणे सांगितलं.",
+      "gu": "ઈસુ બેથાનિયા પાસે પહોંચ્યા ત્યાં સુધીમાં ચાર દિવસ પહેલાં જ લાજરસનું મૃત્યુ થઈ ગયું હતું. માર્થા ઈસુને મળવા દોડીને બહાર આવી. પ્રભુ, તમે અહીં હોત તો મારો ભાઈ ગુજરી ન ગયો હોત, તેણે આંખમાં આંસુ સાથે કહ્યું. તારો ભાઈ ફરી ઊઠશે, ઈસુએ તેને હળવેથી કહ્યું.",
+      "ne": "येशू बेथानियानेर आइपुग्दासम्म चार दिनअघि नै लाजरसको मृत्यु भइसकेको थियो। मार्था येशूलाई भेट्न दौडेर बाहिर आइन्। प्रभु, तपाईं यहाँ हुनुभएको भए मेरो भाइ बित्ने थिएनन्, उनले आँसु झार्दै भनिन्। तिम्रो भाइ फेरि उठ्नेछ, येशूले उनलाई कोमलसँग भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c23-p4.jpg",
+     "alt": "Mary kneels crying at Jesus's feet with her hands over her face, as Martha stands close behind and Jesus bends toward her with compassion.",
+     "text": {
+      "en": "Then Mary came and knelt at Jesus's feet, crying. Many friends had come to comfort the sisters, and they were crying too. Where have you laid him? Jesus asked softly. Come and see, Lord, they said.",
+      "mr": "मग मरीया आली आणि रडत रडत येशूच्या पायाशी गुडघे टेकून बसली. बहिणींना धीर द्यायला बरेच मित्र आले होते, आणि तेही रडत होते. तुम्ही त्याला कुठे ठेवलं आहे? येशूने हळूच विचारलं. प्रभू, येऊन पाहा, ते म्हणाले.",
+      "gu": "પછી મરિયમ આવી અને રડતાં રડતાં ઈસુના પગ પાસે ઘૂંટણિયે પડી. બહેનોને દિલાસો આપવા ઘણા મિત્રો આવ્યા હતા, અને તેઓ પણ રડતા હતા. તમે તેને ક્યાં રાખ્યો છે? ઈસુએ ધીમેથી પૂછ્યું. પ્રભુ, આવીને જુઓ, તેમણે કહ્યું.",
+      "ne": "त्यसपछि मरियम आइन् र रुँदै येशूको खुट्टामा घुँडा टेकिन्। दिदीबहिनीलाई सान्त्वना दिन धेरै साथीहरू आएका थिए, र उनीहरू पनि रोइरहेका थिए। तिमीहरूले उनलाई कहाँ राखेका छौ? येशूले बिस्तारै सोध्नुभयो। प्रभु, आएर हेर्नुहोस्, उनीहरूले भने।"
+     }
+    },
+    {
+     "img": "c23-p5.jpg",
+     "alt": "Jesus stands with his head bowed and a single tear on his cheek, one hand over his heart, as Mary leans against him in soft evening light.",
+     "text": {
+      "en": "And Jesus wept. He was sad for his friend, and sad to see the people he loved so full of sorrow. See how much he loved him! the people whispered.",
+      "mr": "आणि येशू रडला. त्याला आपल्या मित्रासाठी दुःख झालं, आणि आपल्या प्रिय माणसांना इतक्या दुःखात पाहून त्याला वाईट वाटलं. पाहा, त्याचं त्याच्यावर किती प्रेम होतं! लोक कुजबुजले.",
+      "gu": "અને ઈસુ રડ્યા. તેમને પોતાના મિત્ર માટે દુઃખ થયું, અને પોતાનાં પ્રિયજનોને આટલા દુઃખમાં જોઈને પણ દુઃખ થયું. જુઓ, તેઓ તેને કેટલો પ્રેમ કરતા હતા! લોકો ધીમેથી બોલ્યા.",
+      "ne": "अनि येशू रुनुभयो। उहाँलाई आफ्ना साथीका लागि दुःख लाग्यो, र आफ्ना प्रियजनहरूलाई यति धेरै शोकमा देखेर पनि दुःख लाग्यो। हेर, उहाँले उनलाई कति माया गर्नुहुँदोरहेछ! मानिसहरूले सुसाए।"
+     }
+    },
+    {
+     "img": "c23-p6.jpg",
+     "alt": "In a peaceful garden full of wildflowers, two neighbours roll aside the large round stone of a rock tomb as Jesus directs them and the sisters watch.",
+     "text": {
+      "en": "They came to a quiet garden where there was a tomb cut into the rock, with a big round stone across the door. Roll the stone away, said Jesus. Two strong neighbours pushed, and slowly the stone rolled aside.",
+      "mr": "ते एका शांत बागेत आले, जिथे खडकात खोदलेली एक कबर होती, आणि तिच्या दारावर एक मोठा गोल दगड होता. दगड बाजूला करा, येशू म्हणाला. दोन ताकदवान शेजाऱ्यांनी ढकललं, आणि हळूहळू दगड बाजूला सरकला.",
+      "gu": "તેઓ એક શાંત બગીચામાં આવ્યા, જ્યાં ખડકમાં કોતરેલી એક કબર હતી, અને તેના દરવાજે એક મોટો ગોળ પથ્થર હતો. પથ્થર ખસેડો, ઈસુએ કહ્યું. બે બળવાન પડોશીઓએ ધક્કો માર્યો, અને ધીમે ધીમે પથ્થર બાજુએ ખસી ગયો.",
+      "ne": "उनीहरू एउटा शान्त बगैँचामा आए, जहाँ चट्टानमा खोपिएको एउटा चिहान थियो, र त्यसको ढोकामा एउटा ठूलो गोलो ढुङ्गा थियो। ढुङ्गा हटाओ, येशूले भन्नुभयो। दुई जना बलिया छिमेकीले धकेले, र बिस्तारै ढुङ्गा एकातिर गुडियो।"
+     }
+    },
+    {
+     "img": "c23-p7.jpg",
+     "alt": "Jesus stands before the open tomb with his face lifted to the bright sky and arms raised in prayer, golden light streaming down.",
+     "text": {
+      "en": "Jesus looked up to heaven. Father, thank you for hearing me, he prayed. Then he called out in a loud voice, Lazarus, come out!",
+      "mr": "येशूने आकाशाकडे पाहिलं. पित्या, माझं ऐकल्याबद्दल तुझे आभार, त्याने प्रार्थना केली. मग त्याने मोठ्याने हाक मारली, लाजर, बाहेर ये!",
+      "gu": "ઈસુએ આકાશ તરફ જોયું. પિતા, મારું સાંભળવા બદલ તમારો આભાર, તેમણે પ્રાર્થના કરી. પછી તેમણે મોટેથી બૂમ પાડી, લાજરસ, બહાર આવ!",
+      "ne": "येशूले स्वर्गतिर हेर्नुभयो। पिता, मेरो कुरा सुन्नुभएकोमा धन्यवाद, उहाँले प्रार्थना गर्नुभयो। त्यसपछि उहाँले ठूलो स्वरले बोलाउनुभयो, लाजरस, बाहिर आऊ!"
+     }
+    },
+    {
+     "img": "c23-p8.jpg",
+     "alt": "In bright sunshine, Lazarus, a healthy young man with a short brown beard and green tunic, stands smiling by the tomb with loose white linen strips sliding off his arms.",
+     "text": {
+      "en": "And Lazarus came out, alive and well! He stood blinking in the sunshine, with strips of white cloth still hanging from his arms. Take off the cloths and let him go, said Jesus, smiling.",
+      "mr": "आणि लाजर जिवंत आणि धडधाकट बाहेर आला! तो सूर्यप्रकाशात डोळे मिचकावत उभा राहिला, त्याच्या हातांवरून अजून पांढऱ्या कापडाच्या पट्ट्या लोंबत होत्या. ती कापडं काढा आणि त्याला मोकळं करा, येशू हसत म्हणाला.",
+      "gu": "અને લાજરસ જીવતો અને તંદુરસ્ત બહાર આવ્યો! તે સૂર્યપ્રકાશમાં આંખો પટપટાવતો ઊભો રહ્યો, તેના હાથ પરથી હજી સફેદ કપડાની પટ્ટીઓ લટકતી હતી. એ કપડાં કાઢી નાખો અને તેને છૂટો કરો, ઈસુએ હસીને કહ્યું.",
+      "ne": "अनि लाजरस जीवित र स्वस्थ भएर बाहिर आए! उनी घाममा आँखा झिम्क्याउँदै उभिए, उनका पाखुराबाट अझै सेता कपडाका पट्टीहरू झुन्डिरहेका थिए। ती कपडा फुकालिदेओ र उनलाई जान देओ, येशूले मुस्कुराउँदै भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c23-p9.jpg",
+     "alt": "In the sunny garden, Martha and Mary throw their arms around their brother Lazarus in a big, happy family hug, as Jesus smiles nearby.",
+     "text": {
+      "en": "Martha and Mary ran to their brother and threw their arms around him, laughing and crying at the same time. Their sorrow had turned into the greatest joy. Many people who saw it believed in Jesus that day.",
+      "mr": "मार्था आणि मरीया धावत आपल्या भावाकडे गेल्या आणि त्यांनी त्याला मिठी मारली, एकाच वेळी हसत आणि रडत. त्यांचं दुःख सगळ्यात मोठ्या आनंदात बदललं होतं. हे पाहणाऱ्या अनेकांनी त्या दिवशी येशूवर विश्वास ठेवला.",
+      "gu": "માર્થા અને મરિયમ દોડીને પોતાના ભાઈ પાસે ગઈ અને તેને ભેટી પડી, એકસાથે હસતી અને રડતી. તેમનું દુઃખ સૌથી મોટા આનંદમાં બદલાઈ ગયું હતું. આ જોનારા ઘણા લોકોએ તે દિવસે ઈસુ પર વિશ્વાસ કર્યો.",
+      "ne": "मार्था र मरियम दौडेर आफ्ना भाइकहाँ गइन् र उनलाई अँगालो हालिन्, एकैसाथ हाँस्दै र रुँदै। उनीहरूको शोक सबैभन्दा ठूलो आनन्दमा बदलिएको थियो। यो देख्ने धेरै मानिसहरूले त्यस दिन येशूमाथि विश्वास गरे।"
+     }
+    },
+    {
+     "img": "c23-p10.jpg",
+     "alt": "Today on a school bench under a tree, a girl in a pink headscarf puts her arm around a sad boy in a blue raincoat and gives him a rainbow drawing.",
+     "text": {
+      "en": "Today, Leon is sad because his best friend has moved far away. Aisha does not try to make him laugh straight away. She just sits beside him, puts an arm around him, and gives him a drawing she made. Sometimes being there is the kindest thing.",
+      "mr": "आज लिओन उदास आहे, कारण त्याचा जिवलग मित्र खूप दूर राहायला गेला आहे. आयशा त्याला लगेच हसवायचा प्रयत्न करत नाही. ती फक्त त्याच्या शेजारी बसते, त्याच्या खांद्यावर हात ठेवते, आणि तिने काढलेलं एक चित्र त्याला देते. कधी कधी सोबत असणं हीच सगळ्यात मोठी दया असते.",
+      "gu": "આજે લિયોન ઉદાસ છે, કારણ કે તેનો ખાસ મિત્ર ખૂબ દૂર રહેવા જતો રહ્યો છે. આયશા તેને તરત હસાવવાનો પ્રયત્ન નથી કરતી. તે બસ તેની બાજુમાં બેસે છે, તેના ખભા પર હાથ મૂકે છે, અને પોતે દોરેલું એક ચિત્ર તેને આપે છે. ક્યારેક સાથે હોવું એ જ સૌથી મોટી દયા હોય છે.",
+      "ne": "आज लियोन उदास छ, किनभने उसको मिल्ने साथी धेरै टाढा बस्न गएको छ। आयशाले उसलाई तुरुन्तै हँसाउन खोज्दिन। ऊ बस उसको छेउमा बस्छे, उसको काँधमा हात राख्छे, र आफूले बनाएको एउटा चित्र उसलाई दिन्छे। कहिलेकाहीँ साथमा हुनु नै सबैभन्दा ठूलो दया हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus cried with his friends before he helped them. Christians believe that God is close to us when we are sad, and that Jesus brings new life and hope even when things seem hopeless.",
+    "mr": "येशूने आपल्या मित्रांना मदत करण्याआधी त्यांच्यासोबत अश्रू ढाळले. ख्रिस्ती लोक मानतात की आपण दुःखी असतो तेव्हा देव आपल्या जवळ असतो, आणि सगळं संपलं असं वाटत असतानाही येशू नवं जीवन आणि आशा आणतो.",
+    "gu": "ઈસુ પોતાના મિત્રોને મદદ કરતાં પહેલાં તેમની સાથે રડ્યા. ખ્રિસ્તીઓ માને છે કે આપણે દુઃખી હોઈએ ત્યારે ભગવાન આપણી નજીક હોય છે, અને બધું પૂરું થઈ ગયું હોય એવું લાગે ત્યારે પણ ઈસુ નવું જીવન અને આશા લાવે છે.",
+    "ne": "येशू आफ्ना साथीहरूलाई सघाउनुअघि उनीहरूसँगै रुनुभयो। ख्रीष्टियनहरू मान्छन् कि हामी दुःखी हुँदा परमेश्वर हाम्रो नजिक हुनुहुन्छ, र सबै सकियो जस्तो लाग्दा पनि येशूले नयाँ जीवन र आशा ल्याउनुहुन्छ।"
+   },
+   "wonder": {
+    "en": "When a friend is sad, what can you do to show you care?",
+    "mr": "मित्र उदास असतो तेव्हा तुला त्याची काळजी आहे हे दाखवायला तू काय करू शकतोस?",
+    "gu": "મિત્ર ઉદાસ હોય ત્યારે તને તેની ચિંતા છે એ બતાવવા તું શું કરી શકે?",
+    "ne": "साथी उदास हुँदा तिमीलाई उसको वास्ता छ भनेर देखाउन तिमी के गर्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 24: The Widow's Two Small Coins",
+    "mr": "अध्याय २४: विधवेची दोन छोटी नाणी",
+    "gu": "અધ્યાય ૨૪: વિધવાના બે નાના સિક્કા",
+    "ne": "अध्याय २४: विधवाका दुई साना सिक्का"
+   },
+   "pages": [
+    {
+     "img": "c24-p1.jpg",
+     "alt": "In a grand temple courtyard with tall stone columns, Jesus sits on a low ledge with Peter, Andrew and other disciples, watching people near bronze offering boxes.",
+     "text": {
+      "en": "One day in Jerusalem, Jesus sat in the great temple courtyard with his disciples. Near them stood the offering boxes, where people put in money to help the temple and the poor. Jesus watched quietly as people came and went.",
+      "mr": "एके दिवशी यरुशलेममध्ये येशू आपल्या शिष्यांसोबत मंदिराच्या मोठ्या अंगणात बसला होता. त्यांच्याजवळ दानपेट्या होत्या, जिथे लोक मंदिराला आणि गरिबांना मदत म्हणून पैसे टाकत. लोक येत-जात असताना येशू शांतपणे पाहत होता.",
+      "gu": "એક દિવસ યરૂશાલેમમાં ઈસુ પોતાના શિષ્યો સાથે મંદિરના મોટા આંગણામાં બેઠા હતા. તેમની પાસે દાનપેટીઓ હતી, જ્યાં લોકો મંદિર અને ગરીબોની મદદ માટે પૈસા નાખતા. લોકો આવતા-જતા હતા ત્યારે ઈસુ શાંતિથી જોતા હતા.",
+      "ne": "एक दिन यरूशलेममा येशू आफ्ना चेलाहरूसँग मन्दिरको ठूलो आँगनमा बस्नुभएको थियो। उनीहरूको नजिकै दानपेटीहरू थिए, जहाँ मानिसहरू मन्दिर र गरिबलाई सघाउन पैसा हाल्थे। मानिसहरू आउँदा-जाँदा येशू चुपचाप हेरिरहनुभएको थियो।"
+     }
+    },
+    {
+     "img": "c24-p2.jpg",
+     "alt": "A plump rich man in a purple robe with gold trim pours a loud shower of gold coins into a bronze offering box with his nose in the air.",
+     "text": {
+      "en": "A rich man in a fine purple robe came up. He lifted a big, heavy bag high in the air and poured out his gold coins with a loud clatter. Clink, clink, clink! Everyone turned to look. He smiled proudly.",
+      "mr": "जांभळा सुंदर झगा घातलेला एक श्रीमंत माणूस आला. त्याने एक मोठी, जड पिशवी उंच हवेत उचलली आणि खणखणाट करत आपली सोन्याची नाणी ओतली. खण, खण, खण! सगळे वळून बघू लागले. तो अभिमानाने हसला.",
+      "gu": "જાંબલી સુંદર ઝભ્ભો પહેરેલો એક ધનવાન માણસ આવ્યો. તેણે એક મોટી, ભારે થેલી હવામાં ઊંચી કરી અને ખણખણાટ સાથે પોતાના સોનાના સિક્કા ઠાલવ્યા. ખણ, ખણ, ખણ! બધા વળીને જોવા લાગ્યા. તે ગર્વથી હસ્યો.",
+      "ne": "बैजनी रङको राम्रो लबेदा लगाएका एक जना धनी मानिस आए। उनले एउटा ठूलो, गह्रौँ थैली हावामा माथि उचाले र झनझन आवाज गर्दै आफ्ना सुनका सिक्का खन्याए। झन, झन, झन! सबैजना फर्केर हेर्न थाले। उनी गर्वले मुस्कुराए।"
+     }
+    },
+    {
+     "img": "c24-p3.jpg",
+     "alt": "A tall rich man in an emerald robe and striped turban jingles a big coin bag above the offering box, glancing around to make sure everyone is watching.",
+     "text": {
+      "en": "Then another rich man came, and another. Each one jingled his big bag of coins so that everyone would notice how much he was giving.",
+      "mr": "मग आणखी एक श्रीमंत माणूस आला, आणि मग आणखी एक. प्रत्येक जण आपली नाण्यांची मोठी पिशवी खुळखुळवत होता, जेणेकरून आपण किती देतो आहोत हे सगळ्यांच्या लक्षात यावं.",
+      "gu": "પછી બીજો એક ધનવાન માણસ આવ્યો, અને પછી વળી એક. દરેક જણ પોતાની સિક્કાની મોટી થેલી ખખડાવતો હતો, જેથી પોતે કેટલું આપે છે એ બધાના ધ્યાનમાં આવે.",
+      "ne": "त्यसपछि अर्का एक धनी मानिस आए, अनि अर्का। हरेकले आफ्नो सिक्काको ठूलो थैली झनझनाउँथे, ताकि आफूले कति दिँदैछु भनेर सबैले ध्यान दिऊन्।"
+     }
+    },
+    {
+     "img": "c24-p4.jpg",
+     "alt": "An elderly, thin widow in a simple grey shawl walks slowly toward the offering boxes, one hand closed against her chest, unnoticed by the grand people.",
+     "text": {
+      "en": "Then a poor old woman came quietly across the courtyard. Her husband had died long ago, and she had very little. Nobody noticed her at all.",
+      "mr": "मग एक गरीब म्हातारी स्त्री शांतपणे अंगणातून आली. तिचा नवरा खूप वर्षांपूर्वी वारला होता, आणि तिच्याकडे फारच थोडं होतं. कोणाचंच तिच्याकडे लक्ष गेलं नाही.",
+      "gu": "પછી એક ગરીબ ઘરડી સ્ત્રી શાંતિથી આંગણામાંથી આવી. તેના પતિનું ઘણાં વર્ષ પહેલાં અવસાન થયું હતું, અને તેની પાસે બહુ ઓછું હતું. કોઈનું ધ્યાન તેના પર ગયું જ નહીં.",
+      "ne": "त्यसपछि एउटी गरिब वृद्धा चुपचाप आँगन पार गर्दै आइन्। उनका पति धेरै पहिले नै बितिसकेका थिए, र उनीसँग धेरै थोरै थियो। कसैले उनलाई वास्तै गरेनन्।"
+     }
+    },
+    {
+     "img": "c24-p5.jpg",
+     "alt": "The elderly widow's thin, wrinkled hand opens to show just two tiny worn copper coins, her gentle face looking at them with peaceful love.",
+     "text": {
+      "en": "She opened her hand. Inside were just two tiny copper coins, worth almost nothing. But they were all the money she had in the whole world.",
+      "mr": "तिने आपला हात उघडला. त्यात फक्त तांब्याची दोन छोटी नाणी होती, ज्यांची किंमत जवळजवळ काहीच नव्हती. पण तिच्याकडे जगात एवढेच पैसे होते.",
+      "gu": "તેણે પોતાનો હાથ ખોલ્યો. તેમાં ફક્ત તાંબાના બે નાના સિક્કા હતા, જેની કિંમત લગભગ કંઈ જ નહોતી. પણ આખી દુનિયામાં તેની પાસે બસ આટલા જ પૈસા હતા.",
+      "ne": "उनले आफ्नो हात खोलिन्। त्यसमा तामाका दुई साना सिक्का मात्र थिए, जसको मूल्य झन्डै केही थिएन। तर संसारभरमा उनीसँग भएको पैसा यत्ति नै थियो।"
+     }
+    },
+    {
+     "img": "c24-p6.jpg",
+     "alt": "The widow gently drops her two tiny coins into the offering box, eyes closed and smiling peacefully, soft sunlight on her.",
+     "text": {
+      "en": "Quietly, she dropped the two little coins into the box. Tink, tink. They hardly made a sound. She closed her eyes, said a little prayer, and smiled.",
+      "mr": "तिने शांतपणे ती दोन छोटी नाणी पेटीत टाकली. टिंक, टिंक. त्यांचा जेमतेम आवाज झाला. तिने डोळे मिटले, एक छोटीशी प्रार्थना केली, आणि ती हसली.",
+      "gu": "તેણે શાંતિથી એ બે નાના સિક્કા પેટીમાં નાખ્યા. ટિંક, ટિંક. તેનો માંડ અવાજ થયો. તેણે આંખો બંધ કરી, એક નાની પ્રાર્થના કરી, અને હસી.",
+      "ne": "उनले चुपचाप ती दुई साना सिक्का पेटीमा खसालिन्। टिङ, टिङ। तिनको आवाज मुस्किलले आयो। उनले आँखा चिम्लिन्, सानो प्रार्थना गरिन्, र मुस्कुराइन्।"
+     }
+    },
+    {
+     "img": "c24-p7.jpg",
+     "alt": "Jesus turns to Peter and Andrew and points across the courtyard at the small widow walking away; Peter scratches his head, puzzled.",
+     "text": {
+      "en": "Jesus called his disciples close and pointed to her. Did you see that woman? he asked. The disciples looked puzzled. They had been watching the rich men with their big bags of gold.",
+      "mr": "येशूने आपल्या शिष्यांना जवळ बोलावलं आणि तिच्याकडे बोट दाखवलं. तुम्ही त्या स्त्रीला पाहिलंत का? त्याने विचारलं. शिष्य गोंधळलेले दिसले. ते तर सोन्याच्या मोठ्या पिशव्या घेतलेल्या श्रीमंत माणसांकडे बघत होते.",
+      "gu": "ઈસુએ પોતાના શિષ્યોને પાસે બોલાવ્યા અને તેની તરફ આંગળી ચીંધી. તમે એ સ્ત્રીને જોઈ? તેમણે પૂછ્યું. શિષ્યો મૂંઝાયેલા દેખાયા. તેઓ તો સોનાની મોટી થેલીઓવાળા ધનવાન માણસોને જોતા હતા.",
+      "ne": "येशूले आफ्ना चेलाहरूलाई नजिक बोलाउनुभयो र उनीतिर औँल्याउनुभयो। के तिमीहरूले ती महिलालाई देख्यौ? उहाँले सोध्नुभयो। चेलाहरू अलमलमा परेजस्ता देखिए। उनीहरू त सुनका ठूला थैली बोकेका धनी मानिसहरूलाई हेरिरहेका थिए।"
+     }
+    },
+    {
+     "img": "c24-p8.jpg",
+     "alt": "Jesus speaks earnestly with a hand on his heart, as Peter, Andrew and the other disciples slowly nod with dawning understanding.",
+     "text": {
+      "en": "Truly, said Jesus, this poor widow has given more than all the others. They gave a little of the great deal they had. But she gave everything she had. God sees the heart, not the size of the gift.",
+      "mr": "खरं सांगतो, येशू म्हणाला, या गरीब विधवेने इतर सगळ्यांपेक्षा जास्त दिलं आहे. त्यांनी आपल्याकडच्या भरपूर पैशांतून थोडं दिलं. पण तिच्याकडे जे होतं ते सगळं तिने दिलं. देव भेटीचा आकार नाही, तर मन पाहतो.",
+      "gu": "હું સાચું કહું છું, ઈસુએ કહ્યું, આ ગરીબ વિધવાએ બીજા બધા કરતાં વધારે આપ્યું છે. તેમણે પોતાની પાસેના ઘણામાંથી થોડું આપ્યું. પણ તેની પાસે જે હતું તે બધું તેણે આપ્યું. ભગવાન ભેટનું કદ નહીં, પણ હૃદય જુએ છે.",
+      "ne": "साँचो भन्छु, येशूले भन्नुभयो, यी गरिब विधवाले अरू सबैभन्दा धेरै दिएकी छिन्। उनीहरूले आफूसँग भएको प्रशस्तमध्ये थोरै दिए। तर उनीसँग जे थियो, सबै उनले दिइन्। परमेश्वरले उपहारको आकार होइन, मन हेर्नुहुन्छ।"
+     }
+    },
+    {
+     "img": "c24-p9.jpg",
+     "alt": "At golden sunset, the elderly widow in her grey shawl walks slowly home along a narrow stone lane with a peaceful, contented smile.",
+     "text": {
+      "en": "The widow walked slowly home through the narrow streets as the sun went down. She did not know that Jesus had noticed her. But her heart was full of quiet joy.",
+      "mr": "सूर्य मावळत असताना ती विधवा अरुंद गल्ल्यांतून हळूहळू घरी गेली. येशूचं तिच्याकडे लक्ष गेलं होतं, हे तिला माहीत नव्हतं. पण तिचं मन शांत आनंदाने भरलेलं होतं.",
+      "gu": "સૂરજ આથમતો હતો ત્યારે એ વિધવા સાંકડી ગલીઓમાંથી ધીમે ધીમે ઘરે ગઈ. ઈસુનું ધ્યાન તેના પર ગયું હતું, એ તેને ખબર નહોતી. પણ તેનું હૃદય શાંત આનંદથી ભરેલું હતું.",
+      "ne": "घाम अस्ताउँदै गर्दा ती विधवा साँघुरा गल्लीहरू हुँदै बिस्तारै घर गइन्। येशूले आफूलाई याद गर्नुभएको थियो भन्ने उनलाई थाहा थिएन। तर उनको मन शान्त आनन्दले भरिएको थियो।"
+     }
+    },
+    {
+     "img": "c24-p10.jpg",
+     "alt": "Today in a school hallway, a boy with black curly hair empties two small coins from his own little purse into a big glass jar beside a box of food tins, as a girl watches, smiling.",
+     "text": {
+      "en": "Today, Yusuf's school is collecting money and food for families who need help. Yusuf has only two coins of pocket money left. He thinks for a moment, then puts both of them into the jar. Clara smiles. That was very kind, Yusuf.",
+      "mr": "आज यूसुफची शाळा गरजू कुटुंबांसाठी पैसे आणि अन्न गोळा करत आहे. यूसुफकडे खाऊच्या पैशांपैकी फक्त दोन नाणी उरली आहेत. तो क्षणभर विचार करतो, मग दोन्ही नाणी बरणीत टाकतो. क्लारा हसते. यूसुफ, तू खूप चांगलं केलंस.",
+      "gu": "આજે યુસુફની શાળા જરૂરિયાતવાળાં કુટુંબો માટે પૈસા અને ખોરાક ભેગો કરે છે. યુસુફ પાસે વાપરવાના પૈસામાંથી ફક્ત બે સિક્કા બચ્યા છે. તે થોડી વાર વિચારે છે, પછી બંને સિક્કા બરણીમાં નાખે છે. ક્લારા હસે છે. યુસુફ, તેં બહુ સારું કર્યું.",
+      "ne": "आज युसुफको विद्यालयले सहयोग चाहिने परिवारका लागि पैसा र खाना जम्मा गर्दैछ। युसुफसँग खर्च गर्ने पैसामध्ये दुईवटा सिक्का मात्र बाँकी छन्। ऊ एकछिन सोच्छ, अनि दुवै सिक्का भाँडोमा हाल्छ। क्लारा मुस्कुराउँछे। युसुफ, तिमीले धेरै राम्रो गर्यौ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The rich men gave a lot, but the widow gave all she had, with love. Christians believe that God cares most about the love in our hearts when we give, not how big or small our gift is.",
+    "mr": "श्रीमंत माणसांनी खूप दिलं, पण विधवेने तिच्याकडे जे होतं ते सगळं प्रेमाने दिलं. ख्रिस्ती लोक मानतात की आपण देतो तेव्हा आपली भेट मोठी की लहान यापेक्षा आपल्या मनातल्या प्रेमाची देवाला जास्त काळजी असते.",
+    "gu": "ધનવાન માણસોએ ઘણું આપ્યું, પણ વિધવાએ પોતાની પાસે જે હતું તે બધું પ્રેમથી આપ્યું. ખ્રિસ્તીઓ માને છે કે આપણે આપીએ ત્યારે આપણી ભેટ મોટી છે કે નાની તેના કરતાં આપણા હૃદયમાંના પ્રેમની ભગવાનને વધારે પરવા હોય છે.",
+    "ne": "धनी मानिसहरूले धेरै दिए, तर विधवाले आफूसँग भएको सबै मायासँग दिइन्। ख्रीष्टियनहरू मान्छन् कि हामीले दिँदा हाम्रो उपहार ठूलो कि सानो भन्दा पनि हाम्रो मनको मायाको परमेश्वरलाई बढी वास्ता हुन्छ।"
+   },
+   "wonder": {
+    "en": "What is something you could give with love, even if it is small?",
+    "mr": "लहान असली तरी प्रेमाने तू काय देऊ शकतोस?",
+    "gu": "નાની હોય તોય પ્રેમથી તું શું આપી શકે?",
+    "ne": "सानो भए पनि मायासँग तिमी के दिन सक्छौ?"
+   }
   }
  ],
  "complete": false
