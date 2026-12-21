@@ -985,6 +985,250 @@
     "gu": "સાચું કામ કરવું તને ક્યારે અઘરું લાગ્યું? ત્યારે તને શાનાથી મદદ મળી?",
     "ne": "सही काम गर्न तिमीलाई कहिले गाह्रो लाग्यो? त्यसबेला तिमीलाई केले सघायो?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 9: Fishers of People",
+    "mr": "अध्याय ९: माणसे धरणारे",
+    "gu": "અધ્યાય ૯: માણસોના માછીમાર",
+    "ne": "अध्याय ९: मानिस मार्ने माछामार"
+   },
+   "pages": [
+    {
+     "img": "c9-p1.jpg",
+     "alt": "Dawn on the calm Sea of Galilee: two tired fishermen, big Simon Peter with a curly grey-brown beard and his brother Andrew in blue, pull up an empty net in their wooden boat.",
+     "text": {
+      "en": "By the Sea of Galilee lived two brothers, Simon and Andrew. They were fishermen. One night they fished for hours and hours, but caught nothing at all. In the morning, tired and disappointed, they pulled in their empty nets.",
+      "mr": "गालील सरोवराकाठी शिमोन आणि अंद्रिया हे दोन भाऊ राहत. ते कोळी होते. एका रात्री त्यांनी कित्येक तास मासेमारी केली, पण त्यांना एकही मासा मिळाला नाही. सकाळी थकून आणि निराश होऊन त्यांनी आपली रिकामी जाळी ओढली.",
+      "gu": "ગાલીલ સરોવરના કિનારે સિમોન અને આન્દ્રિયા નામના બે ભાઈઓ રહેતા. તેઓ માછીમાર હતા. એક રાતે તેમણે કલાકો સુધી માછીમારી કરી, પણ એક પણ માછલી ન પકડાઈ. સવારે થાકેલા અને નિરાશ થઈને તેમણે પોતાની ખાલી જાળ ખેંચી.",
+      "ne": "गालील समुद्रको किनारमा सिमोन र अन्द्रियास नामका दुई दाजुभाइ बस्थे। उनीहरू माछामार थिए। एक रात उनीहरूले घण्टौँ माछा मारे, तर एउटा पनि माछा परेन। बिहान थाकेर र निराश भएर उनीहरूले आफ्ना खाली जाल तानेर निकाले।"
+     }
+    },
+    {
+     "img": "c9-p2.jpg",
+     "alt": "On the lake shore, a big crowd presses close to hear Jesus, so he steps into Peter's beached boat as Peter, washing his nets, looks up in surprise.",
+     "text": {
+      "en": "That morning, a big crowd came to the shore to hear Jesus. So many people pushed close that Jesus stepped into Simon's boat. Could you push out a little from the shore? he asked kindly.",
+      "mr": "त्या सकाळी येशूचं ऐकायला किनाऱ्यावर मोठी गर्दी आली. इतके लोक जवळ ढकलत होते की येशू शिमोनच्या होडीत चढला. तू होडी किनाऱ्यापासून थोडी दूर नेशील का? त्याने प्रेमाने विचारलं.",
+      "gu": "એ સવારે ઈસુને સાંભળવા કિનારે મોટી ભીડ આવી. એટલા બધા લોકો પાસે ધસી આવ્યા કે ઈસુ સિમોનની હોડીમાં ચડ્યા. તું હોડીને કિનારાથી થોડી દૂર લઈ જઈશ? તેમણે પ્રેમથી પૂછ્યું.",
+      "ne": "त्यो बिहान येशूलाई सुन्न किनारमा ठूलो भीड आयो। यति धेरै मानिस नजिकै धकेलिए कि येशू सिमोनको डुङ्गामा चढ्नुभयो। डुङ्गालाई किनारबाट अलि पर लैजान सक्छौ? उहाँले मायालु भएर सोध्नुभयो।"
+     }
+    },
+    {
+     "img": "c9-p3.jpg",
+     "alt": "Jesus sits in the small wooden boat just off the shore, teaching with an open hand, while Peter holds it steady with an oar and the crowd listens on the pebbly beach.",
+     "text": {
+      "en": "Simon rowed out a little way. Jesus sat in the boat and taught the people on the shore. His voice carried clearly across the calm water, and everyone listened.",
+      "mr": "शिमोनने होडी थोडी दूर नेली. येशू होडीत बसून किनाऱ्यावरच्या लोकांना शिकवू लागला. त्याचा आवाज शांत पाण्यावरून स्पष्टपणे पोहोचत होता, आणि सगळे लक्ष देऊन ऐकत होते.",
+      "gu": "સિમોન હોડીને થોડી દૂર હંકારી ગયો. ઈસુ હોડીમાં બેસીને કિનારા પરના લોકોને શીખવવા લાગ્યા. તેમનો અવાજ શાંત પાણી પરથી સ્પષ્ટ પહોંચતો હતો, અને બધા ધ્યાનથી સાંભળતા હતા.",
+      "ne": "सिमोनले डुङ्गा अलि पर खियाए। येशू डुङ्गामा बसेर किनारका मानिसलाई सिकाउन थाल्नुभयो। उहाँको आवाज शान्त पानीमाथि स्पष्ट गुन्जियो, र सबैले ध्यान दिएर सुने।"
+     }
+    },
+    {
+     "img": "c9-p4.jpg",
+     "alt": "Out in the deep blue middle of the lake, Jesus points to the water; Peter scratches his beard doubtfully but lowers the big net over the side with Andrew's help.",
+     "text": {
+      "en": "When he finished, Jesus said, Now go out into deep water and let down your nets. Simon scratched his beard. Teacher, we worked all night and caught nothing. But because you say so, I will do it.",
+      "mr": "शिकवून झाल्यावर येशू म्हणाला, आता खोल पाण्यात जा आणि आपली जाळी टाका. शिमोनने दाढी खाजवली. गुरुजी, आम्ही रात्रभर कष्ट केले आणि काहीच मिळालं नाही. पण तुम्ही म्हणता म्हणून मी जाळी टाकतो.",
+      "gu": "શીખવવાનું પૂરું થયું ત્યારે ઈસુએ કહ્યું, હવે ઊંડા પાણીમાં જાઓ અને તમારી જાળ નાખો. સિમોને દાઢી ખંજવાળી. ગુરુજી, અમે આખી રાત મહેનત કરી અને કંઈ ન મળ્યું. પણ તમે કહો છો એટલે હું જાળ નાખીશ.",
+      "ne": "सिकाइसकेपछि येशूले भन्नुभयो, अब गहिरो पानीमा जाऊ र जाल हाल। सिमोनले दाह्री कन्याए। गुरुज्यू, हामीले रातभरि मेहनत गर्यौँ र केही परेन। तर तपाईं भन्नुहुन्छ भने म जाल हाल्छु।"
+     }
+    },
+    {
+     "img": "c9-p5.jpg",
+     "alt": "The net bulges with silver fish and the boat tips as Peter and Andrew haul with all their strength, laughing and waving to James and John rowing over to help.",
+     "text": {
+      "en": "As soon as they let down the nets, they caught so many fish that the nets began to tear! Help! they called to their friends James and John in the other boat. Soon both boats were so full of fish they nearly sank.",
+      "mr": "त्यांनी जाळी टाकताच इतके मासे सापडले की जाळी फाटू लागली! मदत करा! त्यांनी दुसऱ्या होडीतल्या आपल्या मित्रांना, याकोब आणि योहानला हाक मारली. लवकरच दोन्ही होड्या माशांनी इतक्या भरल्या की त्या जवळजवळ बुडू लागल्या.",
+      "gu": "જાળ નાખતાં જ એટલી બધી માછલીઓ પકડાઈ કે જાળ ફાટવા લાગી! મદદ કરો! તેમણે બીજી હોડીમાંના પોતાના મિત્રો યાકૂબ અને યોહાનને બૂમ પાડી. થોડી વારમાં બંને હોડીઓ માછલીઓથી એટલી ભરાઈ ગઈ કે લગભગ ડૂબવા લાગી.",
+      "ne": "जाल हाल्नासाथ यति धेरै माछा परे कि जाल च्यातिन थाल्यो! सघाओ! उनीहरूले अर्को डुङ्गामा भएका आफ्ना साथी याकूब र यूहन्नालाई बोलाए। चाँडै दुवै डुङ्गा माछाले यति भरिए कि झन्डै डुब्न लागे।"
+     }
+    },
+    {
+     "img": "c9-p6.jpg",
+     "alt": "In the boat heaped with silver fish, big Peter kneels humbly before Jesus with bowed head and open hands, and Jesus places a gentle hand on his shoulder, smiling.",
+     "text": {
+      "en": "Simon fell to his knees. Lord, I am not good enough to be near you! he said. But Jesus put a gentle hand on his shoulder. Don't be afraid, he said. From now on, you will fish for people.",
+      "mr": "शिमोनने गुडघे टेकले. प्रभू, मी तुमच्याजवळ राहण्याइतका चांगला नाही! तो म्हणाला. पण येशूने हळुवारपणे त्याच्या खांद्यावर हात ठेवला. घाबरू नकोस, तो म्हणाला. आतापासून तू माणसे धरशील.",
+      "gu": "સિમોન ઘૂંટણિયે પડી ગયો. પ્રભુ, હું તમારી પાસે રહેવા જેટલો સારો નથી! તેણે કહ્યું. પણ ઈસુએ હળવેથી તેના ખભા પર હાથ મૂક્યો. ડરીશ નહીં, તેમણે કહ્યું. હવેથી તું માણસોને પકડનાર માછીમાર બનીશ.",
+      "ne": "सिमोन घुँडा टेकेर बसे। प्रभु, म तपाईंको नजिक रहन योग्य छैन! उनले भने। तर येशूले बिस्तारै उनको काँधमा हात राख्नुभयो। नडराऊ, उहाँले भन्नुभयो। अबदेखि तिमीले मानिसहरू जम्मा गर्नेछौ।"
+     }
+    },
+    {
+     "img": "c9-p7.jpg",
+     "alt": "On the pebbly shore, the boats are pulled up and the nets left behind as Jesus walks along the beach and Peter and Andrew eagerly follow, Peter glancing back at his boat.",
+     "text": {
+      "en": "Come, follow me, said Jesus. And right away, Simon and Andrew left their boats and nets on the shore and followed him. Jesus gave Simon a new name: Peter, which means rock.",
+      "mr": "चला, माझ्यामागे या, येशू म्हणाला. आणि लगेच शिमोन आणि अंद्रिया आपल्या होड्या आणि जाळी किनाऱ्यावर सोडून त्याच्यामागे गेले. येशूने शिमोनला एक नवं नाव दिलं: पेत्र, म्हणजे खडक.",
+      "gu": "ચાલો, મારી પાછળ આવો, ઈસુએ કહ્યું. અને તરત જ સિમોન અને આન્દ્રિયા પોતાની હોડીઓ અને જાળ કિનારે મૂકીને તેમની પાછળ ગયા. ઈસુએ સિમોનને એક નવું નામ આપ્યું: પીતર, એટલે ખડક.",
+      "ne": "आऊ, मेरो पछि लाग, येशूले भन्नुभयो। अनि तुरुन्तै सिमोन र अन्द्रियास आफ्ना डुङ्गा र जाल किनारमै छोडेर उहाँको पछि लागे। येशूले सिमोनलाई नयाँ नाम दिनुभयो: पत्रुस, जसको अर्थ चट्टान हो।"
+     }
+    },
+    {
+     "img": "c9-p8.jpg",
+     "alt": "Two young fishermen brothers, James and John, climb out of their father's boat to follow Jesus while old white-bearded Zebedee waves them off kindly.",
+     "text": {
+      "en": "A little further on, Jesus called James and John, who were mending nets with their father Zebedee. They too climbed out of the boat and followed Jesus. Their father waved them off.",
+      "mr": "थोडं पुढे गेल्यावर, आपले वडील जब्दी यांच्यासोबत जाळी दुरुस्त करत असलेल्या याकोब आणि योहानला येशूने बोलावलं. तेही होडीतून उतरले आणि येशूच्या मागे गेले. त्यांच्या वडिलांनी हात हलवून निरोप दिला.",
+      "gu": "થોડે આગળ ગયા પછી, પોતાના પિતા ઝબદી સાથે જાળ સમારતા યાકૂબ અને યોહાનને ઈસુએ બોલાવ્યા. તેઓ પણ હોડીમાંથી ઊતર્યા અને ઈસુની પાછળ ગયા. તેમના પિતાએ હાથ હલાવીને વિદાય આપી.",
+      "ne": "अलि अघि गएपछि, आफ्ना बुबा जब्दीसँग जाल टालिरहेका याकूब र यूहन्नालाई येशूले बोलाउनुभयो। उनीहरू पनि डुङ्गाबाट ओर्ले र येशूको पछि लागे। उनीहरूका बुबाले हात हल्लाएर बिदा गरे।"
+     }
+    },
+    {
+     "img": "c9-p9.jpg",
+     "alt": "Beside a village, Philip excitedly leads his friend Nathanael from under a big leafy fig tree toward Jesus, who smiles and points to the tree as Nathanael looks astonished.",
+     "text": {
+      "en": "Soon more friends joined them. Philip ran to his friend Nathanael. Come and see! he said. Jesus smiled at Nathanael. I saw you sitting under the fig tree before Philip called you. Nathanael was amazed. Little by little, Jesus gathered twelve close friends, called disciples.",
+      "mr": "लवकरच आणखी मित्र त्यांच्यात सामील झाले. फिलिप्प धावत आपल्या मित्र नथनेलकडे गेला. चल, येऊन पाहा! तो म्हणाला. येशू नथनेलकडे पाहून हसला. फिलिप्पने तुला बोलावण्याआधी तू अंजिराच्या झाडाखाली बसलेला असताना मी तुला पाहिलं. नथनेल थक्क झाला. हळूहळू येशूने बारा जवळचे मित्र जमवले, त्यांना शिष्य म्हणतात.",
+      "gu": "થોડા સમયમાં વધુ મિત્રો જોડાયા. ફિલિપ દોડીને પોતાના મિત્ર નથાનિયેલ પાસે ગયો. ચાલ, આવીને જો! તેણે કહ્યું. ઈસુ નથાનિયેલ સામે હસ્યા. ફિલિપે તને બોલાવ્યો તે પહેલાં તું અંજીરના ઝાડ નીચે બેઠો હતો ત્યારે મેં તને જોયો હતો. નથાનિયેલ નવાઈ પામ્યો. ધીમે ધીમે ઈસુએ બાર નજીકના મિત્રો ભેગા કર્યા, જેમને શિષ્યો કહે છે.",
+      "ne": "चाँडै अरू साथीहरू पनि जोडिए। फिलिप दौडेर आफ्ना साथी नथानेलकहाँ गए। आऊ, हेर! उनले भने। येशू नथानेलतिर हेरेर मुस्कुराउनुभयो। फिलिपले तिमीलाई बोलाउनुअघि तिमी नेभाराको रूखमुनि बसेको बेला मैले तिमीलाई देखेँ। नथानेल छक्क परे। बिस्तारै येशूले बाह्र जना नजिकका साथी जम्मा गर्नुभयो, जसलाई चेला भनिन्छ।"
+     }
+    },
+    {
+     "img": "c9-p10.jpg",
+     "alt": "Today at the doorway of a school choir practice, a shy girl in a pink cardigan is invited in by a friendly choir girl with a yellow headband while the teacher at the piano waves welcome.",
+     "text": {
+      "en": "Today, Sophie stands nervously outside the choir room. She loves singing but has never joined anything before. Then Amani opens the door. Come and sing with us! Sophie takes a deep breath and steps in. Sometimes a new adventure starts with saying yes.",
+      "mr": "आज सोफी गायकवृंदाच्या खोलीबाहेर घाबरत उभी आहे. तिला गायला आवडतं, पण तिने आधी कधीच कशात भाग घेतला नाही. मग अमानी दार उघडते. ये, आमच्यासोबत गा! सोफी खोल श्वास घेते आणि आत पाऊल टाकते. कधी कधी एखादं नवं साहस होकार देण्यानेच सुरू होतं.",
+      "gu": "આજે સોફી ગાયકવૃંદના ઓરડા બહાર ગભરાતી ઊભી છે. તેને ગાવું ગમે છે, પણ તે પહેલાં ક્યારેય કશામાં જોડાઈ નથી. પછી અમાની દરવાજો ખોલે છે. આવ, અમારી સાથે ગા! સોફી ઊંડો શ્વાસ લે છે અને અંદર પગ મૂકે છે. ક્યારેક નવું સાહસ હા કહેવાથી જ શરૂ થાય છે.",
+      "ne": "आज सोफी गायक समूहको कोठाबाहिर डराउँदै उभिएकी छे। उसलाई गाउन मन पर्छ, तर ऊ पहिले कहिल्यै कुनै कुरामा सामेल भएकी छैन। त्यसपछि अमानीले ढोका खोल्छे। आऊ, हामीसँग गाऊ! सोफी लामो सास फेर्छे र भित्र पाइला चाल्छे। कहिलेकाहीँ नयाँ साहसिक यात्रा हो भन्नाले नै सुरु हुन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Ordinary fishermen trusted Jesus and followed him. Jesus did not choose the richest or the most important people. He chose people who were ready to say yes.",
+    "mr": "साध्या कोळ्यांनी येशूवर विश्वास ठेवला आणि ते त्याच्यामागे गेले. येशूने सगळ्यात श्रीमंत किंवा सगळ्यात महत्त्वाच्या लोकांना निवडलं नाही. होकार द्यायला तयार असलेल्यांना त्याने निवडलं.",
+    "gu": "સામાન્ય માછીમારોએ ઈસુ પર વિશ્વાસ રાખ્યો અને તેમની પાછળ ગયા. ઈસુએ સૌથી અમીર કે સૌથી મહત્ત્વના લોકોને પસંદ ન કર્યા. હા કહેવા તૈયાર હતા એવા લોકોને તેમણે પસંદ કર્યા.",
+    "ne": "साधारण माछामारहरूले येशूमाथि भरोसा गरे र उहाँको पछि लागे। येशूले सबैभन्दा धनी वा सबैभन्दा महत्त्वपूर्ण मानिस छान्नुभएन। हो भन्न तयार भएकाहरूलाई उहाँले छान्नुभयो।"
+   },
+   "wonder": {
+    "en": "What new thing would you like to be brave enough to say yes to?",
+    "mr": "कोणत्या नव्या गोष्टीला होकार देण्याइतकं धाडस तुला हवं आहे?",
+    "gu": "કઈ નવી વાતને હા કહેવા જેટલી હિંમત તને જોઈએ છે?",
+    "ne": "कुन नयाँ कुरालाई हो भन्ने साहस तिमी चाहन्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 10: Water into Wine at Cana",
+    "mr": "अध्याय १०: काना गावातलं पाण्याचं द्राक्षारस",
+    "gu": "અધ્યાય ૧૦: કાનામાં પાણીનો દ્રાક્ષારસ",
+    "ne": "अध्याय १०: कानामा पानीबाट दाखमद्य"
+   },
+   "pages": [
+    {
+     "img": "c10-p1.jpg",
+     "alt": "A lively village wedding in Cana: a courtyard with garlands and lanterns, musicians with drum and flute, guests arriving with gifts, children dancing, and a young bride and groom smiling.",
+     "text": {
+      "en": "One day there was a happy wedding in the village of Cana. The courtyard was decorated with flowers and leafy garlands. Musicians played, children danced, and guests came from all around to celebrate the bride and groom.",
+      "mr": "एके दिवशी काना गावात आनंदाचं एक लग्न होतं. अंगण फुलांनी आणि पानांच्या माळांनी सजवलं होतं. वादक वाजवत होते, मुलं नाचत होती, आणि वधू-वरांचा आनंद साजरा करायला आजूबाजूहून पाहुणे आले होते.",
+      "gu": "એક દિવસ કાના ગામમાં આનંદનાં લગ્ન હતાં. આંગણું ફૂલો અને પાંદડાંનાં તોરણોથી શણગારેલું હતું. વાદકો વગાડતા હતા, બાળકો નાચતાં હતાં, અને વર-કન્યાનો આનંદ ઊજવવા આસપાસથી મહેમાનો આવ્યા હતા.",
+      "ne": "एक दिन काना गाउँमा खुसीको बिहे थियो। आँगन फूल र पातका मालाले सजाइएको थियो। बाजा बजाउनेहरू बजाउँदै थिए, केटाकेटी नाच्दै थिए, र दुलहा-दुलहीको खुसी मनाउन वरपरबाट पाहुना आएका थिए।"
+     }
+    },
+    {
+     "img": "c10-p2.jpg",
+     "alt": "Mary, now older, carries a tray of bread and figs in the busy wedding courtyard while Jesus arrives at the gate with Peter, Andrew, James and John and is warmly welcomed.",
+     "text": {
+      "en": "Mary, Jesus's mother, was there helping. Jesus came too, with his new friends, the disciples. The groom's family welcomed them warmly. Come in, come in! Eat and be happy!",
+      "mr": "येशूची आई मरिया तिथे मदत करत होती. येशूही आपल्या नव्या मित्रांसोबत, शिष्यांसोबत, आला. वराच्या कुटुंबाने त्यांचं प्रेमाने स्वागत केलं. या, या! खा आणि आनंद करा!",
+      "gu": "ઈસુની માતા મરિયમ ત્યાં મદદ કરતી હતી. ઈસુ પણ પોતાના નવા મિત્રો, શિષ્યો સાથે આવ્યા. વરના પરિવારે તેમનું પ્રેમથી સ્વાગત કર્યું. આવો, આવો! ખાઓ અને આનંદ કરો!",
+      "ne": "येशूकी आमा मरियम त्यहाँ सघाउँदै थिइन्। येशू पनि आफ्ना नयाँ साथी, चेलाहरूसँग आउनुभयो। दुलहाको परिवारले उहाँहरूलाई मायालु स्वागत गर्यो। आउनुहोस्, आउनुहोस्! खानुहोस् र खुसी हुनुहोस्!"
+     }
+    },
+    {
+     "img": "c10-p3.jpg",
+     "alt": "Evening at the wedding feast: guests dance in a happy circle under strings of lanterns, children twirl, elders clap, tables full of food, and Jesus laughs and claps among the guests.",
+     "text": {
+      "en": "In those days a wedding party could last for a whole week! Everyone sang and danced. There was bread and fruit and olives, and cups of wine for the guests. Jesus laughed and clapped with everyone.",
+      "mr": "त्या काळी लग्नाचा उत्सव पूर्ण आठवडाभर चालत असे! सगळे गात आणि नाचत होते. भाकरी, फळं, जैतुनं होती, आणि पाहुण्यांसाठी द्राक्षारसाचे प्याले होते. येशू सगळ्यांसोबत हसत आणि टाळ्या वाजवत होता.",
+      "gu": "એ સમયે લગ્નનો ઉત્સવ આખું અઠવાડિયું ચાલતો! બધા ગાતા અને નાચતા હતા. રોટલી, ફળ, જૈતૂન હતાં, અને મહેમાનો માટે દ્રાક્ષારસના પ્યાલા હતા. ઈસુ બધા સાથે હસતા અને તાળીઓ પાડતા હતા.",
+      "ne": "त्यो बेला बिहेको उत्सव पूरा एक हप्तासम्म चल्थ्यो! सबैले गाए र नाचे। रोटी, फलफूल, जैतुन थिए, र पाहुनाका लागि दाखमद्यका कचौरा थिए। येशू सबैसँग हाँस्दै र ताली बजाउँदै हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c10-p4.jpg",
+     "alt": "In a quiet storeroom corner, a worried young servant tips an empty clay jug upside down beside rows of empty jugs, and Mary looks at it with concern, hand to her cheek.",
+     "text": {
+      "en": "But then a servant whispered to Mary: The wine has run out! Mary knew this would be very embarrassing for the young couple. In those days, running out at a wedding meant the guests had not been cared for.",
+      "mr": "पण मग एका सेवकाने मरियेच्या कानात सांगितलं: द्राक्षारस संपला! मरियेला कळलं की यामुळे त्या नवदांपत्याची खूप फजिती होईल. त्या काळी लग्नात काही संपणं म्हणजे पाहुण्यांची नीट काळजी घेतली नाही असं मानलं जाई.",
+      "gu": "પણ પછી એક સેવકે મરિયમના કાનમાં કહ્યું: દ્રાક્ષારસ ખૂટી ગયો! મરિયમ જાણતી હતી કે આનાથી નવદંપતીની ખૂબ શરમજનક સ્થિતિ થશે. એ સમયે લગ્નમાં કંઈ ખૂટે એનો અર્થ એવો થતો કે મહેમાનોની બરાબર સંભાળ લેવાઈ નથી.",
+      "ne": "तर त्यसपछि एक सेवकले मरियमलाई सुसाए: दाखमद्य सकियो! मरियमलाई थाहा थियो, यसले नवदम्पतीलाई धेरै लाजमा पार्नेछ। त्यो बेला बिहेमा केही सकिनु भनेको पाहुनाको राम्रो हेरचाह नगरिएको मानिन्थ्यो।"
+     }
+    },
+    {
+     "img": "c10-p5.jpg",
+     "alt": "At the edge of the courtyard, Mary speaks quietly with Jesus with a trusting look, then turns to two young servants and points toward Jesus as they listen, puzzled but willing.",
+     "text": {
+      "en": "Mary went to Jesus. They have no more wine, she told him quietly. Then she turned to the servants and said: Do whatever he tells you. She trusted her son completely.",
+      "mr": "मरिया येशूकडे गेली. त्यांचा द्राक्षारस संपला आहे, तिने शांतपणे त्याला सांगितलं. मग ती सेवकांकडे वळली आणि म्हणाली: तो जे सांगेल ते करा. तिचा आपल्या मुलावर पूर्ण विश्वास होता.",
+      "gu": "મરિયમ ઈસુ પાસે ગઈ. તેમનો દ્રાક્ષારસ ખૂટી ગયો છે, તેણે ધીમેથી તેમને કહ્યું. પછી તે સેવકો તરફ ફરી અને બોલી: તે જે કહે તે કરજો. તેને પોતાના દીકરા પર પૂરો વિશ્વાસ હતો.",
+      "ne": "मरियम येशूकहाँ गइन्। उनीहरूको दाखमद्य सकियो, उनले चुपचाप भनिन्। त्यसपछि उनी सेवकहरूतिर फर्केर भनिन्: उहाँले जे भन्नुहुन्छ त्यही गर। उनलाई आफ्नो छोरामाथि पूरा भरोसा थियो।"
+     }
+    },
+    {
+     "img": "c10-p6.jpg",
+     "alt": "In a side courtyard, six very large plain stone water jars stand in a row as servants carry buckets from a well and fill each jar to the brim, while Jesus watches calmly.",
+     "text": {
+      "en": "Nearby stood six huge stone water jars, used for washing. Fill the jars with water, Jesus told the servants. They carried bucket after bucket from the well until every jar was full to the very top.",
+      "mr": "जवळच धुण्यासाठी वापरले जाणारे सहा मोठे दगडी रांजण होते. रांजण पाण्याने भरा, येशूने सेवकांना सांगितलं. प्रत्येक रांजण काठोकाठ भरेपर्यंत ते विहिरीवरून बादलीमागून बादली पाणी आणत राहिले.",
+      "gu": "પાસે જ ધોવા માટે વપરાતા છ મોટા પથ્થરના કોઠા હતા. કોઠાઓને પાણીથી ભરો, ઈસુએ સેવકોને કહ્યું. દરેક કોઠો છલોછલ ભરાય ત્યાં સુધી તેઓ કૂવામાંથી ડોલ પછી ડોલ પાણી લાવતા રહ્યા.",
+      "ne": "नजिकै धुनका लागि प्रयोग हुने ढुङ्गाका छवटा ठूला घ्याम्पा थिए। घ्याम्पाहरूमा पानी भर, येशूले सेवकहरूलाई भन्नुभयो। हरेक घ्याम्पा टम्म नभरिउन्जेल उनीहरूले इनारबाट बाल्टिनपछि बाल्टिन पानी ल्याए।"
+     }
+    },
+    {
+     "img": "c10-p7.jpg",
+     "alt": "Close-up: a young servant boy holds up a clay cup beside a big stone jar, and the liquid in the cup is a deep, glowing ruby red; his mouth falls open and an older servant drops his bucket in surprise.",
+     "text": {
+      "en": "Now pour some out and take it to the head of the feast, said Jesus. The servant dipped in a cup and gasped. The water had become rich red wine! The servants stared at each other in wonder.",
+      "mr": "आता थोडं काढून मेजवानीच्या प्रमुखाकडे घेऊन जा, येशू म्हणाला. सेवकाने प्याला बुडवला आणि तो थक्क झाला. पाण्याचा गडद लाल द्राक्षारस झाला होता! सेवक आश्चर्याने एकमेकांकडे पाहू लागले.",
+      "gu": "હવે થોડું કાઢીને જમણવારના મુખ્ય પાસે લઈ જાઓ, ઈસુએ કહ્યું. સેવકે પ્યાલો બોળ્યો અને તેનો શ્વાસ અટકી ગયો. પાણી ઘેરો લાલ દ્રાક્ષારસ બની ગયું હતું! સેવકો નવાઈથી એકબીજા સામે જોવા લાગ્યા.",
+      "ne": "अब अलिकति निकालेर भोजका मुख्य व्यक्तिकहाँ लैजाओ, येशूले भन्नुभयो। सेवकले कचौरा डुबाए र छक्क परे। पानी गाढा रातो दाखमद्य भइसकेको थियो! सेवकहरू अचम्मले एकअर्कालाई हेर्न थाले।"
+     }
+    },
+    {
+     "img": "c10-p8.jpg",
+     "alt": "The jolly head steward of the feast tastes from the cup with eyes closed in delight, then turns to praise the surprised groom, as the bride laughs beside him.",
+     "text": {
+      "en": "The head of the feast tasted it. Wonderful! he said to the groom. Most people serve the best wine first. But you have saved the best for last! He did not know where it had come from, but the servants knew.",
+      "mr": "मेजवानीच्या प्रमुखाने चव घेतली. अप्रतिम! तो वराला म्हणाला. बहुतेक लोक सगळ्यात चांगला द्राक्षारस आधी देतात. पण तुम्ही सगळ्यात चांगला शेवटासाठी राखून ठेवला! तो कुठून आला हे त्याला माहीत नव्हतं, पण सेवकांना माहीत होतं.",
+      "gu": "જમણવારના મુખ્યે ચાખ્યું. અદ્ભુત! તેમણે વરને કહ્યું. મોટા ભાગના લોકો સૌથી સારો દ્રાક્ષારસ પહેલાં પીરસે છે. પણ તમે સૌથી સારો છેલ્લે માટે રાખ્યો! તે ક્યાંથી આવ્યો તે તેમને ખબર નહોતી, પણ સેવકો જાણતા હતા.",
+      "ne": "भोजका मुख्य व्यक्तिले चाखे। अद्भुत! उनले दुलहालाई भने। धेरैजसो मानिसले सबैभन्दा राम्रो दाखमद्य पहिले दिन्छन्। तर तपाईंले सबैभन्दा राम्रो अन्तिमका लागि राख्नुभयो! त्यो कहाँबाट आयो उनलाई थाहा थिएन, तर सेवकहरूलाई थाहा थियो।"
+     }
+    },
+    {
+     "img": "c10-p9.jpg",
+     "alt": "Late night under lanterns and stars, the feast continues joyfully as Peter, Andrew, James and young John look at Jesus with amazement, and Mary smiles quietly beside him.",
+     "text": {
+      "en": "The wedding went on happily, and the young couple never had to feel ashamed. This was the first wonderful sign that Jesus did. His new friends looked at him in amazement, and they believed in him.",
+      "mr": "लग्नाचा उत्सव आनंदात चालू राहिला, आणि त्या नवदांपत्याला कधीच लाज वाटावी लागली नाही. येशूने केलेलं हे पहिलं अद्भुत चिन्ह होतं. त्याच्या नव्या मित्रांनी आश्चर्याने त्याच्याकडे पाहिलं, आणि त्यांनी त्याच्यावर विश्वास ठेवला.",
+      "gu": "લગ્નનો ઉત્સવ આનંદથી ચાલતો રહ્યો, અને નવદંપતીને ક્યારેય શરમાવું ન પડ્યું. ઈસુએ કરેલું આ પહેલું અદ્ભુત ચિહ્ન હતું. તેમના નવા મિત્રોએ નવાઈથી તેમની સામે જોયું, અને તેમણે તેમના પર વિશ્વાસ કર્યો.",
+      "ne": "बिहेको उत्सव खुसीसाथ चलिरह्यो, र नवदम्पतीले कहिल्यै लाज मान्नुपरेन। येशूले गर्नुभएको यो पहिलो अद्भुत चिन्ह थियो। उहाँका नयाँ साथीहरूले अचम्मले उहाँलाई हेरे, र उहाँमाथि विश्वास गरे।"
+     }
+    },
+    {
+     "img": "c10-p10.jpg",
+     "alt": "Today at a crowded family birthday party in a garden, a boy in a striped shirt and his little sister carry out a big new jug of lemonade they made when the old one ran out, as relatives cheer.",
+     "text": {
+      "en": "Today is Grandma's birthday party, and the lemonade jug is empty! Leo quietly goes to the kitchen with his little sister Mia. They squeeze lemons and stir a big new jug. When they carry it out, everyone cheers. Leo smiles. Helping a party go well feels good.",
+      "mr": "आज आजीच्या वाढदिवसाची पार्टी आहे, आणि सरबताचा जग रिकामा झाला आहे! लिओ शांतपणे आपल्या धाकट्या बहिणीसोबत, मियासोबत स्वयंपाकघरात जातो. ते लिंबं पिळतात आणि सरबताचा नवा मोठा जग ढवळतात. तो बाहेर आणताच सगळे जल्लोष करतात. लिओ हसतो. उत्सव छान व्हायला मदत केल्याने छान वाटतं.",
+      "gu": "આજે દાદીના જન્મદિવસની પાર્ટી છે, અને લીંબુ શરબતનો જગ ખાલી થઈ ગયો છે! લિઓ ચૂપચાપ પોતાની નાની બહેન મિયા સાથે રસોડામાં જાય છે. તેઓ લીંબુ નિચોવે છે અને નવો મોટો જગ હલાવે છે. તેઓ તે બહાર લાવે છે ત્યારે બધા તાળીઓ પાડે છે. લિઓ હસે છે. ઉત્સવ સારો થાય તેમાં મદદ કરવાથી સારું લાગે છે.",
+      "ne": "आज हजुरआमाको जन्मदिनको पार्टी हो, र कागती पानीको जग खाली भयो! लियो चुपचाप आफ्नी सानी बहिनी मियासँग भान्सामा जान्छ। उनीहरू कागती निचोर्छन् र नयाँ ठूलो जग चलाउँछन्। बाहिर ल्याउँदा सबै खुसीले कराउँछन्। लियो मुस्कुराउँछ। उत्सव राम्रो बनाउन सघाउँदा राम्रो लाग्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus cared about people's everyday happiness, even at a party. Mary noticed a problem and trusted Jesus to help. Noticing what others need, and quietly helping, is a kind of love.",
+    "mr": "येशूला लोकांच्या रोजच्या आनंदाचीही काळजी होती, अगदी एका उत्सवातसुद्धा. मरियेने एक अडचण ओळखली आणि येशू मदत करेल असा विश्वास ठेवला. इतरांना काय हवं आहे हे ओळखणं आणि शांतपणे मदत करणं हेसुद्धा एक प्रकारचं प्रेम आहे.",
+    "gu": "ઈસુને લોકોના રોજિંદા આનંદની પણ ચિંતા હતી, એક ઉત્સવમાં પણ. મરિયમે એક મુશ્કેલી જોઈ અને ઈસુ મદદ કરશે એવો વિશ્વાસ રાખ્યો. બીજાઓને શાની જરૂર છે તે જોવું અને ચૂપચાપ મદદ કરવી એ પણ એક પ્રકારનો પ્રેમ છે.",
+    "ne": "येशूलाई मानिसका दैनिक खुसीको पनि चिन्ता थियो, एउटा उत्सवमा पनि। मरियमले एउटा समस्या देखिन् र येशूले सघाउनुहुन्छ भन्ने भरोसा राखिन्। अरूलाई के चाहिन्छ भनेर याद गर्नु र चुपचाप सघाउनु पनि एक किसिमको माया हो।"
+   },
+   "wonder": {
+    "en": "What could you notice and quietly help with at your next family gathering?",
+    "mr": "पुढच्या कौटुंबिक मेळाव्यात तू काय ओळखून शांतपणे मदत करू शकतोस?",
+    "gu": "આગામી કૌટુંબિક મેળાવડામાં તું શું જોઈને ચૂપચાપ મદદ કરી શકે?",
+    "ne": "अर्को पारिवारिक भेलामा तिमी के याद गरेर चुपचाप सघाउन सक्छौ?"
+   }
   }
  ],
  "complete": false
