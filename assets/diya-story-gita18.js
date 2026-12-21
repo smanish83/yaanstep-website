@@ -985,6 +985,250 @@
     "gu": "તું સૌથી વધુ શેનો કે કોનો વિચાર કરે છે? તેમનો વિચાર કરવાથી તને કેવું લાગે છે?",
     "ne": "तिमी सबैभन्दा बढी केको वा कसको बारेमा सोच्छौ? उनीहरूलाई सम्झँदा तिमीलाई कस्तो लाग्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 9: The Gift of a Leaf",
+    "mr": "अध्याय ९: एका पानाची भेट",
+    "gu": "અધ્યાય ૯: એક પાનની ભેટ",
+    "ne": "अध्याय ९: एउटा पातको उपहार"
+   },
+   "pages": [
+    {
+     "img": "c9-p1.jpg",
+     "alt": "In the golden chariot with white horses, blue Krishna leans close to Arjuna with a finger to his lips and a playful smile, as if sharing a secret, and Arjuna's eyes go wide with delight.",
+     "text": {
+      "en": "Now I will tell you the royal secret, Krishna said, the most precious knowing of all. And here is the wonderful part: it is not hard. It is joyful, and anyone can practise it.",
+      "mr": "आता मी तुला राजगुह्य सांगतो, कृष्ण म्हणाला, सगळ्यात मौल्यवान ज्ञान. आणि यातली अद्भुत गोष्ट अशी: ते कठीण नाही. ते आनंददायी आहे, आणि कोणीही ते आचरणात आणू शकतो.",
+      "gu": "હવે હું તને રાજગુહ્ય કહું, કૃષ્ણે કહ્યું, સૌથી કીમતી જ્ઞાન. અને તેમાં અદ્ભુત વાત આ છે: તે અઘરું નથી. તે આનંદભર્યું છે, અને કોઈ પણ તેને આચરી શકે છે.",
+      "ne": "अब म तिमीलाई राजगोप्य कुरा भन्छु, कृष्णले भने, सबैभन्दा बहुमूल्य ज्ञान। अनि यसको अद्भुत पक्ष यो हो: यो गाह्रो छैन। यो आनन्ददायी छ, र जोसुकैले यसलाई अभ्यास गर्न सक्छ।"
+     }
+    },
+    {
+     "img": "c9-p2.jpg",
+     "alt": "A huge calm blue sky holds a strong wind blowing everywhere, with swirling wind lines, kites, birds, racing clouds and spinning leaves, above a small village.",
+     "text": {
+      "en": "Think of the wind, Krishna said. It blows everywhere, fast and strong, yet it always moves inside the wide, calm sky. In the same way, every living being moves and lives inside me. I hold you all, like the sky holds the wind.",
+      "mr": "वाऱ्याचा विचार कर, कृष्ण म्हणाला. तो सगळीकडे वेगाने, जोराने वाहतो, तरी तो नेहमी विशाल, शांत आकाशातच फिरत असतो. तसेच, प्रत्येक जीव माझ्यातच हालचाल करतो आणि जगतो. आकाश वाऱ्याला धरते, तसा मी तुम्हा सगळ्यांना धरतो.",
+      "gu": "પવનનો વિચાર કર, કૃષ્ણે કહ્યું. તે બધે ઝડપથી, જોરથી ફૂંકાય છે, છતાં તે હંમેશાં વિશાળ, શાંત આકાશમાં જ ફરે છે. એ જ રીતે, દરેક જીવ મારામાં જ હાલે છે અને જીવે છે. આકાશ પવનને ધરે, તેમ હું તમને બધાંને ધરું છું.",
+      "ne": "हावाबारे सोच, कृष्णले भने। यो जताततै छिटो र बलियोसँग चल्छ, तैपनि यो सधैँ फराकिलो, शान्त आकाशभित्रै चल्छ। त्यसै गरी, हरेक प्राणी ममै चल्छ र बाँच्छ। आकाशले हावालाई धानेझैँ म तिमीहरू सबैलाई धान्छु।"
+     }
+    },
+    {
+     "img": "c9-p3.jpg",
+     "alt": "A barefoot boy in a patched shirt gently places a single green leaf on the step of a small village shrine with both hands, eyes closed and smiling shyly, the leaf softly glowing.",
+     "text": {
+      "en": "Then Krishna said something very kind. If someone offers me even a single leaf with love, he said, I gladly accept it. A poor boy with nothing else to give can place one leaf, and it is enough.",
+      "mr": "मग कृष्ण एक फार प्रेमळ गोष्ट म्हणाला. कुणी प्रेमाने मला एक पान जरी अर्पण केले, तो म्हणाला, तरी मी ते आनंदाने स्वीकारतो. दुसरे काहीच देण्यासारखे नसलेला एखादा गरीब मुलगा एक पान ठेवू शकतो, आणि ते पुरेसे असते.",
+      "gu": "પછી કૃષ્ણે એક બહુ પ્રેમાળ વાત કહી. કોઈ પ્રેમથી મને એક પાન પણ અર્પણ કરે, તેમણે કહ્યું, તો હું તે આનંદથી સ્વીકારું છું. બીજું કંઈ આપવાનું ન હોય એવો કોઈ ગરીબ છોકરો એક પાન મૂકી શકે, અને તે પૂરતું છે.",
+      "ne": "त्यसपछि कृष्णले एउटा धेरै मायालु कुरा भने। कसैले मायाले मलाई एउटा पात मात्र चढाए पनि, उनले भने, म त्यसलाई खुसीसाथ स्वीकार्छु। अरू केही दिन नभएको गरिब केटाले एउटा पात राख्न सक्छ, र त्यो पुग्छ।"
+     }
+    },
+    {
+     "img": "c9-p4.jpg",
+     "alt": "A little girl places a small yellow wild flower beside a lamp at a home shrine with marigolds, beaming with joy, while her mother smiles behind her.",
+     "text": {
+      "en": "Or a flower, Krishna said. A little girl can pick one wild flower by the road and place it with joy. To me it is as precious as a whole garden, because of the love in her heart.",
+      "mr": "किंवा एक फूल, कृष्ण म्हणाला. एखादी छोटी मुलगी रस्त्याकडेचे एक रानफूल तोडून आनंदाने ठेवू शकते. तिच्या मनातल्या प्रेमामुळे, माझ्यासाठी ते एका संपूर्ण बागेइतकेच मौल्यवान असते.",
+      "gu": "કે એક ફૂલ, કૃષ્ણે કહ્યું. એક નાની છોકરી રસ્તાકિનારેથી એક જંગલી ફૂલ તોડીને આનંદથી મૂકી શકે. તેના હૃદયના પ્રેમને લીધે, મારા માટે તે આખા બગીચા જેટલું કીમતી છે.",
+      "ne": "वा एउटा फूल, कृष्णले भने। एउटी सानी केटीले बाटोछेउको एउटा जङ्गली फूल टिपेर खुसीसाथ राख्न सक्छे। उसको मनको मायाले गर्दा मेरा लागि त्यो पूरै बगैँचाजत्तिकै बहुमूल्य हुन्छ।"
+     }
+    },
+    {
+     "img": "c9-p5.jpg",
+     "alt": "Outside her hut among trees by a river, a kind old forest woman with white hair offers a small leaf-basket of ripe wild berries with both hands toward a soft golden light.",
+     "text": {
+      "en": "Or a fruit, Krishna said. Long ago an old forest woman named Shabari waited years for Rama, and offered him simple wild berries, tasting each one first to be sure it was sweet. That humble gift of love became one of the most loved stories of all.",
+      "mr": "किंवा एक फळ, कृष्ण म्हणाला. फार पूर्वी शबरी नावाच्या एका वृद्ध वनवासी स्त्रीने वर्षानुवर्षे रामाची वाट पाहिली, आणि प्रत्येक बोर गोड आहे ना हे आधी चाखून त्याला साधी रानबोरे अर्पण केली. प्रेमाची ती साधी भेट सगळ्यात आवडत्या कथांपैकी एक बनली.",
+      "gu": "કે એક ફળ, કૃષ્ણે કહ્યું. ઘણા સમય પહેલાં શબરી નામની એક વૃદ્ધ વનવાસી સ્ત્રીએ વર્ષો સુધી રામની રાહ જોઈ, અને દરેક બોર મીઠું છે કે નહીં તે પહેલાં ચાખીને તેમને સાદાં જંગલી બોર અર્પણ કર્યાં. પ્રેમની એ સાદી ભેટ સૌથી વહાલી વાર્તાઓમાંની એક બની.",
+      "ne": "वा एउटा फल, कृष्णले भने। धेरै पहिले शबरी नामकी एक वृद्ध वनवासी आमाले वर्षौँसम्म रामको बाटो हेरिन्, र हरेक बयर गुलियो छ कि छैन भनेर पहिले चाखेर उनलाई साधारण जङ्गली बयर चढाइन्। मायाको त्यो सानो उपहार सबैभन्दा मन पराइने कथामध्ये एक बन्यो।"
+     }
+    },
+    {
+     "img": "c9-p6.jpg",
+     "alt": "A boy carefully carries a small brass cup of water and gently pours it at the root of a sacred tulsi plant in a courtyard, his face full of quiet devotion.",
+     "text": {
+      "en": "Or even just water, Krishna said. A child who carefully carries a little cup of water to pour at the root of the tulsi plant is making an offering just as dear as any other.",
+      "mr": "किंवा नुसते पाणीसुद्धा, कृष्ण म्हणाला. तुळशीच्या मुळाशी घालण्यासाठी काळजीपूर्वक एक छोटा पेला पाणी वाहून नेणारे मूलही इतर कोणत्याही अर्पणाइतकेच प्रिय अर्पण करत असते.",
+      "gu": "કે ફક્ત પાણી પણ, કૃષ્ણે કહ્યું. તુલસીના મૂળમાં રેડવા કાળજીથી એક નાનો પ્યાલો પાણી લઈ જતું બાળક પણ બીજા કોઈ પણ અર્પણ જેટલું જ વહાલું અર્પણ કરે છે.",
+      "ne": "वा केवल पानी पनि, कृष्णले भने। तुलसीको फेदमा हाल्न ध्यान दिएर सानो कचौरा पानी बोक्ने बच्चाले पनि अरू कुनै पनि अर्पणजत्तिकै प्यारो अर्पण गरिरहेको हुन्छ।"
+     }
+    },
+    {
+     "img": "c9-p7.jpg",
+     "alt": "At temple steps, a rich merchant in silk places a big gold plate of sweets while a small barefoot girl places one tiny flower with closed eyes, and a warmer golden glow shines around her flower.",
+     "text": {
+      "en": "It is not the size of the gift that matters, Krishna said, but the love in it. A shining plate of sweets and a tiny flower are both welcome, but what makes any gift glow is the heart of the one who gives it.",
+      "mr": "महत्त्वाचा भेटीचा आकार नाही, कृष्ण म्हणाला, तर त्यातले प्रेम. मिठाईचे चकचकीत ताट आणि एक छोटेसे फूल, दोन्हींचे स्वागत आहे, पण कोणतीही भेट उजळते ती देणाऱ्याच्या मनामुळे.",
+      "gu": "મહત્ત્વ ભેટના કદનું નથી, કૃષ્ણે કહ્યું, પણ તેમાંના પ્રેમનું છે. મીઠાઈનો ચળકતો થાળ અને એક નાનું ફૂલ, બંનેનું સ્વાગત છે, પણ કોઈ પણ ભેટને ઝળહળતી બનાવે છે આપનારનું હૃદય.",
+      "ne": "महत्त्वपूर्ण उपहारको आकार होइन, कृष्णले भने, त्यसमा भएको माया हो। मिठाईको चम्किलो थाल र एउटा सानो फूल, दुवैलाई स्वागत छ, तर कुनै पनि उपहारलाई चम्काउने दिनेको मन नै हो।"
+     }
+    },
+    {
+     "img": "c9-p8.jpg",
+     "alt": "Many kinds of people walk together along a path toward a warm golden light on a hill: a farmer, a washerwoman, a rich lady, a shoe-mender, a scholar, a mother with a baby, an old man and children.",
+     "text": {
+      "en": "And anyone can come to me, Krishna said, whoever they are: rich or poor, man or woman, learned or simple, whatever work they do, even someone who has made big mistakes but now turns toward goodness. No one is turned away.",
+      "mr": "आणि कोणीही माझ्याकडे येऊ शकतो, कृष्ण म्हणाला, तो कोणीही असो: श्रीमंत असो वा गरीब, पुरुष असो वा स्त्री, विद्वान असो वा साधा, तो कोणतेही काम करो, अगदी ज्याच्याकडून मोठ्या चुका झाल्या पण जो आता चांगुलपणाकडे वळला आहे असासुद्धा. कुणालाही परत पाठवले जात नाही.",
+      "gu": "અને કોઈ પણ મારી પાસે આવી શકે છે, કૃષ્ણે કહ્યું, તે ગમે તે હોય: અમીર હોય કે ગરીબ, પુરુષ હોય કે સ્ત્રી, વિદ્વાન હોય કે સાદો, ગમે તે કામ કરતો હોય, જેનાથી મોટી ભૂલો થઈ હોય પણ હવે સારપ તરફ વળ્યો હોય એવો પણ. કોઈને પાછો મોકલાતો નથી.",
+      "ne": "अनि जोसुकै मकहाँ आउन सक्छ, कृष्णले भने, ऊ जोसुकै होस्: धनी होस् वा गरिब, पुरुष होस् वा महिला, विद्वान् होस् वा साधारण, जुनसुकै काम गरोस्, ठूला गल्ती गरेर पनि अब भलाइतिर फर्केको किन नहोस्। कसैलाई फर्काइँदैन।"
+     }
+    },
+    {
+     "img": "c9-p9.jpg",
+     "alt": "In the golden chariot, blue Krishna holds out a single green leaf on his open palm toward Arjuna with a tender smile, and Arjuna looks at it with joy, palms joined.",
+     "text": {
+      "en": "Krishna held up a single green leaf and smiled. Whatever you do, whatever you eat, whatever you give, he said, do it as a gift to me. Then your whole life becomes an offering of love.",
+      "mr": "कृष्णाने एक हिरवे पान हातात धरले आणि हसला. तू जे करतोस, जे खातोस, जे देतोस, तो म्हणाला, ते मला भेट म्हणून कर. मग तुझे संपूर्ण आयुष्य प्रेमाचे अर्पण बनते.",
+      "gu": "કૃષ્ણે એક લીલું પાન હાથમાં લીધું અને હસ્યા. તું જે કરે, જે ખાય, જે આપે, તેમણે કહ્યું, તે મને ભેટ તરીકે કર. પછી તારું આખું જીવન પ્રેમનું અર્પણ બની જાય છે.",
+      "ne": "कृष्णले एउटा हरियो पात हातमा लिएर मुस्कुराए। तिमी जे गर्छौ, जे खान्छौ, जे दिन्छौ, उनले भने, त्यो मलाई उपहारका रूपमा गर। अनि तिम्रो पूरै जीवन मायाको अर्पण बन्छ।"
+     }
+    },
+    {
+     "img": "c9-p10.jpg",
+     "alt": "Today in a living room, a girl shyly gives her grandmother a handmade card with a drawing of flowers and a heart, and the grandmother's eyes shine with joy as she hugs her.",
+     "text": {
+      "en": "Today: think about a gift you made yourself, like a drawing or a card. It did not cost much, but the person who got it felt very loved. That is what Krishna meant: a small gift given with a big heart is the best gift of all.",
+      "mr": "आज: तू स्वतः बनवलेल्या एखाद्या भेटीचा विचार कर, जसे चित्र किंवा शुभेच्छापत्र. त्याला फारसा खर्च आला नाही, पण ज्याला ते मिळाले त्याला खूप प्रेम वाटले. कृष्णाला हेच म्हणायचे होते: मोठ्या मनाने दिलेली छोटी भेट ही सगळ्यात सुंदर भेट असते.",
+      "gu": "આજે: તેં જાતે બનાવેલી કોઈ ભેટનો વિચાર કર, જેમ કે ચિત્ર કે કાર્ડ. તેનો ખાસ ખર્ચ નહોતો, પણ જેને તે મળ્યું તેને ખૂબ પ્રેમ અનુભવાયો. કૃષ્ણ આ જ કહેવા માગતા હતા: મોટા હૃદયથી આપેલી નાની ભેટ સૌથી સુંદર ભેટ છે.",
+      "ne": "आज: तिमीले आफैँ बनाएको कुनै उपहारबारे सोच, जस्तै चित्र वा कार्ड। त्यसमा खासै खर्च लागेन, तर पाउनेलाई धेरै माया महसुस भयो। कृष्णले भन्न खोजेको यही हो: ठूलो मनले दिएको सानो उपहार नै सबैभन्दा राम्रो उपहार हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "God does not need big or costly gifts. A leaf, a flower, a fruit or a little water offered with love is enough. What matters is the love in your heart, and everyone, whoever they are, is welcome.",
+    "mr": "देवाला मोठ्या किंवा महागड्या भेटींची गरज नसते. प्रेमाने अर्पण केलेले एक पान, एक फूल, एक फळ किंवा थोडे पाणी पुरेसे असते. महत्त्वाचे असते तुझ्या मनातले प्रेम, आणि कोणीही असो, प्रत्येकाचे स्वागत आहे.",
+    "gu": "ઈશ્વરને મોટી કે મોંઘી ભેટોની જરૂર નથી. પ્રેમથી અર્પણ કરેલું એક પાન, એક ફૂલ, એક ફળ કે થોડું પાણી પૂરતું છે. મહત્ત્વનો છે તારા હૃદયનો પ્રેમ, અને કોઈ પણ હોય, દરેકનું સ્વાગત છે.",
+    "ne": "ईश्वरलाई ठूला वा महँगा उपहार चाहिँदैन। मायाले चढाएको एउटा पात, एउटा फूल, एउटा फल वा थोरै पानी पुग्छ। महत्त्वपूर्ण तिम्रो मनको माया हो, र जोसुकै होस्, सबैलाई स्वागत छ।"
+   },
+   "wonder": {
+    "en": "What small gift could you give someone this week, made or done with love?",
+    "mr": "या आठवड्यात तू प्रेमाने बनवलेली किंवा केलेली कोणती छोटी भेट कुणाला देऊ शकशील?",
+    "gu": "આ અઠવાડિયે તું પ્રેમથી બનાવેલી કે કરેલી કઈ નાની ભેટ કોઈને આપી શકે?",
+    "ne": "यो हप्ता तिमी मायाले बनाएको वा गरेको कुन सानो उपहार कसैलाई दिन सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 10: Sparks of Wonder",
+    "mr": "अध्याय १०: आश्चर्याच्या ठिणग्या",
+    "gu": "અધ્યાય ૧૦: અજાયબીના તણખા",
+    "ne": "अध्याय १०: अचम्मका झिल्काहरू"
+   },
+   "pages": [
+    {
+     "img": "c10-p1.jpg",
+     "alt": "In the golden chariot with white horses, Arjuna shades his eyes and looks all around as if searching the world, and blue Krishna smiles and sweeps his arm toward distant mountains and a river.",
+     "text": {
+      "en": "Arjuna asked, Krishna, you are everywhere, but how can I see you? Where should I look? Krishna smiled. I will show you some of the places where my glory shines brightest, he said.",
+      "mr": "अर्जुनाने विचारले, कृष्णा, तू सगळीकडे आहेस, पण मी तुला कसे पाहू? मी कुठे शोधू? कृष्ण हसला. माझे वैभव जिथे सगळ्यात तेजस्वीपणे चमकते, अशी काही ठिकाणे मी तुला दाखवतो, तो म्हणाला.",
+      "gu": "અર્જુને પૂછ્યું, કૃષ્ણ, તમે બધે છો, પણ હું તમને કેવી રીતે જોઉં? હું ક્યાં શોધું? કૃષ્ણ હસ્યા. મારો મહિમા જ્યાં સૌથી વધુ ઝળહળે છે, એવી કેટલીક જગ્યાઓ હું તને બતાવું, તેમણે કહ્યું.",
+      "ne": "अर्जुनले सोधे, कृष्ण, तपाईं जताततै हुनुहुन्छ, तर म तपाईंलाई कसरी देखूँ? म कहाँ खोजूँ? कृष्ण मुस्कुराए। मेरो महिमा जहाँ सबैभन्दा चम्किलो छ, त्यस्ता केही ठाउँ म तिमीलाई देखाउँछु, उनले भने।"
+     }
+    },
+    {
+     "img": "c10-p2.jpg",
+     "alt": "The great Himalaya mountains: tall snowy peaks glowing pink and gold in the morning sun, with pine forests, a small hill village and a soaring eagle.",
+     "text": {
+      "en": "Among all the mountains, Krishna said, I am the Himalaya, tall and snowy, steady and strong. When you see great mountains standing calm for thousands of years, think of me.",
+      "mr": "सगळ्या पर्वतांमध्ये, कृष्ण म्हणाला, मी हिमालय आहे, उंच आणि बर्फाच्छादित, स्थिर आणि बलवान. हजारो वर्षे शांत उभे असलेले महान पर्वत पाहशील, तेव्हा माझी आठवण कर.",
+      "gu": "બધા પર્વતોમાં, કૃષ્ણે કહ્યું, હું હિમાલય છું, ઊંચો અને બરફથી ઢંકાયેલો, સ્થિર અને બળવાન. હજારો વર્ષથી શાંત ઊભેલા મહાન પર્વતો જુએ, ત્યારે મને યાદ કરજે.",
+      "ne": "सबै पर्वतमध्ये, कृष्णले भने, म हिमालय हुँ, अग्लो र हिउँले ढाकिएको, स्थिर र बलियो। हजारौँ वर्षदेखि शान्त उभिएका महान् पर्वत देख्दा मलाई सम्झ।"
+     }
+    },
+    {
+     "img": "c10-p3.jpg",
+     "alt": "The wide, gentle river Ganga at sunrise flows past stone steps where people float small leaf boats with tiny lamps and flowers, as a wooden boat glides by.",
+     "text": {
+      "en": "Among rivers, I am the Ganga, Krishna said, flowing wide and gentle across the land, bringing water to fields and comfort to millions of people who come to her banks.",
+      "mr": "नद्यांमध्ये मी गंगा आहे, कृष्ण म्हणाला, जमिनीवरून विशाल आणि सौम्यपणे वाहणारी, शेतांना पाणी आणि तिच्या काठावर येणाऱ्या लाखो लोकांना दिलासा देणारी.",
+      "gu": "નદીઓમાં હું ગંગા છું, કૃષ્ણે કહ્યું, ધરતી પર વિશાળ અને સૌમ્ય રીતે વહેતી, ખેતરોને પાણી અને તેના કિનારે આવતા લાખો લોકોને શાતા આપતી.",
+      "ne": "नदीहरूमध्ये म गङ्गा हुँ, कृष्णले भने, धरतीमा फराकिलो र कोमल भएर बग्ने, खेतलाई पानी र आफ्नो किनारमा आउने लाखौँ मानिसलाई सान्त्वना दिने।"
+     }
+    },
+    {
+     "img": "c10-p4.jpg",
+     "alt": "A huge ancient peepal tree with heart-shaped leaves stands in a village square with a stone platform around it, as villagers rest in its shade, children play and birds and squirrels live in its branches.",
+     "text": {
+      "en": "Among trees, I am the peepal, Krishna said, the great tree with heart-shaped leaves that dance in the breeze. It gives shade to tired people, homes to birds and squirrels, and a place for the village to gather.",
+      "mr": "झाडांमध्ये मी पिंपळ आहे, कृष्ण म्हणाला, वाऱ्यावर नाचणाऱ्या हृदयाच्या आकाराच्या पानांचे मोठे झाड. ते थकलेल्यांना सावली देते, पक्ष्यांना आणि खारींना घर देते, आणि गावाला एकत्र जमायला जागा देते.",
+      "gu": "વૃક્ષોમાં હું પીપળો છું, કૃષ્ણે કહ્યું, પવનમાં નાચતાં હૃદય આકારનાં પાનવાળું મોટું વૃક્ષ. તે થાકેલાને છાંયો આપે છે, પંખીઓ અને ખિસકોલીઓને ઘર આપે છે, અને ગામને ભેગા થવાની જગ્યા આપે છે.",
+      "ne": "रूखहरूमध्ये म पिपल हुँ, कृष्णले भने, हावामा नाच्ने मुटुआकारका पात भएको ठूलो रूख। यसले थाकेकालाई छहारी दिन्छ, चरा र लोखर्केलाई घर दिन्छ, र गाउँलाई भेला हुने ठाउँ दिन्छ।"
+     }
+    },
+    {
+     "img": "c10-p5.jpg",
+     "alt": "Spring in the countryside: blossoming trees, bright yellow mustard fields, mango flowers, butterflies and bees, a cuckoo on a branch and children running through a flowery meadow.",
+     "text": {
+      "en": "Among the seasons, I am spring, Krishna said, when flowers burst open, birds sing, the fields turn bright yellow and everything feels new again. Whenever the world feels fresh and full of life, I am there.",
+      "mr": "ऋतूंमध्ये मी वसंत आहे, कृष्ण म्हणाला, जेव्हा फुले उमलतात, पक्षी गातात, शेते पिवळीधमक होतात, आणि सगळे पुन्हा नवे वाटू लागते. जेव्हा जेव्हा जग ताजे आणि चैतन्याने भरलेले वाटते, तिथे मी असतो.",
+      "gu": "ઋતુઓમાં હું વસંત છું, કૃષ્ણે કહ્યું, જ્યારે ફૂલો ખીલે છે, પંખીઓ ગાય છે, ખેતરો પીળાંચટ્ટાક થાય છે, અને બધું ફરી નવું લાગે છે. જ્યારે જ્યારે જગત તાજું અને જીવનથી ભરેલું લાગે, ત્યાં હું હોઉં છું.",
+      "ne": "ऋतुहरूमध्ये म वसन्त हुँ, कृष्णले भने, जब फूल फुल्छन्, चरा गाउँछन्, खेत पहेँलपुर हुन्छन्, र सबै फेरि नयाँ लाग्छ। जब जब संसार ताजा र जीवनले भरिएको लाग्छ, म त्यहाँ हुन्छु।"
+     }
+    },
+    {
+     "img": "c10-p6.jpg",
+     "alt": "A majestic, gentle lion with a golden mane rests calmly on a sunny rock in the grassland while a great eagle with wide wings soars across the blue sky.",
+     "text": {
+      "en": "Among animals, I am the lion, Krishna said, noble and brave. Among birds, I am the great eagle, soaring high. When you see an animal that makes you go wow, think of me.",
+      "mr": "प्राण्यांमध्ये मी सिंह आहे, कृष्ण म्हणाला, उदात्त आणि शूर. पक्ष्यांमध्ये मी उंच भरारी घेणारा गरुड आहे. ज्याला पाहून तुझ्या तोंडून वा! निघते असा प्राणी पाहशील, तेव्हा माझी आठवण कर.",
+      "gu": "પ્રાણીઓમાં હું સિંહ છું, કૃષ્ણે કહ્યું, ઉમદા અને બહાદુર. પંખીઓમાં હું ઊંચે ઊડતો ગરુડ છું. જેને જોઈને તારા મોઢેથી વાહ! નીકળે એવું પ્રાણી જુએ, ત્યારે મને યાદ કરજે.",
+      "ne": "जनावरहरूमध्ये म सिंह हुँ, कृष्णले भने, महान् र बहादुर। चराहरूमध्ये म अग्लो उड्ने गरुड हुँ। जसलाई देखेर तिम्रो मुखबाट वाह! निस्कन्छ, त्यस्तो जनावर देख्दा मलाई सम्झ।"
+     }
+    },
+    {
+     "img": "c10-p7.jpg",
+     "alt": "A vast blue ocean stretches to the horizon with a brilliant golden sun rising over it, its light making a shining path across the waves, as dolphins leap and a boat sails far away.",
+     "text": {
+      "en": "Among all bodies of water, I am the ocean, Krishna said, deep and wide. Among lights, I am the shining sun. The biggest, brightest, most beautiful things all carry a spark of me.",
+      "mr": "सगळ्या जलाशयांमध्ये मी समुद्र आहे, कृष्ण म्हणाला, खोल आणि विशाल. प्रकाशांमध्ये मी तेजस्वी सूर्य आहे. सगळ्यात मोठ्या, तेजस्वी, सुंदर गोष्टींमध्ये माझी एक ठिणगी असते.",
+      "gu": "બધાં જળાશયોમાં હું સમુદ્ર છું, કૃષ્ણે કહ્યું, ઊંડો અને વિશાળ. પ્રકાશોમાં હું ઝળહળતો સૂર્ય છું. સૌથી મોટી, તેજસ્વી, સુંદર વસ્તુઓમાં મારો એક તણખો હોય છે.",
+      "ne": "सबै जलाशयमध्ये म समुद्र हुँ, कृष्णले भने, गहिरो र फराकिलो। उज्यालाहरूमध्ये म चम्किलो सूर्य हुँ। सबैभन्दा ठूला, चम्किला, सुन्दर कुरामा मेरो एउटा झिल्को हुन्छ।"
+     }
+    },
+    {
+     "img": "c10-p8.jpg",
+     "alt": "On a rainy town street, a teenager helps an old man cross the road, a girl shares her umbrella and a shopkeeper gives a banana to a hungry child, each kind act glowing softly.",
+     "text": {
+      "en": "And in people, Krishna said, I am the goodness of the good, the kindness of the kind and the honesty of the honest. When someone helps an old man across the road or shares an umbrella in the rain, that kindness is a spark of me.",
+      "mr": "आणि माणसांमध्ये, कृष्ण म्हणाला, मी सज्जनांचा चांगुलपणा, दयाळूंची दया आणि प्रामाणिकांचा प्रामाणिकपणा आहे. कुणी आजोबांना रस्ता ओलांडायला मदत करतो किंवा पावसात छत्री वाटून घेतो, तेव्हा ती दया म्हणजे माझी एक ठिणगी असते.",
+      "gu": "અને માણસોમાં, કૃષ્ણે કહ્યું, હું સજ્જનોની સારપ, દયાળુઓની દયા અને પ્રામાણિકોની પ્રામાણિકતા છું. કોઈ દાદાને રસ્તો ઓળંગવામાં મદદ કરે કે વરસાદમાં છત્રી વહેંચે, ત્યારે એ દયા મારો એક તણખો છે.",
+      "ne": "अनि मानिसहरूमा, कृष्णले भने, म असलको भलाइ, दयालुको दया र इमानदारको इमानदारी हुँ। कसैले हजुरबुबालाई बाटो काट्न सघाउँदा वा पानीमा छाता बाँड्दा, त्यो दया मेरो एउटा झिल्को हो।"
+     }
+    },
+    {
+     "img": "c10-p9.jpg",
+     "alt": "In the evening the sky above the golden chariot is full of countless tiny golden sparks like fireflies and stars, as blue Krishna opens his hands toward them and Arjuna gazes up in delighted wonder.",
+     "text": {
+      "en": "These are only a few, Krishna said, laughing softly. My glories have no end. Whenever you see something beautiful, strong, kind or wonderful, know that it is a tiny spark of my splendour.",
+      "mr": "ही तर फक्त थोडीशी आहेत, कृष्ण हळूच हसत म्हणाला. माझ्या विभूतींना अंत नाही. जेव्हा जेव्हा तुला काही सुंदर, बलवान, दयाळू किंवा अद्भुत दिसेल, तेव्हा ती माझ्या तेजाची एक छोटीशी ठिणगी आहे हे जाण.",
+      "gu": "આ તો ફક્ત થોડાં જ છે, કૃષ્ણ ધીમેથી હસતાં બોલ્યા. મારી વિભૂતિઓનો અંત નથી. જ્યારે જ્યારે તને કંઈ સુંદર, બળવાન, દયાળુ કે અદ્ભુત દેખાય, ત્યારે તે મારા તેજનો એક નાનકડો તણખો છે એમ જાણજે.",
+      "ne": "यी त थोरै मात्र हुन्, कृष्ण बिस्तारै हाँस्दै बोले। मेरा विभूतिको अन्त छैन। जब जब तिमी केही सुन्दर, बलियो, दयालु वा अद्भुत देख्छौ, त्यो मेरो तेजको एउटा सानो झिल्को हो भनेर जान।"
+     }
+    },
+    {
+     "img": "c10-p10.jpg",
+     "alt": "Today on a nature walk in a park, a boy looks at a red ladybird through a magnifying glass with an amazed face, while his friend points at a rainbow butterfly and their teacher smiles.",
+     "text": {
+      "en": "Today: you can go on a wonder walk. Look closely at a ladybird, a butterfly, a tall tree, a sunset or a friend's kind act. Each time you feel amazed, you may be seeing a little spark of something wonderful.",
+      "mr": "आज: तू एक आश्चर्यफेरी करू शकतोस. एखादा लेडीबर्ड, फुलपाखरू, उंच झाड, सूर्यास्त किंवा मित्राचे दयाळू कृत्य नीट पाहा. प्रत्येक वेळी तुला आश्चर्य वाटेल, तेव्हा तू कदाचित एखाद्या अद्भुत गोष्टीची छोटी ठिणगी पाहत असशील.",
+      "gu": "આજે: તું એક અજાયબી-ફેરી કરી શકે. કોઈ લેડીબર્ડ, પતંગિયું, ઊંચું ઝાડ, સૂર્યાસ્ત કે મિત્રનું દયાળુ કામ ધ્યાનથી જો. દરેક વખતે તને અચરજ થાય, ત્યારે કદાચ તું કોઈ અદ્ભુત વસ્તુનો નાનો તણખો જોતો હોઈશ.",
+      "ne": "आज: तिमी एउटा अचम्म-यात्रा गर्न सक्छौ। लेडीबर्ड, पुतली, अग्लो रूख, सूर्यास्त वा साथीको दयालु काम ध्यान दिएर हेर। हरेक पटक अचम्म लाग्दा, सायद तिमी कुनै अद्भुत कुराको सानो झिल्को देखिरहेका हुन्छौ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Wherever you see something great or beautiful, like tall mountains, a flowing river, a shady tree, a spring morning or a kind act, you can see a spark of God. The world is full of wonders if you look.",
+    "mr": "जिथे जिथे तुला काही महान किंवा सुंदर दिसते, जसे उंच पर्वत, वाहती नदी, सावली देणारे झाड, वसंतातली सकाळ किंवा एखादे दयाळू कृत्य, तिथे तू देवाची एक ठिणगी पाहू शकतोस. नीट पाहिलेस तर जग अद्भुत गोष्टींनी भरलेले आहे.",
+    "gu": "જ્યાં જ્યાં તને કંઈ મહાન કે સુંદર દેખાય, જેમ કે ઊંચા પર્વતો, વહેતી નદી, છાંયો આપતું વૃક્ષ, વસંતની સવાર કે કોઈ દયાળુ કામ, ત્યાં તું ઈશ્વરનો એક તણખો જોઈ શકે. ધ્યાનથી જો તો જગત અજાયબીઓથી ભરેલું છે.",
+    "ne": "जहाँ जहाँ तिमी केही महान् वा सुन्दर देख्छौ, जस्तै अग्ला पहाड, बग्दो नदी, छहारी दिने रूख, वसन्तको बिहान वा कुनै दयालु काम, त्यहाँ तिमी ईश्वरको एउटा झिल्को देख्न सक्छौ। ध्यान दिएर हेर्‍यौ भने संसार अचम्मले भरिएको छ।"
+   },
+   "wonder": {
+    "en": "What is the most amazing thing you have ever seen in nature?",
+    "mr": "निसर्गात तू पाहिलेली सगळ्यात अद्भुत गोष्ट कोणती?",
+    "gu": "કુદરતમાં તેં જોયેલી સૌથી અદ્ભુત વસ્તુ કઈ છે?",
+    "ne": "प्रकृतिमा तिमीले देखेको सबैभन्दा अद्भुत कुरा के हो?"
+   }
   }
  ],
  "complete": false
