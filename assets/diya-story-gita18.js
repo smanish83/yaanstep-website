@@ -1473,6 +1473,250 @@
     "gu": "કંઈ પાછું ન માગતાં તું આજે કઈ દયાળુ વાત કરી શકે?",
     "ne": "केही फिर्ता नखोजी तिमीले आज कुन दयालु काम गर्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 13: The Field and the Knower",
+    "mr": "अध्याय १३: क्षेत्र आणि क्षेत्रज्ञ",
+    "gu": "અધ્યાય ૧૩: ક્ષેત્ર અને ક્ષેત્રજ્ઞ",
+    "ne": "अध्याय १३: क्षेत्र र क्षेत्रज्ञ"
+   },
+   "pages": [
+    {
+     "img": "c13-p1.jpg",
+     "alt": "The golden chariot with white horses stands beside a green farm field of young plants by a river; Krishna points to the field and Arjuna looks at it, curious.",
+     "text": {
+      "en": "Krishna pointed to a green field beside the river. Look, Arjuna, he said. Your body is like this field. Things grow in it, change in it and are cared for in it.",
+      "mr": "कृष्णाने नदीकाठच्या हिरव्या शेताकडे बोट दाखवलं. बघ अर्जुना, तो म्हणाला. तुझं शरीर या शेतासारखं आहे. त्यात गोष्टी उगवतात, बदलतात आणि त्याची निगा राखली जाते.",
+      "gu": "કૃષ્ણે નદીકિનારાના લીલા ખેતર તરફ આંગળી ચીંધી. જો અર્જુન, તેમણે કહ્યું. તારું શરીર આ ખેતર જેવું છે. તેમાં વસ્તુઓ ઊગે છે, બદલાય છે અને તેની સંભાળ લેવાય છે.",
+      "ne": "कृष्णले नदी किनारको हरियो खेततिर औँल्याए। हेर अर्जुन, उनले भने। तिम्रो शरीर यो खेतजस्तै हो। यसमा कुराहरू उम्रन्छन्, बदलिन्छन् र यसको स्याहार गरिन्छ।"
+     }
+    },
+    {
+     "img": "c13-p2.jpg",
+     "alt": "A village farmer in a white kurta and turban stands at the edge of his green field at sunrise, watching kindly over the rows of young plants.",
+     "text": {
+      "en": "And who knows the field? The farmer does, Krishna said. He watches it, cares for it and knows every row. In the same way, the real you is the one who knows your body, like this farmer knows his field.",
+      "mr": "आणि शेत कोण जाणतो? शेतकरी, कृष्ण म्हणाला. तो शेताकडे लक्ष ठेवतो, त्याची काळजी घेतो आणि प्रत्येक ओळ जाणतो. तसंच, खरा तू म्हणजे तुझं शरीर जाणणारा, जसा हा शेतकरी आपलं शेत जाणतो.",
+      "gu": "અને ખેતરને કોણ જાણે છે? ખેડૂત, કૃષ્ણે કહ્યું. તે ખેતર પર નજર રાખે છે, તેની સંભાળ લે છે અને દરેક હરોળ જાણે છે. એ જ રીતે, સાચો તું એ છે જે તારું શરીર જાણે છે, જેમ આ ખેડૂત પોતાનું ખેતર જાણે છે.",
+      "ne": "अनि खेतलाई कसले चिन्छ? किसानले, कृष्णले भने। उसले खेत हेर्छ, स्याहार्छ र हरेक लहर चिन्छ। त्यसरी नै, साँचो तिमी त्यो हौ जसले तिम्रो शरीर चिन्छ, जसरी यो किसानले आफ्नो खेत चिन्छ।"
+     }
+    },
+    {
+     "img": "c13-p3.jpg",
+     "alt": "A girl kneels at the edge of a very still pond with lotus leaves and reeds, looking at her calm reflection with a curious, thoughtful smile.",
+     "text": {
+      "en": "Your body grows taller. Your hair grows longer. Your face changes over the years. But the one inside who notices all this, the one who says I am here, stays the same.",
+      "mr": "तुझं शरीर उंच होतं. केस वाढतात. वर्षानुवर्षं चेहरा बदलतो. पण हे सगळं पाहणारा, मी इथे आहे असं म्हणणारा आतला तू, तसाच राहतो.",
+      "gu": "તારું શરીર ઊંચું થાય છે. વાળ લાંબા થાય છે. વર્ષો સાથે ચહેરો બદલાય છે. પણ આ બધું જોનાર, હું અહીં છું એમ કહેનાર અંદરનો તું, એવો ને એવો રહે છે.",
+      "ne": "तिम्रो शरीर अग्लो हुन्छ। कपाल लामो हुन्छ। वर्षौंसँगै अनुहार बदलिन्छ। तर यो सबै याद गर्ने, म यहाँ छु भन्ने भित्रको तिमी, उस्तै रहन्छ।"
+     }
+    },
+    {
+     "img": "c13-p4.jpg",
+     "alt": "A boy sits cross-legged on his bed in lamplight, eyes closed, a hand on his chest, taking a slow deep breath as a small calm smile begins.",
+     "text": {
+      "en": "Feelings come and go too, like clouds. Sometimes you feel angry, sometimes sad, sometimes silly. You are not the cloud. You are the one who can notice it, breathe, and let it pass.",
+      "mr": "भावनाही ढगांसारख्या येतात आणि जातात. कधी राग येतो, कधी वाईट वाटतं, कधी गंमत वाटते. तू ढग नाहीस. तू तो आहेस जो ते ओळखू शकतो, श्वास घेऊ शकतो आणि ते जाऊ देऊ शकतो.",
+      "gu": "લાગણીઓ પણ વાદળોની જેમ આવે છે અને જાય છે. ક્યારેક ગુસ્સો આવે, ક્યારેક દુઃખ થાય, ક્યારેક મજા આવે. તું વાદળ નથી. તું એ છે જે તેને ઓળખી શકે, શ્વાસ લઈ શકે અને તેને જવા દઈ શકે.",
+      "ne": "भावनाहरू पनि बादलजस्तै आउँछन् र जान्छन्। कहिले रिस उठ्छ, कहिले दुःख लाग्छ, कहिले रमाइलो लाग्छ। तिमी बादल होइनौ। तिमी त्यो हौ जसले यसलाई याद गर्न, सास फेर्न र जान दिन सक्छ।"
+     }
+    },
+    {
+     "img": "c13-p5.jpg",
+     "alt": "In a home courtyard, a boy who has won a small trophy bends to touch his white-haired grandfather's feet, and the grandfather smiles and blesses him.",
+     "text": {
+      "en": "Then Krishna told Arjuna what true knowing looks like. The first sign is humility, he said. Even when you do well, you stay humble and respect those older and wiser than you.",
+      "mr": "मग कृष्णाने अर्जुनाला खरं ज्ञान कसं दिसतं ते सांगितलं. पहिली खूण म्हणजे नम्रता, तो म्हणाला. चांगलं यश मिळालं तरी तू नम्र राहतोस आणि मोठ्यांचा, जाणकारांचा आदर करतोस.",
+      "gu": "પછી કૃષ્ણે અર્જુનને સાચું જ્ઞાન કેવું દેખાય તે કહ્યું. પહેલી નિશાની નમ્રતા છે, તેમણે કહ્યું. સારું કરો ત્યારે પણ તમે નમ્ર રહો છો અને વડીલો તથા જ્ઞાનીઓનો આદર કરો છો.",
+      "ne": "त्यसपछि कृष्णले अर्जुनलाई साँचो ज्ञान कस्तो देखिन्छ भनेर बताए। पहिलो चिन्ह नम्रता हो, उनले भने। राम्रो गर्दा पनि तिमी नम्र रहन्छौ र ठूला तथा ज्ञानीहरूलाई आदर गर्छौ।"
+     }
+    },
+    {
+     "img": "c13-p6.jpg",
+     "alt": "On a sunny balcony, a girl patiently waters a tiny green sprout in a clay pot, her chin on her hand as she waits and watches it, smiling.",
+     "text": {
+      "en": "The next sign is patience, Krishna said. A seed does not become a tree in one day. Those who truly know can wait, keep caring and trust that good things take time.",
+      "mr": "पुढची खूण म्हणजे संयम, कृष्ण म्हणाला. बी एका दिवसात झाड होत नाही. खरं जाणणारे वाट पाहू शकतात, काळजी घेत राहतात आणि चांगल्या गोष्टींना वेळ लागतो यावर विश्वास ठेवतात.",
+      "gu": "બીજી નિશાની ધીરજ છે, કૃષ્ણે કહ્યું. બીજ એક દિવસમાં ઝાડ બનતું નથી. સાચું જાણનારા રાહ જોઈ શકે છે, સંભાળ રાખતા રહે છે અને સારી વસ્તુઓને સમય લાગે છે એવો વિશ્વાસ રાખે છે.",
+      "ne": "अर्को चिन्ह धैर्य हो, कृष्णले भने। बीउ एकै दिनमा रूख बन्दैन। साँचो ज्ञानीहरू पर्खन सक्छन्, स्याहार गरिरहन्छन् र राम्रा कुरालाई समय लाग्छ भन्नेमा विश्वास गर्छन्।"
+     }
+    },
+    {
+     "img": "c13-p7.jpg",
+     "alt": "At a small village shop counter with baskets of fruit and vegetables, a boy holds out extra coins to the surprised, smiling old shopkeeper.",
+     "text": {
+      "en": "Another sign is honesty, Krishna said. When the shopkeeper gives back too much money by mistake, an honest heart returns it, even if no one would ever know.",
+      "mr": "आणखी एक खूण म्हणजे प्रामाणिकपणा, कृष्ण म्हणाला. दुकानदाराने चुकून जास्त पैसे परत दिले, तर प्रामाणिक मन ते परत करतं, कोणालाच कधी कळलं नसतं तरीही.",
+      "gu": "બીજી એક નિશાની પ્રામાણિકતા છે, કૃષ્ણે કહ્યું. દુકાનદાર ભૂલથી વધારે પૈસા પાછા આપે, તો પ્રામાણિક હૃદય તે પાછા આપે છે, ભલે કોઈને ક્યારેય ખબર ન પડવાની હોય.",
+      "ne": "अर्को चिन्ह इमानदारी हो, कृष्णले भने। पसलेले गल्तीले बढी पैसा फिर्ता दियो भने इमानदार मनले त्यो फर्काउँछ, कसैले कहिल्यै थाहा नपाउने भए पनि।"
+     }
+    },
+    {
+     "img": "c13-p8.jpg",
+     "alt": "Under a tree in a garden, a girl gently cups a baby bird in her hands and places it back in its nest while the mother bird watches.",
+     "text": {
+      "en": "And another sign is gentleness, Krishna said. Gentle hands, gentle words, a gentle way of moving through the world, so that even a little bird feels safe near you.",
+      "mr": "आणि आणखी एक खूण म्हणजे सौम्यता, कृष्ण म्हणाला. सौम्य हात, सौम्य शब्द, जगात वावरण्याची सौम्य पद्धत, जेणेकरून छोट्या पक्ष्यालाही तुझ्याजवळ सुरक्षित वाटेल.",
+      "gu": "અને બીજી એક નિશાની કોમળતા છે, કૃષ્ણે કહ્યું. કોમળ હાથ, કોમળ શબ્દો, દુનિયામાં ફરવાની કોમળ રીત, જેથી નાનકડા પક્ષીને પણ તારી પાસે સલામત લાગે.",
+      "ne": "अनि अर्को चिन्ह कोमलता हो, कृष्णले भने। कोमल हात, कोमल बोली, संसारमा हिँड्ने कोमल तरिका, ताकि सानो चरालाई पनि तिम्रो नजिक सुरक्षित लागोस्।"
+     }
+    },
+    {
+     "img": "c13-p9.jpg",
+     "alt": "Krishna and Arjuna sit on the grass under a big shady tree at the edge of a farm field in golden evening light, the chariot resting nearby; Arjuna listens with a calm smile.",
+     "text": {
+      "en": "Arjuna smiled. So I am not only my body, he said, and not only my moods. I am the one who knows them. Yes, said Krishna. And the same light that knows is in every living being.",
+      "mr": "अर्जुन हसला. म्हणजे मी फक्त माझं शरीर नाही, तो म्हणाला, आणि फक्त माझ्या भावनाही नाही. मी त्यांना जाणणारा आहे. हो, कृष्ण म्हणाला. आणि जाणणारा तोच प्रकाश प्रत्येक जीवात आहे.",
+      "gu": "અર્જુન હસ્યો. એટલે હું ફક્ત મારું શરીર નથી, તેણે કહ્યું, અને ફક્ત મારી લાગણીઓ પણ નથી. હું તેમને જાણનાર છું. હા, કૃષ્ણે કહ્યું. અને જાણનારો એ જ પ્રકાશ દરેક જીવમાં છે.",
+      "ne": "अर्जुन मुस्कुराए। मतलब म मेरो शरीर मात्र होइन, उनले भने, र मेरा भावना मात्र पनि होइन। म तिनलाई चिन्ने हुँ। हो, कृष्णले भने। अनि चिन्ने त्यही उज्यालो हरेक प्राणीमा छ।"
+     }
+    },
+    {
+     "img": "c13-p10.jpg",
+     "alt": "Today in the evening, a girl sits on a window seat at sunset, a little upset, while her mother puts an arm around her; the girl takes a slow breath and begins to smile.",
+     "text": {
+      "en": "Today, Meera had a hard day at school and feels upset. She sits by the window with Aai and takes a slow breath. I feel sad, she says, but I am still me. Soon, a smile comes back.",
+      "mr": "आज मीराचा शाळेत कठीण दिवस गेला आणि तिला वाईट वाटतंय. ती आईसोबत खिडकीजवळ बसते आणि हळूच श्वास घेते. मला वाईट वाटतंय, ती म्हणते, पण मी अजूनही मीच आहे. लवकरच तिचं हसू परत येतं.",
+      "gu": "આજે મીરાનો શાળામાં અઘરો દિવસ ગયો અને તેને ખરાબ લાગે છે. તે મમ્મી સાથે બારી પાસે બેસે છે અને ધીમો શ્વાસ લે છે. મને દુઃખ થાય છે, તે કહે છે, પણ હું હજી પણ હું જ છું. થોડી વારમાં તેનું સ્મિત પાછું આવે છે.",
+      "ne": "आज मीराको विद्यालयमा गाह्रो दिन बित्यो र उनलाई नराम्रो लागिरहेको छ। उनी आमासँग झ्यालछेउ बस्छिन् र बिस्तारै सास फेर्छिन्। मलाई दुःख लागेको छ, उनी भन्छिन्, तर म अझै म नै हुँ। छिट्टै मुस्कान फर्किन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "You are not only your body or your moods. You are the one who notices them. Humility, patience, honesty and gentleness show true knowing.",
+    "mr": "तू फक्त तुझं शरीर किंवा भावना नाहीस. तू त्यांना ओळखणारा आहेस. नम्रता, संयम, प्रामाणिकपणा आणि सौम्यता ही खऱ्या ज्ञानाची खूण आहे.",
+    "gu": "તું ફક્ત તારું શરીર કે લાગણીઓ નથી. તું તેમને ઓળખનાર છે. નમ્રતા, ધીરજ, પ્રામાણિકતા અને કોમળતા સાચા જ્ઞાનની નિશાની છે.",
+    "ne": "तिमी आफ्नो शरीर वा भावना मात्र होइनौ। तिमी तिनलाई याद गर्ने हौ। नम्रता, धैर्य, इमानदारी र कोमलता साँचो ज्ञानका चिन्ह हुन्।"
+   },
+   "wonder": {
+    "en": "When a big feeling comes, what helps you notice it and let it pass?",
+    "mr": "मोठी भावना आल्यावर ती ओळखायला आणि जाऊ द्यायला तुला कशाची मदत होते?",
+    "gu": "મોટી લાગણી આવે ત્યારે તેને ઓળખવામાં અને જવા દેવામાં તને શું મદદ કરે છે?",
+    "ne": "ठूलो भावना आउँदा त्यसलाई याद गर्न र जान दिन तिमीलाई केले मद्दत गर्छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 14: Three Kinds of Mood",
+    "mr": "अध्याय १४: तीन प्रकारचे स्वभाव",
+    "gu": "અધ્યાય ૧૪: ત્રણ પ્રકારના સ્વભાવ",
+    "ne": "अध्याय १४: तीन किसिमका स्वभाव"
+   },
+   "pages": [
+    {
+     "img": "c14-p1.jpg",
+     "alt": "At dawn on a hilltop, Krishna in the golden chariot points to a sky glowing pink and gold on one side and sleepy indigo with a fading moon on the other; Arjuna watches.",
+     "text": {
+      "en": "As the sun began to rise, Krishna pointed to the sky. Everything in nature is woven from three threads, he said. Let me show you what they feel like.",
+      "mr": "सूर्य उगवू लागला तेव्हा कृष्णाने आकाशाकडे बोट दाखवलं. निसर्गातली प्रत्येक गोष्ट तीन धाग्यांनी विणलेली आहे, तो म्हणाला. ते कसे वाटतात ते मी तुला दाखवतो.",
+      "gu": "સૂરજ ઊગવા લાગ્યો ત્યારે કૃષ્ણે આકાશ તરફ આંગળી ચીંધી. કુદરતમાં દરેક વસ્તુ ત્રણ દોરાથી વણાયેલી છે, તેમણે કહ્યું. તે કેવા લાગે છે તે હું તને બતાવું.",
+      "ne": "सूर्य उदाउन थालेपछि कृष्णले आकाशतिर औँल्याए। प्रकृतिमा हरेक कुरा तीन धागोले बुनिएको छ, उनले भने। ती कस्ता लाग्छन् म तिमीलाई देखाउँछु।"
+     }
+    },
+    {
+     "img": "c14-p2.jpg",
+     "alt": "On a calm, bright morning, a boy sits peacefully by an open sunny window with a picture book on his lap, fruit and water beside him and birds on the ledge.",
+     "text": {
+      "en": "The first thread is called sattva. It feels calm, clear and bright, like a sunny morning. When sattva is strong, you feel peaceful, you think clearly and you want to learn and help.",
+      "mr": "पहिल्या धाग्याला सत्त्व म्हणतात. तो उन्हाच्या सकाळसारखा शांत, स्वच्छ आणि उजळ वाटतो. सत्त्व प्रबळ असतं तेव्हा तुला शांत वाटतं, तू स्पष्ट विचार करतोस आणि शिकावंसं, मदत करावीशी वाटते.",
+      "gu": "પહેલા દોરાને સત્ત્વ કહે છે. તે તડકાવાળી સવાર જેવો શાંત, સ્પષ્ટ અને ઉજળો લાગે છે. સત્ત્વ પ્રબળ હોય ત્યારે તને શાંતિ લાગે, તું સ્પષ્ટ વિચારે અને શીખવાનું તથા મદદ કરવાનું મન થાય.",
+      "ne": "पहिलो धागोलाई सत्त्व भनिन्छ। यो घमाइलो बिहानजस्तै शान्त, सफा र उज्यालो लाग्छ। सत्त्व बलियो हुँदा तिमीलाई शान्त लाग्छ, तिमी स्पष्ट सोच्छौ र सिक्न तथा मद्दत गर्न मन लाग्छ।"
+     }
+    },
+    {
+     "img": "c14-p3.jpg",
+     "alt": "In a messy bedroom, a boy rushes with toast in his mouth, one shoe on and papers flying out of his half-open school bag, looking flustered.",
+     "text": {
+      "en": "The second thread is called rajas. It feels busy and restless, like a rushed morning. When rajas is strong, you want more and more, you hurry everywhere, and it is hard to sit still.",
+      "mr": "दुसऱ्या धाग्याला रजस म्हणतात. तो घाईच्या सकाळसारखा धावपळीचा आणि अस्वस्थ वाटतो. रजस प्रबळ असतं तेव्हा तुला अजून अजून हवं असतं, तू सगळीकडे घाई करतोस आणि शांत बसणं कठीण होतं.",
+      "gu": "બીજા દોરાને રજસ કહે છે. તે ઉતાવળવાળી સવાર જેવો દોડધામભર્યો અને બેચેન લાગે છે. રજસ પ્રબળ હોય ત્યારે તને વધુ ને વધુ જોઈએ, તું બધે ઉતાવળ કરે અને શાંત બેસવું અઘરું લાગે.",
+      "ne": "दोस्रो धागोलाई रजस भनिन्छ। यो हतारको बिहानजस्तै व्यस्त र बेचैन लाग्छ। रजस बलियो हुँदा तिमीलाई अझ अझ चाहिन्छ, तिमी जताततै हतार गर्छौ र शान्त बस्न गाह्रो हुन्छ।"
+     }
+    },
+    {
+     "img": "c14-p4.jpg",
+     "alt": "In a dim living room with the curtains closed, a boy lies slumped on the sofa under a blanket in the afternoon, yawning, with a sleepy cat beside him.",
+     "text": {
+      "en": "The third thread is called tamas. It feels heavy, dull and sleepy, like a lazy day with the curtains shut. When tamas is strong, you do not feel like doing anything at all, even things you enjoy.",
+      "mr": "तिसऱ्या धाग्याला तमस म्हणतात. तो पडदे बंद असलेल्या आळशी दिवसासारखा जड, मंद आणि झोपाळू वाटतो. तमस प्रबळ असतं तेव्हा काहीच करावंसं वाटत नाही, आवडत्या गोष्टीसुद्धा.",
+      "gu": "ત્રીજા દોરાને તમસ કહે છે. તે પડદા બંધ હોય એવા આળસુ દિવસ જેવો ભારે, મંદ અને ઊંઘાળુ લાગે છે. તમસ પ્રબળ હોય ત્યારે કંઈ જ કરવાનું મન ન થાય, ગમતી વસ્તુઓ પણ નહીં.",
+      "ne": "तेस्रो धागोलाई तमस भनिन्छ। यो पर्दा बन्द भएको अल्छी दिनजस्तै भारी, मन्द र निद्रालु लाग्छ। तमस बलियो हुँदा केही पनि गर्न मन लाग्दैन, मन पर्ने कुरा पनि।"
+     }
+    },
+    {
+     "img": "c14-p5.jpg",
+     "alt": "On a wooden table in sunlight sit three glass bowls of water: one perfectly clear and still, one swirling and splashing, one cloudy and muddy; a child's hand points at the clear one.",
+     "text": {
+      "en": "Think of three bowls of water, Krishna said. Still, clear water shows the sun. Splashing water cannot show anything clearly. Muddy water hides it. Our minds are like that too.",
+      "mr": "पाण्याच्या तीन भांड्यांचा विचार कर, कृष्ण म्हणाला. शांत, स्वच्छ पाण्यात सूर्य दिसतो. उसळणाऱ्या पाण्यात काहीच नीट दिसत नाही. गढूळ पाणी तर सूर्य लपवतं. आपलं मनही तसंच असतं.",
+      "gu": "પાણીના ત્રણ વાટકાનો વિચાર કર, કૃષ્ણે કહ્યું. શાંત, ચોખ્ખા પાણીમાં સૂરજ દેખાય છે. ઉછળતા પાણીમાં કંઈ સ્પષ્ટ દેખાતું નથી. ડહોળું પાણી તો તેને છુપાવી દે છે. આપણું મન પણ એવું જ છે.",
+      "ne": "पानीका तीन कचौराबारे सोच, कृष्णले भने। शान्त, सफा पानीमा सूर्य देखिन्छ। छचल्किने पानीमा केही पनि स्पष्ट देखिँदैन। धमिलो पानीले त यसलाई लुकाउँछ। हाम्रो मन पनि यस्तै हो।"
+     }
+    },
+    {
+     "img": "c14-p6.jpg",
+     "alt": "Close view in the chariot: Arjuna sits with his chin in his hand, thinking hard, while Krishna smiles patiently and raises an open hand to explain.",
+     "text": {
+      "en": "But we all have all three, Arjuna said, thinking hard. What can I do? Krishna smiled. Everyone has all three, he said. But you can choose which one you feed.",
+      "mr": "पण आपल्या सगळ्यांमध्ये तिन्ही असतात, अर्जुन विचार करत म्हणाला. मग मी काय करू? कृष्ण हसला. प्रत्येकात तिन्ही असतात, तो म्हणाला. पण कोणत्याला खतपाणी घालायचं ते तू निवडू शकतोस.",
+      "gu": "પણ આપણા બધામાં ત્રણેય હોય છે, અર્જુને વિચારતાં કહ્યું. તો હું શું કરું? કૃષ્ણ હસ્યા. દરેકમાં ત્રણેય હોય છે, તેમણે કહ્યું. પણ કોને પોષણ આપવું તે તું પસંદ કરી શકે છે.",
+      "ne": "तर हामी सबैमा तीनवटै हुन्छन्, अर्जुनले सोच्दै भने। त्यसो भए म के गरूँ? कृष्ण मुस्कुराए। हरेकमा तीनवटै हुन्छन्, उनले भने। तर कुनलाई पोस्ने हो, त्यो तिमी रोज्न सक्छौ।"
+     }
+    },
+    {
+     "img": "c14-p7.jpg",
+     "alt": "A boy in pyjamas happily pulls the bedroom curtains wide open, and bright morning sunlight floods over his tidy bed and his smiling face.",
+     "text": {
+      "en": "Open the curtains and let the light in, Krishna said. Wake up fresh, tidy up, move your body and play outside. Small bright choices make the bright thread stronger.",
+      "mr": "पडदे उघड आणि प्रकाश आत येऊ दे, कृष्ण म्हणाला. ताजंतवानं उठ, आवराआवर कर, शरीर हलव आणि बाहेर खेळ. छोट्या उजळ निवडींनी उजळ धागा अधिक मजबूत होतो.",
+      "gu": "પડદા ખોલ અને પ્રકાશને અંદર આવવા દે, કૃષ્ણે કહ્યું. તાજગીથી ઊઠ, ગોઠવણ કર, શરીર હલાવ અને બહાર રમ. નાની ઉજળી પસંદગીઓથી ઉજળો દોરો વધુ મજબૂત બને છે.",
+      "ne": "पर्दा खोल र उज्यालो भित्र आउन देऊ, कृष्णले भने। ताजा भएर उठ, सरसफाइ गर, शरीर चलाऊ र बाहिर खेल। साना उज्याला छनोटले उज्यालो धागोलाई बलियो बनाउँछन्।"
+     }
+    },
+    {
+     "img": "c14-p8.jpg",
+     "alt": "A family of four sits together on a kitchen floor eating a fresh breakfast of fruit and poha from steel plates, talking calmly in morning sun.",
+     "text": {
+      "en": "Fresh food, kind talk, quiet time and helping others feed the bright thread too, Krishna said. Too much rushing feeds the restless one. Too much lazing feeds the sleepy one.",
+      "mr": "ताजं अन्न, प्रेमळ बोलणं, शांत वेळ आणि इतरांना मदत यांनीसुद्धा उजळ धागा पोसला जातो, कृष्ण म्हणाला. जास्त घाई अस्वस्थ धाग्याला पोसते. जास्त आळस झोपाळू धाग्याला पोसतो.",
+      "gu": "તાજો ખોરાક, પ્રેમાળ વાતો, શાંત સમય અને બીજાને મદદ પણ ઉજળા દોરાને પોષે છે, કૃષ્ણે કહ્યું. વધારે ઉતાવળ બેચેન દોરાને પોષે છે. વધારે આળસ ઊંઘાળુ દોરાને પોષે છે.",
+      "ne": "ताजा खाना, मायालु कुराकानी, शान्त समय र अरूलाई मद्दतले पनि उज्यालो धागोलाई पोस्छन्, कृष्णले भने। धेरै हतारले बेचैन धागोलाई पोस्छ। धेरै अल्छीले निद्रालु धागोलाई पोस्छ।"
+     }
+    },
+    {
+     "img": "c14-p9.jpg",
+     "alt": "A big golden sun rises behind the chariot on a green hilltop; Krishna and Arjuna stand side by side, both smiling, faces lit by the sunrise.",
+     "text": {
+      "en": "And one day, Krishna said, you can rise above all three threads, calm in every mood, like the sun that shines the same above every cloud. The sun came up, and Arjuna felt bright inside.",
+      "mr": "आणि एक दिवस, कृष्ण म्हणाला, तू तिन्ही धाग्यांच्या पलीकडे जाऊ शकशील, प्रत्येक मनःस्थितीत शांत, प्रत्येक ढगाच्या वर सारखाच चमकणाऱ्या सूर्यासारखा. सूर्य उगवला, आणि अर्जुनाला आतून उजळ वाटलं.",
+      "gu": "અને એક દિવસ, કૃષ્ણે કહ્યું, તું ત્રણેય દોરાથી ઉપર ઊઠી શકીશ, દરેક મનોદશામાં શાંત, દરેક વાદળ ઉપર એકસરખા ચમકતા સૂરજ જેવો. સૂરજ ઊગ્યો, અને અર્જુનને અંદરથી ઉજાસ લાગ્યો.",
+      "ne": "अनि एक दिन, कृष्णले भने, तिमी तीनवटै धागोभन्दा माथि उठ्न सक्छौ, हरेक मनस्थितिमा शान्त, हरेक बादलमाथि उस्तै चम्किने सूर्यजस्तै। सूर्य उदायो, र अर्जुनलाई भित्रैदेखि उज्यालो लाग्यो।"
+     }
+    },
+    {
+     "img": "c14-p10.jpg",
+     "alt": "Today in the evening, a girl calmly packs her school bag at a neat desk by lamplight, her shoes and bottle ready, while her little brother copies her.",
+     "text": {
+      "en": "Today, Meera packs her bag the night before, so her morning will be calm, not rushed. Her little brother copies her. Tomorrow, they will open the curtains and start the day bright.",
+      "mr": "आज मीरा रात्रीच दप्तर भरते, म्हणजे सकाळ घाईची नाही तर शांत जाईल. तिचा धाकटा भाऊ तिचं अनुकरण करतो. उद्या ते पडदे उघडून दिवसाची उजळ सुरुवात करतील.",
+      "gu": "આજે મીરા રાત્રે જ દફતર ભરી લે છે, જેથી સવાર ઉતાવળવાળી નહીં પણ શાંત રહે. તેનો નાનો ભાઈ તેની નકલ કરે છે. કાલે તેઓ પડદા ખોલીને દિવસની ઉજળી શરૂઆત કરશે.",
+      "ne": "आज मीरा रातिमै झोला तयार गर्छिन्, ताकि बिहान हतारको होइन, शान्त होस्। उनको सानो भाइ उनको नक्कल गर्छ। भोलि उनीहरू पर्दा खोलेर दिनको उज्यालो सुरुवात गर्नेछन्।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Calm and bright, busy and restless, dull and sleepy: we all have these three moods. Small daily choices help the bright one grow.",
+    "mr": "शांत आणि उजळ, धावपळीचा आणि अस्वस्थ, मंद आणि झोपाळू: हे तिन्ही स्वभाव आपल्या सगळ्यांत असतात. रोजच्या छोट्या निवडी उजळ स्वभाव वाढवतात.",
+    "gu": "શાંત અને ઉજળો, દોડધામવાળો અને બેચેન, મંદ અને ઊંઘાળુ: આ ત્રણેય સ્વભાવ આપણા બધામાં હોય છે. રોજની નાની પસંદગીઓ ઉજળા સ્વભાવને વધારે છે.",
+    "ne": "शान्त र उज्यालो, व्यस्त र बेचैन, मन्द र निद्रालु: यी तीनवटै स्वभाव हामी सबैमा हुन्छन्। दैनिक साना छनोटले उज्यालो स्वभावलाई बढाउँछन्।"
+   },
+   "wonder": {
+    "en": "What is one small thing you could do tomorrow morning to make it calm and bright?",
+    "mr": "उद्याची सकाळ शांत आणि उजळ करण्यासाठी तू कोणती एक छोटी गोष्ट करू शकतोस?",
+    "gu": "કાલની સવાર શાંત અને ઉજળી બનાવવા તું કઈ એક નાની વસ્તુ કરી શકે?",
+    "ne": "भोलिको बिहान शान्त र उज्यालो बनाउन तिमी कुन एउटा सानो काम गर्न सक्छौ?"
+   }
   }
  ],
  "complete": false
