@@ -73,7 +73,7 @@ window.YD_SHELVES = [
    { k:'Jewish Judaism Hanukkah festival of lights menorah oil eight days', r:'jewish', id:'hanukkah', cover:'assets/diya/hanukkah/c2-p9.jpg', n:["Hanukkah, the Festival of Lights", "हनुक्का, दिव्यांचा सण", "હનુક્કા, દીવાઓનો તહેવાર", "हनुक्का, बत्तीहरूको चाड"] },
    { k:'Jewish Judaism Ruth Naomi loyalty kindness harvest', r:'jewish', id:'ruth', cover:'assets/diya/ruth/c1-p8.jpg', n:["Ruth and Naomi", "रूथ आणि नाओमी", "રૂથ અને નાઓમી", "रूथ र नाओमी"] } ] },
  { name: ['Parsi stories','पारशी गोष्टी','પારસી વાર્તાઓ','पारसी कथाहरू'], stories: [
-   { k:'Parsi Zoroastrian Sanjan Gujarat milk sugar Jadi Rana welcome', r:'parsi', n:["The Bowl of Milk and Sugar", "दूध आणि साखरेचा कटोरा", "દૂધ અને સાકરનો વાટકો", "दूध र चिनीको कचौरा"] } ] },
+   { k:'Parsi Zoroastrian Sanjan Gujarat milk sugar Jadi Rana welcome', r:'parsi', id:'milksugar', cover:'assets/diya/milksugar/c1-p7.jpg', n:["The Bowl of Milk and Sugar", "दूध आणि साखरेचा कटोरा", "દૂધ અને સાકરનો વાટકો", "दूध र चिनीको कचौरा"] } ] },
  { name: ["Baha'i stories",'बहाई गोष्टी','બહાઈ વાર્તાઓ','बहाई कथाहरू'], stories: [
    { k:"Baha'i Bahai unity one garden many flowers Lotus Temple Delhi", r:'bahai', n:["One Garden, Many Flowers", "एक बाग, अनेक फुलं", "એક બાગ, અનેક ફૂલો", "एउटै बगैँचा, धेरै फूल"] } ] }
 ];
