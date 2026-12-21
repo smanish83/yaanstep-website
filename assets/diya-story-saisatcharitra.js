@@ -935,6 +935,200 @@
     "gu": "મુસાફર ઘોડાની સંભાળ રાખે તેમ તું તારા શરીરની સંભાળ કેવી રીતે રાખે છે?",
     "ne": "यात्रीले घोडाको हेरचाह गरेझैँ तिमी आफ्नो शरीरको हेरचाह कसरी गर्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 9: Baba Is in Every Creature",
+    "mr": "अध्याय ९: बाबा प्रत्येक जीवात आहेत",
+    "gu": "અધ્યાય ૯: બાબા દરેક જીવમાં છે",
+    "ne": "अध्याय ९: बाबा हरेक जीवमा हुनुहुन्छ"
+   },
+   "pages": [
+    {
+     "img": "c9-p1.jpg",
+     "alt": "In the Dwarkamai, a family of travellers with bundles and a small trunk bow before Sai Baba, who raises his hand in blessing, while a horse cart waits outside.",
+     "text": {
+      "en": "In Shirdi, people always asked Baba before going home. If Baba said go, they went happily. If he said wait, wise devotees waited, because Baba could see what lay ahead on the road.",
+      "mr": "शिर्डीत लोक घरी जाण्याआधी नेहमी बाबांना विचारत. बाबा जा म्हणाले की ते आनंदाने जात. थांब म्हणाले, तर शहाणे भक्त थांबत, कारण पुढच्या वाटेवर काय आहे हे बाबांना दिसत असे.",
+      "gu": "શિરડીમાં લોકો ઘરે જતાં પહેલાં હંમેશાં બાબાને પૂછતા. બાબા જાઓ કહે તો તેઓ આનંદથી જતા. રોકાઓ કહે તો સમજદાર ભક્તો રોકાઈ જતા, કારણ કે આગળના રસ્તે શું છે તે બાબા જોઈ શકતા.",
+      "ne": "शिरडीमा मानिसहरू घर जानुअघि सधैँ बाबालाई सोध्थे। बाबाले जाऊ भन्नुभयो भने उनीहरू खुसीसाथ जान्थे। पर्ख भन्नुभयो भने समझदार भक्तहरू पर्खन्थे, किनभने अगाडिको बाटोमा के छ बाबाले देख्न सक्नुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c9-p2.jpg",
+     "alt": "Inside the Dwarkamai, a strong man in a white turban stands eager to leave while Sai Baba holds up a hand to say wait and points to Shama sitting beside him.",
+     "text": {
+      "en": "One day Tatya was in a hurry to go to the market in Kopargaon by horse cart. Baba said: Do not rush. Wait a little, and if you must go, take Shama with you. But Tatya was impatient and set off alone.",
+      "mr": "एके दिवशी तात्या घोडागाडीने कोपरगावच्या बाजारात जायला घाई करत होता. बाबा म्हणाले: घाई करू नकोस. थोडं थांब, आणि जायचंच असेल तर शामाला सोबत ने. पण तात्या अधीर होता आणि एकटाच निघाला.",
+      "gu": "એક દિવસ તાત્યા ઘોડાગાડીમાં કોપરગાંવના બજારે જવા ઉતાવળ કરતો હતો. બાબાએ કહ્યું: ઉતાવળ ન કર. થોડું રોકાઈ જા, અને જવું જ હોય તો શામાને સાથે લઈ જા. પણ તાત્યા અધીરો હતો અને એકલો જ નીકળી પડ્યો.",
+      "ne": "एक दिन तात्या घोडागाडीमा कोपरगाउँको बजार जान हतार गर्दै थिए। बाबाले भन्नुभयो: हतार नगर। अलिकति पर्ख, र जानै परे शामालाई साथमा लैजाऊ। तर तात्या अधीर थिए र एक्लै निस्किए।"
+     }
+    },
+    {
+     "img": "c9-p3.jpg",
+     "alt": "On a dusty road near Shirdi, a horse cart has stopped at an angle with the horse limping, and the man in the white turban sits in the dust rubbing his elbow, embarrassed but not badly hurt.",
+     "text": {
+      "en": "On the way, the horse hurt its back and stumbled, and Tatya tumbled out onto the road. Luckily he was not badly hurt. Rubbing his elbow, he thought: I should have listened to Baba!",
+      "mr": "वाटेत घोड्याच्या कमरेला लचक भरली आणि तो अडखळला, आणि तात्या रस्त्यावर कोलमडला. सुदैवाने त्याला फार लागलं नाही. कोपर चोळत तो विचार करू लागला: मी बाबांचं ऐकायला हवं होतं!",
+      "gu": "રસ્તામાં ઘોડાની કમરમાં મચકોડ આવી અને તે લથડ્યો, અને તાત્યા રસ્તા પર ગબડી પડ્યો. સદ્‌ભાગ્યે તેને બહુ વાગ્યું નહીં. કોણી ઘસતાં તે વિચારવા લાગ્યો: મારે બાબાનું સાંભળવું જોઈતું હતું!",
+      "ne": "बाटोमा घोडाको कम्मर मर्कियो र ऊ लडखडायो, अनि तात्या सडकमा खसे। भाग्यवश उनलाई धेरै चोट लागेन। कुहिनो मल्दै उनले सोचे: मैले बाबाको कुरा सुन्नुपर्ने थियो!"
+     }
+    },
+    {
+     "img": "c9-p4.jpg",
+     "alt": "A European gentleman in a light linen suit holds his hat in the courtyard in front of the mosque steps, while Sai Baba, seated at the top, raises a hand to ask him to stay there and wait.",
+     "text": {
+      "en": "Another time, a gentleman from Europe came to Shirdi with a letter of introduction. Baba asked him kindly to greet him from the courtyard and not come up the steps. Baba also said: Stay one more day before you leave.",
+      "mr": "आणखी एकदा युरोपातून एक गृहस्थ ओळखपत्र घेऊन शिर्डीला आले. बाबांनी त्यांना प्रेमाने अंगणातूनच नमस्कार करायला आणि पायऱ्या न चढायला सांगितलं. बाबा असंही म्हणाले: जाण्याआधी आणखी एक दिवस थांब.",
+      "gu": "બીજી એક વાર યુરોપથી એક સજ્જન ઓળખપત્ર લઈને શિરડી આવ્યા. બાબાએ તેમને પ્રેમથી આંગણામાંથી જ પ્રણામ કરવા અને પગથિયાં ન ચડવા કહ્યું. બાબાએ એમ પણ કહ્યું: જતાં પહેલાં એક દિવસ વધુ રોકાઈ જા.",
+      "ne": "अर्को पटक युरोपबाट एक सज्जन परिचयपत्र लिएर शिरडी आए। बाबाले उनलाई मायालु भएर आँगनबाटै नमस्कार गर्न र खुड्किला नचढ्न भन्नुभयो। बाबाले यो पनि भन्नुभयो: जानुअघि अझै एक दिन बस।"
+     }
+    },
+    {
+     "img": "c9-p5.jpg",
+     "alt": "The European gentleman in a sun hat climbs crossly into a horse cart, waving the driver to hurry, while a worried villager calls after him.",
+     "text": {
+      "en": "But the gentleman felt upset and left at once. On the road, a bicycle startled the horses and the cart tipped over. He had to be taken to hospital. If only he had waited one day, as Baba had said!",
+      "mr": "पण ते गृहस्थ नाराज झाले आणि लगेच निघाले. वाटेत एका सायकलमुळे घोडे बिथरले आणि गाडी उलटली. त्यांना दवाखान्यात न्यावं लागलं. बाबांनी सांगितल्याप्रमाणे त्यांनी एक दिवस थांबलं असतं तर!",
+      "gu": "પણ તે સજ્જન નારાજ થયા અને તરત નીકળી ગયા. રસ્તામાં એક સાયકલથી ઘોડા ભડક્યા અને ગાડી ઊંધી વળી ગઈ. તેમને દવાખાને લઈ જવા પડ્યા. બાબાએ કહ્યું હતું તેમ તેઓ એક દિવસ રોકાયા હોત તો!",
+      "ne": "तर ती सज्जन रिसाए र तुरुन्तै गए। बाटोमा एउटा साइकलले घोडाहरू तर्सिए र गाडी पल्टियो। उनलाई अस्पताल लैजानुपर्‍यो। बाबाले भन्नुभएझैँ उनी एक दिन पर्खेका भए!"
+     }
+    },
+    {
+     "img": "c9-p6.jpg",
+     "alt": "In a city flat in Bombay, a father in a black cap stands before a small home shrine with a lamp, holding his forehead in dismay because the offering plate is empty.",
+     "text": {
+      "en": "Far away in Bombay, Mr Tarkhad promised his son he would offer food to Baba's picture every day while the son and his mother were in Shirdi. But one busy Tuesday morning, he forgot to put the food offering on the plate.",
+      "mr": "दूर मुंबईत, मुलगा आणि त्याची आई शिर्डीला असताना रोज बाबांच्या फोटोला नैवेद्य दाखवेन, असं वचन श्री. तर्खड यांनी आपल्या मुलाला दिलं होतं. पण एका गडबडीच्या मंगळवारी सकाळी ते ताटात नैवेद्य ठेवायला विसरले.",
+      "gu": "દૂર મુંબઈમાં, દીકરો અને તેની મા શિરડીમાં હોય ત્યારે રોજ બાબાના ફોટાને નૈવેદ્ય ધરાવીશ, એવું વચન શ્રી તરખડે પોતાના દીકરાને આપ્યું હતું. પણ એક ભાગદોડવાળા મંગળવારે સવારે તેઓ થાળીમાં નૈવેદ્ય મૂકવાનું ભૂલી ગયા.",
+      "ne": "टाढा बम्बईमा, छोरा र उसकी आमा शिरडीमा हुँदा हरेक दिन बाबाको तस्बिरमा नैवेद्य चढाउँछु भनेर श्री तर्खडले आफ्नो छोरालाई वचन दिएका थिए। तर एक व्यस्त मङ्गलबार बिहान उनले थालमा नैवेद्य राख्न बिर्से।"
+     }
+    },
+    {
+     "img": "c9-p7.jpg",
+     "alt": "In the Dwarkamai, Sai Baba speaks with a teasing smile to a city mother in a maroon sari and her teenage son, who holds a folded letter and looks at her in surprise.",
+     "text": {
+      "en": "That same noon in Shirdi, Baba smiled at Mrs Tarkhad and said: Today I went to your house in Bandra. I was hungry, but there was nothing to eat, so I came back. Her son wrote to his father at once, and the father's letter saying sorry crossed his on the way!",
+      "mr": "त्याच दिवशी दुपारी शिर्डीत बाबा श्रीमती तर्खडांकडे पाहून हसले आणि म्हणाले: आज मी तुमच्या वांद्र्याच्या घरी गेलो होतो. मला भूक लागली होती, पण खायला काहीच नव्हतं, म्हणून मी परत आलो. मुलाने लगेच वडिलांना पत्र लिहिलं, आणि माफी मागणारं वडिलांचं पत्र वाटेतच त्याच्या पत्राला ओलांडून गेलं!",
+      "gu": "તે જ બપોરે શિરડીમાં બાબાએ શ્રીમતી તરખડ સામે હસીને કહ્યું: આજે હું તમારા બાંદ્રાના ઘરે ગયો હતો. મને ભૂખ લાગી હતી, પણ ખાવાનું કંઈ નહોતું, એટલે હું પાછો આવ્યો. દીકરાએ તરત પિતાને પત્ર લખ્યો, અને માફી માગતો પિતાનો પત્ર રસ્તામાં જ તેના પત્રને ઓળંગી ગયો!",
+      "ne": "त्यही दिउँसो शिरडीमा बाबाले श्रीमती तर्खडतिर हेरेर मुस्कुराउँदै भन्नुभयो: आज म तिमीहरूको बान्द्राको घर गएको थिएँ। मलाई भोक लागेको थियो, तर खाने केही थिएन, त्यसैले म फर्केँ। छोराले तुरुन्तै बुबालाई चिठी लेख्यो, र माफी माग्ने बुबाको चिठी बाटैमा उसको चिठीसँग जुध्दै आयो!"
+     }
+    },
+    {
+     "img": "c9-p8.jpg",
+     "alt": "In a lodging-house courtyard, the mother in a maroon sari sits at her midday meal and kindly holds out a piece of flatbread to a thin, hungry dog wagging its tail at the doorway.",
+     "text": {
+      "en": "One day, as Mrs Tarkhad sat down for lunch, a thin, hungry dog came to the door. She felt sorry for it and gave it a piece of her bread. The dog ate happily and wagged its tail.",
+      "mr": "एके दिवशी श्रीमती तर्खड जेवायला बसल्या, तेव्हा एक हडकुळा, भुकेला कुत्रा दारात आला. त्यांना त्याची दया आली आणि त्यांनी आपल्या भाकरीचा तुकडा त्याला दिला. कुत्र्याने आनंदाने खाल्लं आणि शेपूट हलवली.",
+      "gu": "એક દિવસ શ્રીમતી તરખડ જમવા બેઠાં ત્યારે એક દૂબળો, ભૂખ્યો કૂતરો બારણે આવ્યો. તેમને તેની દયા આવી અને પોતાની રોટલીનો ટુકડો તેને આપ્યો. કૂતરાએ આનંદથી ખાધું અને પૂંછડી હલાવી.",
+      "ne": "एक दिन श्रीमती तर्खड खाना खान बस्दा एउटा दुब्लो, भोकाएको कुकुर ढोकामा आयो। उनलाई दया लाग्यो र उनले आफ्नो रोटीको टुक्रा त्यसलाई दिइन्। कुकुरले खुसीसाथ खायो र पुच्छर हल्लायो।"
+     }
+    },
+    {
+     "img": "c9-p9.jpg",
+     "alt": "In the Dwarkamai, smiling Sai Baba pats his stomach as if well fed and gestures to a contented dog by the steps, while the mother in a maroon sari listens with joyful surprise; a cat, a cow and birds are nearby.",
+     "text": {
+      "en": "That afternoon Baba said to her: Mother, today you fed me so well, and I am full! She was puzzled. Baba explained: That hungry dog was me. I am in dogs, cats, cows and every creature. Whenever you feed the hungry, you feed me. Keep doing it.",
+      "mr": "त्या दुपारी बाबा त्यांना म्हणाले: आई, आज तू मला छान जेवू घातलंस, माझं पोट भरलं! त्या गोंधळल्या. बाबांनी समजावलं: तो भुकेला कुत्रा मीच होतो. मी कुत्रे, मांजरं, गायी आणि प्रत्येक जीवात आहे. जेव्हा तू भुकेल्याला खाऊ घालतेस, तेव्हा मलाच खाऊ घालतेस. असंच करत राहा.",
+      "gu": "તે બપોરે બાબાએ તેમને કહ્યું: મા, આજે તેં મને સરસ જમાડ્યો, મારું પેટ ભરાઈ ગયું! તેઓ મૂંઝાયાં. બાબાએ સમજાવ્યું: તે ભૂખ્યો કૂતરો હું જ હતો. હું કૂતરા, બિલાડી, ગાય અને દરેક જીવમાં છું. જ્યારે તું ભૂખ્યાને જમાડે છે, ત્યારે મને જ જમાડે છે. આમ જ કરતી રહે.",
+      "ne": "त्यो दिउँसो बाबाले उनलाई भन्नुभयो: आमा, आज तिमीले मलाई राम्रोसँग खुवायौ, मेरो पेट भरियो! उनी अलमलिइन्। बाबाले बुझाउनुभयो: त्यो भोकाएको कुकुर म नै थिएँ। म कुकुर, बिरालो, गाई र हरेक जीवमा छु। जब तिमी भोकालाई खुवाउँछौ, मलाई नै खुवाउँछौ। यसरी नै गरिरहनू।"
+     }
+    },
+    {
+     "img": "c9-p10.jpg",
+     "alt": "Today: on a city balcony full of plants, a girl in a green dress fills a clay bowl with water and sprinkles grains as sparrows and a pigeon flutter down, while a stray cat watches from a ledge with its own bowl.",
+     "text": {
+      "en": "Today, Ira filled a clay bowl with fresh water on the balcony, because the summer was hot. She sprinkled some grains too. Sparrows and a pigeon came to drink, and the stray cat got a little bowl of its own. Ira smiled. Feeding them felt like feeding Baba.",
+      "mr": "आज उन्हाळा कडक होता म्हणून इराने गॅलरीत मातीच्या भांड्यात ताजं पाणी भरलं. तिने थोडे दाणेही टाकले. चिमण्या आणि एक कबुतर पाणी प्यायला आले, आणि भटक्या मांजरीलाही एक छोटं भांडं मिळालं. इरा हसली. त्यांना खाऊ घालणं म्हणजे बाबांना खाऊ घालण्यासारखं वाटलं.",
+      "gu": "આજે ઉનાળો સખત હતો એટલે ઈરાએ બાલ્કનીમાં માટીના વાસણમાં તાજું પાણી ભર્યું. તેણે થોડા દાણા પણ નાખ્યા. ચકલીઓ અને એક કબૂતર પાણી પીવા આવ્યાં, અને રખડતી બિલાડીને પણ એક નાનું વાસણ મળ્યું. ઈરા હસી. તેમને ખવડાવવું એ બાબાને ખવડાવવા જેવું લાગ્યું.",
+      "ne": "आज गर्मी चर्को थियो, त्यसैले इराले बार्दलीमा माटोको भाँडामा ताजा पानी भरी। उसले केही दाना पनि छरी। भँगेरा र एउटा परेवा पानी पिउन आए, र छाडा बिरालोले पनि आफ्नै सानो भाँडो पायो। इरा मुस्कुराई। तिनलाई खुवाउनु बाबालाई खुवाएजस्तो लाग्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Listening to wise advice keeps us safe, even when we are in a hurry. Baba taught that he lives in every creature, so when we feed a hungry animal or person, we are serving God.",
+    "mr": "घाई असली तरी शहाण्यांचा सल्ला ऐकल्याने आपण सुरक्षित राहतो. बाबांनी शिकवलं की ते प्रत्येक जीवात राहतात, म्हणून आपण भुकेल्या प्राण्याला किंवा माणसाला खाऊ घालतो, तेव्हा आपण देवाची सेवा करतो.",
+    "gu": "ઉતાવળ હોય તો પણ સમજદારોની સલાહ સાંભળવાથી આપણે સલામત રહીએ છીએ. બાબાએ શીખવ્યું કે તેઓ દરેક જીવમાં વસે છે, એટલે જ્યારે આપણે ભૂખ્યા પ્રાણી કે માણસને ખવડાવીએ, ત્યારે આપણે ભગવાનની સેવા કરીએ છીએ.",
+    "ne": "हतारमा हुँदा पनि बुद्धिमानीको सल्लाह सुन्दा हामी सुरक्षित रहन्छौँ। बाबाले सिकाउनुभयो कि उहाँ हरेक जीवमा बस्नुहुन्छ, त्यसैले भोकाएको जनावर वा मानिसलाई खुवाउँदा हामी भगवान्‌को सेवा गर्छौँ।"
+   },
+   "wonder": {
+    "en": "What hungry creature near your home could you help?",
+    "mr": "तुझ्या घराजवळच्या कोणत्या भुकेल्या जीवाला तू मदत करू शकशील?",
+    "gu": "તારા ઘર પાસેના કયા ભૂખ્યા જીવને તું મદદ કરી શકે?",
+    "ne": "तिम्रो घरनजिकको कुन भोकाएको जीवलाई तिमी मदत गर्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 10: The Plank Bed and the Humble Saint",
+    "mr": "अध्याय १०: लाकडी फळीचा पलंग आणि नम्र संत",
+    "gu": "અધ્યાય ૧૦: લાકડાના પાટિયાનો પલંગ અને નમ્ર સંત",
+    "ne": "अध्याय १०: काठको फल्याकको ओछ्यान र नम्र सन्त"
+   },
+   "pages": [
+    {
+     "img": "c10-p1.jpg",
+     "alt": "At night on a wide river, a calm old boatman steers a small sailing boat with a long rudder while his passengers rest peacefully, a child asleep on her mother's lap.",
+     "text": {
+      "en": "Hemadpant wrote that simply remembering Sai with love is the easiest prayer of all. It costs nothing. Like passengers who rest in a boat because they trust the boatman, devotees can trust their teacher to steer them safely.",
+      "mr": "हेमाडपंतांनी लिहिलं की प्रेमाने साईंचं स्मरण करणं ही सगळ्यात सोपी प्रार्थना आहे. तिला काहीही खर्च येत नाही. नावाड्यावर विश्वास असल्यामुळे प्रवासी होडीत निवांत बसतात, तसंच भक्त आपल्या गुरूंवर विश्वास ठेवू शकतात की ते त्यांना सुखरूप पैलतीरी नेतील.",
+      "gu": "હેમાડપંતે લખ્યું કે પ્રેમથી સાંઈનું સ્મરણ કરવું એ સૌથી સહેલી પ્રાર્થના છે. તેમાં કશો ખર્ચ નથી. નાવિક પર વિશ્વાસ હોવાથી મુસાફરો હોડીમાં નિરાંતે બેસે છે, તેમ ભક્તો પોતાના ગુરુ પર વિશ્વાસ રાખી શકે કે તેઓ તેમને સલામત પાર લઈ જશે.",
+      "ne": "हेमाडपन्तले लेखे, मायाले साईंलाई सम्झनु नै सबैभन्दा सजिलो प्रार्थना हो। यसमा केही खर्च लाग्दैन। माझीमाथि भरोसा भएकाले यात्रीहरू डुङ्गामा ढुक्क बस्छन्, त्यसैगरी भक्तहरूले आफ्ना गुरुले उनीहरूलाई सुरक्षित पार लगाउनुहुन्छ भनेर भरोसा गर्न सक्छन्।"
+     }
+    },
+    {
+     "img": "c10-p2.jpg",
+     "alt": "Night inside the mosque: a narrow wooden plank hangs high from the roof beams on strips of old cloth, with a small oil lamp at each corner, and Sai Baba lies peacefully resting on it.",
+     "text": {
+      "en": "A devotee named Nanasaheb Dengale gave Baba a narrow wooden plank. Baba hung it high from the roof beams with strips of old cloth and slept on it, with a little lamp burning at each corner. Nobody ever saw how he climbed up or came down!",
+      "mr": "नानासाहेब डेंगळे नावाच्या एका भक्ताने बाबांना एक अरुंद लाकडी फळी दिली. बाबांनी ती जुन्या कापडाच्या चिंध्यांनी छताच्या तुळयांना उंच टांगली आणि तिच्यावर झोपू लागले, प्रत्येक कोपऱ्यावर एक छोटा दिवा जळत असे. ते वर कसे चढत आणि खाली कसे उतरत, हे कुणीच कधी पाहिलं नाही!",
+      "gu": "નાનાસાહેબ ડેંગળે નામના એક ભક્તે બાબાને એક સાંકડું લાકડાનું પાટિયું આપ્યું. બાબાએ તેને જૂના કપડાની ચીંદરડીઓથી છતના પાટડા સાથે ઊંચે લટકાવ્યું અને તેના પર સૂવા લાગ્યા, દરેક ખૂણે એક નાનો દીવો બળતો. તેઓ ઉપર કેવી રીતે ચડતા અને નીચે કેવી રીતે ઊતરતા, તે કોઈએ ક્યારેય જોયું નહીં!",
+      "ne": "नानासाहेब डेङ्गळे नामका एक भक्तले बाबालाई एउटा साँघुरो काठको फल्याक दिए। बाबाले त्यसलाई पुराना कपडाका धर्साले छानाका दलिनमा अग्लोमा झुन्ड्याउनुभयो र त्यसमै सुत्नुभयो, हरेक कुनामा एउटा सानो दियो बल्थ्यो। उहाँ माथि कसरी चढ्नुहुन्थ्यो र तल कसरी झर्नुहुन्थ्यो, कसैले कहिल्यै देखेन!"
+     }
+    },
+    {
+     "img": "c10-p3.jpg",
+     "alt": "In daylight, curious villagers crowd at the mosque doorway and windows while Sai Baba calmly holds the two halves of a broken plank, about to set them aside, under empty hanging cloth strips.",
+     "text": {
+      "en": "Soon crowds came just to stare at the plank and try to catch Baba climbing it. Baba did not want to be a show. So one day he broke the plank and threw it away. Baba never cared for wonders that made people gape. He cared for loving hearts.",
+      "mr": "लवकरच लोक फक्त ती फळी पाहायला आणि बाबा तिच्यावर कसे चढतात ते पकडायला गर्दी करू लागले. बाबांना तमाशा व्हायचं नव्हतं. म्हणून एके दिवशी त्यांनी ती फळी मोडून फेकून दिली. लोकांना थक्क करणाऱ्या चमत्कारांची बाबांना कधीच पर्वा नव्हती. त्यांना प्रेमळ मनांची पर्वा होती.",
+      "gu": "થોડા જ સમયમાં લોકો ફક્ત તે પાટિયું જોવા અને બાબા તેના પર કેવી રીતે ચડે છે તે પકડવા ટોળે વળવા લાગ્યા. બાબાને તમાશો બનવું નહોતું. એટલે એક દિવસ તેમણે તે પાટિયું તોડીને ફેંકી દીધું. લોકોને આંજી દે તેવા ચમત્કારોની બાબાને ક્યારેય પરવા નહોતી. તેમને પ્રેમાળ હૃદયોની પરવા હતી.",
+      "ne": "चाँडै मानिसहरू फल्याक हेर्न र बाबा त्यसमा कसरी चढ्नुहुन्छ भनेर समात्न भीड लगाउन थाले। बाबालाई तमासा बन्न मन थिएन। त्यसैले एक दिन उहाँले त्यो फल्याक भाँचेर फालिदिनुभयो। मानिसलाई चकित पार्ने चमत्कारको बाबालाई कहिल्यै वास्ता थिएन। उहाँलाई मायालु मनको वास्ता थियो।"
+     }
+    },
+    {
+     "img": "c10-p4.jpg",
+     "alt": "Sai Baba sits on his sack seat holding a short stick and, with an open, warm gesture, brings together a Hindu man with a red tilak and a Muslim man in a white skullcap, who clasp hands and smile.",
+     "text": {
+      "en": "Baba often said Allah Malik, which means God is the Master. He told people that Rama and Rahim are one and the same, and asked Hindus and Muslims to live as brothers. Though he was so great, Baba called himself the servant of servants.",
+      "mr": "बाबा नेहमी अल्ला मालिक म्हणत, म्हणजे देवच मालक आहे. राम आणि रहीम एकच आहेत, असं ते लोकांना सांगत आणि हिंदू व मुसलमानांना भावाभावांसारखं राहायला सांगत. इतके महान असूनही बाबा स्वतःला दासांचा दास म्हणवत.",
+      "gu": "બાબા વારંવાર અલ્લાહ માલિક કહેતા, એટલે કે ભગવાન જ માલિક છે. રામ અને રહીમ એક જ છે, એવું તેઓ લોકોને કહેતા અને હિંદુઓ અને મુસલમાનોને ભાઈઓની જેમ રહેવા કહેતા. આટલા મહાન હોવા છતાં બાબા પોતાને દાસોના દાસ કહેતા.",
+      "ne": "बाबा प्रायः अल्लाह मालिक भन्नुहुन्थ्यो, जसको अर्थ हो, भगवान् नै मालिक हुनुहुन्छ। राम र रहीम एउटै हुन् भनेर उहाँ मानिसहरूलाई भन्नुहुन्थ्यो र हिन्दू र मुसलमानलाई दाजुभाइझैँ बस्न आग्रह गर्नुहुन्थ्यो। यति महान् भएर पनि बाबा आफूलाई दासहरूका दास भन्नुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c10-p5.jpg",
+     "alt": "Today: on a school football field, a boy in an orange kit who has just scored runs with open arms to hug his teammates, pointing to the goalkeeper and the friend who passed him the ball.",
+     "text": {
+      "en": "Today, Vihaan scored the winning goal. He could have shouted, I did it! Instead he remembered how humble Baba was. He ran to hug his team and said: Arjun passed it, and our goalkeeper saved us twice. We all did it!",
+      "mr": "आज विहानने निर्णायक गोल केला. तो ओरडू शकला असता, मी केलं! पण त्याला बाबा किती नम्र होते ते आठवलं. तो आपल्या संघाला मिठी मारायला धावला आणि म्हणाला: अर्जुनने पास दिला, आणि आपल्या गोलकीपरने दोनदा वाचवलं. आपण सगळ्यांनी मिळून केलं!",
+      "gu": "આજે વિહાને જીતનો ગોલ કર્યો. તે બૂમ પાડી શક્યો હોત, મેં કર્યું! પણ તેને યાદ આવ્યું કે બાબા કેટલા નમ્ર હતા. તે પોતાની ટીમને ભેટવા દોડ્યો અને બોલ્યો: અર્જુને પાસ આપ્યો, અને આપણા ગોલકીપરે બે વાર બચાવ્યું. આપણે બધાએ સાથે મળીને કર્યું!",
+      "ne": "आज विहानले जिताउने गोल गर्‍यो। ऊ मैले गरेँ! भनेर कराउन सक्थ्यो। तर उसलाई बाबा कति नम्र हुनुहुन्थ्यो भन्ने याद आयो। ऊ आफ्नो टोलीलाई अँगालो हाल्न दौडियो र भन्यो: अर्जुनले पास दियो, र हाम्रो गोलकिपरले दुई पटक बचायो। हामी सबैले मिलेर गर्‍यौँ!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Remembering God with love is the simplest prayer. Baba did not want to be a show; he cared about loving hearts. He taught that Rama and Rahim are one, and though he was great, he stayed humble.",
+    "mr": "प्रेमाने देवाचं स्मरण करणं ही सगळ्यात सोपी प्रार्थना आहे. बाबांना तमाशा व्हायचं नव्हतं; त्यांना प्रेमळ मनांची पर्वा होती. राम आणि रहीम एकच आहेत, असं त्यांनी शिकवलं, आणि महान असूनही ते नम्र राहिले.",
+    "gu": "પ્રેમથી ભગવાનનું સ્મરણ કરવું એ સૌથી સહેલી પ્રાર્થના છે. બાબાને તમાશો બનવું નહોતું; તેમને પ્રેમાળ હૃદયોની પરવા હતી. રામ અને રહીમ એક જ છે, એવું તેમણે શીખવ્યું, અને મહાન હોવા છતાં તેઓ નમ્ર રહ્યા.",
+    "ne": "मायाले भगवान्‌लाई सम्झनु नै सबैभन्दा सरल प्रार्थना हो। बाबालाई तमासा बन्न मन थिएन; उहाँलाई मायालु मनको वास्ता थियो। राम र रहीम एउटै हुन् भनेर उहाँले सिकाउनुभयो, र महान् भएर पनि उहाँ नम्र रहनुभयो।"
+   },
+   "wonder": {
+    "en": "When you do something well, whom can you thank for helping you?",
+    "mr": "तू एखादी गोष्ट चांगली करतोस, तेव्हा तुला मदत केल्याबद्दल तू कुणाचे आभार मानू शकतोस?",
+    "gu": "તું કોઈ કામ સારી રીતે કરે ત્યારે તને મદદ કરવા બદલ તું કોનો આભાર માની શકે?",
+    "ne": "तिमीले कुनै काम राम्रोसँग गर्दा, मदत गरेकोमा कसलाई धन्यवाद दिन सक्छौ?"
+   }
   }
  ],
  "complete": false
