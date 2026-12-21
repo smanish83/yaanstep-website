@@ -1373,6 +1373,250 @@
     "gu": "તને સારી સલાહ કોણ આપે છે, અને તેમનું સાંભળવાથી તને ક્યારે મદદ મળી?",
     "ne": "तिमीलाई असल सल्लाह कसले दिन्छ, र उनको कुरा सुन्दा तिमीलाई कहिले मदत भयो?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 13: Baba Heals the Sick",
+    "mr": "अध्याय १३: बाबा आजाऱ्यांना बरं करतात",
+    "gu": "અધ્યાય ૧૩: બાબા બીમારોને સાજા કરે છે",
+    "ne": "अध्याय १३: बाबाले बिरामीलाई निको पार्नुहुन्छ"
+   },
+   "pages": [
+    {
+     "img": "c13-p1.jpg",
+     "alt": "Inside the mosque, Sai Baba speaks warmly to a circle of devotees with an open, reassuring hand, while through the doorway a small boat sails safely across a calm sea toward the sunrise.",
+     "text": {
+      "en": "Baba often said: Whoever remembers me by simply saying Sai, Sai, I will carry safely across the sea of life's troubles, like a boat to the far shore. You do not need any fancy worship. A loving heart is enough.",
+      "mr": "बाबा नेहमी म्हणत: जो फक्त साई, साई म्हणून माझं स्मरण करतो, त्याला मी आयुष्यातल्या संकटांच्या सागरातून होडीसारखं सुखरूप पैलतीरी नेईन. मोठ्या थाटाच्या पूजेची गरज नाही. प्रेमळ मन पुरेसं आहे.",
+      "gu": "બાબા વારંવાર કહેતા: જે ફક્ત સાઈ, સાઈ કહીને મારું સ્મરણ કરે છે, તેને હું જીવનનાં દુઃખોના દરિયામાંથી હોડીની જેમ સલામત સામે કિનારે લઈ જઈશ. ભવ્ય પૂજાની જરૂર નથી. પ્રેમાળ હૃદય પૂરતું છે.",
+      "ne": "बाबा प्रायः भन्नुहुन्थ्यो: जसले साई, साई भनेर मात्र मलाई सम्झन्छ, उसलाई म जीवनका दुःखको समुद्रबाट डुङ्गाझैँ सुरक्षित पारि पुर्‍याउँछु। ठूलो तामझामको पूजा चाहिँदैन। मायालु मन नै पुग्छ।"
+     }
+    },
+    {
+     "img": "c13-p2.jpg",
+     "alt": "At the mosque steps, a pale, thin man in a white turban and brown shawl is helped by relatives to sit before Sai Baba, folding his hands and pleading, as Baba leans forward with deep compassion.",
+     "text": {
+      "en": "Bhimaji Patil had a very bad illness in his chest, and no medicine could help. A devotee told him: Go to Baba. Weak and tired, Bhimaji was brought to Shirdi. He folded his hands and begged Baba to help him. Baba looked at him kindly and said: Do not worry. Your suffering is ending now.",
+      "mr": "भीमाजी पाटलांना छातीचा फार गंभीर आजार होता, आणि कुठलंच औषध लागू पडत नव्हतं. एका भक्ताने त्यांना सांगितलं: बाबांकडे जा. अशक्त आणि थकलेल्या भीमाजींना शिर्डीला आणलं गेलं. त्यांनी हात जोडून बाबांना मदतीची याचना केली. बाबांनी त्यांच्याकडे प्रेमाने पाहिलं आणि म्हणाले: काळजी करू नकोस. तुझं दुःख आता संपतंय.",
+      "gu": "ભીમાજી પાટીલને છાતીની ખૂબ ગંભીર બીમારી હતી, અને કોઈ દવા કામ કરતી નહોતી. એક ભક્તે તેમને કહ્યું: બાબા પાસે જાઓ. નબળા અને થાકેલા ભીમાજીને શિરડી લાવવામાં આવ્યા. તેમણે હાથ જોડીને બાબાને મદદની વિનંતી કરી. બાબાએ તેમની સામે પ્રેમથી જોયું અને કહ્યું: ચિંતા ન કર. તારું દુઃખ હવે પૂરું થાય છે.",
+      "ne": "भीमाजी पाटीलको छातीमा निकै गम्भीर रोग थियो, र कुनै औषधिले काम गरेन। एक भक्तले भने: बाबाकहाँ जाऊ। कमजोर र थाकेका भीमाजीलाई शिरडी ल्याइयो। उनले हात जोडेर बाबासँग मदतको बिन्ती गरे। बाबाले मायालु नजरले हेर्नुभयो र भन्नुभयो: चिन्ता नगर। तिम्रो दुःख अब सकिँदै छ।"
+     }
+    },
+    {
+     "img": "c13-p3.jpg",
+     "alt": "At night, a man with a black moustache sleeps peacefully on a mat under a blanket, his white turban beside his pillow, while a glowing dream bubble shows a big round stone rolling away into the sky.",
+     "text": {
+      "en": "Bhimaji stayed in a devotee's house in Shirdi. That night he had two strange dreams. In one, a big heavy stone rolled over his chest and away. When he woke up, the heaviness in his chest was gone! Day by day he grew stronger.",
+      "mr": "भीमाजी शिर्डीत एका भक्ताच्या घरी राहिले. त्या रात्री त्यांना दोन विचित्र स्वप्नं पडली. एकात, एक मोठा जड दगड त्यांच्या छातीवरून घरंगळत दूर गेला. जाग आली, तेव्हा छातीतलं जडपण नाहीसं झालं होतं! दिवसेंदिवस ते बळकट होत गेले.",
+      "gu": "ભીમાજી શિરડીમાં એક ભક્તના ઘરે રહ્યા. તે રાતે તેમને બે વિચિત્ર સપનાં આવ્યાં. એકમાં, એક મોટો ભારે પથ્થર તેમની છાતી પરથી ગબડીને દૂર ચાલ્યો ગયો. જાગ્યા ત્યારે છાતીનો ભાર ગાયબ હતો! દિવસે દિવસે તેઓ વધુ મજબૂત થતા ગયા.",
+      "ne": "भीमाजी शिरडीमा एक भक्तको घरमा बसे। त्यो रात उनले दुईवटा अनौठा सपना देखे। एउटामा, एउटा ठूलो गह्रौँ ढुङ्गा उनको छातीमाथिबाट गुडेर टाढा गयो। ब्युँझँदा छातीको गह्रौँपन हराइसकेको थियो! दिनदिनै उनी बलिया हुँदै गए।"
+     }
+    },
+    {
+     "img": "c13-p4.jpg",
+     "alt": "A healthy, smiling man in a white turban sits with his happy family before a small flower-decked home shrine with a lamp, folding his hands as a child rings a little bell.",
+     "text": {
+      "en": "Bhimaji went home completely well. Full of thanks, he and his family began a special prayer to Baba in their home, which they called the Sai Satya-vrata prayer. Many families nearby began to do it too.",
+      "mr": "भीमाजी पूर्णपणे बरे होऊन घरी गेले. कृतज्ञतेने भरून त्यांनी आणि त्यांच्या कुटुंबाने घरी बाबांची एक खास पूजा सुरू केली, जिला ते साई सत्यव्रत पूजा म्हणत. जवळपासच्या अनेक कुटुंबांनीही ती सुरू केली.",
+      "gu": "ભીમાજી સંપૂર્ણ સાજા થઈને ઘરે ગયા. આભારથી ભરાઈને તેમણે અને તેમના કુટુંબે ઘરે બાબાની એક ખાસ પૂજા શરૂ કરી, જેને તેઓ સાઈ સત્યવ્રત પૂજા કહેતા. આસપાસનાં ઘણાં કુટુંબોએ પણ તે શરૂ કરી.",
+      "ne": "भीमाजी पूर्ण रूपमा निको भएर घर गए। कृतज्ञताले भरिएर उनी र उनको परिवारले घरमा बाबाको एउटा विशेष पूजा सुरु गरे, जसलाई उनीहरू साई सत्यव्रत पूजा भन्थे। नजिकका धेरै परिवारले पनि त्यो सुरु गरे।"
+     }
+    },
+    {
+     "img": "c13-p5.jpg",
+     "alt": "In front of a small old village temple with marigolds, a thin tailor in a small cap and shawl kneels and offers a leaf of white rice mixed with curd to a friendly black dog, who eats happily.",
+     "text": {
+      "en": "A tailor named Bala Shimpi had a fever that would not go away. Baba gave him an unusual remedy: Feed rice mixed with curd to a black dog near the Lakshmi temple. Bala found a black dog there, fed it lovingly, and soon his fever was gone.",
+      "mr": "बाळा शिंपी नावाच्या एका शिंप्याला ताप येत होता, जो काही केल्या उतरत नव्हता. बाबांनी त्याला एक वेगळाच उपाय सांगितला: लक्ष्मीच्या मंदिराजवळच्या काळ्या कुत्र्याला दहीभात खाऊ घाल. बाळाला तिथे एक काळा कुत्रा दिसला, त्याने प्रेमाने त्याला खाऊ घातलं, आणि लवकरच त्याचा ताप उतरला.",
+      "gu": "બાળા શિંપી નામના એક દરજીને તાવ આવતો હતો, જે કેમેય ઊતરતો નહોતો. બાબાએ તેને એક અનોખો ઉપાય કહ્યો: લક્ષ્મીના મંદિર પાસેના કાળા કૂતરાને દહીંભાત ખવડાવ. બાળાને ત્યાં એક કાળો કૂતરો મળ્યો, તેણે પ્રેમથી તેને ખવડાવ્યું, અને થોડા સમયમાં તેનો તાવ ઊતરી ગયો.",
+      "ne": "बाळा शिम्पी नामका एक दर्जीलाई ज्वरो आइरहन्थ्यो, जुन कुनै हालतमा निको हुँदैनथ्यो। बाबाले उसलाई अनौठो उपाय बताउनुभयो: लक्ष्मीको मन्दिरनजिकको कालो कुकुरलाई दहीभात खुवाऊ। बाळाले त्यहाँ एउटा कालो कुकुर भेटे, मायाले खुवाए, र चाँडै उनको ज्वरो निको भयो।"
+     }
+    },
+    {
+     "img": "c13-p6.jpg",
+     "alt": "Inside the mosque, a tired wealthy devotee in a gold-bordered turban sits wrapped in a shawl beside a brass bowl of warm milk with almonds, walnuts and pistachios, as Sai Baba points to it with a kind smile.",
+     "text": {
+      "en": "The rich devotee Bapusaheb Booty fell badly ill with a stomach sickness, and he was terribly thirsty. The doctor's medicines did not help. Baba told him to drink warm sweet milk boiled with almonds, walnuts and pistachios. Booty did as Baba said, and he got well.",
+      "mr": "श्रीमंत भक्त बापूसाहेब बुटी पोटाच्या आजाराने फार आजारी पडले, आणि त्यांना भयंकर तहान लागत होती. डॉक्टरांची औषधं लागू पडली नाहीत. बाबांनी त्यांना बदाम, अक्रोड आणि पिस्ते घालून उकळलेलं कोमट गोड दूध प्यायला सांगितलं. बुटींनी बाबांनी सांगितलं तसं केलं, आणि ते बरे झाले.",
+      "gu": "શ્રીમંત ભક્ત બાપુસાહેબ બુટી પેટની બીમારીથી ખૂબ બીમાર પડ્યા, અને તેમને ભયંકર તરસ લાગતી હતી. ડૉક્ટરની દવાઓ કામ ન આવી. બાબાએ તેમને બદામ, અખરોટ અને પિસ્તાં નાખીને ઉકાળેલું હૂંફાળું મીઠું દૂધ પીવા કહ્યું. બુટીએ બાબાએ કહ્યું તેમ કર્યું, અને તેઓ સાજા થઈ ગયા.",
+      "ne": "धनी भक्त बापुसाहेब बुटी पेटको रोगले निकै बिरामी परे, र उनलाई डरलाग्दो तिर्खा लाग्थ्यो। डाक्टरका औषधिले काम गरेनन्। बाबाले उनलाई बदाम, ओखर र पिस्ता हालेर उमालेको मनतातो गुलियो दूध पिउन भन्नुभयो। बुटीले बाबाले भनेजस्तै गरे, र उनी निको भए।"
+     }
+    },
+    {
+     "img": "c13-p7.jpg",
+     "alt": "Inside the mosque, a young monk in a saffron robe with a cloth wrapped over one ear bows to take leave, Shama in a saffron turban kneels and speaks for him, and Sai Baba raises his hand and looks upward.",
+     "text": {
+      "en": "A young monk from Alandi had a painful ear, and even an operation had not helped. As he came to say goodbye, Shama asked Baba to help him. Baba simply said: God will do good. A week later the pain was gone, and the doctors said no more operation was needed.",
+      "mr": "आळंदीच्या एका तरुण संन्याशाचा कान फार दुखत होता, आणि शस्त्रक्रियेनेही फरक पडला नव्हता. तो निरोप घ्यायला आला, तेव्हा शामांनी बाबांना त्याला मदत करायची विनंती केली. बाबा फक्त म्हणाले: अल्ला भलं करेल. आठवड्याभरात दुखणं गेलं, आणि डॉक्टर म्हणाले की आता शस्त्रक्रियेची गरज नाही.",
+      "gu": "આળંદીના એક યુવાન સંન્યાસીનો કાન ખૂબ દુખતો હતો, અને ઓપરેશનથી પણ ફેર પડ્યો નહોતો. તે વિદાય લેવા આવ્યો ત્યારે શામાએ બાબાને તેની મદદ કરવા વિનંતી કરી. બાબાએ ફક્ત કહ્યું: અલ્લાહ ભલું કરશે. એક અઠવાડિયામાં દુખાવો ગયો, અને ડૉક્ટરોએ કહ્યું કે હવે ઓપરેશનની જરૂર નથી.",
+      "ne": "आळन्दीका एक युवा संन्यासीको कान निकै दुख्थ्यो, र शल्यक्रियाले पनि फरक परेको थिएन। उनी बिदा लिन आउँदा शामाले बाबालाई उनलाई मदत गर्न बिन्ती गरे। बाबाले यति मात्र भन्नुभयो: अल्लाहले भलो गर्नुहुनेछ। एक हप्तामै दुखाइ हरायो, र डाक्टरहरूले अब शल्यक्रिया चाहिँदैन भने।"
+     }
+    },
+    {
+     "img": "c13-p8.jpg",
+     "alt": "Inside the mosque, Sai Baba shells groundnuts from a basket and hands a handful to a young clerk in a black cap and white coat sitting beside him, with a brass water pot and two cups between them.",
+     "text": {
+      "en": "Kaka Mahajani had a tummy upset but did not tell Baba. One day Baba made him sit down beside him, shelled some groundnuts with his own hands and gave them to Kaka to eat, and then they both drank water. Baba smiled and said: Now your stomach is fine. And it was!",
+      "mr": "काका महाजनींचं पोट बिघडलं होतं, पण त्यांनी बाबांना सांगितलं नव्हतं. एके दिवशी बाबांनी त्यांना आपल्याजवळ बसवलं, स्वतःच्या हातांनी शेंगदाणे सोलून काकांना खायला दिले, आणि मग दोघांनी पाणी प्यायलं. बाबा हसून म्हणाले: आता तुझं पोट ठीक आहे. आणि खरंच ठीक झालं!",
+      "gu": "કાકા મહાજનીનું પેટ બગડ્યું હતું, પણ તેમણે બાબાને કહ્યું નહોતું. એક દિવસ બાબાએ તેમને પોતાની પાસે બેસાડ્યા, પોતાના હાથે સીંગ ફોલીને કાકાને ખાવા આપી, અને પછી બંનેએ પાણી પીધું. બાબાએ હસીને કહ્યું: હવે તારું પેટ બરાબર છે. અને ખરેખર બરાબર થઈ ગયું!",
+      "ne": "काका महाजनीको पेट बिग्रिएको थियो, तर उनले बाबालाई भनेका थिएनन्। एक दिन बाबाले उनलाई आफ्नो छेउमा बसाल्नुभयो, आफ्नै हातले बदाम छोडाएर काकालाई खान दिनुभयो, अनि दुवैले पानी पिए। बाबाले मुस्कुराउँदै भन्नुभयो: अब तिम्रो पेट ठीक छ। र साँच्चै ठीक भयो!"
+     }
+    },
+    {
+     "img": "c13-p9.jpg",
+     "alt": "Inside the mosque, Sai Baba gently places his hand on the head of a kneeling man in a cream turban and puts a pinch of grey sacred ash into his cupped palms.",
+     "text": {
+      "en": "Dattopant had suffered from stomach pain for fourteen long years. When he came to Shirdi, Baba placed a hand on his head, blessed him and gave him some udi, the sacred ash from his fire. Dattopant's pain went away and never came back.",
+      "mr": "दत्तोपंतांना चौदा वर्षं पोटदुखीचा त्रास होता. ते शिर्डीला आले, तेव्हा बाबांनी त्यांच्या डोक्यावर हात ठेवला, आशीर्वाद दिला आणि आपल्या धुनीतली पवित्र राख, उदी, दिली. दत्तोपंतांचं दुखणं गेलं आणि पुन्हा कधीच परत आलं नाही.",
+      "gu": "દત્તોપંતને ચૌદ વર્ષથી પેટનો દુખાવો હતો. તેઓ શિરડી આવ્યા ત્યારે બાબાએ તેમના માથે હાથ મૂક્યો, આશીર્વાદ આપ્યા અને પોતાની ધૂનીની પવિત્ર રાખ, ઉદી, આપી. દત્તોપંતનો દુખાવો ગયો અને ફરી ક્યારેય પાછો ન આવ્યો.",
+      "ne": "दत्तोपन्तलाई चौध वर्षदेखि पेट दुख्ने समस्या थियो। उनी शिरडी आउँदा बाबाले उनको टाउकोमा हात राख्नुभयो, आशीर्वाद दिनुभयो र आफ्नो धुनीको पवित्र खरानी, उदी, दिनुभयो। दत्तोपन्तको दुखाइ हरायो र फेरि कहिल्यै फर्किएन।"
+     }
+    },
+    {
+     "img": "c13-p10.jpg",
+     "alt": "Today: in a cosy bedroom, a little boy with a cold rests in bed hugging a teddy bear while his big sister in a purple sweater sits beside him, softly singing and holding up a bright drawing of a sun and a rainbow.",
+     "text": {
+      "en": "Today, Nisha's little brother Om had a cold and had to stay in bed. Nisha could not make him well like a doctor, but she could make him smile. She drew him a sunny rainbow picture and sang his favourite song softly until he fell asleep.",
+      "mr": "आज निशाच्या छोट्या भावाला, ओमला, सर्दी झाली होती आणि त्याला अंथरुणात राहावं लागलं. निशा डॉक्टरसारखी त्याला बरं करू शकत नव्हती, पण ती त्याला हसवू शकत होती. तिने त्याच्यासाठी उन्हाचं आणि इंद्रधनुष्याचं चित्र काढलं आणि तो झोपेपर्यंत हळू आवाजात त्याचं आवडतं गाणं गायलं.",
+      "gu": "આજે નિશાના નાના ભાઈ ઓમને શરદી થઈ હતી અને તેને પથારીમાં રહેવું પડ્યું. નિશા ડૉક્ટરની જેમ તેને સાજો કરી શકતી નહોતી, પણ તેને હસાવી શકતી હતી. તેણે તેના માટે સૂરજ અને મેઘધનુષ્યનું ચિત્ર દોર્યું અને તે ઊંઘી જાય ત્યાં સુધી ધીમા અવાજે તેનું મનગમતું ગીત ગાયું.",
+      "ne": "आज निशाको सानो भाइ ओमलाई रुघा लागेको थियो र ऊ ओछ्यानमै बस्नुपर्‍यो। निशाले डाक्टरले जस्तो उसलाई निको पार्न सक्दिनथी, तर हँसाउन सक्थी। उसले भाइका लागि घाम र इन्द्रेणीको चित्र कोरी र ऊ नसुतेसम्म बिस्तारै उसको मनपर्ने गीत गाई।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba cared deeply for people who were ill and suffering. Sometimes his remedies were unusual, like feeding a dog, but they always came with love. Remembering God with a loving heart brings comfort and hope.",
+    "mr": "आजारी आणि दुःखी लोकांची बाबांना मनापासून काळजी होती. कधी कधी त्यांचे उपाय वेगळे असत, जसं कुत्र्याला खाऊ घालणं, पण ते नेहमी प्रेमातून येत. प्रेमळ मनाने देवाचं स्मरण केल्याने दिलासा आणि आशा मिळते.",
+    "gu": "બીમાર અને દુઃખી લોકોની બાબાને દિલથી ચિંતા હતી. ક્યારેક તેમના ઉપાય અનોખા હતા, જેમ કે કૂતરાને ખવડાવવું, પણ તે હંમેશાં પ્રેમમાંથી આવતા. પ્રેમાળ હૃદયથી ભગવાનનું સ્મરણ કરવાથી દિલાસો અને આશા મળે છે.",
+    "ne": "बाबालाई बिरामी र दुःखी मानिसहरूको मनैदेखि चिन्ता थियो। कहिलेकाहीँ उहाँका उपाय अनौठा हुन्थे, जस्तै कुकुरलाई खुवाउनु, तर ती सधैँ मायाबाट आउँथे। मायालु मनले भगवान्‌लाई सम्झँदा सान्त्वना र आशा मिल्छ।"
+   },
+   "wonder": {
+    "en": "When someone you love is feeling unwell, what can you do to cheer them up?",
+    "mr": "तुझ्या आवडत्या व्यक्तीला बरं वाटत नसेल, तेव्हा त्यांना आनंद देण्यासाठी तू काय करू शकतोस?",
+    "gu": "તારી વહાલી વ્યક્તિની તબિયત સારી ન હોય ત્યારે તેમને ખુશ કરવા તું શું કરી શકે?",
+    "ne": "तिमीले माया गर्ने कोही बिरामी हुँदा उनलाई खुसी पार्न तिमी के गर्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 14: Ruttonji's Wish and the Gift of Giving",
+    "mr": "अध्याय १४: रतनजींची इच्छा आणि देण्याचं दान",
+    "gu": "અધ્યાય ૧૪: રતનજીની ઇચ્છા અને આપવાનું દાન",
+    "ne": "अध्याय १४: रतनजीको इच्छा र दिनुको दान"
+   },
+   "pages": [
+    {
+     "img": "c14-p1.jpg",
+     "alt": "In a grand, quiet house, a Parsi trader in a tall dark cap and white coat sits sadly by a window watching children play outside, while a singer-saint in a saffron turban puts a hand on his shoulder and points into the distance.",
+     "text": {
+      "en": "In the town of Nanded lived a rich Parsi trader named Ruttonji Wadia. He had a big house and plenty of money, but he was sad because he had no children. His friend, the singer-saint Das Ganu, told him: Go to Sai Baba in Shirdi.",
+      "mr": "नांदेड गावात रतनजी वाडिया नावाचे एक श्रीमंत पारशी व्यापारी राहत होते. त्यांचं मोठं घर होतं आणि भरपूर पैसा होता, पण त्यांना मूल नसल्यामुळे ते दुःखी होते. त्यांचे मित्र, कीर्तनकार संत दासगणू, त्यांना म्हणाले: शिर्डीला साईबाबांकडे जा.",
+      "gu": "નાંદેડ ગામમાં રતનજી વાડિયા નામના એક શ્રીમંત પારસી વેપારી રહેતા હતા. તેમનું મોટું ઘર હતું અને પુષ્કળ પૈસા હતા, પણ સંતાન ન હોવાથી તેઓ દુઃખી હતા. તેમના મિત્ર, કીર્તનકાર સંત દાસગણુએ તેમને કહ્યું: શિરડીમાં સાંઈબાબા પાસે જાઓ.",
+      "ne": "नान्देड सहरमा रतनजी वाडिया नामका एक धनी पारसी व्यापारी बस्थे। उनको ठूलो घर र प्रशस्त पैसा थियो, तर सन्तान नभएकाले उनी दुःखी थिए। उनका साथी, कीर्तन गाउने सन्त दासगणुले भने: शिरडीमा साईंबाबाकहाँ जाऊ।"
+     }
+    },
+    {
+     "img": "c14-p2.jpg",
+     "alt": "In the mosque, the Parsi trader in a tall dark cap places a marigold garland around smiling Sai Baba's neck and sets down a big basket of fruit, folding his hands in hopeful prayer.",
+     "text": {
+      "en": "Ruttonji travelled to Shirdi. He put a garland of flowers around Baba's neck, placed a big basket of fruit before him, and sat down with folded hands. In his heart he prayed: Baba, please bless me with a child.",
+      "mr": "रतनजी शिर्डीला गेले. त्यांनी बाबांच्या गळ्यात फुलांचा हार घातला, त्यांच्यासमोर फळांची मोठी टोपली ठेवली, आणि हात जोडून बसले. मनातल्या मनात त्यांनी प्रार्थना केली: बाबा, कृपा करून मला मूल होऊ दे.",
+      "gu": "રતનજી શિરડી ગયા. તેમણે બાબાના ગળામાં ફૂલોનો હાર પહેરાવ્યો, તેમની સામે ફળની મોટી ટોપલી મૂકી, અને હાથ જોડીને બેઠા. મનમાં તેમણે પ્રાર્થના કરી: બાબા, કૃપા કરીને મને સંતાન આપો.",
+      "ne": "रतनजी शिरडी गए। उनले बाबाको गलामा फूलको माला लगाइदिए, उहाँको अगाडि फलफूलको ठूलो डालो राखे, र हात जोडेर बसे। मनमनै उनले प्रार्थना गरे: बाबा, कृपया मलाई सन्तानको आशीर्वाद दिनुहोस्।"
+     }
+    },
+    {
+     "img": "c14-p3.jpg",
+     "alt": "In the mosque, Sai Baba holds out an open palm with a playful, knowing smile while the Parsi trader looks puzzled, scratching his head and counting a few silver coins.",
+     "text": {
+      "en": "Baba asked him for five rupees as an offering. Then he added with a twinkle: But you have already given me three rupees and fourteen annas, so just give me the rest. Ruttonji paid the rest, but he was puzzled. When had he given Baba anything before?",
+      "mr": "बाबांनी त्यांच्याकडे दक्षिणा म्हणून पाच रुपये मागितले. मग डोळे मिचकावत म्हणाले: पण तू मला आधीच तीन रुपये चौदा आणे दिले आहेस, तेव्हा फक्त बाकीचे दे. रतनजींनी बाकीचे पैसे दिले, पण ते गोंधळले. त्यांनी बाबांना आधी कधी काही दिलं होतं?",
+      "gu": "બાબાએ તેમની પાસે દક્ષિણા તરીકે પાંચ રૂપિયા માગ્યા. પછી આંખ મીંચકારીને ઉમેર્યું: પણ તેં મને પહેલેથી ત્રણ રૂપિયા ચૌદ આના આપ્યા છે, એટલે બાકીના જ આપ. રતનજીએ બાકીના પૈસા આપ્યા, પણ તેઓ મૂંઝાયા. તેમણે બાબાને પહેલાં ક્યારે કશું આપ્યું હતું?",
+      "ne": "बाबाले उनीसँग दक्षिणाका रूपमा पाँच रुपियाँ माग्नुभयो। अनि आँखा झिम्क्याउँदै थप्नुभयो: तर तिमीले मलाई पहिल्यै तीन रुपियाँ चौध आना दिइसकेका छौ, त्यसैले बाँकी मात्र देऊ। रतनजीले बाँकी पैसा दिए, तर उनी अलमलिए। उनले बाबालाई पहिले कहिले केही दिएका थिए र?"
+     }
+    },
+    {
+     "img": "c14-p4.jpg",
+     "alt": "In the mosque, Sai Baba places his hand on the head of the kneeling Parsi trader and puts a pinch of grey sacred ash into his palm, and the trader's face shines with hope.",
+     "text": {
+      "en": "Baba placed his hand on Ruttonji's head and gave him some udi. Baba said: Your bad days are over now. Do not worry. Ruttonji went home with a light, hopeful heart.",
+      "mr": "बाबांनी रतनजींच्या डोक्यावर हात ठेवला आणि त्यांना उदी दिली. बाबा म्हणाले: तुझे वाईट दिवस आता संपले. काळजी करू नकोस. रतनजी हलक्या, आशेने भरलेल्या मनाने घरी गेले.",
+      "gu": "બાબાએ રતનજીના માથે હાથ મૂક્યો અને તેમને ઉદી આપી. બાબાએ કહ્યું: તારા ખરાબ દિવસો હવે પૂરા થયા. ચિંતા ન કર. રતનજી હળવા, આશાભર્યા મને ઘરે ગયા.",
+      "ne": "बाबाले रतनजीको टाउकोमा हात राख्नुभयो र उनलाई उदी दिनुभयो। बाबाले भन्नुभयो: तिम्रा नराम्रा दिन अब सकिए। चिन्ता नगर। रतनजी हलुका, आशाले भरिएको मन लिएर घर फर्किए।"
+     }
+    },
+    {
+     "img": "c14-p5.jpg",
+     "alt": "In the courtyard of the trader's house, he and his wife humbly serve a simple meal on leaf plates to a small group of guests led by a humble porter-saint with a short black beard, a red cloth cap and a coil of rope on his shoulder.",
+     "text": {
+      "en": "Back in Nanded, Das Ganu solved the puzzle. Just before the trip, Ruttonji had invited a humble saint named Moulisaheb, who worked as a porter, to his home for a meal with a few friends. When they added up what that meal had cost, it was exactly three rupees and fourteen annas!",
+      "mr": "नांदेडला परत आल्यावर दासगणूंनी हे कोडं सोडवलं. प्रवासाच्या आधीच रतनजींनी मौलीसाहेब नावाच्या एका नम्र संतांना, जे हमालीचं काम करत, काही मित्रांसोबत घरी जेवायला बोलावलं होतं. त्या जेवणाचा खर्च मोजला, तेव्हा तो बरोबर तीन रुपये चौदा आणे निघाला!",
+      "gu": "નાંદેડ પાછા આવીને દાસગણુએ આ કોયડો ઉકેલ્યો. યાત્રા પહેલાં જ રતનજીએ મૌલીસાહેબ નામના એક નમ્ર સંતને, જેઓ મજૂરીનું કામ કરતા, થોડા મિત્રો સાથે ઘરે જમવા બોલાવ્યા હતા. તે ભોજનનો ખર્ચ ગણ્યો ત્યારે તે બરાબર ત્રણ રૂપિયા ચૌદ આના થયો!",
+      "ne": "नान्देड फर्केपछि दासगणुले यो पहेली सुल्झाए। यात्राभन्दा अघि नै रतनजीले भरियाको काम गर्ने मौलीसाहेब नामका एक नम्र सन्तलाई केही साथीसहित घरमा खाना खान बोलाएका थिए। त्यो खानाको खर्च जोड्दा ठ्याक्कै तीन रुपियाँ चौध आना भयो!"
+     }
+    },
+    {
+     "img": "c14-p6.jpg",
+     "alt": "In his home, the Parsi trader and his wife beam with joy as she holds their newborn baby son in a soft white cloth, while the singer-saint smiles at the door.",
+     "text": {
+      "en": "Baba had known about that meal all along! Feeding a humble saint was the same as feeding Baba. Not long after, Ruttonji and his wife were blessed with a baby son, and their home was filled with joy.",
+      "mr": "बाबांना त्या जेवणाबद्दल आधीपासूनच माहीत होतं! एका नम्र संताला जेवू घालणं म्हणजे बाबांनाच जेवू घालणं होतं. थोड्याच दिवसांत रतनजी आणि त्यांच्या पत्नीला मुलगा झाला, आणि त्यांचं घर आनंदाने भरून गेलं.",
+      "gu": "બાબાને તે ભોજન વિશે પહેલેથી જ ખબર હતી! એક નમ્ર સંતને જમાડવા એ બાબાને જ જમાડવા બરાબર હતું. થોડા જ સમયમાં રતનજી અને તેમનાં પત્નીને દીકરો થયો, અને તેમનું ઘર આનંદથી ભરાઈ ગયું.",
+      "ne": "बाबालाई त्यो खानाबारे पहिल्यैदेखि थाहा थियो! एक नम्र सन्तलाई खुवाउनु बाबालाई नै खुवाउनु थियो। केही समयमै रतनजी र उनकी श्रीमतीलाई छोरा जन्मियो, र उनीहरूको घर खुसीले भरियो।"
+     }
+    },
+    {
+     "img": "c14-p7.jpg",
+     "alt": "At evening on the mosque steps, Sai Baba hands out coins from an almost empty cloth bag to a line of poor people: an old woman, a mother with a baby, a blind man and a ragged boy.",
+     "text": {
+      "en": "In his early years Baba took no money at all. Later he began asking devotees for a small offering called dakshina, to teach them the joy of giving. But by evening he had given almost all of it away to the poor and needy.",
+      "mr": "सुरुवातीच्या वर्षांत बाबा कुणाकडूनच पैसे घेत नसत. नंतर देण्याचा आनंद शिकवण्यासाठी ते भक्तांकडे दक्षिणा नावाची छोटीशी भेट मागू लागले. पण संध्याकाळपर्यंत त्यातलं जवळजवळ सगळं ते गरीब आणि गरजूंना वाटून टाकत.",
+      "gu": "શરૂઆતનાં વર્ષોમાં બાબા કોઈની પાસેથી પૈસા લેતા જ નહીં. પછી આપવાનો આનંદ શીખવવા તેઓ ભક્તો પાસે દક્ષિણા નામની નાની ભેટ માગવા લાગ્યા. પણ સાંજ સુધીમાં તેમાંથી લગભગ બધું તેઓ ગરીબો અને જરૂરિયાતમંદોને વહેંચી દેતા.",
+      "ne": "सुरुका वर्षहरूमा बाबाले कसैबाट पैसा लिनुहुन्नथ्यो। पछि दिनुको आनन्द सिकाउन उहाँले भक्तहरूसँग दक्षिणा भनिने सानो भेटी माग्न थाल्नुभयो। तर साँझसम्म त्यसको लगभग सबै उहाँ गरिब र खाँचोमा परेकालाई बाँडिदिनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c14-p8.jpg",
+     "alt": "In the mosque, Sai Baba smiles and holds up six fingers to a puzzled mother in a maroon sari, while her husband in a black cap leans in to explain and Baba nods happily.",
+     "text": {
+      "en": "Once Baba asked Mrs Tarkhad for six rupees. She was puzzled, but her husband understood. He said: Baba means the six enemies inside us, like anger, greed and jealousy. He wants us to give those up! Baba nodded happily. That was the gift he wanted most.",
+      "mr": "एकदा बाबांनी श्रीमती तर्खडांकडे सहा रुपये मागितले. त्या गोंधळल्या, पण त्यांच्या पतींना अर्थ कळला. ते म्हणाले: बाबांना आपल्या मनातले सहा शत्रू म्हणायचे आहेत, जसे राग, लोभ आणि मत्सर. ते आपण सोडून द्यावेत अशी त्यांची इच्छा आहे! बाबांनी आनंदाने मान डोलावली. त्यांना सगळ्यात जास्त हीच भेट हवी होती.",
+      "gu": "એક વાર બાબાએ શ્રીમતી તરખડ પાસે છ રૂપિયા માગ્યા. તેઓ મૂંઝાયાં, પણ તેમના પતિ અર્થ સમજી ગયા. તેમણે કહ્યું: બાબાનો અર્થ આપણા મનના છ શત્રુઓ છે, જેમ કે ક્રોધ, લોભ અને ઈર્ષ્યા. તેઓ ઇચ્છે છે કે આપણે તે છોડી દઈએ! બાબાએ આનંદથી માથું હલાવ્યું. તેમને સૌથી વધુ આ જ ભેટ જોઈતી હતી.",
+      "ne": "एक पटक बाबाले श्रीमती तर्खडसँग छ रुपियाँ माग्नुभयो। उनी अलमलिइन्, तर उनका श्रीमान्‌ले अर्थ बुझे। उनले भने: बाबाले हाम्रो मनभित्रका छ शत्रु भन्नुभएको हो, जस्तै रिस, लोभ र ईर्ष्या। हामीले तिनलाई छोडौँ भन्ने उहाँ चाहनुहुन्छ! बाबाले खुसीसाथ टाउको हल्लाउनुभयो। उहाँलाई सबैभन्दा धेरै यही भेटी चाहिएको थियो।"
+     }
+    },
+    {
+     "img": "c14-p9.jpg",
+     "alt": "At night in the mosque, Sai Baba sits alone on his old sack beside the small fire, with all his belongings laid out beside him: a folded cloth, a spare robe, a tin water pot and a short stick.",
+     "text": {
+      "en": "Though people gave Baba so much, he kept almost nothing for himself. He once said that all he owned was a cloth, a robe and a little water pot. Baba was rich in love, not in things.",
+      "mr": "लोकांनी बाबांना इतकं दिलं, तरी त्यांनी स्वतःसाठी जवळजवळ काहीच ठेवलं नाही. एकदा ते म्हणाले होते की त्यांच्याकडे फक्त एक कापड, एक कफनी आणि एक छोटं पाण्याचं भांडं आहे. बाबा वस्तूंनी नव्हे, तर प्रेमाने श्रीमंत होते.",
+      "gu": "લોકોએ બાબાને આટલું આપ્યું, છતાં તેમણે પોતાના માટે લગભગ કશું જ રાખ્યું નહીં. એક વાર તેમણે કહ્યું હતું કે તેમની પાસે ફક્ત એક કપડું, એક કફની અને એક નાનું પાણીનું વાસણ છે. બાબા વસ્તુઓથી નહીં, પણ પ્રેમથી સમૃદ્ધ હતા.",
+      "ne": "मानिसहरूले बाबालाई यति धेरै दिए, तैपनि उहाँले आफ्नो लागि लगभग केही राख्नुभएन। एक पटक उहाँले भन्नुभएको थियो, मसँग एउटा कपडा, एउटा कफनी र एउटा सानो पानीको भाँडो मात्र छ। बाबा वस्तुले होइन, मायाले धनी हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c14-p10.jpg",
+     "alt": "Today: at an animal shelter, a girl with a high ponytail and a blue dress drops coins from her piggy bank into a clear donation jar while a smiling volunteer holds a puppy and her father stands proudly behind her.",
+     "text": {
+      "en": "Today, Riddhi broke open her piggy bank. She had been saving for a new toy, but she remembered how Baba gave everything away. She took half of her coins to the animal shelter. When the puppies wagged their tails, Riddhi felt richer than any toy could make her.",
+      "mr": "आज रिद्धीने आपली पिगी बँक फोडली. ती नव्या खेळण्यासाठी पैसे साठवत होती, पण बाबा सगळं कसं वाटून टाकत, हे तिला आठवलं. तिने आपली अर्धी नाणी प्राण्यांच्या निवाऱ्याला दिली. पिल्लांनी शेपट्या हलवल्या, तेव्हा कुठल्याही खेळण्यापेक्षा रिद्धीला जास्त श्रीमंत वाटलं.",
+      "gu": "આજે રિદ્ધિએ પોતાની ગલ્લો તોડ્યો. તે નવા રમકડા માટે પૈસા બચાવતી હતી, પણ બાબા બધું કેવી રીતે વહેંચી દેતા તે તેને યાદ આવ્યું. તે પોતાના અડધા સિક્કા પ્રાણીઓના આશ્રયસ્થાને લઈ ગઈ. ગલૂડિયાંએ પૂંછડી હલાવી ત્યારે રિદ્ધિને કોઈ પણ રમકડા કરતાં વધુ સમૃદ્ધ લાગ્યું.",
+      "ne": "आज रिद्धिले आफ्नो खुत्रुके फोडी। ऊ नयाँ खेलौनाका लागि पैसा जम्मा गर्दै थिई, तर बाबाले सबै कसरी बाँडिदिनुहुन्थ्यो भन्ने उसलाई याद आयो। उसले आधा सिक्का जनावरको आश्रयस्थलमा लगी। कुकुरका छाउराले पुच्छर हल्लाउँदा रिद्धिलाई कुनै पनि खेलौनाले भन्दा धेरै धनी भएको महसुस भयो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba knew about Ruttonji's kind meal for a humble saint, because serving the humble is serving God. Baba asked for gifts only to teach the joy of giving, and he gave nearly everything away. The best gift is giving up anger, greed and jealousy.",
+    "mr": "रतनजींनी एका नम्र संताला दिलेल्या प्रेमळ जेवणाबद्दल बाबांना माहीत होतं, कारण नम्रांची सेवा म्हणजे देवाची सेवा. देण्याचा आनंद शिकवण्यासाठीच बाबा दक्षिणा मागत, आणि जवळजवळ सगळं वाटून टाकत. राग, लोभ आणि मत्सर सोडणं ही सगळ्यात मोठी भेट आहे.",
+    "gu": "રતનજીએ એક નમ્ર સંતને આપેલા પ્રેમાળ ભોજન વિશે બાબા જાણતા હતા, કારણ કે નમ્રની સેવા એ ભગવાનની સેવા છે. આપવાનો આનંદ શીખવવા જ બાબા દક્ષિણા માગતા, અને લગભગ બધું વહેંચી દેતા. ક્રોધ, લોભ અને ઈર્ષ્યા છોડવી એ સૌથી મોટી ભેટ છે.",
+    "ne": "रतनजीले एक नम्र सन्तलाई खुवाएको मायालु खानाबारे बाबालाई थाहा थियो, किनभने नम्रको सेवा नै भगवान्‌को सेवा हो। दिनुको आनन्द सिकाउन मात्र बाबा दक्षिणा माग्नुहुन्थ्यो, र लगभग सबै बाँडिदिनुहुन्थ्यो। रिस, लोभ र ईर्ष्या छोड्नु नै सबैभन्दा ठूलो भेटी हो।"
+   },
+   "wonder": {
+    "en": "What is one thing you could share or give away to make someone else happy?",
+    "mr": "दुसऱ्याला आनंद देण्यासाठी तू कोणती एक गोष्ट वाटू किंवा देऊ शकशील?",
+    "gu": "બીજાને ખુશ કરવા તું કઈ એક વસ્તુ વહેંચી કે આપી શકે?",
+    "ne": "अरूलाई खुसी पार्न तिमी कुन एउटा कुरा बाँड्न वा दिन सक्छौ?"
+   }
   }
  ],
  "complete": false
