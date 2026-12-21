@@ -2937,6 +2937,250 @@
     "gu": "નાની હોય તોય પ્રેમથી તું શું આપી શકે?",
     "ne": "सानो भए पनि मायासँग तिमी के दिन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 25: Palm Sunday",
+    "mr": "अध्याय २५: झावळ्यांचा रविवार",
+    "gu": "અધ્યાય ૨૫: ખજૂરીના પાનનો રવિવાર",
+    "ne": "अध्याय २५: खजुरको हाँगाको आइतबार"
+   },
+   "pages": [
+    {
+     "img": "c25-p1.jpg",
+     "alt": "In a hillside village, Peter and Andrew untie a small, fluffy grey donkey from a post as its friendly owner nods and smiles.",
+     "text": {
+      "en": "It was almost time for the great Passover festival, and Jesus was on his way to Jerusalem. Near the city, he sent Peter and Andrew to a little village. You will find a young donkey tied there, he said. Bring it to me. And there it was! The owner smiled and let them take it.",
+      "mr": "पास्काचा मोठा सण जवळ आला होता, आणि येशू यरुशलेमला जात होता. शहराजवळ त्याने पेत्र आणि अंद्रियाला एका छोट्या गावात पाठवलं. तिथे एक लहान गाढव बांधलेलं तुम्हाला दिसेल, तो म्हणाला. ते माझ्याकडे घेऊन या. आणि ते तिथेच होतं! मालकाने हसून त्यांना ते नेऊ दिलं.",
+      "gu": "પાસ્ખાનો મોટો તહેવાર નજીક હતો, અને ઈસુ યરૂશાલેમ જતા હતા. નગર પાસે તેમણે પીતર અને આન્દ્રિયાને એક નાના ગામમાં મોકલ્યા. ત્યાં એક નાનું ગધેડું બાંધેલું તમને મળશે, તેમણે કહ્યું. તેને મારી પાસે લઈ આવો. અને તે ત્યાં જ હતું! માલિકે હસીને તેમને તે લઈ જવા દીધું.",
+      "ne": "निस्तार चाडको ठूलो पर्व नजिकिँदै थियो, र येशू यरूशलेमतिर जाँदै हुनुहुन्थ्यो। सहरनेर उहाँले पत्रुस र अन्द्रियासलाई एउटा सानो गाउँमा पठाउनुभयो। त्यहाँ एउटा सानो गधा बाँधिएको भेट्टाउनेछौ, उहाँले भन्नुभयो। त्यसलाई मकहाँ ल्याओ। र त्यो त्यहीँ थियो! मालिकले मुस्कुराउँदै त्यसलाई लैजान दिए।"
+     }
+    },
+    {
+     "img": "c25-p2.jpg",
+     "alt": "On a sunny olive-tree hillside, disciples spread colourful cloaks over the little grey donkey as Jesus gently strokes its nose.",
+     "text": {
+      "en": "The disciples laid their colourful cloaks over the donkey's back to make a soft seat. Jesus stroked the little donkey's nose and smiled. Then he climbed on, and they set off down the hill.",
+      "mr": "शिष्यांनी गाढवाच्या पाठीवर आपले रंगीबेरंगी अंगरखे टाकून मऊ आसन तयार केलं. येशूने त्या छोट्या गाढवाच्या नाकावरून प्रेमाने हात फिरवला आणि तो हसला. मग तो त्यावर बसला, आणि ते टेकडीवरून खाली निघाले.",
+      "gu": "શિષ્યોએ ગધેડાની પીઠ પર પોતાના રંગબેરંગી ઝભ્ભા પાથરીને નરમ બેઠક બનાવી. ઈસુએ એ નાના ગધેડાના નાક પર પ્રેમથી હાથ ફેરવ્યો અને હસ્યા. પછી તેઓ તેના પર બેઠા, અને તેઓ ટેકરી પરથી નીચે નીકળ્યા.",
+      "ne": "चेलाहरूले गधाको ढाडमा आफ्ना रङ्गीचङ्गी लबेदा बिछ्याएर नरम आसन बनाए। येशूले त्यो सानो गधाको नाक मायाले सुमसुम्याउनुभयो र मुस्कुराउनुभयो। त्यसपछि उहाँ त्यसमाथि चढ्नुभयो, र उनीहरू डाँडाबाट तल ओर्लिए।"
+     }
+    },
+    {
+     "img": "c25-p3.jpg",
+     "alt": "A wide view from a high hill: a winding road leads down through olive groves toward the golden walls of Jerusalem, with a tiny rider on a donkey and a growing crowd.",
+     "text": {
+      "en": "Below them, the golden walls of Jerusalem shone in the morning sun. As Jesus rode down the winding road, people began to follow. First a few, then many, then a great crowd!",
+      "mr": "खाली यरुशलेमच्या सोनेरी भिंती सकाळच्या उन्हात चमकत होत्या. येशू वळणावळणाच्या रस्त्याने खाली जात असताना लोक त्याच्या मागे येऊ लागले. आधी थोडे, मग बरेच, आणि मग मोठी गर्दी!",
+      "gu": "નીચે યરૂશાલેમની સોનેરી દીવાલો સવારના તડકામાં ચમકતી હતી. ઈસુ વાંકાચૂકા રસ્તે નીચે જતા હતા ત્યારે લોકો તેમની પાછળ આવવા લાગ્યા. પહેલાં થોડા, પછી ઘણા, અને પછી મોટી ભીડ!",
+      "ne": "तल यरूशलेमका सुनौला पर्खालहरू बिहानको घाममा चम्किरहेका थिए। येशू घुमाउरो बाटो हुँदै तल झर्दा मानिसहरू उहाँको पछि लाग्न थाले। पहिले केही, त्यसपछि धेरै, अनि ठूलो भीड!"
+     }
+    },
+    {
+     "img": "c25-p4.jpg",
+     "alt": "On the dusty road, people joyfully lay colourful cloaks on the ground in front of the donkey as Jesus rides by, smiling and waving.",
+     "text": {
+      "en": "People were so happy to see Jesus that they took off their cloaks and spread them on the road in front of him, like a carpet for a king. Children ran alongside, laughing.",
+      "mr": "येशूला पाहून लोकांना इतका आनंद झाला की त्यांनी आपले अंगरखे काढून त्याच्यापुढे रस्त्यावर पसरले, जणू एखाद्या राजासाठी गालिचा. मुलं हसत हसत बाजूने धावत होती.",
+      "gu": "ઈસુને જોઈને લોકોને એટલો આનંદ થયો કે તેમણે પોતાના ઝભ્ભા ઉતારીને તેમની આગળ રસ્તા પર પાથર્યા, જાણે કોઈ રાજા માટે ગાલીચો. બાળકો હસતાં હસતાં બાજુમાં દોડતાં હતાં.",
+      "ne": "येशूलाई देखेर मानिसहरू यति खुसी भए कि उनीहरूले आफ्ना लबेदा फुकालेर उहाँको अगाडि बाटोमा बिछ्याए, मानौँ कुनै राजाका लागि गलैँचा। केटाकेटी हाँस्दै छेउछेउ दौडिरहेका थिए।"
+     }
+    },
+    {
+     "img": "c25-p5.jpg",
+     "alt": "Happy children of many looks wave big green palm branches high in the air and cheer, a girl on her father's shoulders.",
+     "text": {
+      "en": "Others cut branches from the palm trees and waved them high in the air. Hosanna! they shouted. Blessed is the one who comes in the name of the Lord! The children cheered the loudest of all.",
+      "mr": "इतरांनी ताडाच्या झाडांच्या झावळ्या तोडल्या आणि त्या उंच हवेत हलवल्या. होसान्ना! ते ओरडले. प्रभूच्या नावाने येणारा धन्य असो! सगळ्यात मोठ्याने मुलांनी जल्लोष केला.",
+      "gu": "બીજા લોકોએ ખજૂરીનાં ઝાડની ડાળીઓ કાપી અને તેમને હવામાં ઊંચે લહેરાવી. હોસાન્ના! તેમણે બૂમ પાડી. પ્રભુના નામે આવનારને ધન્ય હો! બાળકોએ સૌથી મોટેથી હર્ષનાદ કર્યો.",
+      "ne": "अरूले खजुरका रूखका हाँगा काटे र तिनलाई हावामा माथि हल्लाए। होसन्ना! उनीहरू कराए। परमप्रभुको नाउँमा आउने धन्य होऊन्! केटाकेटीहरूले सबैभन्दा ठूलो स्वरले जयजयकार गरे।"
+     }
+    },
+    {
+     "img": "c25-p6.jpg",
+     "alt": "Jesus rides the little grey donkey through a great arched stone gateway as a huge crowd raises palm branches and cheers.",
+     "text": {
+      "en": "Jesus rode through the great gate into the city. The noise of the cheering crowd echoed off the stone walls. Never had Jerusalem seen a welcome like it!",
+      "mr": "येशू मोठ्या वेशीतून शहरात शिरला. जल्लोष करणाऱ्या गर्दीचा आवाज दगडी भिंतींवर घुमत होता. यरुशलेमने असं स्वागत यापूर्वी कधीच पाहिलं नव्हतं!",
+      "gu": "ઈસુ મોટા દરવાજામાંથી નગરમાં પ્રવેશ્યા. હર્ષનાદ કરતી ભીડનો અવાજ પથ્થરની દીવાલો પર ગુંજતો હતો. યરૂશાલેમે આવું સ્વાગત પહેલાં ક્યારેય જોયું નહોતું!",
+      "ne": "येशू ठूलो ढोकाबाट सहरभित्र पस्नुभयो। जयजयकार गर्ने भीडको आवाज ढुङ्गाका पर्खालहरूमा गुन्जियो। यरूशलेमले यस्तो स्वागत पहिले कहिल्यै देखेको थिएन!"
+     }
+    },
+    {
+     "img": "c25-p7.jpg",
+     "alt": "People lean out of windows and stand on rooftops and balconies, pointing down at the cheering crowd and asking each other what is happening.",
+     "text": {
+      "en": "All over the city, people leaned out of windows and climbed onto rooftops to see. Who is this? they asked. This is Jesus, the teacher from Nazareth in Galilee! the crowd answered.",
+      "mr": "सगळ्या शहरात लोक खिडक्यांतून डोकावू लागले आणि बघण्यासाठी छतांवर चढले. हा कोण आहे? त्यांनी विचारलं. हा गालीलातल्या नासरेथचा गुरू येशू आहे! गर्दीने उत्तर दिलं.",
+      "gu": "આખા નગરમાં લોકો બારીઓમાંથી ડોકિયાં કરવા લાગ્યા અને જોવા માટે છાપરાં પર ચઢ્યા. આ કોણ છે? તેમણે પૂછ્યું. આ ગાલીલના નાઝરેથના ગુરુ ઈસુ છે! ભીડે જવાબ આપ્યો.",
+      "ne": "सहरभरि मानिसहरू झ्यालबाट चियाउन थाले र हेर्न छानामा चढे। यिनी को हुन्? उनीहरूले सोधे। यिनी गालीलको नासरतका गुरु येशू हुन्! भीडले जवाफ दियो।"
+     }
+    },
+    {
+     "img": "c25-p8.jpg",
+     "alt": "Riding the donkey, Jesus leans down with a warm smile to take a small red flower from a little curly-haired girl, her mother right behind her.",
+     "text": {
+      "en": "Even in all the noise, Jesus noticed a little girl holding up a red flower. He leaned down from the donkey, took it gently and smiled. He was not riding a great war horse, but a small, humble donkey. He had come in peace.",
+      "mr": "एवढ्या गोंगाटातही येशूचं लक्ष एका छोट्या मुलीकडे गेलं, जी एक लाल फूल उंचावून धरून उभी होती. तो गाढवावरून खाली वाकला, त्याने ते फूल हळुवारपणे घेतलं आणि तो हसला. तो युद्धाच्या मोठ्या घोड्यावर नाही, तर एका लहान, साध्या गाढवावर बसून आला होता. तो शांती घेऊन आला होता.",
+      "gu": "આટલા ઘોંઘાટમાં પણ ઈસુનું ધ્યાન લાલ ફૂલ ઊંચું ધરીને ઊભેલી એક નાની છોકરી પર ગયું. તેઓ ગધેડા પરથી નીચે નમ્યા, હળવેથી ફૂલ લીધું અને હસ્યા. તેઓ યુદ્ધના મોટા ઘોડા પર નહીં, પણ એક નાના, સાદા ગધેડા પર બેસીને આવ્યા હતા. તેઓ શાંતિ લઈને આવ્યા હતા.",
+      "ne": "यत्रो हल्लामा पनि येशूले रातो फूल माथि उठाएर उभिएकी एउटी सानी केटीलाई देख्नुभयो। उहाँ गधाबाट तल झुक्नुभयो, बिस्तारै फूल लिनुभयो र मुस्कुराउनुभयो। उहाँ युद्धको ठूलो घोडामा होइन, एउटा सानो, नम्र गधामा चढेर आउनुभएको थियो। उहाँ शान्ति लिएर आउनुभएको थियो।"
+     }
+    },
+    {
+     "img": "c25-p9.jpg",
+     "alt": "At sunset on a city rooftop, a mother and her little girl sit with a palm branch, gazing peacefully out over the flat-roofed houses of Jerusalem.",
+     "text": {
+      "en": "That evening, the city grew quiet again. On a rooftop, a little girl sat with her mother, still holding her palm branch. What a day it had been! Christians remember this day every year as Palm Sunday.",
+      "mr": "त्या संध्याकाळी शहर पुन्हा शांत झालं. एका छतावर एक छोटी मुलगी आपल्या आईसोबत बसली होती, हातात अजून झावळी धरून. किती छान दिवस होता तो! ख्रिस्ती लोक दरवर्षी हा दिवस झावळ्यांचा रविवार म्हणून साजरा करतात.",
+      "gu": "તે સાંજે નગર ફરી શાંત થઈ ગયું. એક છાપરા પર એક નાની છોકરી પોતાની માતા સાથે બેઠી હતી, હાથમાં હજી ખજૂરીની ડાળી પકડીને. કેવો સરસ દિવસ હતો! ખ્રિસ્તીઓ દર વર્ષે આ દિવસ ખજૂરીના પાનના રવિવાર તરીકે ઊજવે છે.",
+      "ne": "त्यो साँझ सहर फेरि शान्त भयो। एउटा छानामा एउटी सानी केटी आफ्नी आमासँग बसेकी थिई, हातमा अझै खजुरको हाँगा समातेर। कस्तो रमाइलो दिन थियो! ख्रीष्टियनहरू हरेक वर्ष यो दिनलाई खजुरको हाँगाको आइतबारको रूपमा मनाउँछन्।"
+     }
+    },
+    {
+     "img": "c25-p10.jpg",
+     "alt": "Today at an open front door, a boy in a red jumper and a girl in a green dress cheer and wave balloons and streamers as their aunt arrives with a suitcase.",
+     "text": {
+      "en": "Today, Aunt Sara is coming home after a whole year away. Hugo and Layla have filled the hallway with balloons and paper streamers. When the door opens, they cheer and run to hug her. A happy welcome makes someone feel truly loved.",
+      "mr": "आज सारा मावशी पूर्ण एक वर्ष दूर राहून घरी परत येत आहे. ह्यूगो आणि लैलाने ओसरी फुगे आणि कागदी पताकांनी सजवली आहे. दार उघडताच ते जल्लोष करतात आणि तिला मिठी मारायला धावतात. आनंदाने केलेलं स्वागत एखाद्याला खरंच प्रेम मिळाल्यासारखं वाटायला लावतं.",
+      "gu": "આજે સારા માસી આખું વર્ષ દૂર રહીને ઘરે પાછાં આવે છે. હ્યુગો અને લૈલાએ પરસાળને ફુગ્ગા અને કાગળની પટ્ટીઓથી ભરી દીધી છે. દરવાજો ખૂલતાં જ તેઓ હર્ષનાદ કરે છે અને તેમને ભેટવા દોડે છે. આનંદભર્યું સ્વાગત કોઈને સાચે જ પ્રેમનો અનુભવ કરાવે છે.",
+      "ne": "आज सारा सानीमा पूरा एक वर्ष टाढा बसेर घर फर्किँदै हुनुहुन्छ। ह्युगो र लैलाले बैठक बेलुन र कागजका रिबनले भरिदिएका छन्। ढोका खुल्नेबित्तिकै उनीहरू जयजयकार गर्छन् र उहाँलाई अँगालो हाल्न दौडन्छन्। खुसीसाथ गरिएको स्वागतले कसैलाई साँच्चै माया पाएको अनुभूति गराउँछ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus came into Jerusalem on a humble donkey, not as a warrior king. Christians believe that Jesus is a king of peace and love, and on Palm Sunday many churches wave palm branches to welcome him with joy.",
+    "mr": "येशू योद्धा राजासारखा नाही, तर एका साध्या गाढवावर बसून यरुशलेममध्ये आला. ख्रिस्ती लोक मानतात की येशू शांती आणि प्रेमाचा राजा आहे, आणि झावळ्यांच्या रविवारी अनेक चर्चमध्ये आनंदाने त्याचं स्वागत करण्यासाठी झावळ्या हलवल्या जातात.",
+    "gu": "ઈસુ યોદ્ધા રાજાની જેમ નહીં, પણ એક સાદા ગધેડા પર બેસીને યરૂશાલેમમાં આવ્યા. ખ્રિસ્તીઓ માને છે કે ઈસુ શાંતિ અને પ્રેમના રાજા છે, અને ખજૂરીના પાનના રવિવારે ઘણાં ચર્ચમાં આનંદથી તેમનું સ્વાગત કરવા ખજૂરીની ડાળીઓ લહેરાવાય છે.",
+    "ne": "येशू योद्धा राजाजस्तो होइन, एउटा नम्र गधामा चढेर यरूशलेम आउनुभयो। ख्रीष्टियनहरू मान्छन् कि येशू शान्ति र प्रेमका राजा हुनुहुन्छ, र खजुरको हाँगाको आइतबार धेरै चर्चहरूमा खुसीसाथ उहाँलाई स्वागत गर्न खजुरका हाँगा हल्लाइन्छन्।"
+   },
+   "wonder": {
+    "en": "How do you like to welcome someone special?",
+    "mr": "एखाद्या खास व्यक्तीचं स्वागत करायला तुला कसं आवडतं?",
+    "gu": "કોઈ ખાસ વ્યક્તિનું સ્વાગત કરવું તને કેવી રીતે ગમે?",
+    "ne": "कुनै विशेष व्यक्तिलाई तिमी कसरी स्वागत गर्न मन पराउँछौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 26: The Last Supper and Washing Feet",
+    "mr": "अध्याय २६: शेवटचं भोजन आणि पाय धुणं",
+    "gu": "અધ્યાય ૨૬: છેલ્લું ભોજન અને પગ ધોવા",
+    "ne": "अध्याय २६: अन्तिम भोज र खुट्टा धुनु"
+   },
+   "pages": [
+    {
+     "img": "c26-p1.jpg",
+     "alt": "Evening in a cosy upstairs room lit by oil lamps, with cushions around a low round table; Peter, Andrew and others arrive up the stairs.",
+     "text": {
+      "en": "A few days later, on the evening of the Passover festival, Jesus and his twelve disciples met in a cosy upstairs room. Little oil lamps glowed on the shelves, and cushions were set around a low table with bread and a cup.",
+      "mr": "काही दिवसांनी, पास्काच्या सणाच्या संध्याकाळी, येशू आणि त्याचे बारा शिष्य वरच्या मजल्यावरच्या एका उबदार खोलीत जमले. फळ्यांवर छोटे तेलाचे दिवे उजळले होते, आणि भाकरी व प्याला ठेवलेल्या एका ठेंगण्या मेजाभोवती उशा मांडलेल्या होत्या.",
+      "gu": "થોડા દિવસ પછી, પાસ્ખાના તહેવારની સાંજે, ઈસુ અને તેમના બાર શિષ્યો ઉપલા માળના એક હૂંફાળા ઓરડામાં ભેગા થયા. છાજલીઓ પર તેલના નાના દીવા ઝગમગતા હતા, અને રોટલી તથા પ્યાલાવાળા એક નીચા મેજની આસપાસ ગાદીઓ ગોઠવેલી હતી.",
+      "ne": "केही दिनपछि, निस्तार चाडको साँझ, येशू र उहाँका बाह्र चेलाहरू माथिल्लो तलाको एउटा न्यानो कोठामा भेला भए। दराजमा साना तेलका दियो बलिरहेका थिए, र रोटी र कचौरा राखिएको एउटा होचो टेबलवरिपरि सिरानीहरू मिलाइएका थिए।"
+     }
+    },
+    {
+     "img": "c26-p2.jpg",
+     "alt": "Jesus, a white towel tied at his waist, pours water from a clay jug into a wide basin as the disciples look at each other in surprise.",
+     "text": {
+      "en": "Before supper, Jesus did something surprising. He took off his outer robe, tied a towel around his waist and poured water into a basin. The disciples looked at each other. In those days, only servants washed people's dusty feet!",
+      "mr": "जेवणापूर्वी येशूने एक आश्चर्यकारक गोष्ट केली. त्याने आपला बाहेरचा झगा काढला, कमरेला रुमाल बांधला आणि एका पातेल्यात पाणी ओतलं. शिष्यांनी एकमेकांकडे पाहिलं. त्या काळी फक्त नोकरच लोकांचे धुळीने भरलेले पाय धुवत!",
+      "gu": "જમતા પહેલાં ઈસુએ એક નવાઈભરી વાત કરી. તેમણે પોતાનો બહારનો ઝભ્ભો ઉતાર્યો, કમરે રૂમાલ બાંધ્યો અને એક વાસણમાં પાણી રેડ્યું. શિષ્યોએ એકબીજા સામે જોયું. એ જમાનામાં ફક્ત નોકરો જ લોકોના ધૂળવાળા પગ ધોતા!",
+      "ne": "खानाअघि येशूले एउटा अचम्मको काम गर्नुभयो। उहाँले आफ्नो बाहिरी लबेदा फुकाल्नुभयो, कम्मरमा रुमाल बाँध्नुभयो र एउटा बाटामा पानी खन्याउनुभयो। चेलाहरूले एकअर्कालाई हेरे। त्यो बेला नोकरहरूले मात्र मानिसहरूका धुलाम्मे खुट्टा धुन्थे!"
+     }
+    },
+    {
+     "img": "c26-p3.jpg",
+     "alt": "Jesus kneels and pours water over a disciple's feet into the basin, while the disciples watch quietly in the warm lamplight.",
+     "text": {
+      "en": "Jesus knelt down and began to wash his friends' feet, one by one, and dry them with the towel. The room went very quiet. Their teacher was serving them like a servant!",
+      "mr": "येशूने गुडघे टेकले आणि एकेक करून आपल्या मित्रांचे पाय धुऊन रुमालाने पुसायला सुरुवात केली. खोलीत एकदम शांतता पसरली. त्यांचा गुरू एखाद्या सेवकासारखी त्यांची सेवा करत होता!",
+      "gu": "ઈસુએ ઘૂંટણિયે પડીને એક પછી એક પોતાના મિત્રોના પગ ધોઈને રૂમાલથી લૂછવાનું શરૂ કર્યું. ઓરડામાં એકદમ શાંતિ છવાઈ ગઈ. તેમના ગુરુ એક સેવકની જેમ તેમની સેવા કરતા હતા!",
+      "ne": "येशूले घुँडा टेक्नुभयो र एक-एक गरी आफ्ना साथीहरूका खुट्टा धोएर रुमालले पुछ्न थाल्नुभयो। कोठा एकदमै चुपचाप भयो। उनीहरूका गुरु एक सेवकजस्तै उनीहरूको सेवा गरिरहनुभएको थियो!"
+     }
+    },
+    {
+     "img": "c26-p4.jpg",
+     "alt": "Peter pulls his feet back and holds up both hands in shocked protest, as Jesus, kneeling with the basin and towel, looks up with a patient smile.",
+     "text": {
+      "en": "When Jesus came to Peter, Peter pulled his feet away. Lord, you will never wash my feet! Jesus looked up at him gently. If I do not wash you, Peter, you cannot really be part of what I am doing.",
+      "mr": "येशू पेत्राकडे आला तेव्हा पेत्राने आपले पाय मागे ओढले. प्रभू, तुम्ही माझे पाय कधीच धुणार नाही! येशूने प्रेमाने वर त्याच्याकडे पाहिलं. पेत्रा, मी तुला धुतलं नाही, तर मी जे करत आहे त्यात तुला खरा वाटा मिळणार नाही.",
+      "gu": "ઈસુ પીતર પાસે આવ્યા ત્યારે પીતરે પોતાના પગ પાછા ખેંચી લીધા. પ્રભુ, તમે મારા પગ ક્યારેય નહીં ધુઓ! ઈસુએ પ્રેમથી ઊંચે તેની સામે જોયું. પીતર, હું તને નહીં ધોઉં, તો હું જે કરું છું તેમાં તારો સાચો ભાગ નહીં રહે.",
+      "ne": "येशू पत्रुसकहाँ आइपुग्दा पत्रुसले आफ्ना खुट्टा पछाडि ताने। प्रभु, तपाईंले मेरा खुट्टा कहिल्यै धुनुहुने छैन! येशूले मायाले माथि उनलाई हेर्नुभयो। पत्रुस, मैले तिमीलाई धोइनँ भने म जे गर्दैछु, त्यसमा तिम्रो साँचो भाग हुनेछैन।"
+     }
+    },
+    {
+     "img": "c26-p5.jpg",
+     "alt": "Peter laughs warmly and eagerly holds out his feet and hands, as Jesus, kneeling with the basin, laughs too as he pours water.",
+     "text": {
+      "en": "Then Lord, said Peter, not just my feet, but my hands and my head as well! Jesus laughed, and the other disciples smiled too. Peter always did everything with his whole heart.",
+      "mr": "मग प्रभू, पेत्र म्हणाला, फक्त माझे पायच नाही, तर माझे हात आणि डोकंसुद्धा धुवा! येशू हसला, आणि इतर शिष्यही हसले. पेत्र नेहमी सगळं मनापासून करत असे.",
+      "gu": "તો પછી પ્રભુ, પીતરે કહ્યું, ફક્ત મારા પગ જ નહીં, પણ મારા હાથ અને માથું પણ ધુઓ! ઈસુ હસ્યા, અને બીજા શિષ્યો પણ હસ્યા. પીતર હંમેશાં બધું પૂરા દિલથી કરતો.",
+      "ne": "त्यसो भए प्रभु, पत्रुसले भने, मेरा खुट्टा मात्र होइन, मेरा हात र टाउको पनि धुनुहोस्! येशू हाँस्नुभयो, र अरू चेलाहरू पनि मुस्कुराए। पत्रुस सधैँ सबै कुरा पूरा मनले गर्थे।"
+     }
+    },
+    {
+     "img": "c26-p6.jpg",
+     "alt": "Jesus, wearing his red sash again, sits at the low round table and speaks gently, gesturing toward the basin and towel on the floor.",
+     "text": {
+      "en": "When he had finished, Jesus sat down with them again. Do you understand what I have done? he asked. I am your teacher, and I washed your feet. Now you should serve one another in the same way.",
+      "mr": "काम संपल्यावर येशू पुन्हा त्यांच्यासोबत बसला. मी काय केलं हे तुम्हाला समजलं का? त्याने विचारलं. मी तुमचा गुरू आहे, आणि मी तुमचे पाय धुतले. आता तुम्हीही अशाच प्रकारे एकमेकांची सेवा करा.",
+      "gu": "કામ પૂરું થયું ત્યારે ઈસુ ફરી તેમની સાથે બેઠા. મેં શું કર્યું તે તમને સમજાયું? તેમણે પૂછ્યું. હું તમારો ગુરુ છું, અને મેં તમારા પગ ધોયા. હવે તમે પણ એ જ રીતે એકબીજાની સેવા કરો.",
+      "ne": "काम सकिएपछि येशू फेरि उनीहरूसँग बस्नुभयो। मैले के गरेँ, तिमीहरूले बुझ्यौ? उहाँले सोध्नुभयो। म तिमीहरूको गुरु हुँ, र मैले तिमीहरूका खुट्टा धोएँ। अब तिमीहरूले पनि त्यसै गरी एकअर्काको सेवा गर।"
+     }
+    },
+    {
+     "img": "c26-p7.jpg",
+     "alt": "Jesus holds a round flat loaf in both hands, eyes lifted in thanks, gently breaking it in two in the warm lamplight.",
+     "text": {
+      "en": "During the meal, Jesus took a loaf of bread. He thanked God for it, broke it into pieces and gave it to his friends. Take this and eat it, he said. This is my body, given for you. Do this to remember me.",
+      "mr": "जेवताना येशूने एक भाकरी घेतली. त्याने तिच्यासाठी देवाचे आभार मानले, तिचे तुकडे केले आणि आपल्या मित्रांना दिले. घ्या, खा, तो म्हणाला. हे माझं शरीर आहे, जे तुमच्यासाठी दिलं जात आहे. माझी आठवण म्हणून हे करा.",
+      "gu": "જમતી વખતે ઈસુએ એક રોટલી લીધી. તેમણે તે માટે ભગવાનનો આભાર માન્યો, તેના ટુકડા કર્યા અને પોતાના મિત્રોને આપ્યા. લો, ખાઓ, તેમણે કહ્યું. આ મારું શરીર છે, જે તમારા માટે અપાય છે. મારી યાદમાં આ કરજો.",
+      "ne": "खाँदाखाँदै येशूले एउटा रोटी लिनुभयो। उहाँले त्यसका लागि परमेश्वरलाई धन्यवाद दिनुभयो, टुक्रा पार्नुभयो र आफ्ना साथीहरूलाई दिनुभयो। लेओ, खाओ, उहाँले भन्नुभयो। यो मेरो शरीर हो, जो तिमीहरूका लागि दिइन्छ। मेरो सम्झनामा यसो गर।"
+     }
+    },
+    {
+     "img": "c26-p8.jpg",
+     "alt": "Jesus passes a simple clay cup to Peter, who receives it with both hands, while the other disciples share bread with each other.",
+     "text": {
+      "en": "Then he took the cup, thanked God and passed it around. This is a new promise from God, he said, sealed with my love for you. Each of them drank from the cup. Christians still remember this meal today in church, in a service called Holy Communion.",
+      "mr": "मग त्याने प्याला घेतला, देवाचे आभार मानले आणि तो सगळ्यांना दिला. हे देवाचं नवं वचन आहे, तो म्हणाला, तुमच्यावरच्या माझ्या प्रेमाने पक्कं केलेलं. प्रत्येकाने त्या प्याल्यातून प्यायलं. आजही ख्रिस्ती लोक चर्चमध्ये प्रभुभोजन नावाच्या उपासनेत या भोजनाची आठवण करतात.",
+      "gu": "પછી તેમણે પ્યાલો લીધો, ભગવાનનો આભાર માન્યો અને બધાને આપ્યો. આ ભગવાનનું નવું વચન છે, તેમણે કહ્યું, તમારા પરના મારા પ્રેમથી પાકું કરેલું. દરેકે એ પ્યાલામાંથી પીધું. આજે પણ ખ્રિસ્તીઓ ચર્ચમાં પ્રભુભોજન નામની ઉપાસનામાં આ ભોજનને યાદ કરે છે.",
+      "ne": "त्यसपछि उहाँले कचौरा लिनुभयो, परमेश्वरलाई धन्यवाद दिनुभयो र सबैलाई दिनुभयो। यो परमेश्वरको नयाँ प्रतिज्ञा हो, उहाँले भन्नुभयो, तिमीहरूप्रतिको मेरो प्रेमले पक्का गरिएको। हरेकले त्यो कचौराबाट पिए। आज पनि ख्रीष्टियनहरू चर्चमा प्रभुभोज भनिने आराधनामा यो भोजको सम्झना गर्छन्।"
+     }
+    },
+    {
+     "img": "c26-p9.jpg",
+     "alt": "Jesus stands with arms open wide in a loving gesture as the disciples gather close, some with arms around each other's shoulders, stars in the window.",
+     "text": {
+      "en": "Jesus knew that hard days were coming, and that one of his friends would soon turn away from him. But he spoke only of love. I give you a new commandment, he said. Love one another. As I have loved you, so you must love one another.",
+      "mr": "कठीण दिवस येत आहेत, आणि आपल्या मित्रांपैकी एक लवकरच आपल्यापासून दूर जाणार आहे, हे येशूला माहीत होतं. पण तो फक्त प्रेमाबद्दल बोलला. मी तुम्हाला एक नवी आज्ञा देतो, तो म्हणाला. एकमेकांवर प्रेम करा. जसं मी तुमच्यावर प्रेम केलं, तसं तुम्ही एकमेकांवर प्रेम करा.",
+      "gu": "મુશ્કેલ દિવસો આવી રહ્યા છે, અને પોતાના મિત્રોમાંથી એક જલદી પોતાનાથી દૂર થઈ જશે, એ ઈસુ જાણતા હતા. પણ તેઓ ફક્ત પ્રેમની વાત કરતા રહ્યા. હું તમને એક નવી આજ્ઞા આપું છું, તેમણે કહ્યું. એકબીજાને પ્રેમ કરો. જેમ મેં તમને પ્રેમ કર્યો, તેમ તમે એકબીજાને પ્રેમ કરો.",
+      "ne": "कठिन दिनहरू आउँदैछन्, र आफ्ना साथीहरूमध्ये एक जना चाँडै आफूबाट टाढिनेछन् भन्ने येशूलाई थाहा थियो। तर उहाँले प्रेमको मात्र कुरा गर्नुभयो। म तिमीहरूलाई एउटा नयाँ आज्ञा दिन्छु, उहाँले भन्नुभयो। एकअर्कालाई प्रेम गर। जसरी मैले तिमीहरूलाई प्रेम गरेँ, त्यसरी नै तिमीहरूले एकअर्कालाई प्रेम गर।"
+     }
+    },
+    {
+     "img": "c26-p10.jpg",
+     "alt": "Today in a family hallway, a girl in a purple jumper kneels to tie the shoelaces of her little brother in a yellow raincoat, who watches happily.",
+     "text": {
+      "en": "Today, Nina's little brother Ezra cannot tie his shoelaces yet, and they are late for school. Nina kneels down and ties them for him, double knots so they will not come undone. Serving someone in a small way is a big way to show love.",
+      "mr": "आज नीनाचा धाकटा भाऊ एझ्रा अजून बुटांच्या नाड्या बांधू शकत नाही, आणि त्यांना शाळेला उशीर झाला आहे. नीना गुडघे टेकून त्याच्या नाड्या बांधते, दुहेरी गाठ मारून, म्हणजे त्या सुटणार नाहीत. एखाद्याची छोटीशी सेवा करणं हा प्रेम दाखवण्याचा मोठा मार्ग आहे.",
+      "gu": "આજે નીનાનો નાનો ભાઈ એઝરા હજી બૂટની દોરી બાંધી શકતો નથી, અને તેમને શાળાએ મોડું થયું છે. નીના ઘૂંટણિયે બેસીને તેની દોરી બાંધી આપે છે, બેવડી ગાંઠ વાળીને, જેથી તે છૂટે નહીં. કોઈની નાની સેવા કરવી એ પ્રેમ બતાવવાની મોટી રીત છે.",
+      "ne": "आज नीनाको सानो भाइ एज्रा अझै जुत्ताको फित्ता बाँध्न सक्दैन, र उनीहरूलाई विद्यालय जान ढिलो भएको छ। नीना घुँडा टेकेर उसको फित्ता बाँधिदिन्छे, दोहोरो गाँठो पारेर, ताकि ती नफुकून्। कसैको सानो सेवा गर्नु प्रेम देखाउने ठूलो तरिका हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus, their teacher, knelt down to wash his friends' feet and asked them to love one another. Christians believe that true greatness means serving others, and they remember Jesus's last meal with bread and a cup in church.",
+    "mr": "त्यांचा गुरू असलेल्या येशूने गुडघे टेकून आपल्या मित्रांचे पाय धुतले आणि त्यांना एकमेकांवर प्रेम करायला सांगितलं. ख्रिस्ती लोक मानतात की खरं मोठेपण इतरांची सेवा करण्यात आहे, आणि ते चर्चमध्ये भाकरी व प्याल्याने येशूच्या शेवटच्या भोजनाची आठवण करतात.",
+    "gu": "તેમના ગુરુ ઈસુએ ઘૂંટણિયે પડીને પોતાના મિત્રોના પગ ધોયા અને તેમને એકબીજાને પ્રેમ કરવાનું કહ્યું. ખ્રિસ્તીઓ માને છે કે સાચી મહાનતા બીજાઓની સેવા કરવામાં છે, અને તેઓ ચર્ચમાં રોટલી અને પ્યાલાથી ઈસુના છેલ્લા ભોજનને યાદ કરે છે.",
+    "ne": "उनीहरूका गुरु येशूले घुँडा टेकेर आफ्ना साथीहरूका खुट्टा धुनुभयो र उनीहरूलाई एकअर्कालाई प्रेम गर्न भन्नुभयो। ख्रीष्टियनहरू मान्छन् कि साँचो महानता अरूको सेवा गर्नुमा छ, र उनीहरू चर्चमा रोटी र कचौराद्वारा येशूको अन्तिम भोजको सम्झना गर्छन्।"
+   },
+   "wonder": {
+    "en": "What is one small way you could help someone at home this week?",
+    "mr": "या आठवड्यात तू घरी कोणाला एखाद्या छोट्याशा प्रकारे कशी मदत करू शकतोस?",
+    "gu": "આ અઠવાડિયે તું ઘરે કોઈને નાની રીતે કેવી રીતે મદદ કરી શકે?",
+    "ne": "यो हप्ता तिमी घरमा कसैलाई कुन सानो तरिकाले सघाउन सक्छौ?"
+   }
   }
  ],
  "complete": false
