@@ -4057,6 +4057,250 @@
     "gu": "આજે તું પાળી શકે એવું કોઈ નાનું વચન છે?",
     "ne": "आज तिमीले पूरा गर्न सक्ने कुनै सानो वाचा छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 35: The Chavadi Procession",
+    "mr": "अध्याय ३५: चावडीची मिरवणूक",
+    "gu": "અધ્યાય ૩૫: ચાવડીની શોભાયાત્રા",
+    "ne": "अध्याय ३५: चावडीको शोभायात्रा"
+   },
+   "pages": [
+    {
+     "img": "c35-p1.jpg",
+     "alt": "In the lamp-lit mosque courtyard at evening, Sai Baba sits smiling while devotees sing and play cymbals and drums, with a decorated little chariot and a tulsi plant nearby.",
+     "text": {
+      "en": "Baba slept one night in the mosque and the next night in the Chavadi, a small building close by. From December 1909, every Chavadi night became a happy festival! In the evening, devotees gathered in the mosque courtyard and sang bhajans for hours, with cymbals, drums and tambourines.",
+      "mr": "बाबा एक रात्र मशिदीत आणि पुढची रात्र जवळच्या चावडी नावाच्या छोट्या इमारतीत झोपत. डिसेंबर १९०९ पासून चावडीची प्रत्येक रात्र एक आनंदी उत्सव झाली! संध्याकाळी भक्त मशिदीच्या अंगणात जमत आणि टाळ, मृदंग, खंजिरीसह तासन्तास भजनं गात.",
+      "gu": "બાબા એક રાત મસ્જિદમાં અને બીજી રાત પાસેની ચાવડી નામની નાની ઇમારતમાં સૂતા. ડિસેમ્બર ૧૯૦૯થી ચાવડીની દરેક રાત એક આનંદનો ઉત્સવ બની ગઈ! સાંજે ભક્તો મસ્જિદના આંગણામાં ભેગા થતા અને મંજીરા, ઢોલક અને ખંજરી સાથે કલાકો સુધી ભજન ગાતા.",
+      "ne": "बाबा एक रात मस्जिदमा र अर्को रात नजिकैको चावडी नामको सानो भवनमा सुत्नुहुन्थ्यो। डिसेम्बर १९०९ देखि चावडी जाने हरेक रात रमाइलो उत्सव बन्यो! साँझ भक्तहरू मस्जिदको आँगनमा जम्मा हुन्थे र झ्याली, मादल र खैँजडीसँगै घण्टौँ भजन गाउँथे।"
+     }
+    },
+    {
+     "img": "c35-p2.jpg",
+     "alt": "Outside the mosque at night, a decorated reddish-brown horse stands proudly while young men light torches and decorate a palanquin under strings of buntings and rows of lamps.",
+     "text": {
+      "en": "Outside, everyone got ready. People lit torches, decorated a palanquin with flowers, and hung colourful flags. Rows of little lamps made the mosque glow. And there stood Shyamakarna, Baba's beautiful horse, dressed up in flowers and an embroidered cloth.",
+      "mr": "बाहेर सगळे तयारी करत. लोक मशाली पेटवत, पालखी फुलांनी सजवत, आणि रंगीत पताका लावत. दिव्यांच्या रांगांनी मशीद उजळून निघे. आणि तिथे उभा असे बाबांचा सुंदर घोडा श्यामकर्ण, फुलांनी आणि भरतकाम केलेल्या कापडाने सजलेला.",
+      "gu": "બહાર બધા તૈયારી કરતા. લોકો મશાલો સળગાવતા, પાલખીને ફૂલોથી શણગારતા, અને રંગબેરંગી ધજાઓ લગાવતા. દીવાઓની હરોળોથી મસ્જિદ ઝળહળી ઊઠતી. અને ત્યાં ઊભો હોય બાબાનો સુંદર ઘોડો શ્યામકર્ણ, ફૂલો અને ભરતકામવાળા કપડાથી શણગારેલો.",
+      "ne": "बाहिर सबै तयारी गर्थे। मानिसहरू राँको बाल्थे, पालकीलाई फूलले सजाउँथे, र रङ्गीबिरङ्गी झन्डा टाँग्थे। बत्तीका लहरले मस्जिद झलमल्ल हुन्थ्यो। अनि त्यहाँ उभिएको हुन्थ्यो बाबाको सुन्दर घोडा श्यामकर्ण, फूल र बुट्टा भरिएको कपडाले सजिएको।"
+     }
+    },
+    {
+     "img": "c35-p3.jpg",
+     "alt": "Inside the lamp-lit mosque, a young man in a purple turban lovingly helps Sai Baba stand and places a gold-embroidered red shawl over his shoulders.",
+     "text": {
+      "en": "Then Tatya Patil came. He loved Baba so much that he called him Mama, uncle. Tatya gently helped Baba stand up and placed a gold-embroidered shawl over his shoulders. Baba took his short stick, put out the lamp, and set off.",
+      "mr": "मग तात्या पाटील आले. त्यांचं बाबांवर इतकं प्रेम होतं की ते त्यांना मामा म्हणत. तात्यांनी अलगद बाबांना उभं राहायला मदत केली आणि त्यांच्या खांद्यावर जरीकाम केलेली शाल घातली. बाबांनी आपली छोटी काठी घेतली, दिवा विझवला, आणि ते निघाले.",
+      "gu": "પછી તાત્યા પાટીલ આવ્યા. તેમને બાબા પર એટલો પ્રેમ હતો કે તેઓ તેમને મામા કહેતા. તાત્યાએ હળવેથી બાબાને ઊભા થવામાં મદદ કરી અને તેમના ખભે જરીકામવાળી શાલ ઓઢાડી. બાબાએ પોતાની નાની લાકડી લીધી, દીવો ઓલવ્યો, અને નીકળ્યા.",
+      "ne": "अनि तात्या पाटील आए। उनलाई बाबाप्रति यति माया थियो कि उनी उहाँलाई मामा भन्थे। तात्याले बिस्तारै बाबालाई उठ्न मदत गरे र उहाँको काँधमा जरी भरिएको सल ओढाइदिए। बाबाले आफ्नो सानो लौरो लिनुभयो, बत्ती निभाउनुभयो, र हिँड्नुभयो।"
+     }
+    },
+    {
+     "img": "c35-p4.jpg",
+     "alt": "A joyful night procession: Sai Baba walks on a white cloth while one devotee holds each hand and another holds a decorated umbrella over him, with drummers, dancers and the decorated horse.",
+     "text": {
+      "en": "What a procession! Drums, horns and music filled the air. People sang, danced and waved flags. A long cloth was spread on the ground for Baba to walk on. Tatya held Baba's left hand, Mhalsapati held his right hand, and Bapusaheb Jog held a big umbrella over his head. Shyamakarna the horse led the way!",
+      "mr": "काय ती मिरवणूक! ढोल, ताशे आणि वाद्यांचा आवाज भरून राहिला. लोक गात, नाचत आणि झेंडे फडकवत. बाबांना चालण्यासाठी जमिनीवर लांब कापड अंथरलं जाई. तात्यांनी बाबांचा डावा हात धरला, म्हाळसापतींनी उजवा, आणि बापूसाहेब जोगांनी त्यांच्या डोक्यावर मोठी छत्री धरली. श्यामकर्ण घोडा पुढे चालत होता!",
+      "gu": "કેવી શોભાયાત્રા! ઢોલ, શરણાઈ અને વાદ્યોનો અવાજ ગુંજી ઊઠ્યો. લોકો ગાતા, નાચતા અને ધજાઓ ફરકાવતા. બાબાને ચાલવા જમીન પર લાંબું કપડું પાથરવામાં આવતું. તાત્યાએ બાબાનો ડાબો હાથ પકડ્યો, મ્હાળસાપતિએ જમણો, અને બાપુસાહેબ જોગે તેમના માથે મોટી છત્રી ધરી. શ્યામકર્ણ ઘોડો આગળ ચાલતો હતો!",
+      "ne": "कस्तो शोभायात्रा! ढोल, बाजा र सङ्गीतले वातावरण भरियो। मानिसहरू गाउँथे, नाच्थे र झन्डा हल्लाउँथे। बाबालाई हिँड्न भुइँमा लामो कपडा ओछ्याइन्थ्यो। तात्याले बाबाको देब्रे हात समाते, म्हाळसापतिले दाहिने, र बापुसाहेब जोगले उहाँको शिरमाथि ठूलो छाता ओढाए। श्यामकर्ण घोडा अगाडि हिँड्थ्यो!"
+     }
+    },
+    {
+     "img": "c35-p5.jpg",
+     "alt": "At a street corner at night, Sai Baba glows softly with his right arm raised while Kakasaheb Dixit joyfully showers flower petals and pink powder over him from a silver plate.",
+     "text": {
+      "en": "At the corner near the Chavadi, Baba stopped. His face glowed, and he faced north, moving his right arm up and down as the music played. Kakasaheb Dixit came forward with a silver plate and happily showered Baba with flowers and pink powder.",
+      "mr": "चावडीजवळच्या कोपऱ्यावर बाबा थांबले. त्यांचा चेहरा तेजाने उजळला, आणि वाद्यं वाजत असताना ते उत्तरेकडे तोंड करून उजवा हात वर-खाली करत राहिले. काकासाहेब दीक्षित चांदीचं ताट घेऊन पुढे आले आणि त्यांनी आनंदाने बाबांवर फुलं आणि गुलाल उधळला.",
+      "gu": "ચાવડી પાસેના ખૂણે બાબા ઊભા રહ્યા. તેમનો ચહેરો તેજથી ઝળક્યો, અને વાદ્યો વાગતાં તેઓ ઉત્તર તરફ મોં રાખીને જમણો હાથ ઉપર-નીચે કરતા રહ્યા. કાકાસાહેબ દીક્ષિત ચાંદીની થાળી લઈને આગળ આવ્યા અને આનંદથી બાબા પર ફૂલો અને ગુલાલ વરસાવ્યાં.",
+      "ne": "चावडीनजिकको कुनामा बाबा रोकिनुभयो। उहाँको अनुहार तेजले चम्कियो, र बाजा बजिरहँदा उहाँ उत्तरतिर फर्केर दाहिने हात माथि-तल गरिरहनुभयो। काकासाहेब दीक्षित चाँदीको थाल लिएर अगाडि आए र खुसीसाथ बाबामाथि फूल र गुलाल छरे।"
+     }
+    },
+    {
+     "img": "c35-p6.jpg",
+     "alt": "In a village lane at night, Sai Baba walks calmly toward a lamp-lit doorway, a devotee carrying a lantern on his left and another holding the edge of his robe on his right.",
+     "text": {
+      "en": "Then Baba walked on slowly. Tatya walked on his left carrying a lantern, and Mhalsapati walked on his right, holding the edge of Baba's robe. Step by step, with the whole village singing behind them, they reached the Chavadi.",
+      "mr": "मग बाबा हळूहळू पुढे चालू लागले. तात्या कंदील घेऊन त्यांच्या डावीकडे चालत होते, आणि म्हाळसापती बाबांच्या कफनीचं टोक धरून उजवीकडे. पावलापावलाने, मागे सगळा गाव गात असताना, ते चावडीला पोहोचले.",
+      "gu": "પછી બાબા ધીમે ધીમે આગળ ચાલ્યા. તાત્યા ફાનસ લઈને તેમની ડાબી બાજુ ચાલતા હતા, અને મ્હાળસાપતિ બાબાની કફનીનો છેડો પકડીને જમણી બાજુ. ડગલે ને પગલે, પાછળ આખું ગામ ગાતું હતું ત્યારે, તેઓ ચાવડીએ પહોંચ્યા.",
+      "ne": "अनि बाबा बिस्तारै अगाडि हिँड्नुभयो। तात्या लालटिन बोकेर उहाँको देब्रेपट्टि हिँड्थे, र म्हाळसापति बाबाको लुगाको छेउ समातेर दाहिनेपट्टि। पाइलापाइलामा, पछाडि पूरै गाउँ गाउँदै गर्दा, उनीहरू चावडी पुगे।"
+     }
+    },
+    {
+     "img": "c35-p7.jpg",
+     "alt": "In a room with mirrors and glowing lamps, Sai Baba sits on a cushioned seat while smiling devotees place garlands around his neck and a decorated crown on his head, with an umbrella held above.",
+     "text": {
+      "en": "Inside, the Chavadi sparkled with mirrors and lamps. Tatya spread a soft seat and a round cushion for Baba. Then the devotees dressed him with love: a fine coat, flower garlands, and a decorated crown on his head. Baba did not care for these things, but he let them do it because of their love.",
+      "mr": "आत चावडी आरसे आणि दिव्यांनी चमकत होती. तात्यांनी बाबांसाठी मऊ आसन आणि गोल लोड मांडला. मग भक्तांनी प्रेमाने त्यांना सजवलं: सुंदर अंगरखा, फुलांच्या माळा, आणि डोक्यावर सजवलेला मुकुट. बाबांना या गोष्टींची पर्वा नव्हती, पण भक्तांच्या प्रेमापोटी त्यांनी तसं करू दिलं.",
+      "gu": "અંદર ચાવડી અરીસા અને દીવાઓથી ઝળહળતી હતી. તાત્યાએ બાબા માટે નરમ આસન અને ગોળ તકિયો પાથર્યો. પછી ભક્તોએ પ્રેમથી તેમને શણગાર્યા: સુંદર અંગરખું, ફૂલોના હાર, અને માથે શણગારેલો મુગટ. બાબાને આ વસ્તુઓની પરવા નહોતી, પણ ભક્તોના પ્રેમને કારણે તેમણે એમ કરવા દીધું.",
+      "ne": "भित्र चावडी ऐना र बत्तीले चम्किरहेको थियो। तात्याले बाबाका लागि नरम आसन र गोलो तकिया ओछ्याए। अनि भक्तहरूले मायाले उहाँलाई सजाए: राम्रो अङ्गरखा, फूलका माला, र शिरमा सजिएको मुकुट। बाबालाई यी कुराको मतलब थिएन, तर भक्तहरूको मायाका लागि उहाँले त्यसो गर्न दिनुभयो।"
+     }
+    },
+    {
+     "img": "c35-p8.jpg",
+     "alt": "In the lamp-lit room, a devotee in a saffron turban washes Sai Baba's feet in a silver dish and waves a brass lamp with five flames, while others play cymbals and sing.",
+     "text": {
+      "en": "Bapusaheb Jog washed Baba's feet in a silver dish, put sandal paste on his arms, and offered him betel leaves. Then, with the music playing, he waved the lamps for the aarti, and everyone sang together.",
+      "mr": "बापूसाहेब जोगांनी चांदीच्या ताटात बाबांचे पाय धुतले, त्यांच्या हातांना चंदन लावलं, आणि विडा अर्पण केला. मग वाद्यं वाजत असताना त्यांनी आरती ओवाळली, आणि सगळ्यांनी मिळून आरती गायली.",
+      "gu": "બાપુસાહેબ જોગે ચાંદીની થાળીમાં બાબાના પગ ધોયા, તેમના હાથ પર ચંદન લગાડ્યું, અને પાન અર્પણ કર્યું. પછી વાદ્યો વાગતાં તેમણે આરતી ઉતારી, અને બધાએ સાથે મળીને આરતી ગાઈ.",
+      "ne": "बापुसाहेब जोगले चाँदीको थालमा बाबाको खुट्टा धोए, उहाँको पाखुरामा चन्दन लगाए, र पान चढाए। अनि बाजा बजिरहँदा उनले आरती घुमाए, र सबैले मिलेर आरती गाए।"
+     }
+    },
+    {
+     "img": "c35-p9.jpg",
+     "alt": "Late at night in the quiet room, Sai Baba smiles as he spreads a stack of white sheets to make his bed, while a young man in a purple turban waves goodnight from the doorway with a lantern.",
+     "text": {
+      "en": "One by one, the devotees said goodnight and went home. Baba asked Tatya to come back later in the night to check on him. Then Baba made his own bed with a big pile of white sheets, and lay down to rest. Hemadpant wrote: Remember this happy procession every night before you sleep.",
+      "mr": "एकेक करत भक्तांनी निरोप घेतला आणि ते घरी गेले. बाबांनी तात्यांना रात्री नंतर येऊन आपली चौकशी करायला सांगितलं. मग बाबांनी पांढऱ्या चादरींच्या मोठ्या ढिगाने स्वतःचं अंथरूण घातलं, आणि विश्रांतीसाठी आडवे झाले. हेमाडपंतांनी लिहिलं: रोज रात्री झोपण्यापूर्वी ही आनंदी मिरवणूक आठवा.",
+      "gu": "એક પછી એક ભક્તોએ વિદાય લીધી અને ઘરે ગયા. બાબાએ તાત્યાને રાતે પછી આવીને પોતાની ખબર લેવા કહ્યું. પછી બાબાએ સફેદ ચાદરોના મોટા ઢગલાથી પોતાની પથારી કરી, અને આરામ કરવા સૂતા. હેમાડપંતે લખ્યું: રોજ રાતે સૂતાં પહેલાં આ આનંદભરી શોભાયાત્રા યાદ કરો.",
+      "ne": "एकएक गर्दै भक्तहरूले बिदा लिए र घर गए। बाबाले तात्यालाई राति पछि आएर आफ्नो खबर लिन भन्नुभयो। अनि बाबाले सेता तन्नाको ठूलो थुप्रोले आफ्नै ओछ्यान लगाउनुभयो, र आराम गर्न पल्टनुभयो। हेमाडपन्तले लेखे: हरेक रात सुत्नुअघि यो रमाइलो शोभायात्रा सम्झनुहोस्।"
+     }
+    },
+    {
+     "img": "c35-p10.jpg",
+     "alt": "Today: a little girl with two short braids in star pyjamas sits in bed with her eyes closed and hands together, smiling at dream bubbles of her happy day, while her mother sits beside her.",
+     "text": {
+      "en": "Today at bedtime, Navya remembered what Hemadpant wrote: think of something happy before you sleep. So she closed her eyes and thought of her day: swinging high at the park, and Grandma's big hug. Her mother smiled: A happy heart makes sweet dreams. Navya fell asleep smiling.",
+      "mr": "आज झोपताना नव्याला हेमाडपंतांनी लिहिलेलं आठवलं: झोपण्यापूर्वी काहीतरी आनंदी आठवा. म्हणून तिने डोळे मिटले आणि आपला दिवस आठवला: बागेत उंच झोका घेतलेला, आणि आजीची मोठी मिठी. आई हसली: आनंदी मनाला गोड स्वप्नं पडतात. नव्या हसत हसत झोपी गेली.",
+      "gu": "આજે સૂતી વખતે નવ્યાને હેમાડપંતે લખેલું યાદ આવ્યું: સૂતાં પહેલાં કંઈક આનંદની વાત યાદ કરો. એટલે તેણે આંખો બંધ કરી અને પોતાનો દિવસ યાદ કર્યો: બગીચામાં ઊંચે હીંચકો ખાધો, અને દાદીનું મોટું આલિંગન. મા હસી: ખુશ મનને મીઠાં સપનાં આવે. નવ્યા હસતાં હસતાં ઊંઘી ગઈ.",
+      "ne": "आज सुत्ने बेला नव्यालाई हेमाडपन्तले लेखेको कुरा याद आयो: सुत्नुअघि कुनै खुसीको कुरा सम्झनू। त्यसैले उसले आँखा चिम्ली र आफ्नो दिन सम्झी: पार्कमा अग्लो पिङ खेलेको, र हजुरआमाको ठूलो अँगालो। आमा मुस्कुराउनुभयो: खुसी मनले मीठा सपना देख्छ। नव्या मुस्कुराउँदै निदाई।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The Chavadi procession was a festival of love. Baba's devotees showed their love with music, flowers, lamps and service, and Baba accepted it because it came from their hearts. Ending the day with a happy, thankful memory brings peace.",
+    "mr": "चावडीची मिरवणूक हा प्रेमाचा उत्सव होता. बाबांच्या भक्तांनी गाणी, फुलं, दिवे आणि सेवा यांतून आपलं प्रेम व्यक्त केलं, आणि ते मनापासून असल्यामुळे बाबांनी ते स्वीकारलं. दिवसाचा शेवट आनंदी, कृतज्ञ आठवणीने केला तर मनाला शांती मिळते.",
+    "gu": "ચાવડીની શોભાયાત્રા પ્રેમનો ઉત્સવ હતી. બાબાના ભક્તોએ ગીતો, ફૂલો, દીવા અને સેવાથી પોતાનો પ્રેમ વ્યક્ત કર્યો, અને તે દિલથી હતો તેથી બાબાએ તે સ્વીકાર્યો. દિવસનો અંત આનંદની, કૃતજ્ઞ યાદથી કરીએ તો મનને શાંતિ મળે છે.",
+    "ne": "चावडीको शोभायात्रा मायाको उत्सव थियो। बाबाका भक्तहरूले गीत, फूल, बत्ती र सेवाद्वारा आफ्नो माया देखाए, र त्यो मनदेखि भएकाले बाबाले स्वीकार्नुभयो। दिनको अन्त्य खुसी र कृतज्ञ सम्झनाले गर्दा मनलाई शान्ति मिल्छ।"
+   },
+   "wonder": {
+    "en": "What happy moment from today would you like to remember before you sleep?",
+    "mr": "आजचा कोणता आनंदी क्षण तुला झोपण्यापूर्वी आठवायला आवडेल?",
+    "gu": "આજની કઈ આનંદની પળ તને સૂતાં પહેલાં યાદ કરવી ગમશે?",
+    "ne": "आजको कुन खुसीको क्षण तिमी सुत्नुअघि सम्झन चाहन्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 36: Baba's Kitchen",
+    "mr": "अध्याय ३६: बाबांचं स्वयंपाकघर",
+    "gu": "અધ્યાય ૩૬: બાબાનું રસોડું",
+    "ne": "अध्याय ३६: बाबाको भान्सा"
+   },
+   "pages": [
+    {
+     "img": "c36-p1.jpg",
+     "alt": "In the mosque courtyard in the morning, Sai Baba sits turning a round stone hand-mill to grind grain, with sacks of grain and baskets of spices around him.",
+     "text": {
+      "en": "Hemadpant wrote that in our times, giving food is the best gift of all. Baba himself went to the market and paid for grain, flour and spices. Then he sat down and ground the grain into flour with his own hands.",
+      "mr": "हेमाडपंतांनी लिहिलं की आपल्या काळात अन्नदान हेच सर्वश्रेष्ठ दान आहे. बाबा स्वतः बाजारात जाऊन धान्य, पीठ आणि मसाले विकत आणत. मग बसून स्वतःच्या हातांनी धान्य दळत.",
+      "gu": "હેમાડપંતે લખ્યું કે આપણા સમયમાં અન્નદાન જ સૌથી ઉત્તમ દાન છે. બાબા જાતે બજારમાં જઈને અનાજ, લોટ અને મસાલા ખરીદી લાવતા. પછી બેસીને પોતાના હાથે અનાજ દળતા.",
+      "ne": "हेमाडपन्तले लेखे, हाम्रो युगमा अन्नदान नै सबैभन्दा ठूलो दान हो। बाबा आफैँ बजार गएर अन्न, पीठो र मसला किनेर ल्याउनुहुन्थ्यो। अनि बसेर आफ्नै हातले अन्न पिँध्नुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c36-p2.jpg",
+     "alt": "In the mosque courtyard, Sai Baba stirs a huge copper pot over a clay hearth with a long ladle, a smaller pot beside it, with bowls of sweet rice and lentil soup nearby.",
+     "text": {
+      "en": "In the courtyard, Baba built a big clay stove with two cooking pots: a small one that could feed fifty people, and a huge one that could feed a hundred! He cooked sweet rice, lentil soup with little wheat dumplings, and a cool millet drink mixed with buttermilk.",
+      "mr": "अंगणात बाबांनी दोन हंड्यांसाठी मोठी मातीची चूल बांधली: पन्नास लोकांना पुरेल अशी लहान हंडी, आणि शंभर लोकांना पुरेल अशी मोठी! ते गोड भात, गव्हाच्या पिठाच्या गोळ्यांचं वरण, आणि ताकात मिसळलेली ज्वारीची आंबील बनवत.",
+      "gu": "આંગણામાં બાબાએ બે હાંડી માટે મોટો માટીનો ચૂલો બનાવ્યો: પચાસ લોકોને પૂરી પડે એવી નાની હાંડી, અને સો લોકોને પૂરી પડે એવી મોટી! તેઓ મીઠા ભાત, ઘઉંના લોટના ગોળાવાળી દાળ, અને છાશમાં ભેળવેલી જુવારની આંબલી બનાવતા.",
+      "ne": "आँगनमा बाबाले दुई भाँडाका लागि ठूलो माटोको चुलो बनाउनुभयो: पचास जनालाई पुग्ने सानो भाँडो, र सय जनालाई पुग्ने ठूलो! उहाँ गुलियो भात, गहुँको पीठोका डल्ला हालेको दाल, र मोहीमा मिसाएको जुनेलोको आम्बिल पकाउनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c36-p3.jpg",
+     "alt": "In the mosque courtyard, Sai Baba serves food with his own hands onto leaf plates for poor villagers sitting in a row, who smile gratefully.",
+     "text": {
+      "en": "When the food was ready, the first share went to his dear devotees Mhalsapati and Tatya. Then Baba served the poor and hungry with his own hands, making sure everyone was full.",
+      "mr": "अन्न तयार झालं की पहिला वाटा त्यांचे लाडके भक्त म्हाळसापती आणि तात्या यांना जाई. मग बाबा स्वतःच्या हातांनी गरीब आणि भुकेल्यांना वाढत, आणि प्रत्येकाचं पोट भरलं आहे ना, याची काळजी घेत.",
+      "gu": "ખાવાનું તૈયાર થતું ત્યારે પહેલો ભાગ તેમના પ્રિય ભક્તો મ્હાળસાપતિ અને તાત્યાને જતો. પછી બાબા પોતાના હાથે ગરીબ અને ભૂખ્યા લોકોને પીરસતા, અને દરેકનું પેટ ભરાયું છે કે નહીં, તેનું ધ્યાન રાખતા.",
+      "ne": "खाना तयार भएपछि पहिलो भाग उहाँका प्यारा भक्त म्हाळसापति र तात्यालाई जान्थ्यो। अनि बाबा आफ्नै हातले गरिब र भोकाहरूलाई पस्कनुहुन्थ्यो, र सबैको पेट भरियो कि भनेर ख्याल गर्नुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c36-p4.jpg",
+     "alt": "Das Ganu sings joyfully with small cymbals before a large crowd in a town square, while people listen happily with baskets of fruit and sweets.",
+     "text": {
+      "en": "Later, Das Ganu travelled from town to town singing songs about Baba, and Baba became known far and wide. Many people came to Shirdi bringing food as offerings, so much that there was always extra to share with the poor.",
+      "mr": "नंतर दासगणू गावोगाव फिरून बाबांची कीर्तनं करू लागले, आणि बाबांची कीर्ती दूरवर पसरली. अनेक लोक नैवेद्य घेऊन शिर्डीला येऊ लागले, इतका की गरिबांना वाटायला नेहमीच भरपूर उरत असे.",
+      "gu": "પછી દાસગણુ ગામેગામ ફરીને બાબાનાં કીર્તન કરવા લાગ્યા, અને બાબાની કીર્તિ દૂર દૂર સુધી ફેલાઈ. ઘણા લોકો પ્રસાદ લઈને શિરડી આવવા લાગ્યા, એટલો કે ગરીબોને વહેંચવા હંમેશાં ઘણું વધતું.",
+      "ne": "पछि दासगणु गाउँगाउँ घुमेर बाबाका भजन-कीर्तन गाउन थाले, र बाबाको नाम टाढाटाढासम्म फैलियो। धेरै मानिस नैवेद्य लिएर शिरडी आउन थाले, यति धेरै कि गरिबहरूलाई बाँड्न सधैँ प्रशस्त बाँकी रहन्थ्यो।"
+     }
+    },
+    {
+     "img": "c36-p5.jpg",
+     "alt": "On the bank of a wide river, a man in a black cap sits on a step, wincing as he pulls a small thorn from his foot, with a small white temple and saffron flag across the water.",
+     "text": {
+      "en": "Once Nanasaheb Chandorkar was travelling to Shirdi with a relative who loved Lord Datta. At Kopergaon, by the Godavari river, there was a Datta temple. Nanasaheb said: Let us not stop, we will lose time. So they skipped it. But while bathing in the river, Nanasaheb stepped on a sharp thorn. Ouch!",
+      "mr": "एकदा नानासाहेब चांदोरकर दत्तभक्त असलेल्या एका नातेवाइकासोबत शिर्डीला जात होते. कोपरगावला गोदावरीकाठी एक दत्तमंदिर होतं. नानासाहेब म्हणाले: थांबायला नको, वेळ जाईल. म्हणून त्यांनी ते टाळलं. पण नदीत अंघोळ करताना नानासाहेबांच्या पायात एक टोकदार काटा रुतला. आई गं!",
+      "gu": "એક વાર નાનાસાહેબ ચાંદોરકર દત્તભક્ત એવા એક સગા સાથે શિરડી જતા હતા. કોપરગાંવમાં ગોદાવરી કિનારે એક દત્ત મંદિર હતું. નાનાસાહેબે કહ્યું: રોકાવું નથી, સમય જશે. એટલે તેમણે તે છોડી દીધું. પણ નદીમાં સ્નાન કરતાં નાનાસાહેબના પગમાં એક અણીદાર કાંટો વાગ્યો. ઓય!",
+      "ne": "एक पटक नानासाहेब चाँदोरकर दत्तभक्त एक नातेदारसँग शिरडी जाँदै थिए। कोपरगाउँमा गोदावरीको किनारमा एउटा दत्त मन्दिर थियो। नानासाहेबले भने: नरोकौँ, समय जान्छ। त्यसैले उनीहरूले त्यो छोडे। तर नदीमा नुहाउँदा नानासाहेबको खुट्टामा एउटा धारिलो काँडा बिझ्यो। आइया!"
+     }
+    },
+    {
+     "img": "c36-p6.jpg",
+     "alt": "In the mosque, Sai Baba raises a finger and speaks seriously but kindly to a man in a black cap who sits with folded hands looking sorry.",
+     "text": {
+      "en": "When they reached Shirdi, Baba asked Nanasaheb: How did you behave after Kopergaon? Nanasaheb knew at once what Baba meant. Baba never liked anyone to rush past or disrespect a holy place, of any faith. The thorn was a small, gentle reminder.",
+      "mr": "शिर्डीला पोहोचल्यावर बाबांनी नानासाहेबांना विचारलं: कोपरगावनंतर तू कसा वागलास? बाबांना काय म्हणायचं आहे, हे नानासाहेबांनी लगेच ओळखलं. कोणत्याही धर्माच्या पवित्र स्थानाचा कोणी अनादर केलेला किंवा घाईने त्याला टाळलेलं बाबांना कधीच आवडत नसे. तो काटा म्हणजे एक छोटीशी, प्रेमळ आठवण होती.",
+      "gu": "શિરડી પહોંચ્યા ત્યારે બાબાએ નાનાસાહેબને પૂછ્યું: કોપરગાંવ પછી તું કેવી રીતે વર્ત્યો? બાબા શું કહેવા માગે છે, તે નાનાસાહેબ તરત સમજી ગયા. કોઈ પણ ધર્મના પવિત્ર સ્થાનનો કોઈ અનાદર કરે કે ઉતાવળે તેને ટાળે, તે બાબાને ક્યારેય ગમતું નહીં. તે કાંટો એક નાની, પ્રેમાળ યાદ હતી.",
+      "ne": "शिरडी पुगेपछि बाबाले नानासाहेबलाई सोध्नुभयो: कोपरगाउँपछि तिमीले कस्तो व्यवहार गर्यौ? बाबाले के भन्न खोज्नुभएको हो, नानासाहेबले तुरुन्तै बुझे। कुनै पनि धर्मको पवित्र स्थानलाई कसैले अनादर गरेको वा हतारमा छोडेको बाबालाई कहिल्यै मन पर्दैनथ्यो। त्यो काँडा एउटा सानो, मायालु सम्झना थियो।"
+     }
+    },
+    {
+     "img": "c36-p7.jpg",
+     "alt": "Inside the mosque at midday, Sai Baba sits against a wooden pillar with devotees in two long rows, and a big brass platter heaped with many mixed dishes in the middle.",
+     "text": {
+      "en": "At lunchtime, Baba sat with his back against a pillar, and devotees sat in two long rows on each side. All the dishes people had brought, puris, flatbreads, rice and sweet milk, were mixed together on one big platter. Baba blessed it, and it was shared with everyone, inside and outside.",
+      "mr": "दुपारच्या जेवणाला बाबा एका खांबाला टेकून बसत, आणि भक्त दोन्ही बाजूंना दोन लांब रांगांत बसत. लोकांनी आणलेले सगळे पदार्थ, पुऱ्या, पोळ्या, भात आणि बासुंदी, एका मोठ्या ताटात एकत्र मिसळले जात. बाबा ते आशीर्वादित करत, आणि आत-बाहेरच्या सगळ्यांना ते वाटलं जाई.",
+      "gu": "બપોરના ભોજન વખતે બાબા એક થાંભલાને અઢેલીને બેસતા, અને ભક્તો બંને બાજુ બે લાંબી હરોળમાં બેસતા. લોકો જે વાનગીઓ લાવ્યા હોય, પૂરી, રોટલી, ભાત અને બાસુંદી, તે બધી એક મોટી થાળીમાં ભેગી કરાતી. બાબા તેને આશીર્વાદ આપતા, અને અંદર-બહારના સૌને તે વહેંચાતી.",
+      "ne": "दिउँसोको खानामा बाबा एउटा खम्बामा अडेस लगाएर बस्नुहुन्थ्यो, र भक्तहरू दुवैतिर दुई लामा लहरमा बस्थे। मानिसले ल्याएका सबै परिकार, पुरी, रोटी, भात र बासुन्दी, एउटै ठूलो थालमा मिसाइन्थ्यो। बाबा त्यसलाई आशीर्वाद दिनुहुन्थ्यो, र भित्र-बाहिरका सबैलाई बाँडिन्थ्यो।"
+     }
+    },
+    {
+     "img": "c36-p8.jpg",
+     "alt": "In the mosque, Shama cheerfully serves rice from a brass pot onto leaf plates along a row of seated devotees, while a helper in a yellow turban follows with a basket of flatbreads.",
+     "text": {
+      "en": "Every day Shama and Nanasaheb Nimonkar had a special job: to serve everyone sitting in the rows and make sure nobody needed anything. Serving others with a smile was their way of loving Baba.",
+      "mr": "रोज शामा आणि नानासाहेब निमोणकर यांच्याकडे एक खास काम असे: रांगांत बसलेल्या सगळ्यांना वाढणं, आणि कुणाला काही कमी पडत नाही ना, ते पाहणं. हसतमुखाने इतरांची सेवा करणं, हीच त्यांची बाबांवर प्रेम करण्याची रीत होती.",
+      "gu": "રોજ શામા અને નાનાસાહેબ નિમોણકરનું એક ખાસ કામ રહેતું: હરોળમાં બેઠેલા સૌને પીરસવું, અને કોઈને કશું ખૂટતું નથી ને, તે જોવું. હસતા મોઢે બીજાની સેવા કરવી, એ જ તેમની બાબાને પ્રેમ કરવાની રીત હતી.",
+      "ne": "हरेक दिन शामा र नानासाहेब निमोणकरको एउटा विशेष काम हुन्थ्यो: लहरमा बसेका सबैलाई पस्कनु, र कसैलाई केही नपुगेको त छैन भनेर हेर्नु। मुस्कुराउँदै अरूको सेवा गर्नु नै बाबालाई माया गर्ने उनीहरूको तरिका थियो।"
+     }
+    },
+    {
+     "img": "c36-p9.jpg",
+     "alt": "After a meal in the mosque, Sai Baba tenderly holds out a small cup of buttermilk to Hemadpant, who pats his full tummy, then smiles and takes it with both hands.",
+     "text": {
+      "en": "One day Hemadpant had eaten so much that he was completely full. Then Baba held out a cup of buttermilk to him. Hemadpant hesitated, but Baba smiled: Drink it all. You will not get a chance like this again. Hemadpant drank it happily. Later he treasured that cup, because not long after, Baba left this world.",
+      "mr": "एके दिवशी हेमाडपंत इतकं जेवले होते की त्यांचं पोट पूर्ण भरलं होतं. मग बाबांनी त्यांच्यासमोर ताकाचा पेला धरला. हेमाडपंत थोडे अडखळले, पण बाबा हसले: सगळं पिऊन टाक. अशी संधी पुन्हा मिळणार नाही. हेमाडपंतांनी आनंदाने ते प्यायलं. नंतर त्यांनी तो पेला मनात जपून ठेवला, कारण त्यानंतर थोड्याच काळात बाबांनी हे जग सोडलं.",
+      "gu": "એક દિવસ હેમાડપંત એટલું જમ્યા હતા કે તેમનું પેટ પૂરું ભરાઈ ગયું હતું. પછી બાબાએ તેમની સામે છાશનો પ્યાલો ધર્યો. હેમાડપંત થોડા અચકાયા, પણ બાબા હસ્યા: બધું પી જા. આવી તક ફરી નહીં મળે. હેમાડપંતે આનંદથી તે પીધું. પછી તેમણે તે પ્યાલાને દિલમાં સાચવી રાખ્યો, કારણ કે તેના થોડા સમય પછી બાબાએ આ દુનિયા છોડી.",
+      "ne": "एक दिन हेमाडपन्तले यति धेरै खाएका थिए कि उनको पेट पूरै भरिएको थियो। अनि बाबाले उनको अगाडि मोहीको कचौरा राख्नुभयो। हेमाडपन्त अलिकति अलमलिए, तर बाबा मुस्कुराउनुभयो: सबै पिऊ। यस्तो मौका फेरि आउँदैन। हेमाडपन्तले खुसीसाथ पिए। पछि उनले त्यो कचौरा मनमा सँगालेर राखे, किनकि त्यसको केही समयपछि बाबाले यो संसार छोड्नुभयो।"
+     }
+    },
+    {
+     "img": "c36-p10.jpg",
+     "alt": "Today: in a bright classroom, children share their lunch boxes in the middle of joined desks, and a boy in a green sweater passes his box of dhokla to a friend while the teacher smiles.",
+     "text": {
+      "en": "Today was sharing day in Kiaan's class. Everyone put their lunch boxes in the middle: rotis, idlis, rice and fruit. Kiaan remembered how Baba mixed everyone's food on one big plate and shared it. He happily passed around his mother's dhokla, and tasted his friends' food too. It was the best lunch ever!",
+      "mr": "आज कियानच्या वर्गात वाटून खाण्याचा दिवस होता. सगळ्यांनी आपापले डबे मध्ये ठेवले: पोळ्या, इडल्या, भात आणि फळं. बाबा सगळ्यांचं अन्न एका मोठ्या ताटात मिसळून कसं वाटत, हे कियानला आठवलं. त्याने आनंदाने आईने केलेला ढोकळा सगळ्यांना दिला, आणि मित्रांच्या डब्यांतलं खाऊनही पाहिलं. आजवरचं सर्वात मस्त जेवण!",
+      "gu": "આજે કિયાનના વર્ગમાં વહેંચીને ખાવાનો દિવસ હતો. બધાએ પોતપોતાના ડબ્બા વચ્ચે મૂક્યા: રોટલી, ઇડલી, ભાત અને ફળો. બાબા બધાનું ખાવાનું એક મોટી થાળીમાં ભેગું કરીને કેવી રીતે વહેંચતા, તે કિયાનને યાદ આવ્યું. તેણે આનંદથી માએ બનાવેલા ઢોકળા બધાને આપ્યા, અને મિત્રોના ડબ્બાનું ખાવાનું પણ ચાખ્યું. અત્યાર સુધીનું સૌથી મજાનું ભોજન!",
+      "ne": "आज कियानको कक्षामा बाँडेर खाने दिन थियो। सबैले आआफ्ना टिफिन बीचमा राखे: रोटी, इडली, भात र फलफूल। बाबाले सबैको खाना एउटै ठूलो थालमा मिसाएर कसरी बाँड्नुहुन्थ्यो, कियानलाई याद आयो। उसले खुसीसाथ आमाले बनाएको ढोकला सबैलाई दियो, र साथीहरूको खाना पनि चाख्यो। अहिलेसम्मकै सबैभन्दा रमाइलो खाना!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba cooked and served food with his own hands, and made sure the poor and hungry were fed first. He taught that sharing food is one of the greatest gifts, that serving others with a smile is a way of love, and that every holy place deserves respect.",
+    "mr": "बाबांनी स्वतःच्या हातांनी स्वयंपाक केला आणि वाढलं, आणि गरीब व भुकेल्यांना आधी जेवायला मिळेल याची काळजी घेतली. अन्न वाटणं हे सर्वात मोठ्या दानांपैकी एक आहे, हसतमुखाने इतरांची सेवा करणं हे प्रेमच आहे, आणि प्रत्येक पवित्र स्थानाचा आदर केला पाहिजे, असं त्यांनी शिकवलं.",
+    "gu": "બાબાએ પોતાના હાથે રસોઈ કરી અને પીરસ્યું, અને ગરીબ તથા ભૂખ્યા લોકોને પહેલાં જમવાનું મળે તેનું ધ્યાન રાખ્યું. ખાવાનું વહેંચવું એ સૌથી મોટાં દાનમાંનું એક છે, હસતા મોઢે બીજાની સેવા કરવી એ પણ પ્રેમ છે, અને દરેક પવિત્ર સ્થાનનો આદર કરવો જોઈએ, એવું તેમણે શીખવ્યું.",
+    "ne": "बाबाले आफ्नै हातले खाना पकाउनुभयो र पस्कनुभयो, र गरिब र भोकाहरूले पहिले खान पाऊन् भनेर ख्याल गर्नुभयो। खाना बाँड्नु सबैभन्दा ठूला दानमध्ये एक हो, मुस्कुराउँदै अरूको सेवा गर्नु पनि माया हो, र हरेक पवित्र स्थानको आदर गर्नुपर्छ भनेर उहाँले सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "What is your favourite food to share with friends or family?",
+    "mr": "मित्रांसोबत किंवा कुटुंबासोबत वाटून खायला तुझा आवडता पदार्थ कोणता?",
+    "gu": "મિત્રો કે પરિવાર સાથે વહેંચીને ખાવા માટે તારી મનપસંદ વાનગી કઈ છે?",
+    "ne": "साथी वा परिवारसँग बाँडेर खान तिम्रो मनपर्ने खाना कुन हो?"
+   }
   }
  ],
  "complete": false
