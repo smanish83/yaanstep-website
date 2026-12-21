@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.109.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 3 and 4 (Baba blesses the book; the young saint under the neem tree)
 - **0.108.0** (21 Dec 2026): Diya: new book Shri Sai Satcharitra (checked against Gunaji's English translation), chapters 1-2
 - **0.107.0** (21 Dec 2026): Diya: The Life of Jesus chapters 29-30 (Easter Morning, The Road to Emmaus and Going Home to Heaven); book complete, 30 chapters
 - **0.106.0** (21 Dec 2026): Diya: The Life of Jesus chapters 27-28 (A Quiet Night in the Garden, Good Friday told gently)
