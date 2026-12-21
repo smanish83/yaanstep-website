@@ -691,6 +691,250 @@
     "gu": "જુદા કુટુંબ કે ધર્મના મિત્ર સાથે તને કયો તહેવાર ઊજવવો ગમશે?",
     "ne": "फरक परिवार वा धर्मको साथीसँग तिमीलाई कुन चाड मनाउन मन पर्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 7: Baba Saves a Child",
+    "mr": "अध्याय ७: बाबा एका बाळाला वाचवतात",
+    "gu": "અધ્યાય ૭: બાબા એક બાળકને બચાવે છે",
+    "ne": "अध्याय ७: बाबाले एउटा बच्चालाई बचाउनुहुन्छ"
+   },
+   "pages": [
+    {
+     "img": "c7-p1.jpg",
+     "alt": "In the Dwarkamai, Sai Baba sits by his small sacred fire, raising a hand in blessing, as a Hindu farmer, a Muslim elder, a mother and a child sit together around him.",
+     "text": {
+      "en": "Nobody could say whether Baba was a Hindu or a Muslim. He lived in a mosque, yet kept a sacred fire called the dhuni always burning there. He joined in Hindu and Muslim festivals alike. To Baba, everyone was one family.",
+      "mr": "बाबा हिंदू होते की मुसलमान, हे कुणालाच सांगता येत नसे. ते मशिदीत राहत, पण तिथे धुनी नावाचा पवित्र अग्नी सतत पेटता ठेवत. हिंदू आणि मुस्लीम दोन्ही सणांत ते सहभागी होत. बाबांसाठी सगळे एकच कुटुंब होते.",
+      "gu": "બાબા હિંદુ હતા કે મુસ્લિમ, એ કોઈ કહી શકતું નહીં. તેઓ મસ્જિદમાં રહેતા, છતાં ત્યાં ધૂની નામનો પવિત્ર અગ્નિ હંમેશાં સળગતો રાખતા. હિંદુ અને મુસ્લિમ બંને તહેવારોમાં તેઓ ભાગ લેતા. બાબા માટે બધા એક જ કુટુંબ હતા.",
+      "ne": "बाबा हिन्दू हुनुहुन्थ्यो कि मुसलमान, कसैले भन्न सक्दैनथ्यो। उहाँ मस्जिदमा बस्नुहुन्थ्यो, तर त्यहाँ धुनी भनिने पवित्र आगो सधैँ बालिराख्नुहुन्थ्यो। हिन्दू र मुस्लिम दुवै चाडमा उहाँ सामेल हुनुहुन्थ्यो। बाबाका लागि सबै एउटै परिवार थिए।"
+     }
+    },
+    {
+     "img": "c7-p2.jpg",
+     "alt": "Sai Baba gently ties a soft white cloth over the closed eyes of an old man, while another villager with clear bright eyes folds his hands and smiles.",
+     "text": {
+      "en": "Baba also helped people who were ill. When villagers came with sore, swollen eyes, he put a medicine on them and covered them with a cloth. Next day their eyes were clear again. Baba never asked for any money for his help.",
+      "mr": "बाबा आजारी लोकांनाही मदत करत. गावकरी दुखणारे, सुजलेले डोळे घेऊन आले की ते त्यावर औषध लावून कापड बांधत. दुसऱ्या दिवशी त्यांचे डोळे पुन्हा स्वच्छ होत. आपल्या मदतीसाठी बाबांनी कधीच पैसे मागितले नाहीत.",
+      "gu": "બાબા બીમાર લોકોને પણ મદદ કરતા. ગામલોકો દુખતી, સૂજેલી આંખો લઈને આવતા ત્યારે તેઓ તેના પર દવા લગાવીને કપડું બાંધતા. બીજા દિવસે તેમની આંખો ફરી સાફ થઈ જતી. પોતાની મદદ માટે બાબાએ ક્યારેય પૈસા માગ્યા નહીં.",
+      "ne": "बाबाले बिरामी मानिसहरूलाई पनि मदत गर्नुहुन्थ्यो। गाउँलेहरू दुख्ने, सुन्निएका आँखा लिएर आउँदा उहाँ त्यसमा औषधि लगाएर कपडाले छोपिदिनुहुन्थ्यो। भोलिपल्ट उनीहरूका आँखा फेरि सफा हुन्थे। आफ्नो मदतका लागि बाबाले कहिल्यै पैसा मागेर लिनुभएन।"
+     }
+    },
+    {
+     "img": "c7-p3.jpg",
+     "alt": "On a Diwali evening, Sai Baba suddenly leans forward and reaches toward his fire, while Shama in a saffron turban rushes up behind and grabs his shoulder to pull him back.",
+     "text": {
+      "en": "On Diwali in 1910, Baba sat by the dhuni feeding it with wood. Suddenly he stretched his arm right into the fire! Shama rushed and pulled Baba back. Everyone was frightened. Baba, why did you do that? they asked.",
+      "mr": "१९१० च्या दिवाळीत बाबा धुनीजवळ बसून त्यात लाकडं घालत होते. अचानक त्यांनी आपला हात थेट आगीत घातला! शामा धावले आणि त्यांनी बाबांना मागे ओढलं. सगळे घाबरले. बाबा, तुम्ही असं का केलं? त्यांनी विचारलं.",
+      "gu": "૧૯૧૦ની દિવાળીએ બાબા ધૂની પાસે બેસીને તેમાં લાકડાં નાખતા હતા. અચાનક તેમણે પોતાનો હાથ સીધો આગમાં નાખ્યો! શામા દોડ્યા અને બાબાને પાછા ખેંચ્યા. બધા ગભરાઈ ગયા. બાબા, તમે આવું કેમ કર્યું? તેમણે પૂછ્યું.",
+      "ne": "सन् १९१० को दिवालीमा बाबा धुनीछेउ बसेर त्यसमा दाउरा हाल्दै हुनुहुन्थ्यो। अचानक उहाँले आफ्नो हात सिधै आगोमा पसाल्नुभयो! शामा दौडेर आए र बाबालाई पछाडि तानिहाले। सबै डराए। बाबा, तपाईंले किन यस्तो गर्नुभयो? उनीहरूले सोधे।"
+     }
+    },
+    {
+     "img": "c7-p4.jpg",
+     "alt": "In a blacksmith's workshop with a glowing furnace and bellows behind, a young mother kneels and hugs her safe, smiling toddler, wrapped in a soft golden glow, as the father runs in.",
+     "text": {
+      "en": "Baba said calmly: Far away, a blacksmith's wife was pumping the bellows of her furnace with her baby on her hip. Her husband called her and she jumped up, and the baby slipped toward the fire. I reached out and pulled the child out safely. My arm does not matter. The child is safe.",
+      "mr": "बाबा शांतपणे म्हणाले: दूर एका लोहाराची बायको कमरेवर बाळ घेऊन भट्टीचा भाता चालवत होती. नवऱ्याने हाक मारल्यावर ती घाईने उठली, आणि बाळ आगीकडे घसरलं. मी हात पुढे करून बाळाला सुखरूप बाहेर काढलं. माझ्या हाताचं काही नाही. बाळ सुरक्षित आहे.",
+      "gu": "બાબાએ શાંતિથી કહ્યું: દૂર એક લુહારની પત્ની કમરે બાળક તેડીને ભઠ્ઠીની ધમણ ચલાવતી હતી. પતિએ બોલાવતાં તે ઉતાવળે ઊભી થઈ, અને બાળક આગ તરફ સરકી ગયું. મેં હાથ લંબાવીને બાળકને સલામત બહાર કાઢ્યું. મારા હાથની કોઈ ચિંતા નથી. બાળક સલામત છે.",
+      "ne": "बाबाले शान्त भएर भन्नुभयो: टाढा एउटी फलामे काम गर्नेकी श्रीमती काखमा बच्चा बोकेर भट्टीको धौँकनी चलाउँदै थिई। श्रीमान्ले बोलाउँदा ऊ हतारमा उठी, र बच्चा आगोतिर चिप्लियो। मैले हात बढाएर बच्चालाई सुरक्षित बाहिर निकालेँ। मेरो हातको केही होइन। बच्चा सुरक्षित छ।"
+     }
+    },
+    {
+     "img": "c7-p5.jpg",
+     "alt": "A humble devotee in a white cap lovingly wraps a clean white bandage around Sai Baba's forearm, with a bowl of ghee and a leaf beside them, while a city doctor with a bag waits in the doorway.",
+     "text": {
+      "en": "Baba's arm was hurt. A doctor came all the way from Bombay to treat it, but Baba gently said: God is my doctor. Instead, a humble devotee named Bhagoji Shinde, who was himself unwell, lovingly cared for Baba's arm every day with ghee, a leaf and a clean bandage.",
+      "mr": "बाबांच्या हाताला इजा झाली होती. मुंबईहून एक डॉक्टर उपचार करायला आले, पण बाबा प्रेमाने म्हणाले: देव माझा डॉक्टर आहे. त्याऐवजी भागोजी शिंदे नावाचे एक साधे भक्त, जे स्वतः आजारी होते, रोज तूप, पान आणि स्वच्छ पट्टी लावून बाबांच्या हाताची प्रेमाने काळजी घेत.",
+      "gu": "બાબાના હાથને ઈજા થઈ હતી. મુંબઈથી એક ડૉક્ટર સારવાર કરવા આવ્યા, પણ બાબાએ પ્રેમથી કહ્યું: ભગવાન મારા ડૉક્ટર છે. તેના બદલે ભાગોજી શિંદે નામના એક સાદા ભક્ત, જેઓ પોતે બીમાર હતા, રોજ ઘી, પાન અને ચોખ્ખા પાટાથી બાબાના હાથની પ્રેમથી સંભાળ રાખતા.",
+      "ne": "बाबाको हातमा चोट लागेको थियो। बम्बईबाट एक डाक्टर उपचार गर्न आए, तर बाबाले मायालु भएर भन्नुभयो: भगवान् मेरा डाक्टर हुनुहुन्छ। बरु, आफैँ बिरामी रहेका भागोजी शिन्दे नामका एक सादा भक्तले हरेक दिन घिउ, पात र सफा पट्टीले बाबाको हातको मायालु हेरचाह गरे।"
+     }
+    },
+    {
+     "img": "c7-p6.jpg",
+     "alt": "Sai Baba, his forearm in a neat bandage, walks along a sunny village lane while Bhagoji Shinde holds a large umbrella over his head and villagers bow and wave.",
+     "text": {
+      "en": "Bhagoji served Baba this way for the rest of Baba's life. When Baba walked through Shirdi, Bhagoji walked beside him holding an umbrella to shade him from the sun. Baba loved him dearly. A humble heart that serves is very precious.",
+      "mr": "बाबांच्या उर्वरित आयुष्यभर भागोजींनी अशीच सेवा केली. बाबा शिर्डीतून फिरत, तेव्हा भागोजी त्यांना उन्हापासून सावली देण्यासाठी छत्री धरून सोबत चालत. बाबांचं त्यांच्यावर खूप प्रेम होतं. सेवा करणारं नम्र मन फार मौल्यवान असतं.",
+      "gu": "બાબાના બાકીના આખા જીવન દરમિયાન ભાગોજીએ આ રીતે સેવા કરી. બાબા શિરડીમાં ફરતા ત્યારે ભાગોજી તેમને તડકાથી છાંયો આપવા છત્રી પકડીને સાથે ચાલતા. બાબાને તેમના પર ખૂબ પ્રેમ હતો. સેવા કરતું નમ્ર મન ખૂબ કીમતી હોય છે.",
+      "ne": "बाबाको बाँकी जीवनभर भागोजीले यसरी नै सेवा गरे। बाबा शिरडीमा घुम्दा भागोजी घामबाट छाया दिन छाता ओढाएर उहाँसँगै हिँड्थे। बाबालाई उनीप्रति धेरै माया थियो। सेवा गर्ने नम्र मन धेरै बहुमूल्य हुन्छ।"
+     }
+    },
+    {
+     "img": "c7-p7.jpg",
+     "alt": "A worried mother in a silk sari kneels before Sai Baba with folded hands, as he points out of the doorway to dark clouds drifting away and sunshine breaking through.",
+     "text": {
+      "en": "Once, Mrs Khaparde was staying in Shirdi with her young son when he fell very ill with a high fever. She was frightened and asked Baba if she could take him home. Baba said kindly: Look at the sky. These clouds will soon pass. I will carry your trouble myself.",
+      "mr": "एकदा श्रीमती खापर्डे आपल्या लहान मुलासोबत शिर्डीत राहत होत्या, तेव्हा तो तापाने खूप आजारी पडला. त्या घाबरल्या आणि त्यांनी बाबांना त्याला घरी नेऊ का असं विचारलं. बाबा प्रेमाने म्हणाले: आकाशाकडे बघ. हे ढग लवकरच निघून जातील. तुमचं संकट मी स्वतः उचलेन.",
+      "gu": "એક વાર શ્રીમતી ખાપર્ડે પોતાના નાના દીકરા સાથે શિરડીમાં રહેતાં હતાં, ત્યારે તે સખત તાવથી ખૂબ બીમાર પડ્યો. તેઓ ગભરાયાં અને બાબાને પૂછ્યું કે તેને ઘરે લઈ જાઉં? બાબાએ પ્રેમથી કહ્યું: આકાશ તરફ જો. આ વાદળો જલદી વિખેરાઈ જશે. તમારું સંકટ હું પોતે ઉપાડીશ.",
+      "ne": "एक पटक श्रीमती खापर्डे आफ्नो सानो छोरासँग शिरडीमा बसिरहेकी थिइन्, तब ऊ उच्च ज्वरोले धेरै बिरामी भयो। उनी डराइन् र बाबालाई छोरालाई घर लैजाऊँ कि भनेर सोधिन्। बाबाले मायालु भएर भन्नुभयो: आकाशतिर हेर। यी बादल चाँडै हट्नेछन्। तिमीहरूको दुःख म आफैँ बोक्नेछु।"
+     }
+    },
+    {
+     "img": "c7-p8.jpg",
+     "alt": "A healthy, smiling boy sits up on his mat holding a cup while his mother in a silk sari hugs him with joy, in morning sunlight.",
+     "text": {
+      "en": "Just as Baba said, the clouds passed. The boy's fever went away, and soon he was sitting up, smiling and asking for breakfast. His mother hugged him tight and thanked Baba with all her heart.",
+      "mr": "बाबांनी सांगितल्याप्रमाणेच ढग निघून गेले. मुलाचा ताप उतरला, आणि लवकरच तो उठून बसला, हसत हसत नाश्ता मागू लागला. आईने त्याला घट्ट मिठी मारली आणि मनापासून बाबांचे आभार मानले.",
+      "gu": "બાબાએ કહ્યું હતું તેમ જ વાદળો વિખેરાઈ ગયાં. દીકરાનો તાવ ઊતરી ગયો, અને થોડી વારમાં તે બેઠો થઈ ગયો અને હસતાં હસતાં નાસ્તો માગવા લાગ્યો. માએ તેને કસીને ભેટી લીધો અને દિલથી બાબાનો આભાર માન્યો.",
+      "ne": "बाबाले भन्नुभएझैँ बादल हटे। केटाको ज्वरो निको भयो, र चाँडै ऊ उठेर बस्यो, मुस्कुराउँदै खाजा माग्न थाल्यो। आमाले उसलाई कसेर अँगालो हालिन् र मनैदेखि बाबालाई धन्यवाद दिइन्।"
+     }
+    },
+    {
+     "img": "c7-p9.jpg",
+     "alt": "In the Dwarkamai, Sai Baba sings and claps with Mhalsapati playing cymbals and other villagers, while a gentleman in a black cap and dark coat stands at the doorway with his hand on his heart.",
+     "text": {
+      "en": "Nanasaheb Chandorkar, a devoted officer, was suddenly sent to work in Pandharpur. He hurried to Shirdi without telling anyone. But Baba already knew! As he arrived, Baba was singing a happy song about going to Pandharpur with Mhalsapati and friends. Nanasaheb was deeply moved and left with Baba's blessing.",
+      "mr": "नानासाहेब चांदोरकर या भक्त अधिकाऱ्यांची अचानक पंढरपूरला बदली झाली. कुणालाही न सांगता ते घाईने शिर्डीला आले. पण बाबांना आधीच माहीत होतं! ते पोहोचले तेव्हा बाबा म्हाळसापती आणि मित्रांसोबत पंढरपूरला जाण्याचं आनंदी भजन गात होते. नानासाहेब खूप भारावून गेले आणि बाबांचा आशीर्वाद घेऊन निघाले.",
+      "gu": "નાનાસાહેબ ચાંદોરકર નામના ભક્ત અધિકારીની અચાનક પંઢરપુર બદલી થઈ. કોઈને કહ્યા વગર તેઓ ઉતાવળે શિરડી આવ્યા. પણ બાબાને પહેલેથી ખબર હતી! તેઓ પહોંચ્યા ત્યારે બાબા મ્હાળસાપતિ અને મિત્રો સાથે પંઢરપુર જવાનું આનંદભર્યું ભજન ગાતા હતા. નાનાસાહેબ ખૂબ ભાવુક થઈ ગયા અને બાબાના આશીર્વાદ લઈને નીકળ્યા.",
+      "ne": "नानासाहेब चांदोरकर नामका भक्त अधिकारीको अचानक पण्ढरपुरमा सरुवा भयो। कसैलाई नभनी उनी हतारमा शिरडी आए। तर बाबालाई पहिल्यै थाहा थियो! उनी आइपुग्दा बाबा म्हाळसापति र साथीहरूसँग पण्ढरपुर जाने खुसीको भजन गाउँदै हुनुहुन्थ्यो। नानासाहेब निकै भावुक भए र बाबाको आशीर्वाद लिएर गए।"
+     }
+    },
+    {
+     "img": "c7-p10.jpg",
+     "alt": "Today: on a tree-lined school path, a boy in a blue uniform carries two school bags while his friend, with a bandaged ankle and a small crutch, walks beside him, both smiling.",
+     "text": {
+      "en": "Today, Neel had hurt his ankle and could not carry his heavy school bag. Aarav remembered how Baba helped the little child without thinking of himself. He picked up Neel's bag along with his own and walked slowly beside him all the way to class.",
+      "mr": "आज नीलच्या घोट्याला दुखापत झाली होती आणि त्याला आपलं जड दप्तर उचलता येत नव्हतं. स्वतःचा विचार न करता बाबांनी त्या लहान बाळाला कशी मदत केली, हे आरवला आठवलं. त्याने स्वतःच्या दप्तरासोबत नीलचंही दप्तर उचललं आणि वर्गापर्यंत त्याच्यासोबत हळूहळू चालत गेला.",
+      "gu": "આજે નીલના પગની ઘૂંટીમાં વાગ્યું હતું અને તે પોતાનું ભારે દફતર ઉપાડી શકતો નહોતો. પોતાનો વિચાર કર્યા વગર બાબાએ નાના બાળકને કેવી રીતે મદદ કરી હતી, તે આરવને યાદ આવ્યું. તેણે પોતાના દફતર સાથે નીલનું દફતર પણ ઉપાડ્યું અને વર્ગ સુધી તેની સાથે ધીમે ધીમે ચાલ્યો.",
+      "ne": "आज नीलको गोलीगाँठोमा चोट लागेको थियो र ऊ आफ्नो गह्रौँ झोला बोक्न सक्दैनथ्यो। आफ्नो बारेमा नसोची बाबाले त्यो सानो बच्चालाई कसरी मदत गर्नुभयो, आरवलाई याद आयो। उसले आफ्नो झोलासँगै नीलको झोला पनि बोक्यो र कक्षासम्म उसको साथमा बिस्तारै हिँड्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba belonged to everyone, Hindu and Muslim alike. He helped people without asking anything in return, and he cared for a child in danger more than for himself. Humble service, like Bhagoji's, is very precious.",
+    "mr": "बाबा हिंदू आणि मुस्लीम सगळ्यांचेच होते. त्यांनी काहीही मोबदला न मागता लोकांना मदत केली, आणि संकटात असलेल्या बाळाची स्वतःपेक्षा जास्त काळजी घेतली. भागोजींसारखी नम्र सेवा फार मौल्यवान असते.",
+    "gu": "બાબા હિંદુ અને મુસ્લિમ સૌના હતા. તેમણે કશું બદલામાં માગ્યા વગર લોકોને મદદ કરી, અને જોખમમાં પડેલા બાળકની પોતાના કરતાં વધુ ચિંતા કરી. ભાગોજી જેવી નમ્ર સેવા ખૂબ કીમતી હોય છે.",
+    "ne": "बाबा हिन्दू र मुस्लिम सबैका हुनुहुन्थ्यो। उहाँले बदलामा केही नमागी मानिसहरूलाई मदत गर्नुभयो, र खतरामा परेको बच्चाको आफूभन्दा बढी ख्याल गर्नुभयो। भागोजीको जस्तो नम्र सेवा धेरै बहुमूल्य हुन्छ।"
+   },
+   "wonder": {
+    "en": "Who could you help today, even in a small way?",
+    "mr": "आज तू कुणाला, अगदी छोट्याशा प्रकारे तरी, मदत करू शकशील?",
+    "gu": "આજે તું કોને, ભલે નાની રીતે, મદદ કરી શકે?",
+    "ne": "आज तिमी कसलाई, सानो तरिकाले भए पनि, मदत गर्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 8: A Precious Life and a Simple Meal",
+    "mr": "अध्याय ८: मौल्यवान जीवन आणि साधं जेवण",
+    "gu": "અધ્યાય ૮: કીમતી જીવન અને સાદું ભોજન",
+    "ne": "अध्याय ८: बहुमूल्य जीवन र सादा खाना"
+   },
+   "pages": [
+    {
+     "img": "c8-p1.jpg",
+     "alt": "A traveller in a white turban lovingly pats and feeds his brown horse beside a stone water trough before continuing along a winding road toward the hills.",
+     "text": {
+      "en": "Hemadpant wrote that being born as a human is a precious gift, because we can learn, love and come close to God. We should look after our body the way a good traveller looks after his horse: feed it, rest it and keep it well, so it can carry us on our journey.",
+      "mr": "हेमाडपंतांनी लिहिलं की माणूस म्हणून जन्म मिळणं ही मौल्यवान देणगी आहे, कारण आपण शिकू शकतो, प्रेम करू शकतो आणि देवाच्या जवळ जाऊ शकतो. चांगला प्रवासी आपल्या घोड्याची काळजी घेतो तशी आपण आपल्या शरीराची काळजी घ्यावी: त्याला खाऊ घालावं, विश्रांती द्यावी आणि निरोगी ठेवावं, म्हणजे ते आपल्याला प्रवासात साथ देईल.",
+      "gu": "હેમાડપંતે લખ્યું કે માણસ તરીકે જન્મ મળવો એ કીમતી ભેટ છે, કારણ કે આપણે શીખી શકીએ, પ્રેમ કરી શકીએ અને ભગવાનની નજીક જઈ શકીએ. સારો મુસાફર જેમ પોતાના ઘોડાની સંભાળ રાખે તેમ આપણે આપણા શરીરની સંભાળ રાખવી જોઈએ: તેને ખવડાવવું, આરામ આપવો અને તંદુરસ્ત રાખવું, જેથી તે આપણી યાત્રામાં સાથ આપે.",
+      "ne": "हेमाडपन्तले लेखे, मानिस भएर जन्मनु बहुमूल्य उपहार हो, किनभने हामी सिक्न, माया गर्न र भगवान्‌को नजिक जान सक्छौँ। असल यात्रीले आफ्नो घोडाको हेरचाह गरेझैँ हामीले आफ्नो शरीरको हेरचाह गर्नुपर्छ: खुवाउने, आराम दिने र स्वस्थ राख्ने, ताकि यसले हाम्रो यात्रामा साथ दिओस्।"
+     }
+    },
+    {
+     "img": "c8-p2.jpg",
+     "alt": "Sai Baba stands at a village doorway holding a small tin pot and a cloth bag as a smiling woman pours dal into the pot and offers a flatbread.",
+     "text": {
+      "en": "Baba lived very simply. Every day he walked to a few houses in Shirdi with a small tin pot for soups and a cloth bag for bread. The village women happily gave whatever they had cooked that day.",
+      "mr": "बाबा अगदी साधेपणाने राहत. रोज ते शिर्डीतल्या काही घरी जात, कालवणासाठी एक छोटा पत्र्याचा डबा आणि भाकरीसाठी कापडी झोळी घेऊन. गावातल्या बायका त्या दिवशी जे शिजवलं असेल ते आनंदाने देत.",
+      "gu": "બાબા ખૂબ સાદાઈથી રહેતા. રોજ તેઓ શિરડીનાં થોડાં ઘરે જતા, દાળ-શાક માટે નાનો પતરાનો ડબ્બો અને રોટલી માટે કપડાની ઝોળી લઈને. ગામની બહેનો તે દિવસે જે રાંધ્યું હોય તે આનંદથી આપતી.",
+      "ne": "बाबा एकदमै सादा जीवन बिताउनुहुन्थ्यो। हरेक दिन उहाँ झोलका लागि सानो टिनको भाँडो र रोटीका लागि कपडाको झोला लिएर शिरडीका केही घरमा जानुहुन्थ्यो। गाउँका महिलाहरू त्यो दिन जे पकाएका छन्, खुसीसाथ दिन्थे।"
+     }
+    },
+    {
+     "img": "c8-p3.jpg",
+     "alt": "Outside the mosque, Sai Baba shares food from a big clay pot with a happy dog, cats and crows, and hands a flatbread to a smiling sweeper woman holding a broom.",
+     "text": {
+      "en": "Baba mixed all the food together and ate a little, without caring about taste. The rest went into a big pot, and dogs, cats and crows came to eat from it. A poor sweeper woman also took bread home for her family. Nobody was left out.",
+      "mr": "बाबा सगळं अन्न एकत्र कालवून चवीची पर्वा न करता थोडं खात. उरलेलं एका मोठ्या भांड्यात जाई, आणि कुत्री, मांजरं आणि कावळे त्यातून खायला येत. एक गरीब झाडूवाली बाईसुद्धा आपल्या कुटुंबासाठी भाकरी घरी नेई. कुणीच वगळलं जात नसे.",
+      "gu": "બાબા બધું ભોજન ભેગું કરીને સ્વાદની પરવા કર્યા વગર થોડું ખાતા. બાકીનું એક મોટા વાસણમાં જતું, અને કૂતરા, બિલાડીઓ અને કાગડા તેમાંથી ખાવા આવતા. એક ગરીબ સફાઈ કરનાર બહેન પણ પોતાના કુટુંબ માટે રોટલી ઘરે લઈ જતાં. કોઈ બાકાત રહેતું નહીં.",
+      "ne": "बाबा सबै खाना मिसाएर स्वादको वास्ता नगरी थोरै खानुहुन्थ्यो। बाँकी एउटा ठूलो भाँडोमा जान्थ्यो, र कुकुर, बिरालो र कागहरू त्यहाँबाट खान आउँथे। एक गरिब सफाइ गर्ने महिलाले पनि आफ्नो परिवारका लागि रोटी घर लैजान्थिन्। कोही पनि छुट्दैनथे।"
+     }
+    },
+    {
+     "img": "c8-p4.jpg",
+     "alt": "At hot noon, a kind village woman in a green sari walks through tall dry grass and thorny bushes carrying a covered basket of food on her head, shading her eyes and searching.",
+     "text": {
+      "en": "In his early days, Baba often wandered alone in the forest. A kind lady named Bayajabai worried that he would go hungry. So every day at noon she walked into the forest with a basket of food on her head, searching through the thorny bushes until she found him.",
+      "mr": "सुरुवातीच्या दिवसांत बाबा अनेकदा एकटेच जंगलात फिरत. बायजाबाई नावाच्या एका दयाळू बाईला ते उपाशी राहतील याची काळजी वाटे. म्हणून रोज दुपारी डोक्यावर अन्नाची टोपली घेऊन त्या जंगलात जात आणि काटेरी झुडपांत शोधत, ते सापडेपर्यंत.",
+      "gu": "શરૂઆતના દિવસોમાં બાબા ઘણી વાર એકલા જંગલમાં ફરતા. બાયજાબાઈ નામનાં એક દયાળુ બહેનને ચિંતા થતી કે તેઓ ભૂખ્યા રહેશે. એટલે રોજ બપોરે માથે ભોજનની ટોપલી લઈને તેઓ જંગલમાં જતાં અને કાંટાળી ઝાડીઓમાં શોધતાં, બાબા મળે ત્યાં સુધી.",
+      "ne": "सुरुका दिनमा बाबा प्रायः एक्लै जङ्गलमा घुम्नुहुन्थ्यो। बायजाबाई नामकी एक दयालु महिलालाई उहाँ भोकै बस्नुहुन्छ कि भन्ने चिन्ता लाग्थ्यो। त्यसैले हरेक दिन दिउँसो टाउकोमा खानाको डालो बोकेर उनी जङ्गल जान्थिन् र काँडेदार झाडीमा खोज्थिन्, उहाँ नभेटिएसम्म।"
+     }
+    },
+    {
+     "img": "c8-p5.jpg",
+     "alt": "Under a tree in the forest, the young fakir in white sits calmly while the kind village woman kneels beside him with a leaf plate of food, lovingly holding out a piece of bread.",
+     "text": {
+      "en": "When she found Baba sitting quietly in meditation, she spread out a leaf plate and would not leave until he ate. She fed him like a mother feeds her own child. Baba said that the simple life of a fakir was richer than a king's.",
+      "mr": "बाबा ध्यानात शांत बसलेले सापडले की त्या पानाचं ताट मांडत आणि ते जेवल्याशिवाय तिथून हलत नसत. एखादी आई आपल्या मुलाला भरवते तसं त्या त्यांना भरवत. बाबा म्हणत की फकिराचं साधं जीवन राजाच्या जीवनापेक्षा श्रीमंत असतं.",
+      "gu": "બાબા ધ્યાનમાં શાંત બેઠેલા મળે ત્યારે તેઓ પાંદડાની થાળી પાથરતાં અને તેઓ જમે નહીં ત્યાં સુધી ત્યાંથી ખસતાં નહીં. જેમ મા પોતાના બાળકને જમાડે તેમ તેઓ બાબાને જમાડતાં. બાબા કહેતા કે ફકીરનું સાદું જીવન રાજાના જીવન કરતાં વધુ સમૃદ્ધ છે.",
+      "ne": "बाबा ध्यानमा शान्त बसिरहेको भेटेपछि उनी पातको थाल बिछ्याउँथिन् र उहाँले नखाएसम्म त्यहाँबाट हट्दिनथिन्। आमाले आफ्नो बच्चालाई खुवाएझैँ उनी बाबालाई खुवाउँथिन्। बाबा भन्नुहुन्थ्यो, फकिरको सादा जीवन राजाको जीवनभन्दा धनी हुन्छ।"
+     }
+    },
+    {
+     "img": "c8-p6.jpg",
+     "alt": "Inside the mosque, the kind woman in a green sari serves Sai Baba a warm meal on a leaf plate while her young son in a small white cap sits close to Baba, grinning.",
+     "text": {
+      "en": "Later Baba stopped going to the forest and stayed in the Dwarkamai, and Bayajabai brought his food there. Her little son Tatya loved Baba too and spent as much time with him as he could. Baba loved Tatya like his own child.",
+      "mr": "नंतर बाबांनी जंगलात जाणं थांबवलं आणि ते द्वारकामाईतच राहू लागले, आणि बायजाबाई तिथेच त्यांचं जेवण आणू लागल्या. त्यांचा छोटा मुलगा तात्या यालाही बाबांवर खूप प्रेम होतं आणि तो जमेल तितका वेळ त्यांच्यासोबत घालवे. बाबा तात्यावर आपल्या मुलासारखं प्रेम करत.",
+      "gu": "પછી બાબાએ જંગલમાં જવાનું બંધ કર્યું અને દ્વારકામાઈમાં જ રહેવા લાગ્યા, અને બાયજાબાઈ ત્યાં જ તેમનું ભોજન લાવવા લાગ્યાં. તેમનો નાનો દીકરો તાત્યા પણ બાબાને ખૂબ પ્રેમ કરતો અને બને તેટલો સમય તેમની સાથે વિતાવતો. બાબા તાત્યાને પોતાના દીકરાની જેમ પ્રેમ કરતા.",
+      "ne": "पछि बाबाले जङ्गल जान छोड्नुभयो र द्वारकामाईमै बस्न थाल्नुभयो, अनि बायजाबाई त्यहीँ खाना ल्याउन थालिन्। उनको सानो छोरा तात्यालाई पनि बाबाप्रति धेरै माया थियो र ऊ सकेसम्म धेरै समय उहाँसँग बिताउँथ्यो। बाबाले तात्यालाई आफ्नै छोराजस्तो माया गर्नुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c8-p7.jpg",
+     "alt": "Night inside the mosque, lit by one oil lamp: three men lie on mats with their heads pointing different ways and their feet close in the middle, as Sai Baba, awake and smiling, nudges a snoring young man.",
+     "text": {
+      "en": "When Tatya grew up, he and Mhalsapati slept in the Dwarkamai with Baba. The three lay with their heads pointing in different directions and their feet meeting in the middle. They talked late into the night, and if anyone began to snore or doze, Baba would nudge him awake with a smile!",
+      "mr": "तात्या मोठा झाल्यावर तो आणि म्हाळसापती बाबांसोबत द्वारकामाईत झोपत. तिघं डोकी वेगवेगळ्या दिशांना करून आणि पाय मध्ये एकत्र आणून झोपत. ते रात्री उशिरापर्यंत गप्पा मारत, आणि कुणी घोरायला किंवा डुलक्या घ्यायला लागलं, तर बाबा हसत हसत त्याला हलवून जागं करत!",
+      "gu": "તાત્યા મોટો થયો ત્યારે તે અને મ્હાળસાપતિ બાબા સાથે દ્વારકામાઈમાં સૂતા. ત્રણેય માથાં જુદી જુદી દિશામાં રાખીને અને પગ વચ્ચે ભેગા કરીને સૂતા. તેઓ મોડી રાત સુધી વાતો કરતા, અને જો કોઈ નસકોરાં બોલાવે કે ઝોકાં ખાવા લાગે, તો બાબા હસતાં હસતાં તેને હલાવીને જગાડતા!",
+      "ne": "तात्या ठूलो भएपछि ऊ र म्हाळसापति बाबासँग द्वारकामाईमा सुत्थे। तीनै जना टाउको फरक फरक दिशातिर र खुट्टा बीचमा भेटाएर सुत्थे। उनीहरू राति अबेरसम्म गफ गर्थे, र कोही घुर्न वा झकाउन थाल्यो भने बाबा मुस्कुराउँदै उसलाई हल्लाएर ब्युँझाउनुहुन्थ्यो!"
+     }
+    },
+    {
+     "img": "c8-p8.jpg",
+     "alt": "A grown man in a white turban walks home along a village lane where his wife and small children greet him at the door, as he looks back fondly toward the mosque.",
+     "text": {
+      "en": "Tatya slept in the Dwarkamai like this for about fourteen years. After his father passed away, he went home to look after his own family. But every day he still came to Baba, who had been like a father to him.",
+      "mr": "तात्या असं सुमारे चौदा वर्षं द्वारकामाईत झोपला. वडिलांच्या निधनानंतर तो आपल्या कुटुंबाची काळजी घेण्यासाठी घरी गेला. पण जे त्याच्यासाठी वडिलांसारखे होते, त्या बाबांकडे तो तरीही रोज येत असे.",
+      "gu": "તાત્યા આ રીતે લગભગ ચૌદ વર્ષ દ્વારકામાઈમાં સૂતો. પિતાના અવસાન પછી તે પોતાના કુટુંબની સંભાળ રાખવા ઘરે ગયો. પણ જે તેના માટે પિતા સમાન હતા, તે બાબા પાસે તે હજુ પણ રોજ આવતો.",
+      "ne": "तात्या यसरी करिब चौध वर्ष द्वारकामाईमा सुते। बुबाको देहान्तपछि उनी आफ्नो परिवारको हेरचाह गर्न घर गए। तर आफ्ना लागि बुबाजस्तै रहनुभएका बाबाकहाँ उनी अझै पनि हरेक दिन आउँथे।"
+     }
+    },
+    {
+     "img": "c8-p9.jpg",
+     "alt": "Sai Baba arrives in a nearby village in a decorated bullock cart as villagers welcome him with drums, a shehnai and garlands, and a smiling merchant waits at his gate with folded hands.",
+     "text": {
+      "en": "Baba hardly ever left Shirdi. But sometimes he rode in a bullock cart to the nearby village of Rahata to visit his friend Khushalchand. The villagers welcomed him with drums and music, and Khushalchand served him a loving lunch.",
+      "mr": "बाबा क्वचितच शिर्डीबाहेर जात. पण कधी कधी ते बैलगाडीतून जवळच्या राहाता गावात आपले मित्र खुशालचंद यांना भेटायला जात. गावकरी ढोल-ताशांनी त्यांचं स्वागत करत, आणि खुशालचंद त्यांना प्रेमाने जेवू घालत.",
+      "gu": "બાબા ભાગ્યે જ શિરડીની બહાર જતા. પણ ક્યારેક તેઓ બળદગાડામાં નજીકના રાહાતા ગામે પોતાના મિત્ર ખુશાલચંદને મળવા જતા. ગામલોકો ઢોલ અને સંગીતથી તેમનું સ્વાગત કરતા, અને ખુશાલચંદ તેમને પ્રેમથી જમાડતા.",
+      "ne": "बाबा विरलै शिरडीबाहिर जानुहुन्थ्यो। तर कहिलेकाहीँ उहाँ गोरुगाडामा चढेर नजिकैको राहाता गाउँमा आफ्ना साथी खुशालचन्दलाई भेट्न जानुहुन्थ्यो। गाउँलेहरू ढोल र बाजाले उहाँको स्वागत गर्थे, र खुशालचन्दले उहाँलाई मायाले खाना खुवाउँथे।"
+     }
+    },
+    {
+     "img": "c8-p10.jpg",
+     "alt": "Today: at a sunny school lunch table, a girl in a red cardigan shares half of her sandwich and some fruit with a boy who forgot his lunch; he smiles shyly and gratefully.",
+     "text": {
+      "en": "Today, Sam forgot his lunch box at home and sat at the table with nothing to eat. Kiara remembered Bayajabai walking into the forest so Baba would not go hungry. She opened her lunch box and shared half her sandwich and her apple slices with Sam.",
+      "mr": "आज सॅम आपला डबा घरी विसरला होता आणि काहीच खायला नसताना टेबलाजवळ बसला होता. बाबा उपाशी राहू नयेत म्हणून जंगलात जाणाऱ्या बायजाबाई कियाराला आठवल्या. तिने आपला डबा उघडला आणि आपलं अर्धं सॅंडविच आणि सफरचंदाच्या फोडी सॅमला दिल्या.",
+      "gu": "આજે સેમ પોતાનો લંચ બોક્સ ઘરે ભૂલી ગયો હતો અને કંઈ ખાવાનું ન હોવાથી ટેબલ પાસે બેઠો હતો. બાબા ભૂખ્યા ન રહે એ માટે જંગલમાં જનારાં બાયજાબાઈ કિયારાને યાદ આવ્યાં. તેણે પોતાનો લંચ બોક્સ ખોલ્યો અને પોતાની અડધી સેન્ડવિચ અને સફરજનની ચીરીઓ સેમને આપી.",
+      "ne": "आज साम आफ्नो खाजाको बट्टा घरमै बिर्सेर केही खान नपाई टेबलछेउ बसेको थियो। बाबा भोकै नबसून् भनेर जङ्गल जाने बायजाबाई कियारालाई याद आइन्। उसले आफ्नो खाजाको बट्टा खोली र आफ्नो आधा स्यान्डविच र स्याउका टुक्रा सामलाई दिई।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Human life is a precious gift, so we should care for our body and use our life well. Baba lived simply and shared his food with people and animals. Bayajabai showed that loving care is a kind of prayer.",
+    "mr": "माणसाचं जीवन ही मौल्यवान देणगी आहे, म्हणून आपण शरीराची काळजी घ्यावी आणि जीवनाचा चांगला उपयोग करावा. बाबा साधेपणाने राहिले आणि त्यांनी आपलं अन्न माणसं आणि प्राण्यांसोबत वाटलं. प्रेमाने केलेली काळजी ही एक प्रकारची प्रार्थनाच आहे, हे बायजाबाईंनी दाखवलं.",
+    "gu": "માણસનું જીવન કીમતી ભેટ છે, એટલે આપણે શરીરની સંભાળ રાખવી અને જીવનનો સારો ઉપયોગ કરવો. બાબા સાદાઈથી રહ્યા અને પોતાનું ભોજન માણસો અને પ્રાણીઓ સાથે વહેંચ્યું. પ્રેમથી રાખેલી સંભાળ પણ એક પ્રકારની પ્રાર્થના છે, એ બાયજાબાઈએ બતાવ્યું.",
+    "ne": "मानव जीवन बहुमूल्य उपहार हो, त्यसैले हामीले शरीरको हेरचाह गर्नुपर्छ र जीवनको राम्रो उपयोग गर्नुपर्छ। बाबा सादा जीवन बिताउनुभयो र आफ्नो खाना मानिस र जनावरसँग बाँड्नुभयो। मायालु हेरचाह पनि एक किसिमको प्रार्थना हो भनेर बायजाबाईले देखाइन्।"
+   },
+   "wonder": {
+    "en": "How do you take care of your body, like a traveller cares for a horse?",
+    "mr": "प्रवासी घोड्याची काळजी घेतो तशी तू तुझ्या शरीराची काळजी कशी घेतोस?",
+    "gu": "મુસાફર ઘોડાની સંભાળ રાખે તેમ તું તારા શરીરની સંભાળ કેવી રીતે રાખે છે?",
+    "ne": "यात्रीले घोडाको हेरचाह गरेझैँ तिमी आफ्नो शरीरको हेरचाह कसरी गर्छौ?"
+   }
   }
  ],
  "complete": false
