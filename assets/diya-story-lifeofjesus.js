@@ -1961,6 +1961,250 @@
     "gu": "તને કઈ હિંમતભરી વસ્તુ કરી જોવી ગમશે? તને સલામત લાગે એમાં કોણ મદદ કરી શકે?",
     "ne": "तिमी कुन साहसी काम गरेर हेर्न चाहन्छौ? तिमीलाई सुरक्षित महसुस गराउन कसले सघाउन सक्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 17: The Good Samaritan",
+    "mr": "अध्याय १७: दयाळू शोमरोनी",
+    "gu": "અધ્યાય ૧૭: દયાળુ સમરૂની",
+    "ne": "अध्याय १७: असल सामरी"
+   },
+   "pages": [
+    {
+     "img": "c17-p1.jpg",
+     "alt": "Beside a village well, a teacher of the law with a grey beard and green robe asks Jesus a question with one finger raised.",
+     "text": {
+      "en": "One day a teacher of the law came to Jesus with a question. The law says, Love God, and love your neighbour as yourself, he said. But who is my neighbour? Jesus smiled and answered him with a story.",
+      "mr": "एके दिवशी नियमशास्त्राचा एक शिक्षक येशूकडे एक प्रश्न घेऊन आला. नियम सांगतो, देवावर प्रेम कर, आणि आपल्या शेजाऱ्यावर स्वतःसारखं प्रेम कर, तो म्हणाला. पण माझा शेजारी कोण? येशू हसला आणि त्याने एका गोष्टीतून उत्तर दिलं.",
+      "gu": "એક દિવસ નિયમશાસ્ત્રનો એક શિક્ષક ઈસુ પાસે એક પ્રશ્ન લઈને આવ્યો. નિયમ કહે છે, ભગવાનને પ્રેમ કર, અને તારા પડોશીને પોતાના જેવો પ્રેમ કર, તેણે કહ્યું. પણ મારો પડોશી કોણ? ઈસુ હસ્યા અને તેમણે એક વાર્તાથી જવાબ આપ્યો.",
+      "ne": "एक दिन व्यवस्थाका एक शिक्षक येशूकहाँ एउटा प्रश्न लिएर आए। व्यवस्था भन्छ, परमेश्वरलाई प्रेम गर, र आफ्नो छिमेकीलाई आफूजस्तै प्रेम गर, उनले भने। तर मेरो छिमेकी को हो? येशू मुस्कुराउनुभयो र एउटा कथाबाट जवाफ दिनुभयो।"
+     }
+    },
+    {
+     "img": "c17-p2.jpg",
+     "alt": "A young traveller with short black hair and a yellow bag walks alone down a winding rocky road through dry hills toward a green town.",
+     "text": {
+      "en": "Once, said Jesus, a young man was travelling alone on the long, rocky road from Jerusalem down to the town of Jericho. The road wound through lonely hills where few people lived.",
+      "mr": "एकदा, येशू म्हणाला, एक तरुण यरुशलेमपासून यरीहो गावापर्यंतच्या लांब, खडकाळ रस्त्याने एकटाच प्रवास करत होता. तो रस्ता ओसाड टेकड्यांमधून वळणं घेत जात होता, जिथे फार कमी लोक राहत.",
+      "gu": "એક વાર, ઈસુએ કહ્યું, એક યુવાન યરૂશાલેમથી યરીખો નગર સુધીના લાંબા, ખડકાળ રસ્તે એકલો મુસાફરી કરતો હતો. એ રસ્તો સૂની ટેકરીઓમાંથી વળાંક લેતો જતો હતો, જ્યાં બહુ ઓછા લોકો રહેતા.",
+      "ne": "एक पटक, येशूले भन्नुभयो, एक जना युवक यरूशलेमदेखि यरीहो सहरसम्मको लामो, ढुङ्गेनी बाटोमा एक्लै यात्रा गर्दै थिए। त्यो बाटो सुनसान डाँडाहरूबीच घुम्दै जान्थ्यो, जहाँ थोरै मानिस बस्थे।"
+     }
+    },
+    {
+     "img": "c17-p3.jpg",
+     "alt": "The young traveller sits slumped against a big rock by the empty road, tired and sad, his tunic torn and his bag gone.",
+     "text": {
+      "en": "On the way, robbers took everything he had and left him hurt beside the road. The young man could not get up. He sat against a rock, alone and sore, hoping someone would come.",
+      "mr": "वाटेत चोरांनी त्याच्याकडचं सगळं घेतलं आणि त्याला जखमी अवस्थेत रस्त्याकडेला सोडून दिलं. त्या तरुणाला उठता येईना. तो एका खडकाला टेकून एकटा, दुखत बसला होता, कोणीतरी येईल अशी आशा करत.",
+      "gu": "રસ્તામાં લૂંટારાઓએ તેની પાસેનું બધું લઈ લીધું અને તેને ઘાયલ હાલતમાં રસ્તાની બાજુએ છોડી દીધો. એ યુવાન ઊભો થઈ શકતો નહોતો. તે એક ખડકને અઢેલીને એકલો, દુખાવા સાથે બેઠો હતો, કોઈ આવશે એવી આશામાં.",
+      "ne": "बाटोमा डाँकाहरूले उनीसँग भएको सबै लगे र उनलाई घाइते अवस्थामा बाटोको छेउमा छाडिदिए। ती युवक उठ्न सकेनन्। उनी एउटा ढुङ्गामा अडेस लगाएर एक्लै, दुखाइसहित बसे, कोही आउला भन्ने आशामा।"
+     }
+    },
+    {
+     "img": "c17-p4.jpg",
+     "alt": "A tall priest in fine white and blue robes walks quickly past on the far side of the road, looking away from the hurt traveller.",
+     "text": {
+      "en": "Soon a priest came along the road. He saw the hurt young man. But instead of stopping, he crossed to the other side of the road and hurried on his way.",
+      "mr": "थोड्या वेळाने त्या रस्त्याने एक याजक आला. त्याने त्या जखमी तरुणाला पाहिलं. पण थांबण्याऐवजी तो रस्त्याच्या दुसऱ्या बाजूने गेला आणि घाईघाईने पुढे निघून गेला.",
+      "gu": "થોડી વારમાં એ રસ્તે એક યાજક આવ્યો. તેણે એ ઘાયલ યુવાનને જોયો. પણ અટકવાને બદલે તે રસ્તાની બીજી બાજુએથી ગયો અને ઉતાવળે આગળ નીકળી ગયો.",
+      "ne": "केही बेरमा त्यो बाटो हुँदै एक जना पुजारी आए। उनले ती घाइते युवकलाई देखे। तर रोकिनुको सट्टा उनी बाटोको अर्को छेउबाट गए र हतारमा अगाडि बढे।"
+     }
+    },
+    {
+     "img": "c17-p5.jpg",
+     "alt": "A thin temple helper in a plain grey robe peeks nervously at the hurt traveller, then hurries away up the road.",
+     "text": {
+      "en": "Next came a man who helped in the temple. He walked over and looked at the young man. But he too went away without helping, glancing back over his shoulder.",
+      "mr": "मग मंदिरात मदत करणारा एक माणूस आला. त्याने जवळ येऊन त्या तरुणाकडे पाहिलं. पण तोही खांद्यावरून मागे वळून बघत, मदत न करता निघून गेला.",
+      "gu": "પછી મંદિરમાં મદદ કરનારો એક માણસ આવ્યો. તેણે પાસે આવીને એ યુવાન તરફ જોયું. પણ તે પણ ખભા ઉપરથી પાછળ જોતો, મદદ કર્યા વગર ચાલ્યો ગયો.",
+      "ne": "त्यसपछि मन्दिरमा सघाउने एक जना मानिस आए। उनले नजिक आएर ती युवकलाई हेरे। तर उनी पनि काँधमाथिबाट पछाडि हेर्दै, मदत नगरी गए।"
+     }
+    },
+    {
+     "img": "c17-p6.jpg",
+     "alt": "A kind Samaritan in a striped purple-and-orange robe and orange turban, leading a grey donkey, kneels beside the hurt traveller.",
+     "text": {
+      "en": "Then a Samaritan came riding by on his donkey. Samaritans and the young man's people did not usually get along. But when the Samaritan saw the hurt young man, his heart filled with kindness, and he stopped.",
+      "mr": "मग एक शोमरोनी आपल्या गाढवासोबत तिथून जात होता. शोमरोनी लोक आणि त्या तरुणाचे लोक यांचं सहसा पटत नसे. पण त्या जखमी तरुणाला पाहून शोमरोन्याचं मन दयेने भरून आलं, आणि तो थांबला.",
+      "gu": "પછી એક સમરૂની પોતાના ગધેડા સાથે ત્યાંથી પસાર થતો હતો. સમરૂનીઓ અને એ યુવાનના લોકો વચ્ચે સામાન્ય રીતે બનતું નહોતું. પણ એ ઘાયલ યુવાનને જોઈને સમરૂનીનું હૃદય દયાથી ભરાઈ ગયું, અને તે અટક્યો.",
+      "ne": "त्यसपछि एक जना सामरी आफ्नो गधासहित त्यहाँबाट जाँदै थिए। सामरीहरू र ती युवकका मानिसहरूबीच प्रायः मिल्दैनथ्यो। तर ती घाइते युवकलाई देखेर सामरीको मन दयाले भरियो, र उनी रोकिए।"
+     }
+    },
+    {
+     "img": "c17-p7.jpg",
+     "alt": "The Samaritan wraps a clean white bandage around the traveller's arm and gives him water from a leather flask.",
+     "text": {
+      "en": "The Samaritan knelt down beside him. He cleaned the young man's sore arm, wrapped it in a clean bandage, and gave him a drink of cool water. Don't worry, he said. I will look after you.",
+      "mr": "शोमरोनी त्याच्याजवळ गुडघे टेकून बसला. त्याने तरुणाचा दुखरा हात स्वच्छ केला, स्वच्छ पट्टी बांधली, आणि त्याला थंड पाणी प्यायला दिलं. काळजी करू नकोस, तो म्हणाला. मी तुझी काळजी घेईन.",
+      "gu": "સમરૂની તેની પાસે ઘૂંટણિયે બેઠો. તેણે યુવાનનો દુખતો હાથ સાફ કર્યો, ચોખ્ખો પાટો બાંધ્યો, અને તેને ઠંડું પાણી પીવા આપ્યું. ચિંતા ન કર, તેણે કહ્યું. હું તારી સંભાળ રાખીશ.",
+      "ne": "सामरी उनको छेउमा घुँडा टेकेर बसे। उनले युवकको दुखेको पाखुरा सफा गरे, सफा पट्टी बाँधिदिए, र उनलाई चिसो पानी पिउन दिए। चिन्ता नगर, उनले भने। म तिम्रो हेरचाह गर्छु।"
+     }
+    },
+    {
+     "img": "c17-p8.jpg",
+     "alt": "Outside a cosy stone inn at evening, the bandaged traveller rides the donkey as the Samaritan gives coins to a smiling innkeeper.",
+     "text": {
+      "en": "He lifted the young man onto his donkey and took him to an inn. The next morning he gave the innkeeper two silver coins. Please take care of him, he said. If it costs more, I will pay you when I come back.",
+      "mr": "त्याने त्या तरुणाला आपल्या गाढवावर बसवलं आणि एका धर्मशाळेत नेलं. दुसऱ्या दिवशी सकाळी त्याने धर्मशाळेच्या मालकाला चांदीची दोन नाणी दिली. कृपया याची काळजी घ्या, तो म्हणाला. जास्त खर्च आला तर मी परत येईन तेव्हा देईन.",
+      "gu": "તેણે એ યુવાનને પોતાના ગધેડા પર બેસાડ્યો અને એક ધર્મશાળામાં લઈ ગયો. બીજે દિવસે સવારે તેણે ધર્મશાળાના માલિકને ચાંદીના બે સિક્કા આપ્યા. કૃપા કરીને એની સંભાળ રાખજો, તેણે કહ્યું. વધારે ખર્ચ થાય તો હું પાછો આવીશ ત્યારે ચૂકવી દઈશ.",
+      "ne": "उनले ती युवकलाई आफ्नो गधामाथि चढाए र एउटा पाटीमा लगे। भोलिपल्ट बिहान उनले पाटीका मालिकलाई चाँदीका दुईवटा सिक्का दिए। कृपया यिनको हेरचाह गर्नुहोस्, उनले भने। बढी खर्च भए म फर्केर आउँदा तिर्नेछु।"
+     }
+    },
+    {
+     "img": "c17-p9.jpg",
+     "alt": "Beside the village well, Jesus places a hand on the teacher's shoulder as the teacher looks down thoughtfully, understanding.",
+     "text": {
+      "en": "Jesus turned to the teacher. Which of the three men was a neighbour to the hurt young man? The one who was kind to him, said the teacher quietly. Yes, said Jesus. Now you go and do the same.",
+      "mr": "येशू त्या शिक्षकाकडे वळला. त्या तिघांपैकी कोण त्या जखमी तरुणाचा शेजारी ठरला? ज्याने त्याच्यावर दया दाखवली तो, शिक्षक हळूच म्हणाला. बरोबर, येशू म्हणाला. आता तूही जा आणि तसंच कर.",
+      "gu": "ઈસુ એ શિક્ષક તરફ વળ્યા. એ ત્રણમાંથી કોણ ઘાયલ યુવાનનો પડોશી બન્યો? જેણે તેના પર દયા બતાવી તે, શિક્ષકે ધીમેથી કહ્યું. બરાબર, ઈસુએ કહ્યું. હવે તું પણ જા અને એવું જ કર.",
+      "ne": "येशू ती शिक्षकतिर फर्कनुभयो। ती तीन जनामध्ये को घाइते युवकको छिमेकी बने? जसले उनीमाथि दया देखाए, शिक्षकले बिस्तारै भने। ठीक हो, येशूले भन्नुभयो। अब तिमी पनि गएर त्यस्तै गर।"
+     }
+    },
+    {
+     "img": "c17-p10.jpg",
+     "alt": "Today at a playground, a girl with a long black plait kneels and puts a plaster on the knee of a younger boy who fell off his scooter.",
+     "text": {
+      "en": "Today, Kai falls off his scooter at the playground and scrapes his knee. Some children keep on playing. But Priya runs over, asks her mum for a plaster, and gently helps him. Being a good neighbour means stopping to help.",
+      "mr": "आज खेळाच्या मैदानावर काई स्कूटरवरून पडतो आणि त्याचा गुडघा खरचटतो. काही मुलं खेळत राहतात. पण प्रिया धावत येते, आईकडून पट्टी मागते, आणि हळुवारपणे त्याला मदत करते. चांगला शेजारी होणं म्हणजे थांबून मदत करणं.",
+      "gu": "આજે રમતના મેદાનમાં કાઈ સ્કૂટર પરથી પડી જાય છે અને તેનો ઘૂંટણ છોલાય છે. કેટલાંક બાળકો રમતાં રહે છે. પણ પ્રિયા દોડીને આવે છે, મમ્મી પાસેથી પાટો માગે છે, અને હળવેથી તેને મદદ કરે છે. સારા પડોશી બનવું એટલે અટકીને મદદ કરવી.",
+      "ne": "आज खेल मैदानमा काई स्कुटरबाट लड्छ र उसको घुँडा कोतरिन्छ। केही केटाकेटी खेलिरहन्छन्। तर प्रिया दौडेर आउँछे, आमासँग पट्टी माग्छे, र बिस्तारै उसलाई मदत गर्छे। असल छिमेकी हुनु भनेको रोकिएर मदत गर्नु हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "In Jesus's story, the one who helped was a stranger from a different people. Christians believe that everyone is our neighbour, and that we show God's love by caring for anyone who needs help.",
+    "mr": "येशूच्या गोष्टीत मदत करणारा माणूस वेगळ्या समाजातला अनोळखी होता. ख्रिस्ती लोक मानतात की प्रत्येक जण आपला शेजारी आहे, आणि मदतीची गरज असलेल्या कोणाचीही काळजी घेऊन आपण देवाचं प्रेम दाखवतो.",
+    "gu": "ઈસુની વાર્તામાં મદદ કરનાર માણસ બીજા સમાજનો અજાણ્યો હતો. ખ્રિસ્તીઓ માને છે કે દરેક જણ આપણો પડોશી છે, અને મદદની જરૂર હોય તેવા કોઈની પણ સંભાળ રાખીને આપણે ભગવાનનો પ્રેમ બતાવીએ છીએ.",
+    "ne": "येशूको कथामा मदत गर्ने मानिस अर्कै समुदायका अपरिचित थिए। ख्रीष्टियनहरू मान्छन् कि सबै जना हाम्रा छिमेकी हुन्, र मदत चाहिने जो कोहीको हेरचाह गरेर हामी परमेश्वरको प्रेम देखाउँछौँ।"
+   },
+   "wonder": {
+    "en": "Have you ever helped someone you did not know well? How did it feel?",
+    "mr": "तू कधी अशा कोणाला मदत केली आहेस का ज्याला तू नीट ओळखत नव्हतास? तुला कसं वाटलं?",
+    "gu": "તેં ક્યારેય એવી કોઈ વ્યક્તિને મદદ કરી છે જેને તું સારી રીતે ઓળખતો ન હોય? તને કેવું લાગ્યું?",
+    "ne": "तिमीले कहिल्यै राम्ररी नचिनेको कसैलाई मदत गरेका छौ? तिमीलाई कस्तो लाग्यो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 18: The Lost Sheep and the Lost Son",
+    "mr": "अध्याय १८: हरवलेलं मेंढरू आणि हरवलेला मुलगा",
+    "gu": "અધ્યાય ૧૮: ખોવાયેલું ઘેટું અને ખોવાયેલો દીકરો",
+    "ne": "अध्याय १८: हराएको भेडा र हराएको छोरा"
+   },
+   "pages": [
+    {
+     "img": "c18-p1.jpg",
+     "alt": "In a village courtyard Jesus sits laughing with ordinary people and children, while two men in fine robes whisper and frown at the side.",
+     "text": {
+      "en": "Many people who had made mistakes came to listen to Jesus, and he welcomed them all and even ate with them. Some important men frowned and whispered. Why does he spend time with people like that? So Jesus told them two stories.",
+      "mr": "चुका केलेले बरेच लोक येशूचं ऐकायला येत, आणि तो त्या सगळ्यांचं स्वागत करत असे, त्यांच्यासोबत जेवतही असे. काही प्रतिष्ठित माणसं नाराज होऊन कुजबुजत. तो अशा लोकांसोबत वेळ का घालवतो? म्हणून येशूने त्यांना दोन गोष्टी सांगितल्या.",
+      "gu": "ભૂલો કરી ચૂકેલા ઘણા લોકો ઈસુને સાંભળવા આવતા, અને તેઓ એ બધાનું સ્વાગત કરતા, તેમની સાથે જમતા પણ ખરા. કેટલાક મોટા માણસો નારાજ થઈને ગુસપુસ કરતા. તે આવા લોકો સાથે સમય કેમ વિતાવે છે? એટલે ઈસુએ તેમને બે વાર્તાઓ કહી.",
+      "ne": "गल्ती गरेका धेरै मानिसहरू येशूको कुरा सुन्न आउँथे, र उहाँ ती सबैलाई स्वागत गर्नुहुन्थ्यो, उनीहरूसँग खाना पनि खानुहुन्थ्यो। केही ठूला मानिसहरू खुसी नभई सुसाउँथे। उहाँ त्यस्ता मानिसहरूसँग किन समय बिताउनुहुन्छ? त्यसैले येशूले उनीहरूलाई दुईवटा कथा सुनाउनुभयो।"
+     }
+    },
+    {
+     "img": "c18-p2.jpg",
+     "alt": "At dusk a young shepherd in a red headscarf and sheepskin vest counts his sheep at the fold gate and scratches his head: one is missing.",
+     "text": {
+      "en": "A shepherd had one hundred sheep, said Jesus. One evening, as he counted them into the fold, he stopped. Ninety-seven, ninety-eight, ninety-nine. One little sheep was missing!",
+      "mr": "एका मेंढपाळाकडे शंभर मेंढरं होती, येशू म्हणाला. एका संध्याकाळी तो त्यांना गोठ्यात मोजत असताना थांबला. सत्याण्णव, अठ्ठ्याण्णव, नव्याण्णव. एक छोटं मेंढरू हरवलं होतं!",
+      "gu": "એક ભરવાડ પાસે સો ઘેટાં હતાં, ઈસુએ કહ્યું. એક સાંજે તે તેમને વાડામાં ગણતો હતો ત્યારે અટક્યો. સત્તાણું, અઠ્ઠાણું, નવ્વાણું. એક નાનું ઘેટું ખોવાઈ ગયું હતું!",
+      "ne": "एक जना गोठालासँग सयवटा भेडा थिए, येशूले भन्नुभयो। एक साँझ उनीहरूलाई गोठमा गन्दै गर्दा उनी रोकिए। सन्तानब्बे, अन्ठानब्बे, उनान्सय। एउटा सानो भेडा हराएको थियो!"
+     }
+    },
+    {
+     "img": "c18-p3.jpg",
+     "alt": "At night the shepherd climbs over moonlit boulders holding up a glowing oil lamp, calling out as he searches.",
+     "text": {
+      "en": "The shepherd left the ninety-nine safe in the fold and went out into the dark hills. He climbed over rocks and looked behind every bush, holding up his lamp and calling, Where are you, little one?",
+      "mr": "मेंढपाळाने ती नव्याण्णव मेंढरं गोठ्यात सुरक्षित ठेवली आणि तो अंधाऱ्या टेकड्यांमध्ये निघाला. तो खडकांवर चढला आणि प्रत्येक झुडपामागे पाहिलं, दिवा उंच धरून हाक मारत, बाळा, तू कुठे आहेस?",
+      "gu": "ભરવાડે એ નવ્વાણું ઘેટાંને વાડામાં સલામત રાખ્યાં અને અંધારી ટેકરીઓમાં નીકળી પડ્યો. તે ખડકો પર ચઢ્યો અને દરેક ઝાડી પાછળ જોયું, દીવો ઊંચો રાખીને બૂમ પાડતો, નાનકડા, તું ક્યાં છે?",
+      "ne": "गोठालाले ती उनान्सयवटा भेडालाई गोठमा सुरक्षित राखे र अँध्यारो डाँडातिर निस्किए। उनी ढुङ्गाहरूमाथि चढे र हरेक झाडीपछाडि हेरे, बत्ती माथि उठाएर बोलाउँदै, सानु, तिमी कहाँ छौ?"
+     }
+    },
+    {
+     "img": "c18-p4.jpg",
+     "alt": "At dawn the beaming shepherd carries a small fluffy lamb safely across his shoulders, a thorny bush behind them.",
+     "text": {
+      "en": "At last he heard a tiny baa! The little sheep was caught in a thorny bush. The shepherd gently set it free, lifted it onto his shoulders, and carried it all the way home, smiling.",
+      "mr": "शेवटी त्याला एक बारीकसा बें आवाज ऐकू आला! ते छोटं मेंढरू एका काटेरी झुडपात अडकलं होतं. मेंढपाळाने हळुवारपणे त्याला सोडवलं, खांद्यावर घेतलं, आणि हसत हसत घरापर्यंत आणलं.",
+      "gu": "છેવટે તેને એક ઝીણો બેં અવાજ સંભળાયો! એ નાનું ઘેટું એક કાંટાળી ઝાડીમાં ફસાયું હતું. ભરવાડે હળવેથી તેને છોડાવ્યું, ખભા પર ઉપાડ્યું, અને હસતાં હસતાં ઘર સુધી લઈ આવ્યો.",
+      "ne": "अन्त्यमा उनले मसिनो म्याँ आवाज सुने! त्यो सानो भेडा काँडे झाडीमा अड्किएको थियो। गोठालाले बिस्तारै त्यसलाई छुटाए, काँधमा बोकेर मुस्कुराउँदै घरसम्म ल्याए।"
+     }
+    },
+    {
+     "img": "c18-p5.jpg",
+     "alt": "In the village the shepherd holds up the lamb as neighbours clap and dance, children pat the lamb, and a woman brings food.",
+     "text": {
+      "en": "He called his friends and neighbours. Celebrate with me! I have found my lost sheep! In the same way, said Jesus, there is great joy in heaven when even one lost person comes back to God.",
+      "mr": "त्याने आपल्या मित्रांना आणि शेजाऱ्यांना बोलावलं. माझ्यासोबत आनंद साजरा करा! माझं हरवलेलं मेंढरू सापडलं! तसंच, येशू म्हणाला, हरवलेली एक व्यक्तीसुद्धा देवाकडे परत आली की स्वर्गात खूप आनंद होतो.",
+      "gu": "તેણે પોતાના મિત્રો અને પડોશીઓને બોલાવ્યા. મારી સાથે આનંદ કરો! મારું ખોવાયેલું ઘેટું મળી ગયું! એ જ રીતે, ઈસુએ કહ્યું, ખોવાયેલી એક વ્યક્તિ પણ ભગવાન પાસે પાછી આવે ત્યારે સ્વર્ગમાં ખૂબ આનંદ થાય છે.",
+      "ne": "उनले आफ्ना साथी र छिमेकीहरूलाई बोलाए। मसँग खुसी मनाओ! मेरो हराएको भेडा भेटियो! त्यसै गरी, येशूले भन्नुभयो, हराएको एक जना मानिस पनि परमेश्वरकहाँ फर्केर आउँदा स्वर्गमा ठूलो आनन्द हुन्छ।"
+     }
+    },
+    {
+     "img": "c18-p6.jpg",
+     "alt": "At a farmhouse, a white-haired father sadly hands a money bag to his eager younger son in green, while the older son in grey frowns from the field.",
+     "text": {
+      "en": "Then Jesus told another story. A father had two sons. One day the younger son said, Father, give me my share of your money now. I want to go away. Sadly, the father gave it to him. The older son watched and frowned.",
+      "mr": "मग येशूने आणखी एक गोष्ट सांगितली. एका वडिलांना दोन मुलगे होते. एके दिवशी धाकटा मुलगा म्हणाला, बाबा, तुमच्या पैशातला माझा वाटा मला आत्ताच द्या. मला दूर जायचं आहे. वडिलांनी दुःखाने तो त्याला दिला. मोठा मुलगा नाराज होऊन बघत राहिला.",
+      "gu": "પછી ઈસુએ બીજી એક વાર્તા કહી. એક પિતાને બે દીકરા હતા. એક દિવસ નાના દીકરાએ કહ્યું, પિતાજી, તમારા પૈસામાંથી મારો ભાગ મને અત્યારે જ આપો. મારે દૂર જવું છે. પિતાએ દુઃખી મને એ તેને આપ્યો. મોટો દીકરો નારાજ થઈને જોતો રહ્યો.",
+      "ne": "त्यसपछि येशूले अर्को कथा सुनाउनुभयो। एक जना बुबाका दुई छोरा थिए। एक दिन कान्छो छोराले भन्यो, बुबा, तपाईंको पैसामध्ये मेरो भाग मलाई अहिल्यै दिनुहोस्। म टाढा जान चाहन्छु। बुबाले दुःखी मनले त्यो उसलाई दिनुभयो। जेठो छोरा खुसी नभई हेरिरह्यो।"
+     }
+    },
+    {
+     "img": "c18-p7.jpg",
+     "alt": "Far away in a dry field, the younger son in a faded patched tunic sits on a fence holding a bucket while small pigs nibble nearby; he looks homesick.",
+     "text": {
+      "en": "The younger son went far away and spent all his money on parties and things he did not need. Soon he had nothing left. He got a job feeding pigs, and he was so hungry. I miss home, he thought. Even my father's workers have plenty to eat.",
+      "mr": "धाकटा मुलगा दूर गेला आणि त्याने आपले सगळे पैसे मेजवान्यांवर आणि गरज नसलेल्या गोष्टींवर उडवले. लवकरच त्याच्याकडे काहीच उरलं नाही. त्याला डुकरांना चारा घालायचं काम मिळालं, आणि त्याला खूप भूक लागत असे. मला घराची आठवण येते, त्याला वाटलं. माझ्या वडिलांच्या कामगारांनाही भरपूर खायला मिळतं.",
+      "gu": "નાનો દીકરો દૂર ગયો અને તેણે પોતાના બધા પૈસા મિજબાનીઓ અને જરૂર વગરની વસ્તુઓ પાછળ ઉડાવી દીધા. થોડા સમયમાં તેની પાસે કંઈ ન બચ્યું. તેને ભૂંડોને ચારો નાખવાનું કામ મળ્યું, અને તેને ખૂબ ભૂખ લાગતી. મને ઘર યાદ આવે છે, તેણે વિચાર્યું. મારા પિતાના કામદારોને પણ ભરપેટ ખાવાનું મળે છે.",
+      "ne": "कान्छो छोरा टाढा गयो र आफ्नो सबै पैसा भोजहरूमा र नचाहिने कुरामा उडायो। चाँडै उसँग केही बाँकी रहेन। उसले सुँगुरलाई दाना खुवाउने काम पायो, र उसलाई धेरै भोक लाग्थ्यो। मलाई घरको याद आयो, उसले सोच्यो। मेरा बुबाका कामदारहरूले पनि प्रशस्त खान पाउँछन्।"
+     }
+    },
+    {
+     "img": "c18-p8.jpg",
+     "alt": "On a dusty road home at evening, the younger son walks slowly with head bowed while his old father runs joyfully toward him with arms wide open.",
+     "text": {
+      "en": "So he set off for home, practising what to say. Father, I am sorry. I am not good enough to be your son. But while he was still far away, his father saw him, ran down the road, and threw his arms around him.",
+      "mr": "म्हणून तो काय बोलायचं याची उजळणी करत घराकडे निघाला. बाबा, मला माफ करा. मी तुमचा मुलगा म्हणवून घेण्याच्या लायक नाही. पण तो अजून दूर असतानाच वडिलांनी त्याला पाहिलं, रस्त्याने धावत गेले, आणि त्याला मिठी मारली.",
+      "gu": "એટલે તે શું બોલવું એનું રટણ કરતો ઘર તરફ નીકળ્યો. પિતાજી, મને માફ કરો. હું તમારો દીકરો કહેવાવાને લાયક નથી. પણ તે હજી દૂર હતો ત્યારે જ પિતાએ તેને જોયો, રસ્તા પર દોડી ગયા, અને તેને ભેટી પડ્યા.",
+      "ne": "त्यसैले ऊ के भन्ने भनेर दोहोर्याउँदै घरतिर लाग्यो। बुबा, मलाई माफ गर्नुहोस्। म तपाईंको छोरा कहलाउन लायक छैन। तर ऊ अझै टाढा हुँदा नै बुबाले उसलाई देख्नुभयो, बाटोमा दौडनुभयो, र उसलाई अँगालो हाल्नुभयो।"
+     }
+    },
+    {
+     "img": "c18-p9.jpg",
+     "alt": "Outside the glowing farmhouse party, the father gently invites the unsure older son inside, while the younger son in a fine red robe celebrates within.",
+     "text": {
+      "en": "The father gave his son a fine robe and threw a big party. My son was lost, and now he is found! The older son felt angry and would not go in. Gently his father came out to him. You are always with me, and all I have is yours. Come and be glad with us.",
+      "mr": "वडिलांनी मुलाला सुंदर झगा दिला आणि मोठी मेजवानी दिली. माझा मुलगा हरवला होता, आणि आता सापडला! मोठ्या मुलाला राग आला आणि तो आत जायला तयार नव्हता. वडील प्रेमाने बाहेर त्याच्याकडे आले. तू नेहमी माझ्यासोबत आहेस, आणि माझं सगळं तुझंच आहे. ये, आमच्यासोबत आनंद कर.",
+      "gu": "પિતાએ દીકરાને સરસ ઝભ્ભો આપ્યો અને મોટી મિજબાની કરી. મારો દીકરો ખોવાયો હતો, અને હવે મળી ગયો! મોટા દીકરાને ગુસ્સો આવ્યો અને તે અંદર જવા તૈયાર નહોતો. પિતા પ્રેમથી બહાર તેની પાસે આવ્યા. તું હંમેશાં મારી સાથે છે, અને મારું બધું તારું જ છે. આવ, અમારી સાથે આનંદ કર.",
+      "ne": "बुबाले छोरालाई राम्रो लबेदा दिनुभयो र ठूलो भोज गर्नुभयो। मेरो छोरा हराएको थियो, र अब भेटियो! जेठो छोरालाई रिस उठ्यो र ऊ भित्र जान मानेन। बुबा मायाले बाहिर उसकहाँ आउनुभयो। तिमी सधैँ मसँग छौ, र मेरो सबै तिम्रै हो। आऊ, हामीसँग खुसी मनाऊ।"
+     }
+    },
+    {
+     "img": "c18-p10.jpg",
+     "alt": "Today in a bedroom, a girl with curly hair in two puffs pulls her lost toy rabbit out from under the bed, while her little brother claps.",
+     "text": {
+      "en": "Today, Sofia has lost Bun-Bun, her favourite toy rabbit. She looks everywhere, in the garden, the car, the toy box. At last she finds him under her bed! Sofia hugs him tight, and little Isaac claps and cheers. Finding something you love feels wonderful.",
+      "mr": "आज सोफियाचा आवडता खेळण्यातला ससा, बन-बन, हरवला आहे. ती सगळीकडे शोधते, बागेत, गाडीत, खेळण्यांच्या पेटीत. शेवटी तो तिला बिछान्याखाली सापडतो! सोफिया त्याला घट्ट मिठी मारते, आणि छोटा आयझॅक टाळ्या वाजवून आनंदाने ओरडतो. आवडती गोष्ट सापडली की खूप छान वाटतं.",
+      "gu": "આજે સોફિયાનું સૌથી પ્રિય રમકડાનું સસલું, બન-બન, ખોવાઈ ગયું છે. તે બધે શોધે છે, બગીચામાં, ગાડીમાં, રમકડાંની પેટીમાં. છેવટે તે તેને પલંગ નીચેથી મળે છે! સોફિયા તેને કસીને ભેટે છે, અને નાનો આઇઝેક તાળી પાડીને ખુશીથી બૂમ પાડે છે. ગમતી વસ્તુ મળે ત્યારે ખૂબ સરસ લાગે છે.",
+      "ne": "आज सोफियाको सबैभन्दा मन पर्ने खेलौना खरायो, बन-बन, हराएको छ। ऊ जताततै खोज्छे, बगैँचामा, गाडीमा, खेलौनाको बाकसमा। अन्त्यमा ऊ त्यसलाई खाटमुनि भेट्छे! सोफियाले त्यसलाई कसेर अँगालो हाल्छे, र सानो आइज्याक ताली बजाउँदै खुसीले कराउँछ। मन पर्ने कुरा भेटिँदा निकै राम्रो लाग्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The shepherd searched for one lost sheep, and the father ran to welcome his son home. Christians believe that God loves every person, never stops looking for us, and always welcomes us back when we are sorry.",
+    "mr": "मेंढपाळाने एका हरवलेल्या मेंढराचा शोध घेतला, आणि वडील आपल्या मुलाचं स्वागत करायला धावत गेले. ख्रिस्ती लोक मानतात की देव प्रत्येक व्यक्तीवर प्रेम करतो, आपला शोध कधीच थांबवत नाही, आणि आपल्याला पश्चात्ताप झाला की नेहमी परत जवळ घेतो.",
+    "gu": "ભરવાડે એક ખોવાયેલા ઘેટાને શોધ્યું, અને પિતા પોતાના દીકરાનું સ્વાગત કરવા દોડી ગયા. ખ્રિસ્તીઓ માને છે કે ભગવાન દરેક વ્યક્તિને પ્રેમ કરે છે, આપણને શોધવાનું ક્યારેય બંધ નથી કરતા, અને આપણને પસ્તાવો થાય ત્યારે હંમેશાં પાછા અપનાવે છે.",
+    "ne": "गोठालाले एउटा हराएको भेडा खोजे, र बुबा आफ्नो छोरालाई स्वागत गर्न दौडनुभयो। ख्रीष्टियनहरू मान्छन् कि परमेश्वरले हरेक व्यक्तिलाई प्रेम गर्नुहुन्छ, हामीलाई खोज्न कहिल्यै छाड्नुहुन्न, र हामीलाई पछुतो लाग्दा सधैँ फेरि अँगाल्नुहुन्छ।"
+   },
+   "wonder": {
+    "en": "How does it feel when someone forgives you and welcomes you back?",
+    "mr": "कोणी तुला माफ करून परत जवळ घेतं तेव्हा तुला कसं वाटतं?",
+    "gu": "કોઈ તને માફ કરીને પાછો અપનાવે ત્યારે તને કેવું લાગે છે?",
+    "ne": "कसैले तिमीलाई माफ गरेर फेरि अँगाल्दा तिमीलाई कस्तो लाग्छ?"
+   }
   }
  ],
  "complete": false
