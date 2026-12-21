@@ -4495,6 +4495,250 @@
     "gu": "તારા ઘરે આવેલા મહેમાનને પોતીકાપણું લાગે, તે માટે તું શું કરી શકે?",
     "ne": "तिम्रो घरमा आएका पाहुनालाई स्वागत भएको महसुस गराउन तिमी के गर्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 39: The Picture and the Rags",
+    "mr": "अध्याय ३९: चित्र आणि चिंध्या",
+    "gu": "અધ્યાય ૩૯: ચિત્ર અને ચીંથરાં",
+    "ne": "अध्याय ३९: चित्र र थाङ्ना"
+   },
+   "pages": [
+    {
+     "img": "c39-p1.jpg",
+     "alt": "On a busy Bombay street, a man in a green cap buys a framed picture of Sai Baba from a street seller with a cart of colourful frames.",
+     "text": {
+      "en": "Years later, Ali Mahomed told Hemadpant how he had got Baba's picture. One day, on a busy street in Bombay, he saw it on a seller's cart. He bought it, had it framed, and hung it on the wall of his house in Bandra. Every day he looked at it with love.",
+      "mr": "अनेक वर्षांनी अली महंमदांनी हेमाडपंतांना ते बाबांचं चित्र कसं मिळालं ते सांगितलं. एके दिवशी मुंबईच्या गर्दीच्या रस्त्यावर त्यांना ते एका फेरीवाल्याच्या गाडीवर दिसलं. त्यांनी ते विकत घेतलं, त्याला चौकट केली, आणि वांद्र्याच्या घरात भिंतीवर लावलं. रोज ते प्रेमाने त्याच्याकडे पाहत.",
+      "gu": "ઘણાં વર્ષો પછી અલી મહંમદે હેમાડપંતને કહ્યું કે બાબાનું તે ચિત્ર તેમને કેવી રીતે મળ્યું. એક દિવસ મુંબઈની ભીડવાળી શેરીમાં તેમણે તે એક ફેરિયાની લારી પર જોયું. તેમણે તે ખરીદ્યું, મઢાવ્યું, અને બાંદ્રાના ઘરની દીવાલ પર લટકાવ્યું. રોજ તેઓ પ્રેમથી તેને જોતા.",
+      "ne": "धेरै वर्षपछि अली महम्मदले हेमाडपन्तलाई बाबाको त्यो चित्र कसरी पाए भनेर सुनाए। एक दिन मुम्बईको भीडभाड सडकमा उनले त्यो एउटा फेरीवालाको ठेलामा देखे। उनले त्यो किने, फ्रेममा राखे, र बान्द्राको घरको भित्तामा झुन्ड्याए। हरेक दिन उनी मायाले त्यसलाई हेर्थे।"
+     }
+    },
+    {
+     "img": "c39-p2.jpg",
+     "alt": "In a relative's room, the man in a green cap rests in a chair with a bandaged leg on a stool, while a kind doctor checks on him and a relative brings tea.",
+     "text": {
+      "en": "Then Ali Mahomed's leg became sore and he needed an operation. The doctor took good care of him, and he went to rest at a relative's house for some months while he got better. All that time, his own house stood empty.",
+      "mr": "मग अली महंमदांच्या पायाला त्रास झाला आणि शस्त्रक्रिया करावी लागली. डॉक्टरांनी त्यांची छान काळजी घेतली, आणि बरं होईपर्यंत ते काही महिने एका नातेवाइकाकडे विश्रांतीसाठी राहिले. त्या सगळ्या काळात त्यांचं स्वतःचं घर रिकामं होतं.",
+      "gu": "પછી અલી મહંમદના પગમાં તકલીફ થઈ અને ઑપરેશન કરાવવું પડ્યું. ડૉક્ટરે તેમની સરસ કાળજી લીધી, અને સાજા થાય ત્યાં સુધી તેઓ થોડા મહિના એક સગાને ત્યાં આરામ કરવા રહ્યા. તે આખો સમય તેમનું પોતાનું ઘર ખાલી રહ્યું.",
+      "ne": "अनि अली महम्मदको खुट्टामा समस्या भयो र शल्यक्रिया गर्नुपर्यो। डाक्टरले उनको राम्रो हेरचाह गरे, र निको नहुन्जेल उनी केही महिना एक नातेदारको घरमा आराम गर्न बसे। त्यो सबै समय उनको आफ्नै घर खाली रह्यो।"
+     }
+    },
+    {
+     "img": "c39-p3.jpg",
+     "alt": "In an empty room with bare walls, the man in a green cap stands amazed in the doorway, looking at the one picture of Sai Baba still hanging on the wall in a beam of sunlight.",
+     "text": {
+      "en": "While he was away, a relative told him to take down all the pictures of holy men in his house, and they were all taken away. But when Ali Mahomed came home, he could not believe his eyes. Every wall was bare, except one. Baba's picture was still there!",
+      "mr": "ते घरापासून दूर असताना एका नातेवाइकाने त्यांना घरातली संतांची सगळी चित्रं काढायला सांगितलं, आणि ती सगळी नेली गेली. पण अली महंमद घरी आले, तेव्हा त्यांचा आपल्या डोळ्यांवर विश्वास बसेना. सगळ्या भिंती रिकाम्या होत्या, एक सोडून. बाबांचं चित्र अजूनही तिथेच होतं!",
+      "gu": "તેઓ ઘરથી દૂર હતા ત્યારે એક સગાએ તેમને ઘરમાંથી સંતોનાં બધાં ચિત્રો ઉતારી લેવા કહ્યું, અને તે બધાં લઈ જવાયાં. પણ અલી મહંમદ ઘરે આવ્યા, ત્યારે તેમને પોતાની આંખો પર વિશ્વાસ ન બેઠો. બધી દીવાલો ખાલી હતી, એક સિવાય. બાબાનું ચિત્ર હજી ત્યાં જ હતું!",
+      "ne": "उनी घरबाट टाढा हुँदा एक नातेदारले उनलाई घरका सबै सन्तका चित्र हटाउन भने, र ती सबै लगियो। तर अली महम्मद घर आउँदा उनले आफ्नै आँखालाई विश्वास गर्न सकेनन्। सबै भित्ता खाली थिए, एउटा बाहेक। बाबाको चित्र अझै त्यहीँ थियो!"
+     }
+    },
+    {
+     "img": "c39-p4.jpg",
+     "alt": "Two men in caps sit talking thoughtfully in a quiet room, looking at a cloth-wrapped framed picture on a low table between them.",
+     "text": {
+      "en": "Ali Mahomed kept the picture safely in a cupboard and wondered who would look after it best. He talked with his friend Moulana Ismu, and they both felt the answer: give it to Hemadpant. They carried it to his house, and it arrived at the very moment his family was waiting for their special guest on Holi!",
+      "mr": "अली महंमदांनी ते चित्र कपाटात जपून ठेवलं, आणि त्याची सर्वात चांगली काळजी कोण घेईल याचा विचार करू लागले. त्यांनी आपले मित्र मौलाना इस्मू यांच्याशी चर्चा केली, आणि दोघांनाही उत्तर सुचलं: ते हेमाडपंतांना द्यावं. ते घेऊन ते त्यांच्या घरी गेले, आणि होळीच्या दिवशी कुटुंब खास पाहुण्याची वाट पाहत असताना अगदी त्याच क्षणी ते पोहोचलं!",
+      "gu": "અલી મહંમદે તે ચિત્ર કબાટમાં સાચવીને રાખ્યું, અને તેની સૌથી સારી કાળજી કોણ લેશે તેનો વિચાર કરવા લાગ્યા. તેમણે પોતાના મિત્ર મૌલાના ઇસ્મુ સાથે વાત કરી, અને બંનેને જવાબ સૂઝ્યો: તે હેમાડપંતને આપવું. તેઓ તે લઈને તેમના ઘરે ગયા, અને હોળીના દિવસે પરિવાર ખાસ મહેમાનની રાહ જોતો હતો તે જ પળે તે પહોંચ્યું!",
+      "ne": "अली महम्मदले त्यो चित्र दराजमा जोगाएर राखे, र त्यसको सबैभन्दा राम्रो हेरचाह कसले गर्ला भनेर सोच्न थाले। उनले आफ्ना साथी मौलाना इस्मुसँग कुरा गरे, र दुवैलाई जवाफ फुर्यो: यो हेमाडपन्तलाई दिनुपर्छ। उनीहरू त्यो लिएर उनको घर गए, र होलीको दिन परिवार विशेष पाहुनाको प्रतीक्षा गरिरहेको ठीक त्यही बेला त्यो आइपुग्यो!"
+     }
+    },
+    {
+     "img": "c39-p5.jpg",
+     "alt": "At home in evening lamp light, an officer in a green turban sits before a closed red cloth-wrapped book, scratching his head with a distracted, frustrated look.",
+     "text": {
+      "en": "Mr Deo, the officer from Dahanu, wanted very much to read the Dnyaneshwari, a holy book that explains the Gita in Marathi. But every time he sat down to read, something got in the way, or his mind wandered off. At last he decided: I will begin only when Baba tells me to.",
+      "mr": "डहाणूचे अधिकारी देव साहेबांना गीतेचं मराठीत विवरण करणारा ज्ञानेश्वरी हा पवित्र ग्रंथ वाचायची खूप इच्छा होती. पण प्रत्येक वेळी वाचायला बसले की काहीतरी अडथळा येई, किंवा त्यांचं मन भरकटे. शेवटी त्यांनी ठरवलं: बाबा सांगतील तेव्हाच मी सुरुवात करीन.",
+      "gu": "ડહાણુના અધિકારી દેવ સાહેબને ગીતાને મરાઠીમાં સમજાવતો જ્ઞાનેશ્વરી નામનો પવિત્ર ગ્રંથ વાંચવાની ખૂબ ઇચ્છા હતી. પણ જ્યારે પણ વાંચવા બેસે ત્યારે કોઈ અડચણ આવતી, અથવા તેમનું મન ભટકી જતું. છેવટે તેમણે નક્કી કર્યું: બાબા કહેશે ત્યારે જ હું શરૂ કરીશ.",
+      "ne": "डहाणुका अधिकारी देव साहेब गीतालाई मराठीमा व्याख्या गर्ने ज्ञानेश्वरी नामको पवित्र ग्रन्थ पढ्न निकै चाहन्थे। तर हरेक पटक पढ्न बस्दा केही न केही बाधा आउँथ्यो, वा उनको मन भड्किन्थ्यो। अन्त्यमा उनले निर्णय गरे: बाबाले भन्नुभएपछि मात्र म सुरु गर्छु।"
+     }
+    },
+    {
+     "img": "c39-p6.jpg",
+     "alt": "Outside the mosque, the officer in a green turban sits on a step eagerly asking questions of a calm young devotee in an orange turban who smiles as he tells his story.",
+     "text": {
+      "en": "In 1914, Mr Deo came to Shirdi. There he met Balakram, a devotee who seemed very peaceful. Deo was curious and asked him many questions: How did you come close to Baba? What did Baba teach you? Balakram happily told him his story.",
+      "mr": "१९१४ मध्ये देव साहेब शिर्डीला आले. तिथे त्यांना बाळकराम नावाचे खूप शांत दिसणारे एक भक्त भेटले. देवांना कुतूहल वाटलं, आणि त्यांनी त्यांना अनेक प्रश्न विचारले: तुम्ही बाबांच्या इतके जवळ कसे आलात? बाबांनी तुम्हाला काय शिकवलं? बाळकरामांनी आनंदाने आपली कहाणी सांगितली.",
+      "gu": "૧૯૧૪માં દેવ સાહેબ શિરડી આવ્યા. ત્યાં તેમને બાળકરામ નામના ખૂબ શાંત દેખાતા એક ભક્ત મળ્યા. દેવને કુતૂહલ થયું, અને તેમણે તેમને ઘણા પ્રશ્નો પૂછ્યા: તમે બાબાની આટલા નજીક કેવી રીતે આવ્યા? બાબાએ તમને શું શીખવ્યું? બાળકરામે આનંદથી પોતાની વાત કહી.",
+      "ne": "सन् १९१४ मा देव साहेब शिरडी आए। त्यहाँ उनले बालकराम नामका निकै शान्त देखिने एक भक्तलाई भेटे। देवलाई उत्सुकता लाग्यो, र उनले उनलाई धेरै प्रश्न सोधे: तपाईं बाबाको यति नजिक कसरी आउनुभयो? बाबाले तपाईंलाई के सिकाउनुभयो? बालकरामले खुसीसाथ आफ्नो कथा सुनाए।"
+     }
+    },
+    {
+     "img": "c39-p7.jpg",
+     "alt": "Inside the mosque, Sai Baba points a finger with a stern face while the officer in a green turban stands quietly with folded hands, looking puzzled.",
+     "text": {
+      "en": "Soon Baba called Deo and said: You have been stealing my rags! Deo was puzzled. He had not stolen anything! Baba scolded him for a long time, but Deo stayed quiet and respectful, trusting that Baba had a reason.",
+      "mr": "लवकरच बाबांनी देवांना बोलावलं आणि म्हणाले: तू माझ्या चिंध्या चोरतो आहेस! देव गोंधळले. त्यांनी तर काहीच चोरलं नव्हतं! बाबा बराच वेळ त्यांना रागावले, पण बाबांच्या बोलण्यामागे काहीतरी कारण असेल असा विश्वास ठेवून देव शांत आणि आदराने उभे राहिले.",
+      "gu": "થોડી વારમાં બાબાએ દેવને બોલાવ્યા અને કહ્યું: તું મારાં ચીંથરાં ચોરે છે! દેવ મૂંઝાયા. તેમણે તો કંઈ ચોર્યું જ નહોતું! બાબા લાંબો સમય તેમને ઠપકો આપતા રહ્યા, પણ બાબાની વાત પાછળ કોઈ કારણ હશે એવો વિશ્વાસ રાખીને દેવ શાંત અને આદરથી ઊભા રહ્યા.",
+      "ne": "चाँडै बाबाले देवलाई बोलाउनुभयो र भन्नुभयो: तिमी मेरा थाङ्ना चोरिरहेका छौ! देव अलमलमा परे। उनले त केही चोरेकै थिएनन्! बाबाले लामो समयसम्म उनलाई गाली गर्नुभयो, तर बाबाको कुराको पछाडि कुनै कारण होला भन्ने भरोसा राखेर देव शान्त र आदरपूर्वक उभिइरहे।"
+     }
+    },
+    {
+     "img": "c39-p8.jpg",
+     "alt": "In the mosque in afternoon light, Sai Baba smiles kindly and holds out a gold-embroidered shawl to the officer in a green turban, who bows gratefully beside a red cloth-wrapped book.",
+     "text": {
+      "en": "Later Baba spoke kindly: Read the book every day, sit quietly, and explain it to others with love. I am giving you a fine golden shawl, so why go looking for rags elsewhere? Then Deo understood! The rags were the answers he had been collecting from other people. Baba wanted to be his teacher himself.",
+      "mr": "नंतर बाबा प्रेमाने म्हणाले: रोज ग्रंथ वाच, शांत बस, आणि इतरांना प्रेमाने समजावून सांग. मी तुला सुंदर जरीची शाल देतो आहे, मग दुसरीकडे चिंध्या शोधायला कशाला जातोस? तेव्हा देवांना समजलं! त्या चिंध्या म्हणजे इतर लोकांकडून ते गोळा करत असलेली उत्तरं होती. बाबांना स्वतःच त्यांचे गुरू व्हायचं होतं.",
+      "gu": "પછી બાબાએ પ્રેમથી કહ્યું: રોજ ગ્રંથ વાંચ, શાંત બેસ, અને બીજાને પ્રેમથી સમજાવ. હું તને સુંદર જરીની શાલ આપું છું, તો પછી બીજે ચીંથરાં શોધવા શા માટે જાય છે? ત્યારે દેવ સમજી ગયા! તે ચીંથરાં એટલે બીજા લોકો પાસેથી તેઓ ભેગા કરતા હતા તે જવાબો. બાબા પોતે જ તેમના ગુરુ બનવા માગતા હતા.",
+      "ne": "पछि बाबाले मायाले भन्नुभयो: हरेक दिन ग्रन्थ पढ, शान्त बस, र अरूलाई मायाले बुझाऊ। म तिमीलाई सुन्दर जरीको सल दिँदैछु, त्यसो भए अन्त थाङ्ना खोज्न किन जान्छौ? तब देवले बुझे! ती थाङ्ना भनेका उनले अरू मानिसबाट बटुलिरहेका जवाफहरू थिए। बाबा आफैँ उनको गुरु बन्न चाहनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c39-p9.jpg",
+     "alt": "In a dreamy upstairs room, the officer in a green turban sits with tears in his eyes while Sai Baba appears softly glowing beside him, tapping a red book and smiling encouragingly.",
+     "text": {
+      "en": "Some weeks later, early one morning, Deo dreamed that Baba came and asked him: Do you understand the book? Deo said with tears: Not yet, Baba. Without your blessing it is too hard for me. Baba smiled: Then read it in front of me. Deo woke up feeling that Baba was right beside him as he read.",
+      "mr": "काही आठवड्यांनी एका पहाटे देवांना स्वप्न पडलं की बाबा आले आणि त्यांनी विचारलं: तुला ग्रंथ समजतो का? देव डोळ्यांत पाणी आणून म्हणाले: अजून नाही, बाबा. तुमच्या आशीर्वादाशिवाय ते मला खूप कठीण आहे. बाबा हसले: मग माझ्यासमोर बसून वाच. वाचताना बाबा आपल्या अगदी जवळ आहेत, असं वाटत देव जागे झाले.",
+      "gu": "થોડાં અઠવાડિયાં પછી એક વહેલી સવારે દેવને સપનું આવ્યું કે બાબા આવ્યા અને પૂછ્યું: તને ગ્રંથ સમજાય છે? દેવે આંખમાં આંસુ સાથે કહ્યું: હજી નહીં, બાબા. તમારા આશીર્વાદ વિના તે મારા માટે બહુ અઘરું છે. બાબા હસ્યા: તો મારી સામે બેસીને વાંચ. વાંચતી વખતે બાબા પોતાની બિલકુલ પાસે છે, એવું અનુભવતા દેવ જાગ્યા.",
+      "ne": "केही हप्तापछि एक बिहान सबेरै देवले सपना देखे, बाबा आएर सोध्नुभयो: तिमीलाई ग्रन्थ बुझिन्छ? देवले आँसु झार्दै भने: अझै बुझिँदैन, बाबा। तपाईंको आशीर्वादबिना मलाई यो धेरै गाह्रो छ। बाबा मुस्कुराउनुभयो: त्यसो भए मेरो अगाडि बसेर पढ। पढ्दा बाबा आफ्नो ठीक छेउमै हुनुहुन्छ जस्तो महसुस गर्दै देव ब्युँझिए।"
+     }
+    },
+    {
+     "img": "c39-p10.jpg",
+     "alt": "Today: a girl with a long black plait in a lilac kurta sits on a sofa beside her grandmother in a cream sari, both reading one page of a thick storybook together.",
+     "text": {
+      "en": "Today, Ahana opened a thick storybook her grandmother had given her. It looked so long that she felt like giving up. Then she remembered Mr Deo, who read a little every day with Baba's help. So she asked Grandma to read just one page with her each evening. Page by page, the hard book became her favourite!",
+      "mr": "आज अहानाने आजीने दिलेलं एक जाडजूड गोष्टींचं पुस्तक उघडलं. ते इतकं मोठं वाटलं की तिला सोडून द्यावंसं वाटलं. मग तिला देव साहेबांची आठवण झाली, जे बाबांच्या मदतीने रोज थोडं थोडं वाचत. म्हणून तिने आजीला रोज संध्याकाळी फक्त एक पान आपल्यासोबत वाचायला सांगितलं. पानापानाने ते कठीण पुस्तक तिचं आवडतं झालं!",
+      "gu": "આજે અહાનાએ દાદીએ આપેલું એક જાડું વાર્તાઓનું પુસ્તક ખોલ્યું. તે એટલું લાંબું લાગ્યું કે તેને છોડી દેવાનું મન થયું. પછી તેને દેવ સાહેબ યાદ આવ્યા, જે બાબાની મદદથી રોજ થોડું થોડું વાંચતા. એટલે તેણે દાદીને રોજ સાંજે ફક્ત એક પાનું પોતાની સાથે વાંચવા કહ્યું. પાને પાને તે અઘરું પુસ્તક તેનું મનપસંદ બની ગયું!",
+      "ne": "आज अहानाले हजुरआमाले दिनुभएको एउटा बाक्लो कथाको किताब खोली। त्यो यति लामो देखियो कि उसलाई छोडिदिऊँ जस्तो लाग्यो। अनि उसलाई देव साहेब याद आए, जो बाबाको मदतले हरेक दिन थोरै थोरै पढ्थे। त्यसैले उसले हजुरआमालाई हरेक साँझ एक पाना मात्र आफूसँग पढ्न भनी। पानापानामा त्यो गाह्रो किताब उसको सबैभन्दा मनपर्ने बन्यो!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba watched over his devotees in surprising ways, even keeping his picture safe for the one who would care for it. He taught Mr Deo to trust one true teacher, to learn a little every day, and to share what he learned with love.",
+    "mr": "बाबांनी आश्चर्यकारक मार्गांनी आपल्या भक्तांची काळजी घेतली, आपलं चित्रसुद्धा त्याची काळजी घेणाऱ्यासाठी जपून ठेवलं. एका खऱ्या गुरूवर विश्वास ठेवावा, रोज थोडं शिकावं, आणि जे शिकलो ते प्रेमाने इतरांना सांगावं, हे त्यांनी देव साहेबांना शिकवलं.",
+    "gu": "બાબાએ આશ્ચર્યજનક રીતે પોતાના ભક્તોની કાળજી લીધી, પોતાનું ચિત્ર પણ તેની કાળજી લેનાર માટે સાચવી રાખ્યું. એક સાચા ગુરુ પર વિશ્વાસ રાખવો, રોજ થોડું શીખવું, અને જે શીખ્યા તે પ્રેમથી બીજાને કહેવું, એ તેમણે દેવ સાહેબને શીખવ્યું.",
+    "ne": "बाबाले अचम्मका तरिकाले आफ्ना भक्तहरूको हेरचाह गर्नुभयो, आफ्नो चित्र पनि त्यसको हेरचाह गर्नेका लागि जोगाएर राख्नुभयो। एउटै साँचो गुरुमा भरोसा राख्नु, हरेक दिन थोरै सिक्नु, र सिकेको कुरा मायाले अरूलाई सुनाउनु भनेर उहाँले देव साहेबलाई सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "What is something hard you could learn a little bit every day?",
+    "mr": "रोज थोडं थोडं शिकता येईल अशी कोणती कठीण गोष्ट तुला शिकायला आवडेल?",
+    "gu": "રોજ થોડું થોડું શીખી શકાય એવી કઈ અઘરી વસ્તુ તને શીખવી ગમશે?",
+    "ne": "हरेक दिन थोरै थोरै सिक्न सकिने कुन गाह्रो कुरा तिमी सिक्न चाहन्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 40: The Lamp Still Burns",
+    "mr": "अध्याय ४०: दिवा अजूनही तेवतो",
+    "gu": "અધ્યાય ૪૦: દીવો હજી પ્રગટે છે",
+    "ne": "अध्याय ४०: दियो अझै बलिरहेछ"
+   },
+   "pages": [
+    {
+     "img": "c40-p1.jpg",
+     "alt": "On a Dasara evening, villagers return happily with festival flags and garlands while Sai Baba stands calmly at the mosque steps, looking thoughtfully into the sunset.",
+     "text": {
+      "en": "On the festival of Dasara in 1916, people were coming home happily after the celebrations. Baba said something strange: This is my crossing of the border. Nobody understood what he meant. Later, devotees remembered these words.",
+      "mr": "१९१६ मध्ये दसऱ्याच्या सणाला लोक उत्सव संपवून आनंदाने घरी परतत होते. बाबा काहीतरी वेगळंच म्हणाले: हे माझं सीमोल्लंघन आहे. त्यांना काय म्हणायचं आहे, ते कुणालाच कळलं नाही. नंतर भक्तांना हे शब्द आठवले.",
+      "gu": "૧૯૧૬માં દશેરાના તહેવારે લોકો ઉજવણી પૂરી કરીને આનંદથી ઘરે પાછા ફરતા હતા. બાબાએ કંઈક જુદું જ કહ્યું: આ મારું સીમોલ્લંઘન છે. તેઓ શું કહેવા માગે છે, તે કોઈને સમજાયું નહીં. પછી ભક્તોને આ શબ્દો યાદ આવ્યા.",
+      "ne": "सन् १९१६ मा दशैँको चाडमा मानिसहरू उत्सवपछि खुसी हुँदै घर फर्किरहेका थिए। बाबाले केही अनौठो कुरा भन्नुभयो: यो मेरो सीमा पार गर्ने दिन हो। उहाँले के भन्न खोज्नुभएको हो, कसैले बुझेन। पछि भक्तहरूले यी शब्द सम्झे।"
+     }
+    },
+    {
+     "img": "c40-p2.jpg",
+     "alt": "In the mosque, a grateful man in a yellow turban, now well, bows before Sai Baba, who blesses him, while his wife smiles beside him.",
+     "text": {
+      "en": "Later, a villager named Ramachandra Patil became very ill. He was afraid, but Baba comforted him gently: Do not worry. You will get well. And with care, Ramachandra did get better. He came to the mosque to thank Baba with folded hands.",
+      "mr": "नंतर रामचंद्र पाटील नावाचा एक गावकरी खूप आजारी पडला. तो घाबरला होता, पण बाबांनी प्रेमाने त्याला धीर दिला: काळजी करू नकोस. तू बरा होशील. आणि काळजी घेतल्यावर रामचंद्र खरंच बरा झाला. हात जोडून बाबांचे आभार मानायला तो मशिदीत आला.",
+      "gu": "પછી રામચંદ્ર પાટીલ નામના એક ગામવાસી ખૂબ બીમાર પડ્યા. તેઓ ગભરાયેલા હતા, પણ બાબાએ પ્રેમથી તેમને હિંમત આપી: ચિંતા ન કર. તું સાજો થઈશ. અને સારવાર મળતાં રામચંદ્ર ખરેખર સાજા થયા. હાથ જોડીને બાબાનો આભાર માનવા તેઓ મસ્જિદે આવ્યા.",
+      "ne": "पछि रामचन्द्र पाटील नामका एक गाउँले निकै बिरामी भए। उनी डराएका थिए, तर बाबाले मायाले उनलाई ढाडस दिनुभयो: चिन्ता नगर। तिमी निको हुन्छौ। र हेरचाह पाएपछि रामचन्द्र साँच्चै निको भए। हात जोडेर बाबालाई धन्यवाद दिन उनी मस्जिद आए।"
+     }
+    },
+    {
+     "img": "c40-p3.jpg",
+     "alt": "In front of the mosque, Sai Baba feeds a piece of bread to a happy village dog, while a kind woman in a green sari holding a plate of bread watches and smiles.",
+     "text": {
+      "en": "Laxmibai Shinde loved Baba dearly and often brought him food. Once she brought him bread, and Baba gave it to a hungry dog. Laxmibai was surprised. Baba said: Whoever feeds the hungry, a dog, a person, anyone, is feeding me.",
+      "mr": "लक्ष्मीबाई शिंदे यांचं बाबांवर खूप प्रेम होतं आणि त्या अनेकदा बाबांसाठी जेवण आणत. एकदा त्यांनी भाकरी आणली, आणि बाबांनी ती एका भुकेल्या कुत्र्याला दिली. लक्ष्मीबाईंना आश्चर्य वाटलं. बाबा म्हणाले: जो भुकेल्याला खाऊ घालतो, मग तो कुत्रा असो, माणूस असो, कोणीही असो, तो मलाच खाऊ घालतो.",
+      "gu": "લક્ષ્મીબાઈ શિંદેને બાબા પર ખૂબ પ્રેમ હતો અને તેઓ ઘણી વાર બાબા માટે ભોજન લાવતાં. એક વાર તેઓ રોટલો લાવ્યાં, અને બાબાએ તે એક ભૂખ્યા કૂતરાને આપી દીધો. લક્ષ્મીબાઈને નવાઈ લાગી. બાબાએ કહ્યું: જે ભૂખ્યાને ખવડાવે છે, પછી તે કૂતરો હોય, માણસ હોય, કોઈ પણ હોય, તે મને જ ખવડાવે છે.",
+      "ne": "लक्ष्मीबाई शिन्देलाई बाबाप्रति निकै माया थियो र उनी प्रायः बाबाका लागि खाना ल्याउँथिन्। एक पटक उनले रोटी ल्याइन्, र बाबाले त्यो एउटा भोको कुकुरलाई दिनुभयो। लक्ष्मीबाई छक्क परिन्। बाबाले भन्नुभयो: जसले भोकालाई खुवाउँछ, कुकुर होस्, मानिस होस्, जो कोही होस्, उसले मलाई नै खुवाउँछ।"
+     }
+    },
+    {
+     "img": "c40-p4.jpg",
+     "alt": "Inside the mosque, Sai Baba tenderly places silver coins into the hands of the woman in a green sari, who receives them with folded hands and moist eyes.",
+     "text": {
+      "en": "Near the end of his life, Baba gave Laxmibai nine rupees with his blessing. Devotees say the nine coins stood for the nine ways of loving God, like listening, singing, remembering and serving. Laxmibai treasured them always.",
+      "mr": "आयुष्याच्या शेवटी बाबांनी लक्ष्मीबाईंना आशीर्वादासह नऊ रुपये दिले. ती नऊ नाणी म्हणजे देवावर प्रेम करण्याचे नऊ मार्ग, जसे ऐकणं, गाणं, स्मरण करणं आणि सेवा करणं, असं भक्त म्हणतात. लक्ष्मीबाईंनी ती नेहमी जपून ठेवली.",
+      "gu": "જીવનના અંત ભાગમાં બાબાએ લક્ષ્મીબાઈને આશીર્વાદ સાથે નવ રૂપિયા આપ્યા. તે નવ સિક્કા એટલે ભગવાનને પ્રેમ કરવાના નવ માર્ગ, જેમ કે સાંભળવું, ગાવું, સ્મરણ કરવું અને સેવા કરવી, એવું ભક્તો કહે છે. લક્ષ્મીબાઈએ તે હંમેશાં સાચવી રાખ્યા.",
+      "ne": "जीवनको अन्त्यतिर बाबाले लक्ष्मीबाईलाई आशीर्वादसहित नौ रुपियाँ दिनुभयो। ती नौ सिक्का भगवान्‌लाई माया गर्ने नौ तरिका, जस्तै सुन्नु, गाउनु, सम्झनु र सेवा गर्नु, हुन् भनेर भक्तहरू भन्छन्। लक्ष्मीबाईले ती सधैँ जोगाएर राखिन्।"
+     }
+    },
+    {
+     "img": "c40-p5.jpg",
+     "alt": "In the mosque, Sai Baba sits calmly against a cushion and waves kindly, sending devotees off to have their meal, while they look back at him with love.",
+     "text": {
+      "en": "In late September 1918, Baba had a fever and grew weak. Even then, he thought of others first. He kindly sent his devotees, Kakasaheb Dixit, Bapusaheb Booty and others, to go and have their meal, so that no one would go hungry because of him.",
+      "mr": "सप्टेंबर १९१८ च्या शेवटी बाबांना ताप आला आणि ते अशक्त झाले. तरीही त्यांनी आधी इतरांचा विचार केला. आपल्यामुळे कुणी उपाशी राहू नये, म्हणून त्यांनी काकासाहेब दीक्षित, बापूसाहेब बुटी आणि इतर भक्तांना प्रेमाने जेवायला पाठवलं.",
+      "gu": "સપ્ટેમ્બર ૧૯૧૮ના અંતે બાબાને તાવ આવ્યો અને તેઓ નબળા થઈ ગયા. તોય તેમણે પહેલાં બીજાનો વિચાર કર્યો. પોતાના કારણે કોઈ ભૂખ્યું ન રહે, એટલે તેમણે કાકાસાહેબ દીક્ષિત, બાપુસાહેબ બૂટી અને બીજા ભક્તોને પ્રેમથી જમવા મોકલ્યા.",
+      "ne": "सेप्टेम्बर १९१८ को अन्त्यतिर बाबालाई ज्वरो आयो र उहाँ कमजोर हुनुभयो। तैपनि उहाँले पहिले अरूको बारेमा सोच्नुभयो। आफ्नो कारण कोही भोकै नबसोस् भनेर उहाँले काकासाहेब दीक्षित, बापुसाहेब बुटी र अरू भक्तहरूलाई मायाले खाना खान पठाउनुभयो।"
+     }
+    },
+    {
+     "img": "c40-p6.jpg",
+     "alt": "Evening inside the mosque: Sai Baba's empty mat and short stick rest beside the glowing sacred fire, an oil lamp burns on a ledge, and devotees sit at a distance praying peacefully.",
+     "text": {
+      "en": "On 15 October 1918, on the day of Dasara, Baba peacefully left his body, surrounded by people who loved him. Devotees call this his Mahasamadhi. Now everyone understood his words from two years before: Dasara was the day he would cross the border of this life. The mosque was quiet, but the sacred fire and the little lamp kept burning.",
+      "mr": "१५ ऑक्टोबर १९१८ रोजी, दसऱ्याच्या दिवशी, आपल्यावर प्रेम करणाऱ्या लोकांच्या सहवासात बाबांनी शांतपणे देह ठेवला. भक्त याला त्यांची महासमाधी म्हणतात. आता सगळ्यांना दोन वर्षांपूर्वीचे त्यांचे शब्द समजले: दसरा हाच तो दिवस, जेव्हा ते या जीवनाची सीमा ओलांडणार होते. मशीद शांत होती, पण पवित्र धुनी आणि छोटा दिवा तेवतच राहिले.",
+      "gu": "૧૫ ઑક્ટોબર ૧૯૧૮ના રોજ, દશેરાના દિવસે, પોતાને પ્રેમ કરનારા લોકોની વચ્ચે બાબાએ શાંતિથી દેહ છોડ્યો. ભક્તો તેને તેમની મહાસમાધિ કહે છે. હવે બધાને બે વર્ષ પહેલાંના તેમના શબ્દો સમજાયા: દશેરા એ જ દિવસ હતો, જ્યારે તેઓ આ જીવનની સીમા ઓળંગવાના હતા. મસ્જિદ શાંત હતી, પણ પવિત્ર ધૂની અને નાનો દીવો પ્રગટતા જ રહ્યા.",
+      "ne": "अक्टोबर १५, १९१८ मा, दशैँको दिन, आफूलाई माया गर्ने मानिसहरूको बीचमा बाबाले शान्तिपूर्वक देह त्याग्नुभयो। भक्तहरू यसलाई उहाँको महासमाधि भन्छन्। अब सबैले दुई वर्षअघिका उहाँका शब्द बुझे: दशैँ नै त्यो दिन थियो, जब उहाँ यो जीवनको सीमा पार गर्नुहुनेथियो। मस्जिद शान्त थियो, तर पवित्र धुनी र सानो दियो बलिरह्यो।"
+     }
+    },
+    {
+     "img": "c40-p7.jpg",
+     "alt": "In front of a new stone building decorated with marigold garlands, a quiet crowd of villagers holding flowers and small lamps stand respectfully, some wiping gentle tears.",
+     "text": {
+      "en": "The whole village was full of sorrow, and everyone wondered where Baba should rest. They remembered his words: Keep me in the stone house. So he was laid to rest in the building that Bapusaheb Booty had built, in the very place meant for Lord Krishna. That building became the Samadhi Mandir.",
+      "mr": "सगळा गाव दुःखाने भरून गेला, आणि बाबांना कुठे विसावा द्यावा, असा प्रश्न सगळ्यांना पडला. त्यांना बाबांचे शब्द आठवले: मला दगडी वाड्यात ठेवा. म्हणून बापूसाहेब बुटींनी बांधलेल्या वास्तूत, श्रीकृष्णासाठी ठरवलेल्या जागीच, बाबांना विसावा देण्यात आला. तीच वास्तू समाधी मंदिर झाली.",
+      "gu": "આખું ગામ દુઃખથી ભરાઈ ગયું, અને બાબાને ક્યાં વિરામ આપવો, તે પ્રશ્ન બધાને થયો. તેમને બાબાના શબ્દો યાદ આવ્યા: મને પથ્થરના વાડામાં રાખજો. એટલે બાપુસાહેબ બૂટીએ બંધાવેલી ઇમારતમાં, શ્રીકૃષ્ણ માટે નક્કી કરેલી જગ્યાએ જ, બાબાને વિરામ અપાયો. તે જ ઇમારત સમાધિ મંદિર બની.",
+      "ne": "पूरै गाउँ दुःखले भरियो, र बाबालाई कहाँ विश्राम दिने भन्ने प्रश्न सबैको मनमा उठ्यो। उनीहरूले बाबाका शब्द सम्झे: मलाई ढुङ्गाको घरमा राख। त्यसैले बापुसाहेब बुटीले बनाएको भवनमा, श्रीकृष्णका लागि छुट्याइएको ठाउँमै, बाबालाई विश्राम दिइयो। त्यही भवन समाधि मन्दिर बन्यो।"
+     }
+    },
+    {
+     "img": "c40-p8.jpg",
+     "alt": "In a stone shrine hall, Das Ganu in a saffron kurta places a big marigold garland on a flower-covered marble platform beside a small lamp, while devotees sing along and people are fed outside.",
+     "text": {
+      "en": "Far away in Pandharpur, Das Ganu saw Baba in a dream. He hurried to Shirdi, sang songs in Baba's memory, placed a garland of flowers at the samadhi, and arranged a big meal for everyone, just as Baba always loved to feed people.",
+      "mr": "दूर पंढरपूरला दासगणूंना स्वप्नात बाबा दिसले. ते घाईने शिर्डीला आले, बाबांच्या स्मरणार्थ भजनं गायली, समाधीवर फुलांचा हार अर्पण केला, आणि सगळ्यांसाठी मोठं भोजन ठेवलं, अगदी बाबांना लोकांना जेवू घालायला आवडायचं तसं.",
+      "gu": "દૂર પંઢરપુરમાં દાસગણુને સપનામાં બાબા દેખાયા. તેઓ ઝડપથી શિરડી આવ્યા, બાબાની યાદમાં ભજન ગાયાં, સમાધિ પર ફૂલોનો હાર ચડાવ્યો, અને બધા માટે મોટું ભોજન રાખ્યું, બરાબર જેમ બાબાને લોકોને જમાડવું ગમતું.",
+      "ne": "टाढा पन्ढरपुरमा दासगणुले सपनामा बाबालाई देखे। उनी हतारिँदै शिरडी आए, बाबाको सम्झनामा भजन गाए, समाधिमा फूलको माला चढाए, र सबैका लागि ठूलो भोज गरे, ठ्याक्कै बाबालाई मानिसलाई खुवाउन मन पर्थ्यो त्यसैगरी।"
+     }
+    },
+    {
+     "img": "c40-p9.jpg",
+     "alt": "Today in the mosque, the sacred fire still glows and an oil lamp burns brightly while visitors of many kinds sit together with folded hands, praying peacefully.",
+     "text": {
+      "en": "Today, more than a hundred years later, the sacred fire in the Dwarkamai still glows, and the lamp still burns. People of every faith come to Shirdi to pray. Devotees believe that Baba is still with everyone who remembers him with love, just as he promised.",
+      "mr": "आज, शंभराहून अधिक वर्षांनंतरही, द्वारकामाईतली पवित्र धुनी अजूनही धगधगते, आणि दिवा अजूनही तेवतो. सर्व धर्मांचे लोक शिर्डीला प्रार्थनेसाठी येतात. बाबांनी दिलेल्या वचनाप्रमाणे, प्रेमाने त्यांची आठवण काढणाऱ्या प्रत्येकासोबत बाबा आजही आहेत, असा भक्तांचा विश्वास आहे.",
+      "gu": "આજે, સો કરતાં વધુ વર્ષ પછી પણ, દ્વારકામાઈની પવિત્ર ધૂની હજી પ્રગટે છે, અને દીવો હજી બળે છે. દરેક ધર્મના લોકો શિરડીમાં પ્રાર્થના કરવા આવે છે. બાબાએ આપેલા વચન પ્રમાણે, પ્રેમથી તેમને યાદ કરનાર દરેકની સાથે બાબા આજે પણ છે, એવો ભક્તોનો વિશ્વાસ છે.",
+      "ne": "आज, सय वर्षभन्दा बढी समयपछि पनि, द्वारकामाईको पवित्र धुनी अझै बलिरहेको छ, र दियो अझै बलिरहेछ। सबै धर्मका मानिसहरू शिरडीमा प्रार्थना गर्न आउँछन्। बाबाले वाचा गरेझैँ, उहाँलाई मायाले सम्झने हरेकसँग बाबा आज पनि हुनुहुन्छ भन्ने भक्तहरूको विश्वास छ।"
+     }
+    },
+    {
+     "img": "c40-p10.jpg",
+     "alt": "Today: a girl with two puffs of black hair in a sky-blue dress waters a flowering plant in a classroom, smiling softly, with a memory bubble of a kind teacher showing her how.",
+     "text": {
+      "en": "Today, Ishita missed her favourite teacher, who had moved to a school in another city. She felt sad. Then she remembered how Baba's lamp still burns, and how people keep his lessons alive. So Ishita watered the class plant, just the way her teacher had shown her. It felt as if her teacher was still with her.",
+      "mr": "आज इशिताला आपल्या आवडत्या शिक्षिकेची आठवण येत होती, ज्या दुसऱ्या शहरातल्या शाळेत गेल्या होत्या. तिला वाईट वाटलं. मग तिला आठवलं की बाबांचा दिवा अजूनही तेवतो, आणि लोक त्यांची शिकवण जपतात. म्हणून इशिताने वर्गातल्या झाडाला, अगदी शिक्षिकेने शिकवलं होतं तसंच, पाणी घातलं. जणू शिक्षिका अजूनही आपल्यासोबत आहेत, असं तिला वाटलं.",
+      "gu": "આજે ઇશિતાને પોતાનાં પ્રિય શિક્ષિકા યાદ આવતાં હતાં, જે બીજા શહેરની શાળામાં ગયાં હતાં. તેને દુઃખ થયું. પછી તેને યાદ આવ્યું કે બાબાનો દીવો હજી પ્રગટે છે, અને લોકો તેમની શિખામણ જીવંત રાખે છે. એટલે ઇશિતાએ વર્ગના છોડને, બરાબર શિક્ષિકાએ શીખવ્યું હતું તેમ, પાણી પાયું. જાણે શિક્ષિકા હજી તેની સાથે છે, એવું તેને લાગ્યું.",
+      "ne": "आज इशितालाई आफ्नी मनपर्ने शिक्षिकाको याद आइरहेको थियो, जो अर्को सहरको विद्यालयमा सर्नुभएको थियो। उसलाई दुःख लाग्यो। अनि उसलाई याद आयो, बाबाको दियो अझै बलिरहेछ, र मानिसहरूले उहाँका शिक्षा जीवित राखेका छन्। त्यसैले इशिताले कक्षाको बिरुवामा, ठ्याक्कै शिक्षिकाले सिकाउनुभएजस्तै, पानी हाली। शिक्षिका अझै आफूसँगै हुनुहुन्छ जस्तो उसलाई लाग्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Even near the end, Baba thought of others first and taught that feeding the hungry is loving God. When someone we love is no longer with us, we can keep their lessons alive by living them. Devotees believe Baba's love, like the lamp in the Dwarkamai, still shines.",
+    "mr": "शेवटच्या काळातही बाबांनी आधी इतरांचा विचार केला, आणि भुकेल्याला अन्न देणं म्हणजे देवावर प्रेम करणं, हे शिकवलं. आपलं प्रिय कोणी आपल्यासोबत नसतं, तेव्हा त्यांची शिकवण आचरणात आणून आपण ती जिवंत ठेवू शकतो. द्वारकामाईतल्या दिव्यासारखं बाबांचं प्रेम आजही उजळत आहे, असा भक्तांचा विश्वास आहे.",
+    "gu": "અંતિમ સમયમાં પણ બાબાએ પહેલાં બીજાનો વિચાર કર્યો, અને ભૂખ્યાને અન્ન આપવું એ ભગવાનને પ્રેમ કરવો છે, એ શીખવ્યું. આપણું પ્રિય કોઈ આપણી સાથે ન હોય, ત્યારે તેમની શિખામણ આચરણમાં મૂકીને આપણે તેને જીવંત રાખી શકીએ. દ્વારકામાઈના દીવાની જેમ બાબાનો પ્રેમ આજે પણ પ્રકાશે છે, એવો ભક્તોનો વિશ્વાસ છે.",
+    "ne": "अन्तिम समयमा पनि बाबाले पहिले अरूको बारेमा सोच्नुभयो, र भोकालाई खुवाउनु भगवान्‌लाई माया गर्नु हो भनेर सिकाउनुभयो। हाम्रो प्रिय कोही हामीसँग नहुँदा, उनका शिक्षा व्यवहारमा उतारेर हामी तिनलाई जीवित राख्न सक्छौँ। द्वारकामाईको दियोझैँ बाबाको माया आज पनि चम्किरहेछ भन्ने भक्तहरूको विश्वास छ।"
+   },
+   "wonder": {
+    "en": "What is a good lesson someone special taught you, that you still remember?",
+    "mr": "एखाद्या खास व्यक्तीने तुला शिकवलेली, अजूनही लक्षात असलेली एखादी चांगली गोष्ट कोणती?",
+    "gu": "કોઈ ખાસ વ્યક્તિએ તને શીખવેલી, હજી યાદ હોય એવી કોઈ સારી વાત કઈ છે?",
+    "ne": "कुनै विशेष व्यक्तिले तिमीलाई सिकाएको, अझै सम्झनामा रहेको कुनै राम्रो कुरा के हो?"
+   }
   }
  ],
  "complete": false
