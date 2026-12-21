@@ -1129,6 +1129,250 @@
     "gu": "તું કોઈ કામ સારી રીતે કરે ત્યારે તને મદદ કરવા બદલ તું કોનો આભાર માની શકે?",
     "ne": "तिमीले कुनै काम राम्रोसँग गर्दा, मदत गरेकोमा कसलाई धन्यवाद दिन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 11: The Patient Pilgrim and the Storm",
+    "mr": "अध्याय ११: धीराचा यात्रेकरू आणि वादळ",
+    "gu": "અધ્યાય ૧૧: ધીરજવાળો યાત્રાળુ અને તોફાન",
+    "ne": "अध्याय ११: धैर्यवान् तीर्थयात्री र आँधी"
+   },
+   "pages": [
+    {
+     "img": "c11-p1.jpg",
+     "alt": "Sai Baba sits on a sack-cloth seat leaning on a bolster while devotees fan him, wash his feet in a brass basin, play a drum and offer fruit.",
+     "text": {
+      "en": "Many devotees loved to worship God in a form they could see. So they served Baba with love: they fanned him, played music, washed his hands and feet, and offered him fruit and betel leaves. Baba sat simply on his old sack and accepted their love.",
+      "mr": "अनेक भक्तांना डोळ्यांना दिसणाऱ्या रूपात देवाची पूजा करायला आवडे. म्हणून ते प्रेमाने बाबांची सेवा करत: त्यांना वारा घालत, संगीत वाजवत, त्यांचे हात-पाय धुवत, आणि फळं व विड्याची पानं अर्पण करत. बाबा आपल्या जुन्या गोणपाटावर साधेपणाने बसून त्यांचं प्रेम स्वीकारत.",
+      "gu": "ઘણા ભક્તોને આંખે દેખાય તેવા રૂપમાં ભગવાનની પૂજા કરવી ગમતી. એટલે તેઓ પ્રેમથી બાબાની સેવા કરતા: તેમને પંખો નાખતા, સંગીત વગાડતા, તેમના હાથ-પગ ધોતા, અને ફળ અને નાગરવેલનાં પાન ધરાવતા. બાબા પોતાના જૂના કોથળા પર સાદાઈથી બેસીને તેમનો પ્રેમ સ્વીકારતા.",
+      "ne": "धेरै भक्तहरूलाई आँखाले देखिने रूपमा भगवान्‌को पूजा गर्न मन पर्थ्यो। त्यसैले उनीहरू मायाले बाबाको सेवा गर्थे: पङ्खा हम्काउँथे, बाजा बजाउँथे, उहाँका हात-खुट्टा धुन्थे, र फलफूल र पान चढाउँथे। बाबा आफ्नो पुरानो बोरामा सादा रूपमा बसेर उनीहरूको माया स्वीकार्नुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c11-p2.jpg",
+     "alt": "A visitor in a white turban with a red border draws three lines of sandal paste across Sai Baba's forehead, while Baba sits peacefully and other devotees watch in surprise.",
+     "text": {
+      "en": "One day a visitor named Dr Pandit came. He took some sandal paste and drew three lines across Baba's forehead, the special mark of his own teacher's tradition. Everyone gasped! Baba never let anyone do that. But this time Baba sat quietly and smiled.",
+      "mr": "एके दिवशी डॉ. पंडित नावाचे एक पाहुणे आले. त्यांनी थोडं चंदन घेऊन बाबांच्या कपाळावर तीन आडव्या रेषा ओढल्या, त्यांच्या स्वतःच्या गुरूंच्या परंपरेची खास खूण. सगळे चकित झाले! बाबा असं कधीच कुणाला करू देत नसत. पण या वेळी बाबा शांतपणे बसून हसले.",
+      "gu": "એક દિવસ ડૉ. પંડિત નામના એક મહેમાન આવ્યા. તેમણે થોડું ચંદન લઈને બાબાના કપાળ પર ત્રણ આડી રેખાઓ દોરી, તેમના પોતાના ગુરુની પરંપરાનું ખાસ ચિહ્ન. બધા ચોંકી ગયા! બાબા ક્યારેય કોઈને આવું કરવા દેતા નહીં. પણ આ વખતે બાબા શાંતિથી બેસીને હસ્યા.",
+      "ne": "एक दिन डा. पण्डित नामका एक पाहुना आए। उनले अलिकति चन्दन लिएर बाबाको निधारमा तीन तेर्सा रेखा कोरे, आफ्नै गुरुको परम्पराको विशेष चिह्न। सबै छक्क परे! बाबाले कसैलाई पनि त्यसो गर्न दिनुहुन्नथ्यो। तर यस पटक बाबा शान्त भएर बस्नुभयो र मुस्कुराउनुभयो।"
+     }
+    },
+    {
+     "img": "c11-p3.jpg",
+     "alt": "In the evening with lamps lit, Sai Baba, three faint sandal lines on his forehead, explains kindly with a hand on his heart while the visitor sits beside him with folded hands and tears of devotion.",
+     "text": {
+      "en": "That evening Baba explained: He did not see me. He saw his own beloved teacher in me. So how could I stop him? Baba taught that whatever form people love God in, he would come to them in that very form.",
+      "mr": "त्या संध्याकाळी बाबांनी समजावलं: त्याने मला पाहिलं नाही. त्याने माझ्यात आपल्या प्रिय गुरूंना पाहिलं. मग मी त्याला कसं थांबवू? लोक ज्या रूपात देवावर प्रेम करतात, त्याच रूपात आपण त्यांना भेटतो, असं बाबांनी शिकवलं.",
+      "gu": "તે સાંજે બાબાએ સમજાવ્યું: તેણે મને નથી જોયો. તેણે મારામાં પોતાના વહાલા ગુરુને જોયા. તો હું તેને કેવી રીતે રોકું? લોકો જે રૂપમાં ભગવાનને પ્રેમ કરે છે, તે જ રૂપમાં તેઓ તેમને મળે છે, એવું બાબાએ શીખવ્યું.",
+      "ne": "त्यो साँझ बाबाले बुझाउनुभयो: उसले मलाई देखेन। उसले ममा आफ्ना प्यारा गुरुलाई देख्यो। त्यसो भए म उसलाई कसरी रोकूँ? मानिसहरू जुन रूपमा भगवान्‌लाई माया गर्छन्, त्यही रूपमा उहाँ उनीहरूलाई भेट्नुहुन्छ भनेर बाबाले सिकाउनुभयो।"
+     }
+    },
+    {
+     "img": "c11-p4.jpg",
+     "alt": "In the courtyard in front of the mosque, a dignified older Muslim pilgrim with a white beard, embroidered white skullcap and long green coat sits patiently on a mat under a tree, prayer beads in hand, looking toward the steps.",
+     "text": {
+      "en": "A Muslim pilgrim named Haji Siddik Falke had travelled all the way to Mecca and Medina. He came to Shirdi to meet Baba. But Baba would not let him into the mosque. So Haji sat patiently in the courtyard, waiting, for nine whole months.",
+      "mr": "हाजी सिद्दिक फाळके नावाचे एक मुस्लीम यात्रेकरू मक्का आणि मदिनेपर्यंत जाऊन आले होते. ते बाबांना भेटायला शिर्डीला आले. पण बाबा त्यांना मशिदीत येऊ देत नव्हते. म्हणून हाजी अंगणात धीराने बसून राहिले, पूर्ण नऊ महिने वाट पाहत.",
+      "gu": "હાજી સિદ્દીક ફાળકે નામના એક મુસ્લિમ યાત્રાળુ મક્કા અને મદીના સુધી જઈ આવ્યા હતા. તેઓ બાબાને મળવા શિરડી આવ્યા. પણ બાબા તેમને મસ્જિદમાં આવવા દેતા નહોતા. એટલે હાજી આંગણામાં ધીરજથી બેસી રહ્યા, પૂરા નવ મહિના રાહ જોતા.",
+      "ne": "हाजी सिद्दिक फाळके नामका एक मुस्लिम तीर्थयात्री मक्का र मदिनासम्म पुगेर आएका थिए। उनी बाबालाई भेट्न शिरडी आए। तर बाबाले उनलाई मस्जिदभित्र आउन दिनुभएन। त्यसैले हाजी पूरा नौ महिना धैर्यसाथ आँगनमै बसेर पर्खिरहे।"
+     }
+    },
+    {
+     "img": "c11-p5.jpg",
+     "alt": "Inside the mosque, Shama in a saffron turban kneels before Sai Baba with folded hands, pleading, and points to the pilgrim in a green coat waiting outside the doorway.",
+     "text": {
+      "en": "At last kind Shama could not bear it. He went to Baba and pleaded: Baba, this old pilgrim has waited so long. Please let him come to you. Baba listened, and then he said he would ask the Haji a few questions first.",
+      "mr": "शेवटी दयाळू शामांना ते सहन झालं नाही. ते बाबांकडे गेले आणि विनंती केली: बाबा, हे म्हातारे यात्रेकरू इतके दिवस वाट पाहत आहेत. कृपया त्यांना तुमच्याजवळ येऊ द्या. बाबांनी ऐकून घेतलं, आणि मग म्हणाले की आधी ते हाजींना काही प्रश्न विचारतील.",
+      "gu": "છેવટે દયાળુ શામાથી સહન ન થયું. તેઓ બાબા પાસે ગયા અને વિનંતી કરી: બાબા, આ વૃદ્ધ યાત્રાળુ આટલા દિવસથી રાહ જુએ છે. કૃપા કરીને તેમને તમારી પાસે આવવા દો. બાબાએ સાંભળ્યું, અને પછી કહ્યું કે પહેલાં તેઓ હાજીને થોડા પ્રશ્નો પૂછશે.",
+      "ne": "अन्त्यमा दयालु शामाले सहन सकेनन्। उनी बाबाकहाँ गए र बिन्ती गरे: बाबा, यी बूढा तीर्थयात्री यति लामो समयदेखि पर्खिरहेका छन्। कृपया उनलाई तपाईंकहाँ आउन दिनुहोस्। बाबाले सुन्नुभयो, अनि पहिले हाजीलाई केही प्रश्न सोध्छु भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c11-p6.jpg",
+     "alt": "At the foot of the mosque steps, the pilgrim in a green coat kneels humbly with his head bowed and palms open, while Sai Baba stands at the top holding a small clay pot, looking down thoughtfully.",
+     "text": {
+      "en": "Baba tested the pilgrim with hard questions to see if any pride was left in him. Haji answered humbly each time. At last he said: Baba, I want nothing grand. Even a crumb from your little clay pot would be enough for me.",
+      "mr": "हाजींच्या मनात अजून काही अहंकार उरला आहे का, हे पाहण्यासाठी बाबांनी त्यांना कठीण प्रश्न विचारून परीक्षा घेतली. प्रत्येक वेळी हाजींनी नम्रपणे उत्तर दिलं. शेवटी ते म्हणाले: बाबा, मला मोठं काही नको. तुमच्या छोट्या मातीच्या भांड्यातला एक कणसुद्धा मला पुरेसा आहे.",
+      "gu": "હાજીના મનમાં હજુ કોઈ અભિમાન બાકી છે કે નહીં તે જોવા બાબાએ તેમને અઘરા પ્રશ્નો પૂછીને કસોટી કરી. દરેક વખતે હાજીએ નમ્રતાથી જવાબ આપ્યો. છેવટે તેમણે કહ્યું: બાબા, મારે કશું મોટું નથી જોઈતું. તમારા નાના માટીના વાસણમાંથી એક કણ પણ મારા માટે પૂરતો છે.",
+      "ne": "हाजीको मनमा अझै घमण्ड बाँकी छ कि भनेर बाबाले उनलाई कठिन प्रश्न सोधेर परीक्षा लिनुभयो। हरेक पटक हाजीले नम्र भएर जवाफ दिए। अन्त्यमा उनले भने: बाबा, मलाई ठूलो केही चाहिँदैन। तपाईंको सानो माटोको भाँडोबाट एउटा कण मात्र पनि मलाई पुग्छ।"
+     }
+    },
+    {
+     "img": "c11-p7.jpg",
+     "alt": "Inside the mosque, Sai Baba smiles warmly and places a basket of ripe golden mangoes into the hands of the pilgrim in a green coat, who sits beside him at last with grateful tears, while Shama smiles behind.",
+     "text": {
+      "en": "Baba was pleased. He called Haji inside at last, gave him a basket of sweet mangoes and some money from his own pocket, and welcomed him warmly. From that day on, Haji was one of Baba's dear devotees. His patience had won.",
+      "mr": "बाबा प्रसन्न झाले. शेवटी त्यांनी हाजींना आत बोलावलं, त्यांना गोड आंब्यांची टोपली आणि स्वतःच्या खिशातून काही पैसे दिले, आणि प्रेमाने त्यांचं स्वागत केलं. त्या दिवसापासून हाजी बाबांच्या लाडक्या भक्तांपैकी एक झाले. त्यांच्या धीराचा विजय झाला.",
+      "gu": "બાબા પ્રસન્ન થયા. છેવટે તેમણે હાજીને અંદર બોલાવ્યા, તેમને મીઠી કેરીની ટોપલી અને પોતાના ખિસ્સામાંથી થોડા પૈસા આપ્યા, અને પ્રેમથી તેમનું સ્વાગત કર્યું. તે દિવસથી હાજી બાબાના વહાલા ભક્તોમાંના એક બન્યા. તેમની ધીરજ જીતી ગઈ.",
+      "ne": "बाबा प्रसन्न हुनुभयो। अन्त्यमा उहाँले हाजीलाई भित्र बोलाउनुभयो, गुलिया आँपको डालो र आफ्नै खल्तीबाट केही पैसा दिनुभयो, र मायाले स्वागत गर्नुभयो। त्यस दिनदेखि हाजी बाबाका प्यारा भक्तमध्ये एक बने। उनको धैर्यले जित्यो।"
+     }
+    },
+    {
+     "img": "c11-p8.jpg",
+     "alt": "A wild evening storm over Shirdi: frightened villagers with children and goats huddle inside the mosque, while Sai Baba stands bravely at the edge of the platform with one arm raised, and the clouds above begin to part.",
+     "text": {
+      "en": "One evening a terrible storm hit Shirdi. Rain poured, wind howled, and the lanes flooded. Frightened villagers ran with their children and animals to the Dwarkamai. Baba stepped to the edge, raised his hand and told the storm to stop. Slowly the wind and rain calmed down.",
+      "mr": "एका संध्याकाळी शिर्डीवर भयंकर वादळ आलं. पाऊस कोसळत होता, वारा घोंघावत होता, आणि गल्ल्यांमध्ये पाणी भरलं. घाबरलेले गावकरी मुलं आणि जनावरं घेऊन द्वारकामाईत धावले. बाबा कडेला आले, हात उंचावला आणि वादळाला थांबायला सांगितलं. हळूहळू वारा आणि पाऊस शांत झाला.",
+      "gu": "એક સાંજે શિરડી પર ભયંકર તોફાન આવ્યું. વરસાદ તૂટી પડ્યો, પવન સૂસવાતો હતો, અને ગલીઓમાં પાણી ભરાઈ ગયાં. ગભરાયેલા ગામલોકો બાળકો અને પશુઓ લઈને દ્વારકામાઈ તરફ દોડ્યા. બાબા કિનારે આવ્યા, હાથ ઊંચો કર્યો અને તોફાનને થંભી જવા કહ્યું. ધીમે ધીમે પવન અને વરસાદ શાંત થયા.",
+      "ne": "एक साँझ शिरडीमा भयानक आँधी आयो। पानी मुसलधारे पर्‍यो, हावा हुँकार्‍यो, र गल्लीहरूमा पानी भरियो। डराएका गाउँलेहरू बच्चा र पशु लिएर द्वारकामाईतिर दौडे। बाबा छेउमा आउनुभयो, हात उठाउनुभयो र आँधीलाई रोकिन भन्नुभयो। बिस्तारै हावा र पानी शान्त भए।"
+     }
+    },
+    {
+     "img": "c11-p9.jpg",
+     "alt": "Inside the mosque at noon, the flames of the fire pit leap toward the roof while devotees step back, and Sai Baba calmly taps a wooden pillar with his short stick as the flames shrink down.",
+     "text": {
+      "en": "Another day, at noon, the flames of the dhuni suddenly leapt up toward the roof beams. Everyone was scared. Baba calmly struck a pillar with his short stick and said: Come down. Be calm. With every tap, the flames grew smaller, until the fire burned gently again.",
+      "mr": "आणखी एका दिवशी दुपारी धुनीच्या ज्वाळा अचानक छताच्या तुळयांपर्यंत उसळल्या. सगळे घाबरले. बाबांनी शांतपणे आपल्या छोट्या काठीने एका खांबावर प्रहार केला आणि म्हणाले: खाली ये. शांत हो. प्रत्येक प्रहाराबरोबर ज्वाळा लहान होत गेल्या, आणि अग्नी पुन्हा मंदपणे जळू लागला.",
+      "gu": "બીજા એક દિવસે બપોરે ધૂનીની જ્વાળાઓ અચાનક છતના પાટડા સુધી ઊછળી. બધા ગભરાઈ ગયા. બાબાએ શાંતિથી પોતાની નાની લાકડીથી એક થાંભલા પર ઠપકાર્યું અને કહ્યું: નીચે આવ. શાંત થા. દરેક ઠપકારે જ્વાળાઓ નાની થતી ગઈ, અને અગ્નિ ફરી ધીમે ધીમે બળવા લાગ્યો.",
+      "ne": "अर्को एक दिन दिउँसो धुनीका ज्वाला अचानक छानाका दलिनसम्म उफ्रिए। सबै डराए। बाबाले शान्त भएर आफ्नो सानो लट्ठीले एउटा खाँबोमा हिर्काउनुभयो र भन्नुभयो: तल आऊ। शान्त होऊ। हरेक पटक हिर्काउँदा ज्वाला सानो हुँदै गए, र आगो फेरि बिस्तारै बल्न थाल्यो।"
+     }
+    },
+    {
+     "img": "c11-p10.jpg",
+     "alt": "Today: in a bright children's library, a girl with two long plaits and a yellow top waits patiently in line with a picture book and kindly lets a smaller boy go ahead of her as the librarian smiles.",
+     "text": {
+      "en": "Today, Tanvi waited in a long line at the library to borrow a new book. A little boy behind her was hopping with excitement. Tanvi remembered Haji, who waited so patiently. She smiled and let the little boy go first. Waiting a few more minutes felt easy.",
+      "mr": "आज तन्वी लायब्ररीत नवीन पुस्तक घेण्यासाठी लांब रांगेत उभी होती. तिच्या मागचा एक छोटा मुलगा उत्साहाने उड्या मारत होता. इतक्या धीराने वाट पाहणारे हाजी तन्वीला आठवले. ती हसली आणि त्या छोट्या मुलाला आधी जाऊ दिलं. आणखी काही मिनिटं थांबणं तिला सोपं वाटलं.",
+      "gu": "આજે તન્વી પુસ્તકાલયમાં નવું પુસ્તક લેવા લાંબી કતારમાં ઊભી હતી. તેની પાછળ એક નાનો છોકરો ઉત્સાહથી કૂદકા મારતો હતો. આટલી ધીરજથી રાહ જોનારા હાજી તન્વીને યાદ આવ્યા. તે હસી અને નાના છોકરાને પહેલાં જવા દીધો. થોડી મિનિટ વધુ રાહ જોવી તેને સહેલી લાગી.",
+      "ne": "आज तन्वी पुस्तकालयमा नयाँ किताब लिन लामो लाइनमा उभिएकी थिई। उसको पछाडि एउटा सानो केटा उत्साहले उफ्रिरहेको थियो। यति धैर्यसाथ पर्खने हाजी तन्वीलाई याद आए। ऊ मुस्कुराई र सानो केटालाई पहिले जान दिई। अझै केही मिनेट पर्खनु उसलाई सजिलो लाग्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba came to each devotee in the form they loved. Haji Siddik Falke shows that patience and humility open every door. Baba stayed calm even in a storm and a roaring fire.",
+    "mr": "प्रत्येक भक्ताला बाबा त्याच्या आवडत्या रूपात भेटले. धीर आणि नम्रता प्रत्येक दार उघडतात, हे हाजी सिद्दिक फाळके दाखवतात. वादळात आणि भडकलेल्या अग्नीतही बाबा शांत राहिले.",
+    "gu": "દરેક ભક્તને બાબા તેના પ્રિય રૂપમાં મળ્યા. ધીરજ અને નમ્રતા દરેક બારણું ખોલે છે, એ હાજી સિદ્દીક ફાળકે બતાવે છે. તોફાનમાં અને ભડકેલા અગ્નિમાં પણ બાબા શાંત રહ્યા.",
+    "ne": "बाबा हरेक भक्तलाई उसले माया गर्ने रूपमै भेट्नुभयो। धैर्य र नम्रताले हरेक ढोका खोल्छ भनेर हाजी सिद्दिक फाळकेले देखाउँछन्। आँधी र दन्किएको आगोमा पनि बाबा शान्त रहनुभयो।"
+   },
+   "wonder": {
+    "en": "What is something you had to wait patiently for, and how did it feel when it came?",
+    "mr": "तुला कशासाठी धीराने वाट पाहावी लागली होती, आणि ते मिळालं तेव्हा कसं वाटलं?",
+    "gu": "તારે કઈ વસ્તુ માટે ધીરજથી રાહ જોવી પડી હતી, અને તે મળી ત્યારે કેવું લાગ્યું?",
+    "ne": "तिमीले कुन कुराका लागि धैर्यसाथ पर्खनुपरेको थियो, र त्यो पाउँदा कस्तो लाग्यो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 12: Baba Knows What Is Best",
+    "mr": "अध्याय १२: काय चांगलं ते बाबांना ठाऊक असतं",
+    "gu": "અધ્યાય ૧૨: શું સારું છે તે બાબા જાણે છે",
+    "ne": "अध्याय १२: के राम्रो हो बाबालाई थाहा हुन्छ"
+   },
+   "pages": [
+    {
+     "img": "c12-p1.jpg",
+     "alt": "In the mosque decorated for Gokul Ashtami with flowers and a small cradle, a young clerk in a black cap and white coat holding a travel bag looks surprised as Sai Baba points toward the door with a gentle smile.",
+     "text": {
+      "en": "Kaka Mahajani came from Bombay to spend a whole week in Shirdi for the festival of Krishna's birth. But the very next day Baba asked him: When are you going home? Go tomorrow. Kaka was surprised, but he obeyed.",
+      "mr": "कृष्णजन्माच्या उत्सवासाठी पूर्ण आठवडा शिर्डीत राहायचं म्हणून काका महाजनी मुंबईहून आले. पण दुसऱ्याच दिवशी बाबांनी त्यांना विचारलं: घरी कधी जाणार? उद्या जा. काकांना आश्चर्य वाटलं, पण त्यांनी आज्ञा पाळली.",
+      "gu": "કૃષ્ણજન્મના ઉત્સવ માટે આખું અઠવાડિયું શિરડીમાં રહેવા કાકા મહાજની મુંબઈથી આવ્યા. પણ બીજા જ દિવસે બાબાએ તેમને પૂછ્યું: ઘરે ક્યારે જવાનો? કાલે જા. કાકાને નવાઈ લાગી, પણ તેમણે આજ્ઞા પાળી.",
+      "ne": "कृष्णजन्मको उत्सवमा पूरै हप्ता शिरडीमा बस्न काका महाजनी बम्बईबाट आए। तर भोलिपल्टै बाबाले सोध्नुभयो: घर कहिले जान्छौ? भोलि जाऊ। काका छक्क परे, तर उनले आज्ञा माने।"
+     }
+    },
+    {
+     "img": "c12-p2.jpg",
+     "alt": "In a busy early-1900s Bombay office, the young clerk walks in with his travel bag and his relieved employer in a tall dark cap rushes to greet him, pointing to a desk piled with work.",
+     "text": {
+      "en": "When Kaka reached his office in Bombay, his employer was overjoyed to see him. The manager had fallen ill, and there was no one to do the work! A letter calling Kaka back had been sent to Shirdi, but Baba had already sent him home.",
+      "mr": "काका मुंबईच्या ऑफिसात पोहोचले, तेव्हा त्यांच्या मालकांना त्यांना पाहून खूप आनंद झाला. व्यवस्थापक आजारी पडले होते, आणि काम करायला कुणीच नव्हतं! काकांना परत बोलावणारं पत्र शिर्डीला पाठवलं होतं, पण बाबांनी त्यांना आधीच घरी पाठवलं होतं.",
+      "gu": "કાકા મુંબઈની ઓફિસે પહોંચ્યા ત્યારે તેમના માલિક તેમને જોઈને ખૂબ ખુશ થયા. મેનેજર બીમાર પડ્યા હતા, અને કામ કરવા કોઈ નહોતું! કાકાને પાછા બોલાવતો પત્ર શિરડી મોકલ્યો હતો, પણ બાબાએ તેમને પહેલેથી ઘરે મોકલી દીધા હતા.",
+      "ne": "काका बम्बईको कार्यालय पुग्दा उनका मालिक उनलाई देखेर निकै खुसी भए। व्यवस्थापक बिरामी परेका थिए, र काम गर्ने कोही थिएन! काकालाई फिर्ता बोलाउने चिठी शिरडी पठाइएको थियो, तर बाबाले उनलाई पहिल्यै घर पठाइसक्नुभएको थियो।"
+     }
+    },
+    {
+     "img": "c12-p3.jpg",
+     "alt": "In the mosque, a lawyer in spectacles, a dark turban and a black coat, holding a tied bundle of papers, sits anxiously while Sai Baba pats his shoulder and gestures for him to stay and rest.",
+     "text": {
+      "en": "A lawyer, Bhausaheb Dhumal, was on his way to court for an important case. He stopped in Shirdi just to see Baba. But Baba kept saying: Stay a little longer. A whole week passed! Dhumal worried about his case, yet he trusted Baba.",
+      "mr": "भाऊसाहेब धुमाळ हे वकील एका महत्त्वाच्या खटल्यासाठी कोर्टात चालले होते. फक्त बाबांचं दर्शन घ्यायला ते शिर्डीत थांबले. पण बाबा म्हणत राहिले: अजून थोडं थांब. पूर्ण आठवडा गेला! धुमाळांना खटल्याची काळजी वाटत होती, तरीही त्यांनी बाबांवर विश्वास ठेवला.",
+      "gu": "ભાઉસાહેબ ધુમાળ નામના વકીલ એક મહત્ત્વના કેસ માટે કોર્ટ જતા હતા. ફક્ત બાબાનાં દર્શન કરવા તેઓ શિરડીમાં રોકાયા. પણ બાબા કહેતા રહ્યા: હજુ થોડું રોકાઈ જા. આખું અઠવાડિયું વીતી ગયું! ધુમાળને કેસની ચિંતા થતી, છતાં તેમણે બાબા પર વિશ્વાસ રાખ્યો.",
+      "ne": "भाउसाहेब धुमाळ नामका वकिल एउटा महत्त्वपूर्ण मुद्दाका लागि अदालत जाँदै थिए। बाबाको दर्शन मात्र गर्न उनी शिरडीमा रोकिए। तर बाबा भनिरहनुभयो: अझै केही दिन बस। पूरै हप्ता बित्यो! धुमाळलाई मुद्दाको चिन्ता थियो, तैपनि उनले बाबामाथि भरोसा राखे।"
+     }
+    },
+    {
+     "img": "c12-p4.jpg",
+     "alt": "Outside an old arched courthouse, the lawyer in a black coat happily shakes hands with his grateful client, a farmer in a white turban, whose family hugs him.",
+     "text": {
+      "en": "Meanwhile, the judge in that town fell ill, and the case was put off. When Dhumal finally reached court, he argued well, and his client was set free. Waiting had not hurt him at all. Baba had known what was best.",
+      "mr": "दरम्यान त्या गावातले न्यायाधीश आजारी पडले, आणि खटला पुढे ढकलला गेला. धुमाळ शेवटी कोर्टात पोहोचले, तेव्हा त्यांनी उत्तम बाजू मांडली, आणि त्यांचा अशील निर्दोष सुटला. थांबल्याने त्यांचं काहीच नुकसान झालं नव्हतं. काय चांगलं ते बाबांना ठाऊक होतं.",
+      "gu": "આ દરમિયાન તે ગામના ન્યાયાધીશ બીમાર પડ્યા, અને કેસ મુલતવી રહ્યો. ધુમાળ છેવટે કોર્ટે પહોંચ્યા ત્યારે તેમણે સરસ દલીલ કરી, અને તેમનો અસીલ નિર્દોષ છૂટ્યો. રોકાવાથી તેમનું કોઈ નુકસાન થયું નહોતું. શું સારું છે તે બાબા જાણતા હતા.",
+      "ne": "यसैबीच त्यो सहरका न्यायाधीश बिरामी परे, र मुद्दा सारियो। धुमाळ अन्त्यमा अदालत पुग्दा उनले राम्रो बहस गरे, र उनका मुद्दावाला निर्दोष छुटे। पर्खँदा उनको केही बिग्रेन। के राम्रो हो बाबालाई थाहा थियो।"
+     }
+    },
+    {
+     "img": "c12-p5.jpg",
+     "alt": "In the mosque, a worried mother in a purple sari kneels with folded hands as Sai Baba kindly holds up four fingers, while her husband in a white turban stands beside her and nods respectfully.",
+     "text": {
+      "en": "Mrs Nimonkar was serving Baba in Shirdi when news came that her son was ill in another town. Her husband said: Go, but come back tomorrow. Baba said gently: Go, stay four days with your son, and then return. Her husband agreed that Baba's advice was wiser.",
+      "mr": "श्रीमती निमोणकर शिर्डीत बाबांची सेवा करत असताना दुसऱ्या गावात त्यांचा मुलगा आजारी असल्याची बातमी आली. त्यांचे पती म्हणाले: जा, पण उद्या परत ये. बाबा प्रेमाने म्हणाले: जा, मुलाजवळ चार दिवस राहा, आणि मग परत ये. बाबांचा सल्ला जास्त शहाणपणाचा आहे, हे त्यांच्या पतींनी मान्य केलं.",
+      "gu": "શ્રીમતી નિમોણકર શિરડીમાં બાબાની સેવા કરતાં હતાં ત્યારે બીજા ગામમાં તેમનો દીકરો બીમાર હોવાના સમાચાર આવ્યા. તેમના પતિએ કહ્યું: જા, પણ કાલે પાછી આવજે. બાબાએ પ્રેમથી કહ્યું: જા, દીકરા પાસે ચાર દિવસ રહે, અને પછી પાછી આવ. બાબાની સલાહ વધુ ડહાપણભરી છે, એ તેમના પતિએ સ્વીકાર્યું.",
+      "ne": "श्रीमती निमोणकर शिरडीमा बाबाको सेवा गर्दै गर्दा अर्को सहरमा उनको छोरा बिरामी भएको खबर आयो। उनका श्रीमान्‌ले भने: जाऊ, तर भोलि फर्किनू। बाबाले मायालु भएर भन्नुभयो: जाऊ, छोरासँग चार दिन बस, अनि फर्क। बाबाको सल्लाह बढी बुद्धिमानीपूर्ण छ भनेर उनका श्रीमान्‌ले माने।"
+     }
+    },
+    {
+     "img": "c12-p6.jpg",
+     "alt": "In the mosque, Sai Baba peels bananas and shares fruit with devotees, handing four bananas to a learned scholar with a shaven head and white shawl who sits beside a wealthy man in a gold-bordered turban.",
+     "text": {
+      "en": "One day a very learned scholar from Nasik, Mulay Shastri, came with his rich friend Bapusaheb Booty. Shastri knew many holy books and could read palms. Baba was busy peeling bananas and sharing fruit with everyone. He handed Shastri four bananas.",
+      "mr": "एके दिवशी नाशिकचे एक फार विद्वान पंडित, मुळे शास्त्री, आपले श्रीमंत मित्र बापूसाहेब बुटी यांच्यासोबत आले. शास्त्रींना अनेक धर्मग्रंथ माहीत होते आणि ते हस्तरेषाही वाचत. बाबा केळी सोलून सगळ्यांना फळं वाटत होते. त्यांनी शास्त्रींच्या हातात चार केळी दिली.",
+      "gu": "એક દિવસ નાસિકના એક ખૂબ વિદ્વાન પંડિત, મૂળે શાસ્ત્રી, પોતાના શ્રીમંત મિત્ર બાપુસાહેબ બુટી સાથે આવ્યા. શાસ્ત્રીને ઘણા ધર્મગ્રંથો આવડતા અને તેઓ હસ્તરેખા પણ વાંચતા. બાબા કેળાં છોલીને બધાને ફળ વહેંચતા હતા. તેમણે શાસ્ત્રીના હાથમાં ચાર કેળાં આપ્યાં.",
+      "ne": "एक दिन नासिकका एक धेरै विद्वान् पण्डित, मुळे शास्त्री, आफ्ना धनी साथी बापुसाहेब बुटीसँग आए। शास्त्रीलाई धेरै धर्मग्रन्थ थाहा थियो र उनी हात पनि हेर्थे। बाबा केरा छोडाएर सबैलाई फलफूल बाँड्दै हुनुहुन्थ्यो। उहाँले शास्त्रीको हातमा चारवटा केरा दिनुभयो।"
+     }
+    },
+    {
+     "img": "c12-p7.jpg",
+     "alt": "During the noon prayer, the scholar stands back near the doorway tossing flowers from a distance, and on Baba's seat appears a glowing vision of a very old sage with a long white beard, a top knot and a saffron shawl.",
+     "text": {
+      "en": "At the noon prayer, Shastri felt too proud to come close, so he tossed flowers from far away. Then he looked at Baba's seat, and he could not believe his eyes! There sat his own beloved Guru, Gholap Swami, who had passed away long ago, glowing with light.",
+      "mr": "दुपारच्या आरतीला शास्त्रींना जवळ येणं कमीपणाचं वाटलं, म्हणून त्यांनी दुरूनच फुलं टाकली. मग त्यांनी बाबांच्या आसनाकडे पाहिलं, आणि त्यांचा आपल्या डोळ्यांवर विश्वासच बसेना! तिथे त्यांचे लाडके गुरू, घोलप स्वामी, जे फार पूर्वी देवाघरी गेले होते, तेजाने झळकत बसले होते.",
+      "gu": "બપોરની આરતી વખતે શાસ્ત્રીને નજીક આવવામાં નાનપ લાગી, એટલે તેમણે દૂરથી જ ફૂલ નાખ્યાં. પછી તેમણે બાબાના આસન તરફ જોયું, અને તેમને પોતાની આંખો પર વિશ્વાસ જ ન બેઠો! ત્યાં તેમના વહાલા ગુરુ, ઘોલપ સ્વામી, જેઓ ઘણા સમય પહેલાં દેહ છોડી ગયા હતા, તેજથી ઝળહળતા બેઠા હતા.",
+      "ne": "दिउँसोको आरतीमा शास्त्रीलाई नजिक आउन घमण्डले रोक्यो, त्यसैले उनले टाढैबाट फूल फ्याँके। त्यसपछि उनले बाबाको आसनतिर हेरे, र आफ्नै आँखामा विश्वास गर्न सकेनन्! त्यहाँ उनका प्यारा गुरु, घोलप स्वामी, जो धेरै पहिले देह त्यागिसकेका थिए, उज्यालोले चम्किँदै बस्नुभएको थियो।"
+     }
+    },
+    {
+     "img": "c12-p8.jpg",
+     "alt": "The scholar with a shaven head kneels with tears of joy and offers a coin with both hands to Sai Baba, who smiles knowingly and holds out his palm as devotees smile around them.",
+     "text": {
+      "en": "Shastri ran forward and fell at his Guru's feet. When he looked up, it was Baba again, smiling and holding out his hand for an offering. Shastri gave it with tears of joy. He understood that his Guru and Baba were one.",
+      "mr": "शास्त्री धावत पुढे गेले आणि गुरूंच्या पायावर पडले. त्यांनी वर पाहिलं, तेव्हा पुन्हा बाबाच होते, हसत हसत दक्षिणेसाठी हात पुढे करत. शास्त्रींनी आनंदाश्रूंनी ती दिली. आपले गुरू आणि बाबा एकच आहेत, हे त्यांना कळलं.",
+      "gu": "શાસ્ત્રી દોડીને આગળ ગયા અને ગુરુના ચરણોમાં પડી ગયા. તેમણે ઉપર જોયું ત્યારે ફરી બાબા જ હતા, હસતાં હસતાં દક્ષિણા માટે હાથ લંબાવતા. શાસ્ત્રીએ આનંદનાં આંસુ સાથે તે આપી. પોતાના ગુરુ અને બાબા એક જ છે, એ તેમને સમજાયું.",
+      "ne": "शास्त्री दौडेर अगाडि गए र गुरुको चरणमा परे। उनले माथि हेर्दा फेरि बाबा नै हुनुहुन्थ्यो, मुस्कुराउँदै दक्षिणाका लागि हात बढाउँदै। शास्त्रीले खुसीका आँसुसहित त्यो दिए। आफ्ना गुरु र बाबा एउटै हुन् भनेर उनले बुझे।"
+     }
+    },
+    {
+     "img": "c12-p9.jpg",
+     "alt": "Outside the mosque at sunset, Sai Baba sits on the steps blessing devotees from many walks of life: a clerk in a black cap, a lawyer in a black coat, a mother in a purple sari, a scholar in a white shawl and a farmer.",
+     "text": {
+      "en": "In each of these stories, Baba seemed to see what others could not. He sent one devotee home early, kept another back, and told a mother exactly how long to stay. Those who trusted him found that his advice was always for their good.",
+      "mr": "या प्रत्येक कथेत, इतरांना न दिसणारं बाबांना दिसत असावं. त्यांनी एका भक्ताला लवकर घरी पाठवलं, दुसऱ्याला थांबवून घेतलं, आणि एका आईला किती दिवस राहायचं ते नेमकं सांगितलं. ज्यांनी त्यांच्यावर विश्वास ठेवला, त्यांना कळलं की त्यांचा सल्ला नेहमी त्यांच्या भल्यासाठीच होता.",
+      "gu": "આ દરેક કથામાં, બીજાને ન દેખાય તે બાબા જોઈ શકતા હોય તેવું લાગતું. તેમણે એક ભક્તને વહેલો ઘરે મોકલ્યો, બીજાને રોકી રાખ્યો, અને એક માને કેટલા દિવસ રહેવું તે બરાબર કહ્યું. જેમણે તેમના પર વિશ્વાસ રાખ્યો, તેમને સમજાયું કે તેમની સલાહ હંમેશાં તેમના ભલા માટે જ હતી.",
+      "ne": "यी हरेक कथामा, अरूले नदेखेको कुरा बाबाले देखेजस्तो लाग्छ। उहाँले एक भक्तलाई चाँडै घर पठाउनुभयो, अर्कोलाई रोक्नुभयो, र एक आमालाई कति दिन बस्ने भनेर ठ्याक्कै भन्नुभयो। जसले उहाँमाथि भरोसा गरे, उनीहरूले उहाँको सल्लाह सधैँ आफ्नै भलाइका लागि रहेछ भनेर बुझे।"
+     }
+    },
+    {
+     "img": "c12-p10.jpg",
+     "alt": "Today: beside a school running track, a boy in a green sports kit sits on a bench with an ice pack on his knee, listening and nodding as his kind coach crouches to explain, while teammates run behind.",
+     "text": {
+      "en": "Today, Kunal had hurt his knee, but he really wanted to run in the race. His coach said: Rest today, and you will run faster next week. Kunal felt sad, but he remembered how Baba's devotees trusted good advice. He rested, and next week he ran his best race ever.",
+      "mr": "आज कुणालच्या गुडघ्याला लागलं होतं, पण त्याला शर्यतीत धावायचंच होतं. त्याचे प्रशिक्षक म्हणाले: आज विश्रांती घे, म्हणजे पुढच्या आठवड्यात तू जास्त वेगाने धावशील. कुणाल नाराज झाला, पण बाबांच्या भक्तांनी चांगल्या सल्ल्यावर कसा विश्वास ठेवला, हे त्याला आठवलं. त्याने विश्रांती घेतली, आणि पुढच्या आठवड्यात तो आजवरची सगळ्यात छान शर्यत धावला.",
+      "gu": "આજે કુણાલને ઘૂંટણમાં વાગ્યું હતું, પણ તેને દોડની સ્પર્ધામાં દોડવું જ હતું. તેના કોચે કહ્યું: આજે આરામ કર, તો આવતા અઠવાડિયે તું વધુ ઝડપથી દોડીશ. કુણાલ ઉદાસ થયો, પણ બાબાના ભક્તોએ સારી સલાહ પર કેવો વિશ્વાસ રાખ્યો હતો, તે તેને યાદ આવ્યું. તેણે આરામ કર્યો, અને આવતા અઠવાડિયે તે અત્યાર સુધીની સૌથી સરસ દોડ દોડ્યો.",
+      "ne": "आज कुणालको घुँडामा चोट लागेको थियो, तर ऊ दौडमा भाग लिन निकै चाहन्थ्यो। उसका प्रशिक्षकले भने: आज आराम गर, अनि अर्को हप्ता तिमी अझ छिटो दौडनेछौ। कुणाल उदास भयो, तर बाबाका भक्तहरूले असल सल्लाहमा कसरी भरोसा गरे भन्ने उसलाई याद आयो। उसले आराम गर्‍यो, र अर्को हप्ता आफ्नो जीवनकै उत्कृष्ट दौड दौडियो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba could see what was best for each devotee, even when it seemed strange at first. Those who trusted his advice were helped. Mulay Shastri learned that his own Guru and Baba were one.",
+    "mr": "सुरुवातीला विचित्र वाटलं तरी प्रत्येक भक्तासाठी काय चांगलं आहे हे बाबांना दिसत असे. ज्यांनी त्यांच्या सल्ल्यावर विश्वास ठेवला, त्यांना मदत झाली. आपले गुरू आणि बाबा एकच आहेत, हे मुळे शास्त्रींना कळलं.",
+    "gu": "શરૂઆતમાં વિચિત્ર લાગે તો પણ દરેક ભક્ત માટે શું સારું છે તે બાબા જોઈ શકતા. જેમણે તેમની સલાહ પર વિશ્વાસ રાખ્યો, તેમને મદદ મળી. પોતાના ગુરુ અને બાબા એક જ છે, એ મૂળે શાસ્ત્રીને સમજાયું.",
+    "ne": "सुरुमा अनौठो लागे पनि हरेक भक्तका लागि के राम्रो हो भनेर बाबाले देख्न सक्नुहुन्थ्यो। जसले उहाँको सल्लाहमा भरोसा गरे, उनीहरूलाई मदत भयो। आफ्ना गुरु र बाबा एउटै हुन् भनेर मुळे शास्त्रीले बुझे।"
+   },
+   "wonder": {
+    "en": "Who gives you good advice, and when did listening to them help you?",
+    "mr": "तुला चांगला सल्ला कोण देतं, आणि त्यांचं ऐकल्यामुळे तुला कधी मदत झाली?",
+    "gu": "તને સારી સલાહ કોણ આપે છે, અને તેમનું સાંભળવાથી તને ક્યારે મદદ મળી?",
+    "ne": "तिमीलाई असल सल्लाह कसले दिन्छ, र उनको कुरा सुन्दा तिमीलाई कहिले मदत भयो?"
+   }
   }
  ],
  "complete": false
