@@ -4301,6 +4301,200 @@
     "gu": "મિત્રો કે પરિવાર સાથે વહેંચીને ખાવા માટે તારી મનપસંદ વાનગી કઈ છે?",
     "ne": "साथी वा परिवारसँग बाँडेर खान तिम्रो मनपर्ने खाना कुन हो?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 37: The Meaning of Each Word",
+    "mr": "अध्याय ३७: प्रत्येक शब्दाचा अर्थ",
+    "gu": "અધ્યાય ૩૭: દરેક શબ્દનો અર્થ",
+    "ne": "अध्याय ३७: हरेक शब्दको अर्थ"
+   },
+   "pages": [
+    {
+     "img": "c37-p1.jpg",
+     "alt": "In the mosque, a man in a black cap gently presses Sai Baba's legs while murmuring, and Baba raises a finger with a playful smile as if asking him to speak up.",
+     "text": {
+      "en": "Nanasaheb Chandorkar had studied the Bhagavad Gita and was proud of how well he knew it. One day, while he gently pressed Baba's legs, he was quietly saying a verse to himself. Baba smiled and said: Say it aloud, and tell me what each word means.",
+      "mr": "नानासाहेब चांदोरकरांनी भगवद्गीतेचा अभ्यास केला होता, आणि आपल्याला ती चांगली येते याचा त्यांना अभिमान होता. एके दिवशी बाबांचे पाय दाबताना ते मनातल्या मनात एक श्लोक म्हणत होते. बाबा हसून म्हणाले: तो मोठ्याने म्हण, आणि प्रत्येक शब्दाचा अर्थ सांग.",
+      "gu": "નાનાસાહેબ ચાંદોરકરે ભગવદ્ ગીતાનો અભ્યાસ કર્યો હતો, અને પોતાને તે સારી રીતે આવડે છે તેનો તેમને ગર્વ હતો. એક દિવસ બાબાના પગ દબાવતાં તેઓ મનમાં ને મનમાં એક શ્લોક બોલતા હતા. બાબાએ હસીને કહ્યું: તે મોટેથી બોલ, અને દરેક શબ્દનો અર્થ કહે.",
+      "ne": "नानासाहेब चाँदोरकरले भगवद्गीता पढेका थिए, र आफूलाई राम्ररी आउँछ भन्ने गर्व थियो। एक दिन बाबाको खुट्टा थिच्दै गर्दा उनी मनमनै एउटा श्लोक भन्दै थिए। बाबाले मुस्कुराउँदै भन्नुभयो: त्यो ठूलो स्वरमा भन, र हरेक शब्दको अर्थ भन।"
+     }
+    },
+    {
+     "img": "c37-p2.jpg",
+     "alt": "In the mosque, Sai Baba explains kindly with an open hand, counting on his fingers, while the man in the black cap listens humbly with folded hands.",
+     "text": {
+      "en": "Nanasaheb gave a quick summary, but Baba asked him about each word, one by one, and Nanasaheb could not answer. Then Baba explained gently: Bowing to a teacher means giving your whole heart. Asking questions means truly wanting to learn, not trying to trick anyone. And serving means doing it with love, not grudgingly. Nanasaheb understood that real learning needs humility.",
+      "mr": "नानासाहेबांनी थोडक्यात अर्थ सांगितला, पण बाबांनी एकेका शब्दाबद्दल विचारलं, आणि नानासाहेबांना उत्तर देता आलं नाही. मग बाबांनी प्रेमाने समजावलं: गुरूला नमस्कार करणं म्हणजे आपलं संपूर्ण मन अर्पण करणं. प्रश्न विचारणं म्हणजे खरोखर शिकायची इच्छा असणं, कुणाला अडवायचा प्रयत्न नव्हे. आणि सेवा म्हणजे कुरकुर न करता प्रेमाने करणं. खऱ्या शिक्षणासाठी नम्रता लागते, हे नानासाहेबांना समजलं.",
+      "gu": "નાનાસાહેબે ટૂંકમાં અર્થ કહ્યો, પણ બાબાએ એક એક શબ્દ વિશે પૂછ્યું, અને નાનાસાહેબ જવાબ ન આપી શક્યા. પછી બાબાએ પ્રેમથી સમજાવ્યું: ગુરુને નમન કરવું એટલે પોતાનું આખું મન અર્પણ કરવું. પ્રશ્ન પૂછવો એટલે સાચે જ શીખવાની ઇચ્છા હોવી, કોઈને ફસાવવાનો પ્રયત્ન નહીં. અને સેવા એટલે કચવાટ વિના પ્રેમથી કરવી. સાચા શિક્ષણ માટે નમ્રતા જોઈએ, તે નાનાસાહેબ સમજી ગયા.",
+      "ne": "नानासाहेबले छोटकरीमा अर्थ भने, तर बाबाले एकएक शब्दबारे सोध्नुभयो, र नानासाहेब जवाफ दिन सकेनन्। अनि बाबाले मायाले बुझाउनुभयो: गुरुलाई नमन गर्नु भनेको आफ्नो पूरै मन अर्पण गर्नु हो। प्रश्न सोध्नु भनेको साँच्चै सिक्ने चाहना हुनु हो, कसैलाई फसाउने प्रयास होइन। र सेवा भनेको गुनासो नगरी मायाले गर्नु हो। साँचो सिकाइका लागि नम्रता चाहिन्छ भनेर नानासाहेबले बुझे।"
+     }
+    },
+    {
+     "img": "c37-p3.jpg",
+     "alt": "In a guest house room, Shama tearfully describes a dream to a wealthy man in a golden turban who nods excitedly, with a dream cloud of a stone building with a small temple tower above them.",
+     "text": {
+      "en": "Bapusaheb Booty, a rich man from Nagpur, wished to build a house in Shirdi. One night, he and Shama had the very same dream! In it, Baba told them: Build a house with a temple in it. Shama was so moved that he cried as he told it. Kakasaheb Dixit liked the plan, and Baba agreed at once.",
+      "mr": "नागपूरचे एक श्रीमंत गृहस्थ बापूसाहेब बुटी यांना शिर्डीत एक वाडा बांधायचा होता. एका रात्री त्यांना आणि शामांना अगदी एकसारखं स्वप्न पडलं! त्यात बाबा म्हणाले: आत मंदिर असलेला वाडा बांधा. शामा इतके भारावले की ते सांगताना रडू लागले. काकासाहेब दीक्षितांना योजना आवडली, आणि बाबांनी लगेच संमती दिली.",
+      "gu": "નાગપુરના એક શ્રીમંત સજ્જન બાપુસાહેબ બૂટીને શિરડીમાં એક વાડો બાંધવો હતો. એક રાતે તેમને અને શામાને બરાબર એકસરખું સપનું આવ્યું! તેમાં બાબાએ કહ્યું: અંદર મંદિર હોય એવો વાડો બાંધો. શામા એટલા ભાવવિભોર થયા કે તે કહેતાં રડી પડ્યા. કાકાસાહેબ દીક્ષિતને યોજના ગમી, અને બાબાએ તરત સંમતિ આપી.",
+      "ne": "नागपुरका एक धनी सज्जन बापुसाहेब बुटी शिरडीमा एउटा घर बनाउन चाहन्थे। एक रात उनी र शामाले ठ्याक्कै एउटै सपना देखे! त्यसमा बाबाले भन्नुभयो: भित्र मन्दिर भएको घर बनाऊ। शामा यति भावुक भए कि सुनाउँदा रोए। काकासाहेब दीक्षितलाई योजना मन पर्यो, र बाबाले तुरुन्तै स्वीकृति दिनुभयो।"
+     }
+    },
+    {
+     "img": "c37-p4.jpg",
+     "alt": "At a building site, Shama breaks a coconut to begin the work while workers carry stones, and Sai Baba walks past with his short stick, pointing and smiling with a suggestion.",
+     "text": {
+      "en": "Shama broke a coconut to begin the work, and the walls began to rise. Walking past each day, Baba would stop and suggest how to make it better. Bapusaheb planned a shrine for Lord Krishna with his flute in the middle, and Baba said: When it is finished, I will come and stay there. That building later became the Samadhi Mandir, Baba's resting place, which people visit from all over the world.",
+      "mr": "शामांनी नारळ फोडून कामाला सुरुवात केली, आणि भिंती उभ्या राहू लागल्या. रोज जाता-येता बाबा थांबून ते अधिक चांगलं कसं करावं ते सुचवत. बापूसाहेबांनी मध्यभागी बासरी वाजवणाऱ्या श्रीकृष्णाचं मंदिर करायचं ठरवलं, आणि बाबा म्हणाले: ते पूर्ण झालं की मी तिथे येऊन राहीन. पुढे तीच वास्तू समाधी मंदिर झाली, बाबांचं विश्रांतिस्थान, जिथे जगभरातून लोक येतात.",
+      "gu": "શામાએ નાળિયેર ફોડીને કામની શરૂઆત કરી, અને દીવાલો ઊભી થવા લાગી. રોજ આવતાં-જતાં બાબા ઊભા રહીને તેને વધુ સારું કેવી રીતે બનાવવું તે સૂચવતા. બાપુસાહેબે વચ્ચે વાંસળી વગાડતા શ્રીકૃષ્ણનું મંદિર બનાવવાનું નક્કી કર્યું, અને બાબાએ કહ્યું: તે પૂરું થશે ત્યારે હું ત્યાં આવીને રહીશ. પછી તે જ ઇમારત સમાધિ મંદિર બની, બાબાનું વિશ્રામસ્થાન, જ્યાં દુનિયાભરમાંથી લોકો આવે છે.",
+      "ne": "शामाले नरिवल फुटाएर काम सुरु गरे, र भित्ताहरू उठ्न थाले। हरेक दिन आउँदा-जाँदा बाबा रोकिएर त्यसलाई अझ राम्रो कसरी बनाउने भनेर सुझाव दिनुहुन्थ्यो। बापुसाहेबले बीचमा बाँसुरी बजाउने श्रीकृष्णको मन्दिर बनाउने योजना गरे, र बाबाले भन्नुभयो: यो सकिएपछि म त्यहाँ आएर बस्नेछु। पछि त्यही भवन समाधि मन्दिर बन्यो, बाबाको विश्रामस्थल, जहाँ संसारभरिबाट मानिस आउँछन्।"
+     }
+    },
+    {
+     "img": "c37-p5.jpg",
+     "alt": "Today: in a bright classroom, a girl with a short black bob in a yellow cardigan raises her hand with a curious face to ask her smiling teacher about a plant on the desk.",
+     "text": {
+      "en": "Today in class, Zara wanted to ask a question, but she worried her friends might think she did not know enough. Then she remembered: Baba said a good question is one asked because you truly want to learn. So she raised her hand and asked how plants drink water. Her teacher smiled: What a wonderful question!",
+      "mr": "आज वर्गात झाराला एक प्रश्न विचारायचा होता, पण आपल्याला पुरेसं येत नाही असं मित्रमैत्रिणींना वाटेल, अशी तिला भीती वाटत होती. मग तिला आठवलं: बाबा म्हणाले होते, खरंच शिकायची इच्छा असताना विचारलेला प्रश्न चांगला असतो. म्हणून तिने हात वर करून विचारलं की झाडं पाणी कसं पितात. शिक्षिका हसल्या: किती छान प्रश्न!",
+      "gu": "આજે વર્ગમાં ઝારાને એક પ્રશ્ન પૂછવો હતો, પણ મિત્રોને લાગશે કે તેને પૂરતું આવડતું નથી, એવો તેને ડર હતો. પછી તેને યાદ આવ્યું: બાબાએ કહ્યું હતું, સાચે જ શીખવાની ઇચ્છાથી પૂછેલો પ્રશ્ન સારો હોય છે. એટલે તેણે હાથ ઊંચો કરીને પૂછ્યું કે છોડ પાણી કેવી રીતે પીએ છે. શિક્ષિકા હસ્યાં: કેવો સરસ પ્રશ્ન!",
+      "ne": "आज कक्षामा जारा एउटा प्रश्न सोध्न चाहन्थी, तर साथीहरूले उसलाई धेरै आउँदैन भन्ठान्लान् भन्ने डर थियो। अनि उसलाई याद आयो: बाबाले भन्नुभएको थियो, साँच्चै सिक्ने चाहनाले सोधिएको प्रश्न राम्रो हुन्छ। त्यसैले उसले हात उठाई र बोटबिरुवाले पानी कसरी पिउँछन् भनेर सोधी। शिक्षिका मुस्कुराउनुभयो: कस्तो राम्रो प्रश्न!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba taught that learning is not about showing how much we know. We learn best with a humble heart, by asking sincere questions and by serving with love. He also blessed the building that later became the Samadhi Mandir.",
+    "mr": "आपल्याला किती येतं हे दाखवणं म्हणजे शिकणं नव्हे, असं बाबांनी शिकवलं. नम्र मनाने, प्रामाणिक प्रश्न विचारून आणि प्रेमाने सेवा करून आपण सर्वात चांगलं शिकतो. पुढे समाधी मंदिर झालेल्या वास्तूला त्यांनी आशीर्वादही दिला.",
+    "gu": "આપણને કેટલું આવડે છે તે બતાવવું એ શીખવું નથી, એવું બાબાએ શીખવ્યું. નમ્ર મનથી, સાચા પ્રશ્નો પૂછીને અને પ્રેમથી સેવા કરીને આપણે સૌથી સારું શીખીએ છીએ. પછી સમાધિ મંદિર બનેલી ઇમારતને તેમણે આશીર્વાદ પણ આપ્યા.",
+    "ne": "हामीलाई कति आउँछ भनेर देखाउनु सिक्नु होइन भनेर बाबाले सिकाउनुभयो। नम्र मनले, इमानदार प्रश्न सोधेर र मायाले सेवा गरेर हामी सबैभन्दा राम्रो सिक्छौँ। पछि समाधि मन्दिर बनेको भवनलाई उहाँले आशीर्वाद पनि दिनुभयो।"
+   },
+   "wonder": {
+    "en": "What is a question you have always wanted to ask?",
+    "mr": "तुला नेहमी विचारावासा वाटणारा एखादा प्रश्न कोणता?",
+    "gu": "તને હંમેશાં પૂછવાનું મન થતું હોય એવો કયો પ્રશ્ન છે?",
+    "ne": "तिमीले सधैँ सोध्न चाहेको कुनै प्रश्न के हो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 38: The Guest Who Came Unrecognised",
+    "mr": "अध्याय ३८: न ओळखलेला पाहुणा",
+    "gu": "અધ્યાય ૩૮: અજાણ્યા રૂપે આવેલા મહેમાન",
+    "ne": "अध्याय ३८: नचिनिएका पाहुना"
+   },
+   "pages": [
+    {
+     "img": "c38-p1.jpg",
+     "alt": "In an old office by the sea, an officer in a green turban writes a letter at his desk while his elderly mother stands beside him holding a small brass lamp.",
+     "text": {
+      "en": "Mr Deo was a government officer in Dahanu, a town by the sea. His mother had kept many religious vows, and to complete them he planned a big ceremony with a meal for many guests. He wrote a letter to Bapusaheb Jog in Shirdi: Please invite Baba to come.",
+      "mr": "देव साहेब समुद्रकाठच्या डहाणू गावात सरकारी अधिकारी होते. त्यांच्या आईने अनेक व्रतं केली होती, आणि त्यांचं उद्यापन करण्यासाठी त्यांनी अनेक पाहुण्यांना जेवण देणारा मोठा समारंभ ठरवला. त्यांनी शिर्डीत बापूसाहेब जोगांना पत्र लिहिलं: कृपया बाबांना यायचं आमंत्रण द्या.",
+      "gu": "દેવ સાહેબ દરિયાકિનારાના ડહાણુ ગામમાં સરકારી અધિકારી હતા. તેમનાં માતાએ ઘણાં વ્રત કર્યાં હતાં, અને તેમનું ઉદ્યાપન કરવા તેમણે ઘણા મહેમાનોને જમાડતો મોટો સમારંભ નક્કી કર્યો. તેમણે શિરડીમાં બાપુસાહેબ જોગને પત્ર લખ્યો: કૃપા કરીને બાબાને આવવાનું આમંત્રણ આપો.",
+      "ne": "देव साहेब समुद्रछेउको डहाणु सहरमा सरकारी अधिकारी थिए। उनकी आमाले धेरै व्रत लिएकी थिइन्, र ती पूरा गर्न उनले धेरै पाहुनालाई खुवाउने ठूलो समारोह गर्ने योजना बनाए। उनले शिरडीमा बापुसाहेब जोगलाई चिठी लेखे: कृपया बाबालाई आउन निम्तो दिनुहोस्।"
+     }
+    },
+    {
+     "img": "c38-p2.jpg",
+     "alt": "In the mosque, Sai Baba smiles and holds up three fingers as he speaks to a devotee in a turban who holds a folded letter.",
+     "text": {
+      "en": "When Jog read the letter to Baba, Baba said: I always remember the one who remembers me. Three of us will go. Mr Deo was very happy, but he also wondered: Baba hardly ever leaves Shirdi. Will he really come so far?",
+      "mr": "जोगांनी बाबांना पत्र वाचून दाखवलं, तेव्हा बाबा म्हणाले: जो माझी आठवण ठेवतो, त्याची मी नेहमी आठवण ठेवतो. आम्ही तिघे जाऊ. देव साहेबांना खूप आनंद झाला, पण त्यांच्या मनात प्रश्नही आला: बाबा क्वचितच शिर्डी सोडतात. ते खरंच इतक्या लांब येतील का?",
+      "gu": "જોગે બાબાને પત્ર વાંચી સંભળાવ્યો, ત્યારે બાબાએ કહ્યું: જે મને યાદ કરે છે, તેને હું હંમેશાં યાદ કરું છું. અમે ત્રણ જઈશું. દેવ સાહેબને ખૂબ આનંદ થયો, પણ તેમના મનમાં પ્રશ્ન પણ થયો: બાબા ભાગ્યે જ શિરડી છોડે છે. શું તેઓ ખરેખર આટલે દૂર આવશે?",
+      "ne": "जोगले बाबालाई चिठी पढेर सुनाउँदा बाबाले भन्नुभयो: जसले मलाई सम्झन्छ, म उसलाई सधैँ सम्झन्छु। हामी तीन जना जान्छौँ। देव साहेब निकै खुसी भए, तर उनको मनमा प्रश्न पनि उठ्यो: बाबा विरलै शिरडी छाड्नुहुन्छ। के उहाँ साँच्चै यति टाढा आउनुहुन्छ?"
+     }
+    },
+    {
+     "img": "c38-p3.jpg",
+     "alt": "On a small railway platform, a wandering monk in a saffron robe with a cloth bag listens calmly as the officer in a green turban politely asks him to come back later.",
+     "text": {
+      "en": "A little earlier, a wandering monk in saffron clothes had come to the railway station in Dahanu, collecting money to care for cows. Mr Deo was there. He said politely: Someone else is already collecting for a good cause. Please come back in a few months.",
+      "mr": "त्याच्या थोडं आधी, भगवी वस्त्रं घातलेला एक फिरता संन्यासी गायींच्या सेवेसाठी पैसे गोळा करत डहाणूच्या रेल्वे स्टेशनवर आला होता. देव साहेब तिथे होते. ते नम्रपणे म्हणाले: आधीच एका चांगल्या कामासाठी कुणीतरी पैसे गोळा करत आहे. कृपया काही महिन्यांनी या.",
+      "gu": "તેના થોડા સમય પહેલાં, ભગવાં વસ્ત્ર પહેરેલો એક ફરતો સંન્યાસી ગાયોની સેવા માટે પૈસા ભેગા કરતો ડહાણુના રેલવે સ્ટેશને આવ્યો હતો. દેવ સાહેબ ત્યાં હતા. તેમણે નમ્રતાથી કહ્યું: પહેલેથી જ એક સારા કામ માટે કોઈ પૈસા ભેગા કરે છે. કૃપા કરીને થોડા મહિના પછી આવજો.",
+      "ne": "त्यसको केही अघि, भगुवा वस्त्र लगाएका एक घुमन्ते संन्यासी गाईको सेवाका लागि पैसा उठाउँदै डहाणुको रेल स्टेसनमा आएका थिए। देव साहेब त्यहाँ थिए। उनले नम्र भएर भने: पहिल्यै एउटा राम्रो कामका लागि कसैले पैसा उठाइरहेको छ। कृपया केही महिनापछि आउनुहोस्।"
+     }
+    },
+    {
+     "img": "c38-p4.jpg",
+     "alt": "Outside a house, the monk in saffron steps down from a horse cart with two young boys, gesturing that they have come only to eat, while the officer in a green turban looks pleasantly surprised.",
+     "text": {
+      "en": "About a month later, on the morning of the ceremony, the same monk arrived in a horse cart with two boys. He smiled: We have not come for money. We have only come to eat. Mr Deo said kindly: You are welcome. Please come back at noon.",
+      "mr": "सुमारे महिन्याभराने, समारंभाच्या दिवशी सकाळी, तोच संन्यासी दोन मुलांसह टांग्यातून आला. तो हसून म्हणाला: आम्ही पैशांसाठी आलेलो नाही. आम्ही फक्त जेवायला आलो आहोत. देव साहेब प्रेमाने म्हणाले: तुमचं स्वागत आहे. कृपया दुपारी या.",
+      "gu": "લગભગ એક મહિના પછી, સમારંભના દિવસે સવારે, તે જ સંન્યાસી બે છોકરાઓ સાથે ટાંગામાં આવ્યા. તેમણે હસીને કહ્યું: અમે પૈસા માટે નથી આવ્યા. અમે ફક્ત જમવા આવ્યા છીએ. દેવ સાહેબે પ્રેમથી કહ્યું: તમારું સ્વાગત છે. કૃપા કરીને બપોરે આવજો.",
+      "ne": "करिब एक महिनापछि, समारोहको दिन बिहान, तिनै संन्यासी दुई केटासँग टाँगामा आए। उनले मुस्कुराउँदै भने: हामी पैसाका लागि आएका होइनौँ। हामी खाना खान मात्र आएका हौँ। देव साहेबले मायाले भने: स्वागत छ। कृपया दिउँसो आउनुहोस्।"
+     }
+    },
+    {
+     "img": "c38-p5.jpg",
+     "alt": "At noon in a courtyard, guests eat from banana leaves, and the monk in saffron sits happily eating with his two boys while the officer and his mother serve food.",
+     "text": {
+      "en": "Exactly at noon, the monk and the two boys came back. They sat with the other guests, ate the meal happily, and then quietly went on their way. Nobody thought anything special had happened.",
+      "mr": "बरोबर दुपारी तो संन्यासी आणि ती दोन मुलं परत आली. ते इतर पाहुण्यांसोबत बसले, आनंदाने जेवले, आणि मग शांतपणे निघून गेले. काही खास घडलं आहे, असं कुणालाच वाटलं नाही.",
+      "gu": "બરાબર બપોરે તે સંન્યાસી અને બે છોકરા પાછા આવ્યા. તેઓ બીજા મહેમાનો સાથે બેઠા, આનંદથી જમ્યા, અને પછી શાંતિથી ચાલ્યા ગયા. કંઈ ખાસ બન્યું છે, એવું કોઈને લાગ્યું નહીં.",
+      "ne": "ठ्याक्कै दिउँसो ती संन्यासी र दुई केटा फर्केर आए। उनीहरू अरू पाहुनासँग बसे, खुसीसाथ खाना खाए, र चुपचाप आफ्नो बाटो लागे। केही विशेष भयो भनेर कसैलाई लागेन।"
+     }
+    },
+    {
+     "img": "c38-p6.jpg",
+     "alt": "In a small room, the officer in a green turban holds an opened letter, tears of joy on his face and a hand on his heart, with a memory cloud of the smiling monk and two boys.",
+     "text": {
+      "en": "Later Mr Deo wrote sadly to Jog: Baba promised to come, but he did not. Baba's answer came back: I did come, with two others, and I ate at your table. But you did not recognise me! Mr Deo remembered the monk and the two boys, and tears of joy filled his eyes.",
+      "mr": "नंतर देव साहेबांनी जोगांना दुःखाने लिहिलं: बाबांनी यायचं वचन दिलं, पण ते आले नाहीत. बाबांचं उत्तर आलं: मी आलो होतो, आणखी दोघांसोबत, आणि तुझ्या पंगतीत जेवलोही. पण तू मला ओळखलं नाहीस! देव साहेबांना तो संन्यासी आणि ती दोन मुलं आठवली, आणि त्यांच्या डोळ्यांत आनंदाश्रू आले.",
+      "gu": "પછી દેવ સાહેબે જોગને દુઃખથી લખ્યું: બાબાએ આવવાનું વચન આપ્યું, પણ તેઓ આવ્યા નહીં. બાબાનો જવાબ આવ્યો: હું આવ્યો હતો, બીજા બે સાથે, અને તારી પંગતમાં જમ્યો પણ ખરો. પણ તેં મને ઓળખ્યો નહીં! દેવ સાહેબને તે સંન્યાસી અને બે છોકરા યાદ આવ્યા, અને તેમની આંખોમાં આનંદનાં આંસુ આવ્યાં.",
+      "ne": "पछि देव साहेबले जोगलाई दुःखी भएर लेखे: बाबाले आउने वाचा गर्नुभयो, तर आउनुभएन। बाबाको जवाफ आयो: म आएको थिएँ, अरू दुई जनासँग, र तिम्रो पङ्क्तिमा खाना पनि खाएँ। तर तिमीले मलाई चिनेनौ! देव साहेबलाई ती संन्यासी र दुई केटा याद आए, र उनका आँखामा खुसीका आँसु भरिए।"
+     }
+    },
+    {
+     "img": "c38-p7.jpg",
+     "alt": "Early morning in a Bandra home, Hemadpant excitedly tells his wife in a green sari that a guest will come for lunch, while she looks doubtful holding a bowl of rice.",
+     "text": {
+      "en": "In 1917, on the morning of Holi, Hemadpant had a dream. A monk, who was really Baba, told him: I will come to your house for lunch today. Hemadpant told his wife. She laughed: Baba will not leave Shirdi to eat our simple food! But Hemadpant said: Let us cook a little extra rice, just in case.",
+      "mr": "१९१७ मध्ये होळीच्या दिवशी सकाळी हेमाडपंतांना एक स्वप्न पडलं. एक संन्यासी, जे खरं तर बाबा होते, म्हणाले: आज मी तुझ्या घरी जेवायला येईन. हेमाडपंतांनी पत्नीला सांगितलं. ती हसली: आपलं साधं जेवण जेवायला बाबा शिर्डी सोडून येणार नाहीत! पण हेमाडपंत म्हणाले: तरीही थोडा जास्त भात करूया.",
+      "gu": "૧૯૧૭માં હોળીના દિવસે સવારે હેમાડપંતને એક સપનું આવ્યું. એક સંન્યાસી, જે ખરેખર બાબા હતા, તેમણે કહ્યું: આજે હું તારા ઘરે જમવા આવીશ. હેમાડપંતે પત્નીને કહ્યું. તે હસી: આપણું સાદું ભોજન જમવા બાબા શિરડી છોડીને નહીં આવે! પણ હેમાડપંતે કહ્યું: તોય થોડા વધુ ભાત બનાવીએ.",
+      "ne": "सन् १९१७ मा होलीको दिन बिहान हेमाडपन्तले एउटा सपना देखे। एक संन्यासी, जो वास्तवमा बाबा हुनुहुन्थ्यो, भन्नुभयो: आज म तिम्रो घरमा खाना खान आउँछु। हेमाडपन्तले श्रीमतीलाई भने। उनी हाँसिन्: हाम्रो साधारण खाना खान बाबा शिरडी छाडेर आउनुहुन्न! तर हेमाडपन्तले भने: जे होस्, अलिकति धेरै भात पकाऔँ।"
+     }
+    },
+    {
+     "img": "c38-p8.jpg",
+     "alt": "At Holi noon in a Bandra home, the family sits on low seats with leaf plates around a colourful rangoli, with a decorated empty seat in the middle for a special guest, everyone glancing at the door.",
+     "text": {
+      "en": "At noon everything was ready: a bright rangoli on the floor, the food served, and one special seat in the middle kept for the guest. The family waited and waited, but nobody came. At last they closed the door and were about to begin eating.",
+      "mr": "दुपारी सगळं तयार होतं: जमिनीवर सुंदर रांगोळी, वाढलेलं जेवण, आणि पाहुण्यासाठी मध्यभागी ठेवलेलं एक खास आसन. कुटुंबाने खूप वाट पाहिली, पण कुणीच आलं नाही. शेवटी त्यांनी दार लावलं आणि ते जेवायला सुरुवात करणार होते.",
+      "gu": "બપોરે બધું તૈયાર હતું: જમીન પર સુંદર રંગોળી, પીરસેલું ભોજન, અને મહેમાન માટે વચ્ચે રાખેલું એક ખાસ આસન. પરિવારે ઘણી રાહ જોઈ, પણ કોઈ ન આવ્યું. છેવટે તેમણે બારણું બંધ કર્યું અને જમવાનું શરૂ કરવાના હતા.",
+      "ne": "दिउँसो सबै तयार थियो: भुइँमा सुन्दर रङ्गोली, पस्किएको खाना, र पाहुनाका लागि बीचमा राखिएको एउटा विशेष आसन। परिवारले धेरै पर्खियो, तर कोही आएन। अन्त्यमा उनीहरूले ढोका लगाए र खान सुरु गर्न लागेका थिए।"
+     }
+    },
+    {
+     "img": "c38-p9.jpg",
+     "alt": "At the open door, two visitors in caps hand over a package, and Hemadpant lifts out a large framed painting of Sai Baba and bows before it with tears of joy while his family watches.",
+     "text": {
+      "en": "Just then, there were footsteps and a knock! Two men, Ali Mahomed and Moulana Ismu, stood at the door with a package. Inside was a big, beautiful picture of Sai Baba. Hemadpant bowed before it with tears of joy. They placed the picture on the special seat, offered the food, and the whole family ate together. Baba had come to lunch after all!",
+      "mr": "तेवढ्यात पावलं वाजली आणि दार ठोठावलं गेलं! अली महंमद आणि मौलाना इस्मू हे दोघे एक पुडकं घेऊन दारात उभे होते. आत साईबाबांचं एक मोठं, सुंदर चित्र होतं. हेमाडपंतांनी आनंदाश्रूंनी त्याला नमस्कार केला. त्यांनी ते चित्र खास आसनावर ठेवलं, नैवेद्य दाखवला, आणि सगळं कुटुंब एकत्र जेवलं. शेवटी बाबा जेवायला आलेच!",
+      "gu": "એટલામાં પગલાં સંભળાયાં અને બારણું ખખડ્યું! અલી મહંમદ અને મૌલાના ઇસ્મુ નામના બે જણ એક પડીકું લઈને બારણે ઊભા હતા. અંદર સાંઈબાબાનું એક મોટું, સુંદર ચિત્ર હતું. હેમાડપંતે આનંદનાં આંસુ સાથે તેને નમન કર્યું. તેમણે ચિત્રને ખાસ આસન પર મૂક્યું, પ્રસાદ ધર્યો, અને આખો પરિવાર સાથે જમ્યો. છેવટે બાબા જમવા આવ્યા જ!",
+      "ne": "त्यही बेला पाइलाको आवाज आयो र ढोका ढकढक भयो! अली महम्मद र मौलाना इस्मु नामका दुई जना एउटा पोको लिएर ढोकामा उभिएका थिए। भित्र साईंबाबाको एउटा ठूलो, सुन्दर चित्र थियो। हेमाडपन्तले खुसीका आँसुसहित त्यसलाई ढोगे। उनीहरूले चित्रलाई विशेष आसनमा राखे, नैवेद्य चढाए, र पूरै परिवारले सँगै खाना खायो। अन्ततः बाबा खाना खान आउनुभयो!"
+     }
+    },
+    {
+     "img": "c38-p10.jpg",
+     "alt": "Today: at dinner time, a curly-haired girl with a red ribbon opens the door with a big smile to a new neighbour holding a plant, pointing to an extra plate on the table, while her father smiles.",
+     "text": {
+      "en": "Today at dinner, Reva set one extra plate on the table, just like Hemadpant's family kept a seat for a guest. Her father asked: Who is that for? Just then the doorbell rang. It was their new neighbour, bringing a little plant as a hello. Reva beamed: Come in, we have a place for you!",
+      "mr": "आज जेवताना रेवाने टेबलावर एक जास्तीचं ताट ठेवलं, अगदी हेमाडपंतांच्या कुटुंबाने पाहुण्यासाठी आसन ठेवलं होतं तसंच. पप्पांनी विचारलं: ते कुणासाठी? तेवढ्यात दाराची बेल वाजली. नवीन शेजारीण ओळख करून घ्यायला एक छोटं रोप घेऊन आली होती. रेवा आनंदाने म्हणाली: या ना, तुमच्यासाठी जागा आहे!",
+      "gu": "આજે જમતી વખતે રેવાએ ટેબલ પર એક વધારાની થાળી મૂકી, બરાબર હેમાડપંતના પરિવારે મહેમાન માટે આસન રાખ્યું હતું તેમ. પપ્પાએ પૂછ્યું: તે કોના માટે? એટલામાં બારણાની ઘંટડી વાગી. નવાં પાડોશી ઓળખાણ કરવા એક નાનો છોડ લઈને આવ્યાં હતાં. રેવાએ ખુશ થઈને કહ્યું: આવો ને, તમારા માટે જગ્યા છે!",
+      "ne": "आज खाना खाँदा रेवाले टेबलमा एउटा थप थाल राखी, ठ्याक्कै हेमाडपन्तको परिवारले पाहुनाका लागि आसन राखेझैँ। बुबाले सोध्नुभयो: त्यो कसका लागि? त्यही बेला ढोकाको घण्टी बज्यो। नयाँ छिमेकी चिनजान गर्न सानो बिरुवा लिएर आएकी थिइन्। रेवाले खुसी हुँदै भनी: भित्र आउनुहोस्, तपाईंका लागि ठाउँ छ!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba kept his promises, even when people did not recognise him. Devotees believe he can come in any form: a wandering monk, a stranger, even a picture. So it is good to welcome every guest with kindness, because we never know who has come to our door.",
+    "mr": "लोकांनी ओळखलं नाही तरीही बाबांनी आपली वचनं पाळली. ते कोणत्याही रूपात येऊ शकतात, फिरत्या संन्याशाच्या, अनोळखी माणसाच्या, अगदी चित्राच्याही, असा भक्तांचा विश्वास आहे. म्हणून प्रत्येक पाहुण्याचं प्रेमाने स्वागत करावं, कारण आपल्या दारी कोण आलं आहे, हे आपल्याला कधीच कळत नाही.",
+    "gu": "લોકોએ ઓળખ્યા નહીં તોય બાબાએ પોતાનાં વચન પાળ્યાં. તેઓ કોઈ પણ રૂપે આવી શકે, ફરતા સંન્યાસી, અજાણ્યા માણસ, અરે ચિત્ર રૂપે પણ, એવો ભક્તોનો વિશ્વાસ છે. એટલે દરેક મહેમાનનું પ્રેમથી સ્વાગત કરવું સારું, કારણ કે આપણા બારણે કોણ આવ્યું છે, તે આપણને ક્યારેય ખબર નથી હોતી.",
+    "ne": "मानिसहरूले नचिने पनि बाबाले आफ्ना वाचा पूरा गर्नुभयो। उहाँ जुनसुकै रूपमा आउन सक्नुहुन्छ, घुमन्ते संन्यासी, अपरिचित मानिस, चित्र पनि, भन्ने भक्तहरूको विश्वास छ। त्यसैले हरेक पाहुनालाई मायाले स्वागत गर्नु राम्रो, किनकि हाम्रो ढोकामा को आएको छ, हामीलाई कहिल्यै थाहा हुँदैन।"
+   },
+   "wonder": {
+    "en": "How can you make a guest at your home feel welcome?",
+    "mr": "तुझ्या घरी आलेल्या पाहुण्याला आपलेपणा वाटावा म्हणून तू काय करू शकतोस किंवा शकतेस?",
+    "gu": "તારા ઘરે આવેલા મહેમાનને પોતીકાપણું લાગે, તે માટે તું શું કરી શકે?",
+    "ne": "तिम्रो घरमा आएका पाहुनालाई स्वागत भएको महसुस गराउन तिमी के गर्न सक्छौ?"
+   }
   }
  ],
  "complete": false
