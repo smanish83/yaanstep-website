@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.125.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 29 and 30 (peace near Baba; the kind trader's bread)
 - **0.124.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 27 and 28 (trust, not the stars; the promise kept)
 - **0.123.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 25 and 26 (gifts from Baba's hands; sparrows on a golden thread)
 - **0.122.0** (21 Dec 2026): New "Places" tab: what a Hindu temple, church, mosque, gurdwara, Buddhist temple and stupa, Jain derasar, synagogue, Parsi fire temple and Baha'i House of Worship look like outside and inside, what people do there, and how to be a respectful visitor, with a picture of each, in all four languages. The faith filter in Settings also works on this tab.

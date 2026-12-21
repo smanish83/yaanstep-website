@@ -3325,6 +3325,250 @@
     "gu": "તેં આપેલું એવું કોઈ વચન છે, જે તારે હજી પાળવું છે?",
     "ne": "तिमीले गरेको यस्तो कुनै वाचा छ, जुन तिमी अझै पूरा गर्न चाहन्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 29: Peace Near Baba",
+    "mr": "अध्याय २९: बाबांजवळची शांती",
+    "gu": "અધ્યાય ૨૯: બાબા પાસેની શાંતિ",
+    "ne": "अध्याय २९: बाबानजिकको शान्ति"
+   },
+   "pages": [
+    {
+     "img": "c29-p1.jpg",
+     "alt": "A young monk in a saffron robe sits on a village step listening to an older monk who points toward snowy mountains shown in a dream cloud.",
+     "text": {
+      "en": "This chapter tells of some devotees who spent their last days near Baba, and found peace. The first was Vijayanand, a young monk from Madras. He was on his way to a holy lake high in the Himalaya, and stopped in Shirdi. Another monk told him the road was long, snowy and very hard, so he gave up the journey.",
+      "mr": "हा अध्याय अशा काही भक्तांचा आहे, ज्यांनी आपले शेवटचे दिवस बाबांजवळ घालवले आणि त्यांना शांती मिळाली. पहिले होते विजयानंद, मद्रासचे एक तरुण संन्यासी. ते हिमालयातल्या एका पवित्र सरोवराकडे निघाले होते, आणि वाटेत शिर्डीत थांबले. दुसऱ्या एका संन्याशाने सांगितलं की वाट लांब, बर्फाळ आणि खूप कठीण आहे, म्हणून त्यांनी तो प्रवास सोडून दिला.",
+      "gu": "આ અધ્યાય એવા કેટલાક ભક્તોનો છે, જેમણે પોતાના છેલ્લા દિવસો બાબા પાસે વિતાવ્યા અને તેમને શાંતિ મળી. પહેલા હતા વિજયાનંદ, મદ્રાસના એક યુવાન સંન્યાસી. તેઓ હિમાલયના એક પવિત્ર સરોવર તરફ જતા હતા, અને રસ્તામાં શિરડીમાં રોકાયા. બીજા એક સંન્યાસીએ કહ્યું કે રસ્તો લાંબો, બરફીલો અને ખૂબ અઘરો છે, એટલે તેમણે એ યાત્રા છોડી દીધી.",
+      "ne": "यो अध्याय त्यस्ता केही भक्तहरूको हो, जसले आफ्ना अन्तिम दिन बाबानजिक बिताए र शान्ति पाए। पहिलो थिए विजयानन्द, मद्रासका एक युवा संन्यासी। उनी हिमालयको एउटा पवित्र तालतिर जाँदै थिए, र बाटोमा शिरडीमा रोकिए। अर्का एक संन्यासीले बाटो लामो, हिउँले ढाकिएको र निकै कठिन छ भने, त्यसैले उनले त्यो यात्रा छाडिदिए।"
+     }
+    },
+    {
+     "img": "c29-p2.jpg",
+     "alt": "Sai Baba sits by the sacred fire and speaks kindly to the young monk, who kneels holding a letter; Baba points to a wrapped holy book.",
+     "text": {
+      "en": "Soon a letter came saying his mother was very ill, and he asked Baba if he could go home. Baba said gently: A monk in a saffron robe must learn to let go of worry. Stay here and read the holy Bhagwat three times, a week for each reading.",
+      "mr": "लवकरच त्यांची आई खूप आजारी आहे असं पत्र आलं, आणि त्यांनी बाबांना घरी जाण्याची परवानगी मागितली. बाबा प्रेमाने म्हणाले: भगवी वस्त्रं घातलेल्या संन्याशाने काळजी सोडायला शिकलं पाहिजे. इथेच राहा आणि पवित्र भागवत तीन वेळा वाच, प्रत्येक वाचन एका आठवड्यात.",
+      "gu": "થોડા સમયમાં તેમની માતા ખૂબ બીમાર છે એવો પત્ર આવ્યો, અને તેમણે બાબા પાસે ઘરે જવાની રજા માગી. બાબાએ પ્રેમથી કહ્યું: ભગવાં વસ્ત્ર પહેરનાર સંન્યાસીએ ચિંતા છોડતાં શીખવું જોઈએ. અહીં જ રહે અને પવિત્ર ભાગવત ત્રણ વાર વાંચ, દરેક વાંચન એક અઠવાડિયામાં.",
+      "ne": "चाँडै उनकी आमा निकै बिरामी हुनुहुन्छ भन्ने चिठी आयो, र उनले बाबासँग घर जान अनुमति मागे। बाबाले मायाले भन्नुभयो: भगुवा वस्त्र लगाउने संन्यासीले चिन्ता छोड्न सिक्नुपर्छ। यहीँ बस र पवित्र भागवत तीन पटक पढ, हरेक पाठ एक हप्तामा।"
+     }
+    },
+    {
+     "img": "c29-p3.jpg",
+     "alt": "In a peaceful garden with flowers, a well and butterflies, the young monk reads a big holy book under a tree with a calm smile.",
+     "text": {
+      "en": "Vijayanand sat in the quiet Lendi garden and read with all his heart. He finished two readings and felt deeply calm. Soon after, his life came to a peaceful end while he rested near Baba, and Baba made sure he was laid to rest with love and proper care.",
+      "mr": "विजयानंद शांत लेंडी बागेत बसून मनापासून वाचत राहिले. त्यांनी दोन वाचनं पूर्ण केली आणि त्यांना खूप शांत वाटलं. त्यानंतर लवकरच बाबांजवळ विश्रांती घेत असताना त्यांचं आयुष्य शांतपणे संपलं, आणि बाबांनी प्रेमाने व योग्य रीतीने त्यांचे अंत्यसंस्कार होतील याची काळजी घेतली.",
+      "gu": "વિજયાનંદ શાંત લેંડી બાગમાં બેસીને દિલથી વાંચતા રહ્યા. તેમણે બે વાંચન પૂરાં કર્યાં અને તેમને ઊંડી શાંતિ લાગી. ત્યાર પછી થોડા સમયમાં બાબા પાસે આરામ કરતાં તેમનું જીવન શાંતિથી પૂરું થયું, અને બાબાએ પ્રેમથી અને યોગ્ય રીતે તેમની અંતિમ વિધિ થાય તેની કાળજી લીધી.",
+      "ne": "विजयानन्द शान्त लेन्डी बगैँचामा बसेर मन लगाएर पढिरहे। उनले दुई पाठ पूरा गरे र उनलाई गहिरो शान्ति महसुस भयो। त्यसको केही समयपछि बाबानजिक आराम गर्दै गर्दा उनको जीवन शान्तिपूर्वक पूरा भयो, र बाबाले मायाले र राम्ररी उनको अन्तिम संस्कार होस् भनेर ख्याल गर्नुभयो।"
+     }
+    },
+    {
+     "img": "c29-p4.jpg",
+     "alt": "Sai Baba places silver coins in the hands of a man in a green turban with a black moustache and points toward a far rocky hill.",
+     "text": {
+      "en": "Balaram Mankar came to Shirdi after his wife passed away, leaving his home in his son's care. Baba gave him twelve rupees and sent him to Macchindragad, a quiet hill fort, to sit and pray three times every day. Mankar did not want to go far from Baba, but he went.",
+      "mr": "पत्नीच्या निधनानंतर बलराम मानकर घराची जबाबदारी मुलावर सोपवून शिर्डीला आले. बाबांनी त्यांना बारा रुपये दिले आणि मच्छिंद्रगड या शांत डोंगरी किल्ल्यावर जाऊन रोज तीन वेळा ध्यान करायला पाठवलं. मानकरांना बाबांपासून दूर जायचं नव्हतं, पण ते गेले.",
+      "gu": "પત્નીના અવસાન પછી બલરામ માનકર ઘરની જવાબદારી દીકરાને સોંપીને શિરડી આવ્યા. બાબાએ તેમને બાર રૂપિયા આપ્યા અને મચ્છિંદ્રગઢ નામના શાંત ડુંગરી કિલ્લે જઈને રોજ ત્રણ વાર ધ્યાન કરવા મોકલ્યા. માનકરને બાબાથી દૂર જવું નહોતું, પણ તેઓ ગયા.",
+      "ne": "पत्नीको देहान्तपछि बलराम मानकर घरको जिम्मा छोरालाई सुम्पेर शिरडी आए। बाबाले उनलाई बाह्र रुपियाँ दिनुभयो र मच्छिन्द्रगढ नामको शान्त पहाडी किल्लामा गएर हरेक दिन तीन पटक ध्यान गर्न पठाउनुभयो। मानकरलाई बाबाबाट टाढा जान मन थिएन, तर उनी गए।"
+     }
+    },
+    {
+     "img": "c29-p5.jpg",
+     "alt": "On a hill fort at sunrise, the man in a green turban meditates and opens his eyes in wonder as Sai Baba appears in a soft golden glow, blessing him.",
+     "text": {
+      "en": "One day, as Mankar sat in meditation on the hill, Baba appeared before him! Baba smiled and said: Did you think I live only in Shirdi, in one small body? I am here with you too. Mankar's heart filled with joy.",
+      "mr": "एके दिवशी मानकर डोंगरावर ध्यानात बसले असताना बाबा त्यांच्या समोर प्रकट झाले! बाबा हसून म्हणाले: मी फक्त शिर्डीत, एका छोट्या शरीरात राहतो असं तुला वाटलं का? मी इथेही तुझ्यासोबत आहे. मानकरांचं मन आनंदाने भरून गेलं.",
+      "gu": "એક દિવસ માનકર ડુંગર પર ધ્યાનમાં બેઠા હતા ત્યારે બાબા તેમની સામે પ્રગટ થયા! બાબાએ હસીને કહ્યું: તને લાગ્યું કે હું ફક્ત શિરડીમાં, એક નાના શરીરમાં રહું છું? હું અહીં પણ તારી સાથે છું. માનકરનું મન આનંદથી ભરાઈ ગયું.",
+      "ne": "एक दिन मानकर पहाडमा ध्यानमा बसिरहँदा बाबा उनको अगाडि प्रकट हुनुभयो! बाबाले मुस्कुराउँदै भन्नुभयो: म शिरडीमा मात्र, एउटा सानो शरीरमा बस्छु भन्ठान्यौ? म यहाँ पनि तिमीसँगै छु। मानकरको मन खुसीले भरियो।"
+     }
+    },
+    {
+     "img": "c29-p6.jpg",
+     "alt": "At an old railway booking office, a humble villager with a blanket hands a ticket to the man in a green turban, who looks surprised.",
+     "text": {
+      "en": "On his way home, at the crowded Poona station, a poor villager with a blanket handed Mankar a ticket he did not need, and then disappeared into the crowd. Mankar felt it was Baba again! He visited his family, came back to Shirdi, and spent his last peaceful days at Baba's feet.",
+      "mr": "घरी जाताना पुण्याच्या गर्दीच्या स्टेशनवर घोंगडी घेतलेल्या एका गरीब गावकऱ्याने मानकरांना आपलं नको असलेलं तिकीट दिलं, आणि तो गर्दीत दिसेनासा झाला. हे पुन्हा बाबाच होते, असं मानकरांना वाटलं! ते कुटुंबाला भेटले, शिर्डीला परत आले, आणि आपले शेवटचे शांत दिवस बाबांच्या चरणांशी घालवले.",
+      "gu": "ઘરે જતાં પૂનાના ભીડવાળા સ્ટેશને ધાબળો ઓઢેલા એક ગરીબ ગામવાસીએ માનકરને પોતાની ન જોઈતી ટિકિટ આપી, અને તે ભીડમાં ગાયબ થઈ ગયો. આ ફરી બાબા જ હતા, એવું માનકરને લાગ્યું! તેઓ પરિવારને મળ્યા, શિરડી પાછા આવ્યા, અને પોતાના છેલ્લા શાંત દિવસો બાબાના ચરણોમાં વિતાવ્યા.",
+      "ne": "घर जाँदा पुनाको भीडभाड भएको स्टेसनमा कम्बल ओढेका एक गरिब गाउँलेले मानकरलाई आफूलाई नचाहिने टिकट दिए, र भीडमा हराए। यो फेरि बाबा नै हुनुहुन्थ्यो जस्तो मानकरलाई लाग्यो! उनले परिवारलाई भेटे, शिरडी फर्किए, र आफ्ना अन्तिम शान्त दिन बाबाका चरणमा बिताए।"
+     }
+    },
+    {
+     "img": "c29-p7.jpg",
+     "alt": "On a veranda, a judge in a blue turban stares in surprise at a big basket of oranges while a cook stands behind and Chandorkar smiles.",
+     "text": {
+      "en": "Tatyasaheb Noolkar was a judge who did not believe in saints. He told his friend Nanasaheb Chandorkar: I will go to Shirdi only if I get a good cook and some sweet Nagpur oranges. Soon a cook came asking for work, and a parcel of one hundred oranges arrived from someone unknown! Tatyasaheb went, came to love Baba, and stayed near him until his last day.",
+      "mr": "तात्यासाहेब नूलकर हे न्यायाधीश होते, ज्यांचा संतांवर विश्वास नव्हता. ते आपल्या मित्राला, नानासाहेब चांदोरकरांना म्हणाले: चांगला स्वयंपाकी आणि गोड नागपुरी संत्री मिळाली तरच मी शिर्डीला जाईन. लवकरच एक स्वयंपाकी कामासाठी आला, आणि कुणा अनोळखी माणसाकडून शंभर संत्र्यांचं पार्सल आलं! तात्यासाहेब गेले, त्यांना बाबांविषयी प्रेम वाटू लागलं, आणि ते शेवटच्या दिवसापर्यंत बाबांजवळ राहिले.",
+      "gu": "તાત્યાસાહેબ નૂલકર એક ન્યાયાધીશ હતા, જેમને સંતોમાં વિશ્વાસ નહોતો. તેમણે પોતાના મિત્ર નાનાસાહેબ ચાંદોરકરને કહ્યું: સારો રસોઇયો અને મીઠાં નાગપુરી સંતરાં મળે તો જ હું શિરડી જઈશ. થોડા સમયમાં એક રસોઇયો કામ માગવા આવ્યો, અને કોઈ અજાણ્યા પાસેથી સો સંતરાંનું પાર્સલ આવ્યું! તાત્યાસાહેબ ગયા, તેમને બાબા પ્રત્યે પ્રેમ જાગ્યો, અને તેઓ છેલ્લા દિવસ સુધી બાબા પાસે રહ્યા.",
+      "ne": "तात्यासाहेब नूलकर एक न्यायाधीश थिए, जसलाई सन्तमा विश्वास थिएन। उनले आफ्ना साथी नानासाहेब चाँदोरकरलाई भने: राम्रो भान्से र गुलिया नागपुरे सुन्तला पाएँ भने मात्र म शिरडी जान्छु। चाँडै एक भान्से काम माग्न आए, र कसैले नचिनेको मानिसबाट सय सुन्तलाको पार्सल आयो! तात्यासाहेब गए, उनलाई बाबाप्रति माया जाग्यो, र उनी अन्तिम दिनसम्म बाबानजिकै बसे।"
+     }
+    },
+    {
+     "img": "c29-p8.jpg",
+     "alt": "Sai Baba walks down a village lane scattering marigold and jasmine petals from a basket, his face loving and sad, while villagers follow quietly holding flowers.",
+     "text": {
+      "en": "Do you remember Megha, who loved Lord Shiva so much? When Megha passed away in 1912, the whole village walked together to say goodbye. Baba walked with them, scattering flowers, and he cried for his friend just like a member of his family. Even Baba let himself feel sad when he missed someone he loved.",
+      "mr": "भगवान शंकरावर खूप प्रेम करणारे मेघा आठवतात का? १९१२ मध्ये मेघांचं निधन झालं, तेव्हा सगळा गाव त्यांना निरोप द्यायला एकत्र चालला. बाबाही त्यांच्यासोबत फुलं उधळत चालले, आणि घरातल्याच माणसासारखे आपल्या मित्रासाठी रडले. आवडत्या माणसाची आठवण आली की बाबांनीही स्वतःला दुःख वाटू दिलं.",
+      "gu": "ભગવાન શિવને ખૂબ પ્રેમ કરનાર મેઘા યાદ છે? ૧૯૧૨માં મેઘાનું અવસાન થયું, ત્યારે આખું ગામ તેમને વિદાય આપવા સાથે ચાલ્યું. બાબા પણ ફૂલો વેરતાં તેમની સાથે ચાલ્યા, અને ઘરના જ સભ્યની જેમ પોતાના મિત્ર માટે રડ્યા. પ્રિય વ્યક્તિની યાદ આવી ત્યારે બાબાએ પણ પોતાને દુઃખ અનુભવવા દીધું.",
+      "ne": "भगवान् शिवलाई धेरै माया गर्ने मेघा याद छ? सन् १९१२ मा मेघाको देहान्त हुँदा पूरै गाउँ उनलाई बिदाइ गर्न सँगै हिँड्यो। बाबा पनि फूल छर्दै उनीहरूसँगै हिँड्नुभयो, र परिवारकै सदस्यजस्तै आफ्ना साथीका लागि रुनुभयो। प्रिय मानिसको सम्झनामा बाबाले पनि आफूलाई दुःखी हुन दिनुभयो।"
+     }
+    },
+    {
+     "img": "c29-p9.jpg",
+     "alt": "A tired, calm tiger lies peacefully on the mosque steps looking up lovingly at Sai Baba, while three keepers in green stand with folded hands.",
+     "text": {
+      "en": "One day, three wandering men brought a very sick tiger to the mosque on a cart. They had tried every cure, but nothing helped. At the steps, the tiger grew calm. It looked at Baba lovingly, gently moved its tail three times, and then its life came to a peaceful end. The men felt their tiger had found peace at a holy man's feet.",
+      "mr": "एके दिवशी तीन फिरस्ते एका खूप आजारी वाघाला गाडीतून मशिदीत घेऊन आले. त्यांनी सगळे उपाय करून पाहिले होते, पण काहीच उपयोग झाला नव्हता. पायऱ्यांजवळ वाघ शांत झाला. त्याने बाबांकडे प्रेमाने पाहिलं, हळूच तीन वेळा शेपटी हलवली, आणि मग त्याचं आयुष्य शांतपणे संपलं. आपल्या वाघाला संताच्या चरणांशी शांती मिळाली, असं त्या माणसांना वाटलं.",
+      "gu": "એક દિવસ ત્રણ ફરતા માણસો એક ખૂબ બીમાર વાઘને ગાડામાં મસ્જિદે લાવ્યા. તેમણે બધા ઉપાય કરી જોયા હતા, પણ કંઈ કામ ન આવ્યું. પગથિયાં પાસે વાઘ શાંત થઈ ગયો. તેણે બાબા તરફ પ્રેમથી જોયું, ધીમેથી ત્રણ વાર પૂંછડી હલાવી, અને પછી તેનું જીવન શાંતિથી પૂરું થયું. પોતાના વાઘને સંતના ચરણોમાં શાંતિ મળી, એવું તે માણસોને લાગ્યું.",
+      "ne": "एक दिन तीन घुमन्ते मानिसले एउटा निकै बिरामी बाघलाई गाडामा मस्जिद ल्याए। उनीहरूले सबै उपाय गरिसकेका थिए, तर केही काम लागेन। खुड्किलानजिक बाघ शान्त भयो। उसले बाबातिर मायाले हेर्‍यो, बिस्तारै तीन पटक पुच्छर हल्लायो, र त्यसपछि उसको जीवन शान्तिपूर्वक पूरा भयो। आफ्नो बाघले सन्तको चरणमा शान्ति पायो भन्ने ती मानिसलाई लाग्यो।"
+     }
+    },
+    {
+     "img": "c29-p10.jpg",
+     "alt": "Today: among moving boxes, a girl with a short bob in a teal kurta hugs her best friend goodbye with a few tears and a brave smile, while her mother comforts her.",
+     "text": {
+      "en": "Today, Noor's best friend was moving to another city. Noor felt like crying but tried to hide it. Her mother hugged her and said: Even Baba cried when he missed his friend. It is okay to feel sad. Noor let the tears come, gave her friend a big hug, and they promised to write to each other every week.",
+      "mr": "आज नूरची सर्वात जवळची मैत्रीण दुसऱ्या शहरात राहायला जात होती. नूरला रडू येत होतं, पण ती ते लपवायचा प्रयत्न करत होती. आईने तिला जवळ घेतलं आणि म्हणाली: मित्राची आठवण आली तेव्हा बाबाही रडले होते. दुःख वाटणं ठीक आहे. नूरने अश्रूंना वाट करून दिली, मैत्रिणीला घट्ट मिठी मारली, आणि दोघींनी दर आठवड्याला एकमेकींना पत्र लिहायचं वचन दिलं.",
+      "gu": "આજે નૂરની સૌથી નજીકની બહેનપણી બીજા શહેરમાં રહેવા જતી હતી. નૂરને રડવું આવતું હતું, પણ તે છુપાવવાનો પ્રયત્ન કરતી હતી. માએ તેને ભેટીને કહ્યું: મિત્રની યાદ આવી ત્યારે બાબા પણ રડ્યા હતા. દુઃખ થાય એ બરાબર છે. નૂરે આંસુ આવવા દીધાં, બહેનપણીને જોરથી ભેટી, અને બંનેએ દર અઠવાડિયે એકબીજાને પત્ર લખવાનું વચન આપ્યું.",
+      "ne": "आज नूरकी सबैभन्दा मिल्ने साथी अर्को सहरमा सर्दै थिई। नूरलाई रुन मन लागेको थियो, तर ऊ लुकाउन खोज्दै थिई। आमाले उसलाई अँगालो हालेर भन्नुभयो: साथीको सम्झनामा बाबा पनि रुनुभएको थियो। दुःख लाग्नु ठीक हो। नूरले आँसु आउन दिई, साथीलाई कसेर अँगालो हाली, र दुवैले हरेक हप्ता एकअर्कालाई चिठी लेख्ने वाचा गरे।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba stayed close to the people who loved him, all the way to the end, and they felt calm and safe near him. He also showed that feeling sad when we miss someone is natural, and that love does not end.",
+    "mr": "बाबा आपल्यावर प्रेम करणाऱ्या लोकांच्या शेवटपर्यंत जवळ राहिले, आणि त्यांच्याजवळ त्यांना शांत आणि सुरक्षित वाटलं. कुणाची आठवण आल्यावर दुःख वाटणं स्वाभाविक आहे, आणि प्रेम कधी संपत नाही, हेही त्यांनी दाखवलं.",
+    "gu": "બાબા પોતાને પ્રેમ કરનારા લોકોની છેક સુધી નજીક રહ્યા, અને તેમની પાસે તેમને શાંત અને સલામત લાગ્યું. કોઈની યાદ આવે ત્યારે દુઃખ થવું સ્વાભાવિક છે, અને પ્રેમ ક્યારેય પૂરો થતો નથી, એ પણ તેમણે બતાવ્યું.",
+    "ne": "बाबा आफूलाई माया गर्ने मानिसहरूको अन्त्यसम्मै नजिक रहनुभयो, र उहाँनजिक उनीहरूले शान्त र सुरक्षित महसुस गरे। कसैको सम्झनामा दुःख लाग्नु स्वाभाविक हो, र माया कहिल्यै सकिँदैन भनेर पनि उहाँले देखाउनुभयो।"
+   },
+   "wonder": {
+    "en": "When you miss someone, who do you like to talk to about it?",
+    "mr": "तुला कुणाची आठवण येते, तेव्हा त्याबद्दल तुला कुणाशी बोलायला आवडतं?",
+    "gu": "તને કોઈની યાદ આવે, ત્યારે તે વિશે તને કોની સાથે વાત કરવી ગમે છે?",
+    "ne": "तिमीलाई कसैको सम्झना आउँदा, त्यसबारे कोसँग कुरा गर्न मन पर्छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 30: The Kind Trader's Bread",
+    "mr": "अध्याय ३०: दयाळू व्यापाऱ्याची भाकरी",
+    "gu": "અધ્યાય ૩૦: દયાળુ વેપારીનો રોટલો",
+    "ne": "अध्याय ३०: दयालु व्यापारीको रोटी"
+   },
+   "pages": [
+    {
+     "img": "c30-p1.jpg",
+     "alt": "Hemadpant sits on a stone bench under a gigantic banyan tree with many hanging roots, gazing up thoughtfully.",
+     "text": {
+      "en": "Hemadpant wrote that this world is like a giant banyan tree, with roots and branches tangled everywhere. It is easy to get lost in it. That is why, he said, even very clever people need a kind guide, a teacher who shows the way.",
+      "mr": "हेमाडपंतांनी लिहिलं की हे जग एका मोठ्या वडाच्या झाडासारखं आहे, ज्याची मुळं आणि फांद्या सगळीकडे गुंतलेल्या आहेत. त्यात हरवणं सोपं आहे. म्हणूनच, ते म्हणतात, खूप हुशार माणसालाही वाट दाखवणाऱ्या प्रेमळ गुरूची गरज असते.",
+      "gu": "હેમાડપંતે લખ્યું કે આ જગત એક વિશાળ વડના ઝાડ જેવું છે, જેનાં મૂળ અને ડાળીઓ બધે ગૂંચવાયેલાં છે. તેમાં ખોવાઈ જવું સહેલું છે. એટલે જ, તેઓ કહે છે, ખૂબ હોશિયાર માણસને પણ રસ્તો બતાવનાર પ્રેમાળ ગુરુની જરૂર પડે છે.",
+      "ne": "हेमाडपन्तले लेखे, यो संसार एउटा विशाल वरको रूखजस्तै हो, जसका जरा र हाँगा जताततै बेरिएका छन्। यसमा हराउन सजिलो छ। त्यसैले, उनी भन्छन्, निकै बुद्धिमान् मानिसलाई पनि बाटो देखाउने मायालु गुरु चाहिन्छ।"
+     }
+    },
+    {
+     "img": "c30-p2.jpg",
+     "alt": "Four young men sit in a circle under a tree debating over wrapped books; young Sai Baba in a white head cloth listens with a gentle smile.",
+     "text": {
+      "en": "Baba once told a story from his youth. Four young friends, and Baba was one of them, had read many books. They argued about how to find God. One said: Depend only on yourself. One said: Control your mind. One said: Know what is real. Baba said: Books are not enough. A true teacher is needed.",
+      "mr": "बाबांनी एकदा आपल्या तरुणपणातली एक गोष्ट सांगितली. चार तरुण मित्र होते, त्यांपैकी एक बाबा होते, आणि त्यांनी खूप पुस्तकं वाचली होती. देव कसा शोधायचा यावर ते वाद घालत होते. एक म्हणाला: फक्त स्वतःवर अवलंबून राहा. दुसरा म्हणाला: मनाला आवर घाला. तिसरा म्हणाला: खरं काय ते ओळखा. बाबा म्हणाले: पुस्तकं पुरेशी नाहीत. खऱ्या गुरूची गरज आहे.",
+      "gu": "બાબાએ એક વાર પોતાની યુવાનીની એક વાર્તા કહી. ચાર યુવાન મિત્રો હતા, તેમાંના એક બાબા હતા, અને તેમણે ઘણાં પુસ્તકો વાંચ્યાં હતાં. ભગવાનને કેવી રીતે શોધવા તે વિશે તેઓ દલીલ કરતા હતા. એકે કહ્યું: ફક્ત પોતાના પર આધાર રાખો. બીજાએ કહ્યું: મનને વશમાં રાખો. ત્રીજાએ કહ્યું: સાચું શું છે તે ઓળખો. બાબાએ કહ્યું: પુસ્તકો પૂરતાં નથી. સાચા ગુરુની જરૂર છે.",
+      "ne": "बाबाले एक पटक आफ्नो युवावस्थाको एउटा कथा सुनाउनुभयो। चार युवा साथी थिए, तीमध्ये एक बाबा हुनुहुन्थ्यो, र उनीहरूले धेरै किताब पढेका थिए। भगवान्‌लाई कसरी भेट्ने भनेर उनीहरू बहस गर्दै थिए। एकले भन्यो: आफूमा मात्र भर पर। अर्कोले भन्यो: मनलाई वशमा राख। तेस्रोले भन्यो: के साँचो हो, चिन। बाबाले भन्नुभयो: किताब मात्र पुग्दैन। साँचो गुरु चाहिन्छ।"
+     }
+    },
+    {
+     "img": "c30-p3.jpg",
+     "alt": "Four young men walk through a thick forest looking confused, finding themselves back at the same tree; young Baba walks calmly at the back.",
+     "text": {
+      "en": "So the four friends set off into a thick forest to look for God. They walked and walked, but they got lost, and after a long time they found themselves right back where they had started!",
+      "mr": "म्हणून चौघं मित्र देवाला शोधायला घनदाट जंगलात निघाले. ते चालत राहिले, चालत राहिले, पण वाट चुकले, आणि खूप वेळाने पाहतात तर ते जिथून निघाले होते, तिथेच परत आले होते!",
+      "gu": "એટલે ચારેય મિત્રો ભગવાનને શોધવા ગાઢ જંગલમાં નીકળ્યા. તેઓ ચાલતા રહ્યા, ચાલતા રહ્યા, પણ રસ્તો ભૂલી ગયા, અને ઘણા સમય પછી જુએ છે તો જ્યાંથી નીકળ્યા હતા ત્યાં જ પાછા આવી ગયા હતા!",
+      "ne": "त्यसैले चारै साथी भगवान् खोज्न घना जङ्गलतिर लागे। उनीहरू हिँडिरहे, हिँडिरहे, तर बाटो बिराए, र धेरै बेरपछि हेर्दा जहाँबाट हिँडेका थिए, त्यहीँ फर्किएका रहेछन्!"
+     }
+    },
+    {
+     "img": "c30-p4.jpg",
+     "alt": "A friendly grain trader in a red turban beside two loaded bullocks offers bread and water; three young men wave him away while young Baba stops and looks at him warmly.",
+     "text": {
+      "en": "On the way they met a grain trader leading his bullocks. He kindly said: It is very hot. Please rest, and eat a little bread with me. Three of the friends were proud and said: No thank you. We do not need anything. And they walked on.",
+      "mr": "वाटेत त्यांना बैलांसोबत चाललेला एक धान्याचा व्यापारी भेटला. तो प्रेमाने म्हणाला: खूप ऊन आहे. थोडा आराम करा, आणि माझ्यासोबत थोडी भाकरी खा. तिघे मित्र गर्विष्ठ होते. ते म्हणाले: नको, आम्हाला काही नको. आणि पुढे निघून गेले.",
+      "gu": "રસ્તામાં તેમને બળદો સાથે ચાલતો એક અનાજનો વેપારી મળ્યો. તેણે પ્રેમથી કહ્યું: બહુ તડકો છે. થોડો આરામ કરો, અને મારી સાથે થોડો રોટલો ખાઓ. ત્રણ મિત્રો અભિમાની હતા. તેમણે કહ્યું: ના, અમારે કંઈ નથી જોઈતું. અને આગળ ચાલ્યા ગયા.",
+      "ne": "बाटोमा उनीहरूले गोरु डोर्‍याउँदै हिँडेका एक अन्नका व्यापारीलाई भेटे। उनले मायाले भने: निकै घाम छ। अलिकति आराम गर्नुहोस्, र मसँग थोरै रोटी खानुहोस्। तीन साथी घमण्डी थिए। उनीहरूले भने: पर्दैन, हामीलाई केही चाहिँदैन। अनि अगाडि लागे।"
+     }
+    },
+    {
+     "img": "c30-p5.jpg",
+     "alt": "Young Sai Baba sits on a log gratefully eating bread and drinking water beside the kind trader and his resting bullocks.",
+     "text": {
+      "en": "But young Baba was hungry, and he was touched by the trader's kindness. He sat down, thanked him, and happily ate the bread and drank the water. Baba later said: Accepting kindness with a humble heart was the first step to true wisdom.",
+      "mr": "पण तरुण बाबांना भूक लागली होती, आणि व्यापाऱ्याच्या दयाळूपणाने त्यांचं मन भरून आलं. ते बसले, त्याचे आभार मानले, आणि आनंदाने भाकरी खाल्ली आणि पाणी प्यायले. बाबा नंतर म्हणाले: नम्र मनाने दुसऱ्याचं प्रेम स्वीकारणं, हेच खऱ्या ज्ञानाचं पहिलं पाऊल होतं.",
+      "gu": "પણ યુવાન બાબાને ભૂખ લાગી હતી, અને વેપારીની દયાથી તેમનું મન ભરાઈ આવ્યું. તેઓ બેઠા, તેનો આભાર માન્યો, અને આનંદથી રોટલો ખાધો અને પાણી પીધું. બાબાએ પછી કહ્યું: નમ્ર મનથી બીજાનો પ્રેમ સ્વીકારવો, એ જ સાચા જ્ઞાનનું પહેલું પગલું હતું.",
+      "ne": "तर युवा बाबालाई भोक लागेको थियो, र व्यापारीको दयाले उहाँको मन छोयो। उहाँ बस्नुभयो, धन्यवाद दिनुभयो, र खुसीसाथ रोटी खानुभयो र पानी पिउनुभयो। बाबाले पछि भन्नुभयो: नम्र मनले अरूको माया स्वीकार्नु नै साँचो ज्ञानको पहिलो पाइला थियो।"
+     }
+    },
+    {
+     "img": "c30-p6.jpg",
+     "alt": "Young Sai Baba walks happily behind his teacher, seen from behind in a saffron shawl with a staff, along a sunlit forest path.",
+     "text": {
+      "en": "Then a wise teacher came by and asked what they had been arguing about. The other three went their own way, but Baba chose to follow the teacher. The teacher tested how much Baba trusted him, and Baba stayed calm and full of joy all through the test.",
+      "mr": "मग एक ज्ञानी गुरू तिथून आले, आणि त्यांनी विचारलं की ते कशावर वाद घालत होते. बाकीचे तिघे आपापल्या वाटेने गेले, पण बाबांनी गुरूंच्या मागे जायचं ठरवलं. गुरूंनी बाबांचा आपल्यावर किती विश्वास आहे याची परीक्षा घेतली, आणि संपूर्ण परीक्षेत बाबा शांत आणि आनंदी राहिले.",
+      "gu": "પછી એક જ્ઞાની ગુરુ ત્યાંથી પસાર થયા, અને તેમણે પૂછ્યું કે તેઓ શેના વિશે દલીલ કરતા હતા. બાકીના ત્રણ પોતપોતાને રસ્તે ગયા, પણ બાબાએ ગુરુની પાછળ જવાનું નક્કી કર્યું. ગુરુએ બાબાને પોતાના પર કેટલો વિશ્વાસ છે તેની કસોટી કરી, અને આખી કસોટીમાં બાબા શાંત અને આનંદમાં રહ્યા.",
+      "ne": "अनि एक ज्ञानी गुरु त्यहाँ आइपुग्नुभयो, र उनीहरू केमा बहस गर्दै थिए भनेर सोध्नुभयो। अरू तीन आफ्नै बाटो लागे, तर बाबाले गुरुको पछि लाग्ने निर्णय गर्नुभयो। गुरुले बाबालाई आफूमाथि कति भरोसा छ भनेर परीक्षा लिनुभयो, र पूरै परीक्षाभरि बाबा शान्त र आनन्दित रहनुभयो।"
+     }
+    },
+    {
+     "img": "c30-p7.jpg",
+     "alt": "Young Sai Baba sits peacefully with eyes closed under a big tree while above him a mother bird feeds her chicks in a nest.",
+     "text": {
+      "en": "The teacher was very pleased. He cared for Baba the way a mother bird cares for her little ones. Baba felt so loved and peaceful that he understood what no book had taught him. Learning from the heart, Baba said, comes through a loving teacher.",
+      "mr": "गुरू खूप प्रसन्न झाले. पक्षीण जशी आपल्या पिल्लांची काळजी घेते, तशी त्यांनी बाबांची काळजी घेतली. बाबांना इतकं प्रेम आणि शांती मिळाली की कोणत्याही पुस्तकाने जे शिकवलं नव्हतं, ते त्यांना समजलं. मनापासून शिकणं प्रेमळ गुरूकडूनच होतं, असं बाबा म्हणाले.",
+      "gu": "ગુરુ ખૂબ પ્રસન્ન થયા. પંખી જેમ પોતાનાં બચ્ચાંની કાળજી લે, તેમ તેમણે બાબાની કાળજી લીધી. બાબાને એટલો પ્રેમ અને શાંતિ મળ્યાં કે કોઈ પુસ્તકે જે નહોતું શીખવ્યું, તે તેમને સમજાઈ ગયું. દિલથી શીખવું પ્રેમાળ ગુરુ પાસેથી જ આવે છે, એવું બાબાએ કહ્યું.",
+      "ne": "गुरु निकै प्रसन्न हुनुभयो। आमा चराले आफ्ना बच्चाको हेरचाह गरेझैँ उहाँले बाबाको हेरचाह गर्नुभयो। बाबाले यति माया र शान्ति पाउनुभयो कि कुनै किताबले नसिकाएको कुरा उहाँले बुझ्नुभयो। मनबाट सिक्ने कुरा मायालु गुरुबाटै आउँछ, बाबाले भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c30-p8.jpg",
+     "alt": "In the mosque during Holi, Sai Baba kindly shakes his head and points toward a village house as he speaks to a surprised young woman in a green sari holding a letter.",
+     "text": {
+      "en": "Baba never fasted, and he did not like his devotees to go hungry. During the Holi holidays, a lady called Mrs Gokhale came to Shirdi, planning to eat nothing for three days at Baba's feet. Baba smiled and said: No fasting! Go to Dadabhat's house, make sweet puran polis, feed the children, and eat some yourself.",
+      "mr": "बाबा कधी उपवास करत नसत, आणि आपल्या भक्तांनी उपाशी राहावं हे त्यांना आवडत नसे. होळीच्या सुट्टीत गोखलेबाई नावाच्या एक बाई तीन दिवस बाबांच्या चरणांशी काहीही न खाता राहायचं ठरवून शिर्डीला आल्या. बाबा हसून म्हणाले: उपवास नको! दादाभटांच्या घरी जा, गोड पुरणपोळ्या कर, मुलांना खाऊ घाल, आणि स्वतःही खा.",
+      "gu": "બાબા ક્યારેય ઉપવાસ કરતા નહીં, અને પોતાના ભક્તો ભૂખ્યા રહે એ તેમને ગમતું નહીં. હોળીની રજાઓમાં ગોખલેબહેન નામનાં એક બહેન ત્રણ દિવસ બાબાના ચરણોમાં કંઈ ખાધા વગર રહેવાનું વિચારીને શિરડી આવ્યાં. બાબાએ હસીને કહ્યું: ઉપવાસ નહીં! દાદાભટને ઘરે જા, મીઠી પૂરણપોળી બનાવ, બાળકોને જમાડ, અને પોતે પણ ખા.",
+      "ne": "बाबा कहिल्यै उपवास बस्नुहुन्नथ्यो, र आफ्ना भक्त भोकै बसेको उहाँलाई मन पर्दैनथ्यो। होलीको बिदामा गोखले नामकी एक महिला तीन दिन बाबाको चरणमा केही नखाई बस्ने सोचेर शिरडी आइन्। बाबाले मुस्कुराउँदै भन्नुभयो: उपवास होइन! दादाभटको घर जाऊ, गुलियो पूरणपोली बनाऊ, बच्चाहरूलाई खुवाऊ, र आफू पनि खाऊ।"
+     }
+    },
+    {
+     "img": "c30-p9.jpg",
+     "alt": "In a warm village kitchen, the young woman in a green sari serves golden sweet flatbreads to three smiling children and a man in an orange turban.",
+     "text": {
+      "en": "So Mrs Gokhale went to the house. The lady of the house was resting and could not cook that day, so Mrs Gokhale happily made the puran polis herself. She fed the whole family, and then she ate too. Everyone was full and happy, just as Baba wished.",
+      "mr": "म्हणून गोखलेबाई त्या घरी गेल्या. घरच्या बाई त्या दिवशी विश्रांती घेत होत्या आणि स्वयंपाक करू शकत नव्हत्या, म्हणून गोखलेबाईंनी आनंदाने स्वतःच पुरणपोळ्या केल्या. त्यांनी सगळ्या कुटुंबाला जेवू घातलं, आणि मग स्वतःही जेवल्या. बाबांच्या इच्छेप्रमाणे सगळे तृप्त आणि आनंदी झाले.",
+      "gu": "એટલે ગોખલેબહેન તે ઘરે ગયાં. ઘરનાં બહેન તે દિવસે આરામ કરતાં હતાં અને રસોઈ કરી શકે તેમ નહોતાં, એટલે ગોખલેબહેને આનંદથી જાતે પૂરણપોળી બનાવી. તેમણે આખા પરિવારને જમાડ્યો, અને પછી પોતે પણ જમ્યાં. બાબાની ઇચ્છા પ્રમાણે સૌ તૃપ્ત અને ખુશ થયાં.",
+      "ne": "त्यसैले गोखले ती घरमा गइन्। घरकी महिला त्यस दिन आराम गर्दै थिइन् र खाना पकाउन सक्ने अवस्थामा थिइनन्, त्यसैले गोखलेले खुसीसाथ आफैँ पूरणपोली बनाइन्। उनले पूरै परिवारलाई खुवाइन्, अनि आफू पनि खाइन्। बाबाको इच्छाअनुसार सबै अघाए र खुसी भए।"
+     }
+    },
+    {
+     "img": "c30-p10.jpg",
+     "alt": "Today: a boy with spiky black hair in a green t-shirt smiles as he eats a bowl of poha and drinks milk before school, while his mother smiles from the kitchen.",
+     "text": {
+      "en": "Today, Jai wanted to skip breakfast so he could rush to school and finish his project. His mother said: Remember Baba and Mrs Gokhale? Baba did not want anyone to go hungry. A full tummy helps a busy brain. Jai sat down, ate his warm poha, and went to school full of energy.",
+      "mr": "आज जयला शाळेत लवकर जाऊन प्रकल्प पूर्ण करायचा होता, म्हणून त्याला नाश्ता टाळायचा होता. आई म्हणाली: बाबा आणि गोखलेबाई आठवतात का? कुणी उपाशी राहू नये असं बाबांना वाटायचं. पोट भरलेलं असलं की मेंदू छान काम करतो. जय बसला, गरम पोहे खाल्ले, आणि उत्साहाने शाळेत गेला.",
+      "gu": "આજે જયને શાળાએ વહેલા જઈને પ્રોજેક્ટ પૂરો કરવો હતો, એટલે તેને નાસ્તો છોડવો હતો. માએ કહ્યું: બાબા અને ગોખલેબહેન યાદ છે? કોઈ ભૂખ્યું ન રહે એવું બાબા ઇચ્છતા. પેટ ભરેલું હોય તો મગજ સરસ કામ કરે. જય બેઠો, ગરમ પૌંઆ ખાધા, અને ઉત્સાહથી શાળાએ ગયો.",
+      "ne": "आज जय छिटो स्कुल गएर आफ्नो परियोजना सक्न चाहन्थ्यो, त्यसैले बिहानको खाजा छोड्न खोज्दै थियो। आमाले भन्नुभयो: बाबा र गोखलेको कथा याद छ? कोही भोकै नबसोस् भन्ने बाबा चाहनुहुन्थ्यो। पेट भरिएको भए दिमागले राम्रो काम गर्छ। जय बस्यो, तातो चिउरा खायो, र जोसका साथ स्कुल गयो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba taught that books alone are not enough; we learn best from a loving teacher, with a humble heart. Being kind, and gratefully accepting kindness from others, is the start of wisdom. And our bodies need good food to learn and to pray.",
+    "mr": "केवळ पुस्तकं पुरेशी नाहीत; नम्र मनाने प्रेमळ गुरूकडून आपण सर्वात चांगलं शिकतो, असं बाबांनी शिकवलं. दयाळू असणं, आणि दुसऱ्यांचं प्रेम कृतज्ञतेने स्वीकारणं, ही ज्ञानाची सुरुवात आहे. आणि शिकण्यासाठी व प्रार्थनेसाठी शरीराला चांगल्या अन्नाची गरज असते.",
+    "gu": "ફક્ત પુસ્તકો પૂરતાં નથી; નમ્ર મનથી પ્રેમાળ ગુરુ પાસેથી આપણે સૌથી સારું શીખીએ છીએ, એવું બાબાએ શીખવ્યું. દયાળુ થવું, અને બીજાનો પ્રેમ કૃતજ્ઞતાથી સ્વીકારવો, એ જ્ઞાનની શરૂઆત છે. અને શીખવા તથા પ્રાર્થના કરવા શરીરને સારા ખોરાકની જરૂર છે.",
+    "ne": "किताब मात्र पुग्दैन; नम्र मनले मायालु गुरुबाट हामी सबैभन्दा राम्रो सिक्छौँ भनेर बाबाले सिकाउनुभयो। दयालु हुनु, र अरूको माया कृतज्ञतासाथ स्वीकार्नु, ज्ञानको सुरुवात हो। अनि सिक्न र प्रार्थना गर्न शरीरलाई राम्रो खाना चाहिन्छ।"
+   },
+   "wonder": {
+    "en": "Who is a kind teacher in your life, and what have they taught you?",
+    "mr": "तुझ्या आयुष्यात प्रेमळ शिक्षक कोण आहे, आणि त्यांनी तुला काय शिकवलं?",
+    "gu": "તારા જીવનમાં પ્રેમાળ શિક્ષક કોણ છે, અને તેમણે તને શું શીખવ્યું?",
+    "ne": "तिम्रो जीवनमा मायालु शिक्षक को हुनुहुन्छ, र उहाँले तिमीलाई के सिकाउनुभयो?"
+   }
   }
  ],
  "complete": false
