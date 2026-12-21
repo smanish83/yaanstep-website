@@ -1717,6 +1717,250 @@
     "gu": "કાલની સવાર શાંત અને ઉજળી બનાવવા તું કઈ એક નાની વસ્તુ કરી શકે?",
     "ne": "भोलिको बिहान शान्त र उज्यालो बनाउन तिमी कुन एउटा सानो काम गर्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 15: The Upside-Down Tree",
+    "mr": "अध्याय १५: उलटं झाड",
+    "gu": "અધ્યાય ૧૫: ઊંધું વૃક્ષ",
+    "ne": "अध्याय १५: उल्टो रूख"
+   },
+   "pages": [
+    {
+     "img": "c15-p1.jpg",
+     "alt": "Krishna and Arjuna sit in the golden chariot in a meadow, looking up in wonder at a huge glowing tree hanging upside down, its roots in the clouds and its branches spreading down.",
+     "text": {
+      "en": "Krishna pointed up at the sky. Imagine a great tree, he said, that grows upside down. Its roots are high up in the sky, and its branches spread down over the whole world.",
+      "mr": "कृष्णाने आकाशाकडे बोट दाखवलं. कल्पना कर एका मोठ्या झाडाची, तो म्हणाला, जे उलटं वाढतं. त्याची मुळं वर आकाशात आहेत, आणि फांद्या खाली संपूर्ण जगावर पसरल्या आहेत.",
+      "gu": "કૃષ્ણે આકાશ તરફ આંગળી ચીંધી. એક મોટા વૃક્ષની કલ્પના કર, તેમણે કહ્યું, જે ઊંધું ઊગે છે. તેનાં મૂળ ઉપર આકાશમાં છે, અને તેની ડાળીઓ નીચે આખી દુનિયા પર ફેલાયેલી છે.",
+      "ne": "कृष्णले आकाशतिर औँल्याए। एउटा ठूलो रूखको कल्पना गर, उनले भने, जुन उल्टो उम्रन्छ। यसका जरा माथि आकाशमा छन्, र हाँगाहरू तल पूरै संसारमा फैलिएका छन्।"
+     }
+    },
+    {
+     "img": "c15-p2.jpg",
+     "alt": "Close view of the magical upside-down tree: among its glowing branches are birds in nests, blossoms, fruits, a little village and a river, all peaceful and connected.",
+     "text": {
+      "en": "This tree is the whole world, Krishna said. Its branches hold birds and rivers, villages and people, everything that grows and changes. And its roots, the place it all comes from, are in the light above.",
+      "mr": "हे झाड म्हणजे संपूर्ण जग, कृष्ण म्हणाला. त्याच्या फांद्यांवर पक्षी आणि नद्या, गावं आणि माणसं आहेत, वाढणारं आणि बदलणारं सगळं काही. आणि त्याची मुळं, जिथून हे सगळं येतं, ती वरच्या प्रकाशात आहेत.",
+      "gu": "આ વૃક્ષ આખી દુનિયા છે, કૃષ્ણે કહ્યું. તેની ડાળીઓ પર પક્ષીઓ અને નદીઓ, ગામો અને લોકો છે, ઊગતું અને બદલાતું બધું જ. અને તેનાં મૂળ, જ્યાંથી આ બધું આવે છે, તે ઉપરના પ્રકાશમાં છે.",
+      "ne": "यो रूख पूरै संसार हो, कृष्णले भने। यसका हाँगामा चराचुरुङ्गी र नदी, गाउँ र मानिस छन्, बढ्ने र बदलिने सबै कुरा। अनि यसका जरा, जहाँबाट यो सबै आउँछ, माथिको उज्यालोमा छन्।"
+     }
+    },
+    {
+     "img": "c15-p3.jpg",
+     "alt": "A bright sun rises over an Indian village, its golden light pouring over thatched houses, a well, fields, a farmer, a woman drawing water and a child stretching.",
+     "text": {
+      "en": "Think of the sunlight that wakes up the whole village each morning, Krishna said. That bright light that helps everything grow, it comes from me.",
+      "mr": "रोज सकाळी संपूर्ण गावाला जागं करणाऱ्या सूर्यप्रकाशाचा विचार कर, कृष्ण म्हणाला. सगळ्यांना वाढायला मदत करणारा तो उजळ प्रकाश माझ्याकडूनच येतो.",
+      "gu": "રોજ સવારે આખા ગામને જગાડતા સૂર્યપ્રકાશનો વિચાર કર, કૃષ્ણે કહ્યું. બધાને ઊગવામાં મદદ કરતો તે ઉજળો પ્રકાશ મારામાંથી જ આવે છે.",
+      "ne": "हरेक बिहान पूरै गाउँलाई ब्युँझाउने घामको उज्यालोबारे सोच, कृष्णले भने। सबैलाई बढ्न मद्दत गर्ने त्यो उज्यालो मबाटै आउँछ।"
+     }
+    },
+    {
+     "img": "c15-p4.jpg",
+     "alt": "A big soft full moon glows over quiet green fields at night, with silver light on the plants, a sleeping cow, a rabbit and a few fireflies.",
+     "text": {
+      "en": "The gentle light of the moon is mine too, Krishna said. It shines softly over the fields at night, and the plants drink in its coolness as they rest.",
+      "mr": "चंद्राचा सौम्य प्रकाशही माझाच आहे, कृष्ण म्हणाला. तो रात्री शेतांवर हळुवार चमकतो, आणि झाडं विश्रांती घेताना त्याचा गारवा पितात.",
+      "gu": "ચંદ્રનો સૌમ્ય પ્રકાશ પણ મારો જ છે, કૃષ્ણે કહ્યું. તે રાત્રે ખેતરો પર કોમળતાથી ચમકે છે, અને છોડ આરામ કરતાં તેની ઠંડક પીએ છે.",
+      "ne": "चन्द्रमाको कोमल उज्यालो पनि मेरै हो, कृष्णले भने। यो राति खेतमाथि बिस्तारै चम्किन्छ, र बिरुवाहरूले आराम गर्दै यसको शीतलता पिउँछन्।"
+     }
+    },
+    {
+     "img": "c15-p5.jpg",
+     "alt": "In a warm village kitchen, a grandmother cooks rotis on a small clay stove with a gentle flame while a girl beside her watches a roti puff up.",
+     "text": {
+      "en": "And the warm fire in the kitchen, Krishna said, the one that cooks the rotis Aaji makes, its warmth is mine as well.",
+      "mr": "आणि स्वयंपाकघरातली उबदार चूल, कृष्ण म्हणाला, जिच्यावर आजी भाकरी-पोळ्या भाजते, तिची ऊबसुद्धा माझीच आहे.",
+      "gu": "અને રસોડાનો હૂંફાળો ચૂલો, કૃષ્ણે કહ્યું, જેના પર દાદી રોટલી શેકે છે, તેની હૂંફ પણ મારી જ છે.",
+      "ne": "अनि भान्साको न्यानो चुलो, कृष्णले भने, जसमा हजुरआमाले रोटी पकाउनुहुन्छ, त्यसको न्यानोपन पनि मेरै हो।"
+     }
+    },
+    {
+     "img": "c15-p6.jpg",
+     "alt": "A family sits on the floor eating a warm meal of rice, dal and rotis from steel plates; a boy pats his full tummy and smiles contentedly.",
+     "text": {
+      "en": "Even the warmth inside your tummy that turns food into strength is me, Krishna said. Every bite you eat becomes energy to run, play and learn.",
+      "mr": "अन्नाचं बळात रूपांतर करणारी तुझ्या पोटातली ऊबसुद्धा मीच आहे, कृष्ण म्हणाला. तू खाल्लेला प्रत्येक घास धावायला, खेळायला आणि शिकायला ताकद बनतो.",
+      "gu": "ખોરાકને શક્તિમાં ફેરવતી તારા પેટની અંદરની હૂંફ પણ હું જ છું, કૃષ્ણે કહ્યું. તું ખાય છે તે દરેક કોળિયો દોડવા, રમવા અને શીખવાની શક્તિ બને છે.",
+      "ne": "खानालाई बलमा बदल्ने तिम्रो पेटभित्रको न्यानोपन पनि म नै हुँ, कृष्णले भने। तिमीले खाने हरेक गाँस दौडिन, खेल्न र सिक्ने शक्ति बन्छ।"
+     }
+    },
+    {
+     "img": "c15-p7.jpg",
+     "alt": "A village street at dusk with a grandmother, a farmer, a schoolgirl, a mother with a baby and a boy with a dog, each with a tiny soft golden glow in the middle of the chest.",
+     "text": {
+      "en": "And most wonderful of all, Krishna said, I live in every heart. In the grandmother, the farmer, the schoolgirl, the baby, and even the little dog. A small light shines in each one.",
+      "mr": "आणि सर्वात अद्भुत गोष्ट, कृष्ण म्हणाला, मी प्रत्येक हृदयात राहतो. आजीत, शेतकऱ्यात, शाळकरी मुलीत, बाळात आणि त्या छोट्या कुत्र्यातसुद्धा. प्रत्येकात एक छोटा प्रकाश चमकतो.",
+      "gu": "અને સૌથી અદ્ભુત વાત, કૃષ્ણે કહ્યું, હું દરેક હૃદયમાં રહું છું. દાદીમાં, ખેડૂતમાં, શાળાએ જતી છોકરીમાં, બાળકમાં અને નાના કૂતરામાં પણ. દરેકમાં એક નાનો પ્રકાશ ચમકે છે.",
+      "ne": "अनि सबैभन्दा अद्भुत कुरा, कृष्णले भने, म हरेक मुटुमा बस्छु। हजुरआमामा, किसानमा, स्कुल जाने केटीमा, बच्चामा र त्यो सानो कुकुरमा पनि। हरेकमा एउटा सानो उज्यालो चम्किन्छ।"
+     }
+    },
+    {
+     "img": "c15-p8.jpg",
+     "alt": "Close view in the chariot: Krishna places a hand on his heart and smiles, and Arjuna copies him with eyes closed; a tiny golden glow shines at each heart.",
+     "text": {
+      "en": "Arjuna put his hand on his own heart and closed his eyes. He felt calm and warm. So you are not far away at all, he whispered. You are right here.",
+      "mr": "अर्जुनाने आपल्या हृदयावर हात ठेवला आणि डोळे मिटले. त्याला शांत आणि उबदार वाटलं. म्हणजे तू मुळीच दूर नाहीस, तो कुजबुजला. तू इथेच आहेस.",
+      "gu": "અર્જુને પોતાના હૃદય પર હાથ મૂક્યો અને આંખો બંધ કરી. તેને શાંતિ અને હૂંફ લાગી. એટલે તમે જરાય દૂર નથી, તેણે ધીમેથી કહ્યું. તમે અહીં જ છો.",
+      "ne": "अर्जुनले आफ्नो मुटुमा हात राखे र आँखा चिम्ले। उनलाई शान्त र न्यानो लाग्यो। मतलब तिमी पटक्कै टाढा छैनौ, उनले सुस्तरी भने। तिमी यहीँ छौ।"
+     }
+    },
+    {
+     "img": "c15-p9.jpg",
+     "alt": "The golden chariot rests on a green hill at twilight, the sun setting on one side and a pale full moon rising on the other, a small campfire glowing nearby.",
+     "text": {
+      "en": "The sun set, the moon rose and the little fire crackled. Arjuna looked at all three lights and smiled. Every light he saw now reminded him of his friend.",
+      "mr": "सूर्य मावळला, चंद्र उगवला आणि छोटी शेकोटी तडतडली. अर्जुनाने तिन्ही प्रकाशांकडे पाहिलं आणि हसला. आता दिसणारा प्रत्येक प्रकाश त्याला आपल्या मित्राची आठवण करून देत होता.",
+      "gu": "સૂરજ આથમ્યો, ચંદ્ર ઊગ્યો અને નાનું તાપણું તડતડ્યું. અર્જુને ત્રણેય પ્રકાશ તરફ જોયું અને હસ્યો. હવે દેખાતો દરેક પ્રકાશ તેને પોતાના મિત્રની યાદ અપાવતો હતો.",
+      "ne": "घाम अस्तायो, जून उदायो र सानो आगो चटचटायो। अर्जुनले तीनवटै उज्यालो हेरे र मुस्कुराए। अब देखिने हरेक उज्यालोले उनलाई आफ्नो साथीको सम्झना गराउँथ्यो।"
+     }
+    },
+    {
+     "img": "c15-p10.jpg",
+     "alt": "Today at dinner time, a family of four sits before their meal; the two children close their eyes and join their palms in a quiet thank-you while the parents smile.",
+     "text": {
+      "en": "Today, before dinner, Aarav and his sister join their palms. Thank you for the sun, the rain, the farmers and the cooks, Aarav says. Then they eat, and every bite tastes like a gift.",
+      "mr": "आज जेवणापूर्वी आरव आणि त्याची बहीण हात जोडतात. सूर्य, पाऊस, शेतकरी आणि स्वयंपाक करणाऱ्यांसाठी धन्यवाद, आरव म्हणतो. मग ते जेवतात, आणि प्रत्येक घास एखाद्या भेटीसारखा लागतो.",
+      "gu": "આજે જમતાં પહેલાં આરવ અને તેની બહેન હાથ જોડે છે. સૂરજ, વરસાદ, ખેડૂતો અને રસોઈ કરનારાઓ માટે આભાર, આરવ કહે છે. પછી તેઓ જમે છે, અને દરેક કોળિયો ભેટ જેવો લાગે છે.",
+      "ne": "आज खानाअघि आरव र उनकी बहिनी हात जोड्छन्। घाम, पानी, किसान र खाना पकाउनेहरूलाई धन्यवाद, आरव भन्छन्। त्यसपछि उनीहरू खान्छन्, र हरेक गाँस उपहारजस्तो लाग्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Sunlight, moonlight, the cooking fire and the food that makes us strong are all gifts, and the same loving light lives in every heart.",
+    "mr": "सूर्यप्रकाश, चंद्रप्रकाश, स्वयंपाकाची चूल आणि आपल्याला ताकद देणारं अन्न, या सगळ्या भेटी आहेत, आणि तोच प्रेमळ प्रकाश प्रत्येक हृदयात राहतो.",
+    "gu": "સૂર્યપ્રકાશ, ચંદ્રપ્રકાશ, રસોઈનો ચૂલો અને આપણને શક્તિ આપતો ખોરાક, આ બધી ભેટો છે, અને એ જ પ્રેમાળ પ્રકાશ દરેક હૃદયમાં રહે છે.",
+    "ne": "घामको उज्यालो, जूनको उज्यालो, भान्साको आगो र हामीलाई बलियो बनाउने खाना, यी सबै उपहार हुन्, र त्यही मायालु उज्यालो हरेक मुटुमा बस्छ।"
+   },
+   "wonder": {
+    "en": "Who helped bring today's food to your plate?",
+    "mr": "आजचं जेवण तुझ्या ताटात आणायला कोणाकोणाची मदत झाली?",
+    "gu": "આજનું ભોજન તારી થાળીમાં લાવવામાં કોણે કોણે મદદ કરી?",
+    "ne": "आजको खाना तिम्रो थालमा ल्याउन कस-कसले मद्दत गरे?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 16: Two Kinds of Qualities",
+    "mr": "अध्याय १६: दोन प्रकारचे गुण",
+    "gu": "અધ્યાય ૧૬: બે પ્રકારના ગુણ",
+    "ne": "अध्याय १६: दुई किसिमका गुण"
+   },
+   "pages": [
+    {
+     "img": "c16-p1.jpg",
+     "alt": "The golden chariot stands where a meadow path splits: one way through flowers and sunshine toward a village, the other through grey brambles under a dull cloud; Krishna points at both.",
+     "text": {
+      "en": "The path ahead split in two. One way was bright with flowers. The other was tangled with thorns. There are two kinds of qualities in people, Krishna said, and they lead to two different places.",
+      "mr": "पुढचा रस्ता दोन दिशांना फुटला. एक वाट फुलांनी उजळलेली होती. दुसरी काट्यांनी भरलेली. माणसांमध्ये दोन प्रकारचे गुण असतात, कृष्ण म्हणाला, आणि ते दोन वेगवेगळ्या ठिकाणी नेतात.",
+      "gu": "આગળનો રસ્તો બે ભાગમાં વહેંચાયો. એક માર્ગ ફૂલોથી ઉજળો હતો. બીજો કાંટાથી ગૂંચવાયેલો હતો. લોકોમાં બે પ્રકારના ગુણ હોય છે, કૃષ્ણે કહ્યું, અને તે બે અલગ જગ્યાએ લઈ જાય છે.",
+      "ne": "अगाडिको बाटो दुई भागमा छुट्टियो। एउटा बाटो फूलले उज्यालो थियो। अर्को काँडाले अल्झिएको थियो। मानिसमा दुई किसिमका गुण हुन्छन्, कृष्णले भने, र ती दुई फरक ठाउँमा लैजान्छन्।"
+     }
+    },
+    {
+     "img": "c16-p2.jpg",
+     "alt": "At a school function, a shy girl steps bravely onto a small stage decorated with marigolds to sing, while classmates and teachers smile and clap.",
+     "text": {
+      "en": "The kind path starts with courage, Krishna said. Being brave does not mean you are never scared. It means you try anyway, like a shy girl who steps up to sing.",
+      "mr": "चांगली वाट धैर्याने सुरू होते, कृष्ण म्हणाला. धाडसी असणं म्हणजे कधीच भीती न वाटणं नव्हे. भीती वाटली तरी प्रयत्न करणं, गाण्यासाठी पुढे येणाऱ्या लाजऱ्या मुलीसारखं.",
+      "gu": "દયાળુ માર્ગ હિંમતથી શરૂ થાય છે, કૃષ્ણે કહ્યું. બહાદુર હોવું એટલે ક્યારેય ડર ન લાગવો એવું નથી. ડર લાગે તોય પ્રયત્ન કરવો, ગાવા માટે આગળ આવતી શરમાળ છોકરીની જેમ.",
+      "ne": "असल बाटो साहसबाट सुरु हुन्छ, कृष्णले भने। बहादुर हुनु भनेको कहिल्यै नडराउनु होइन। डर लागे पनि प्रयास गर्नु हो, गाउन अघि आउने लजालु केटीजस्तै।"
+     }
+    },
+    {
+     "img": "c16-p3.jpg",
+     "alt": "On a rainy village street, a boy shares his big umbrella with an elderly woman carrying vegetables, getting a bit wet himself but smiling.",
+     "text": {
+      "en": "Kind people are giving, Krishna said. They share what they have, even when it means getting a little wet themselves.",
+      "mr": "दयाळू माणसं उदार असतात, कृष्ण म्हणाला. स्वतः थोडं भिजावं लागलं तरी ते आपल्याकडचं वाटून घेतात.",
+      "gu": "દયાળુ લોકો ઉદાર હોય છે, કૃષ્ણે કહ્યું. પોતે થોડું ભીંજાવું પડે તોય તેઓ પોતાની પાસેનું વહેંચે છે.",
+      "ne": "दयालु मानिसहरू उदार हुन्छन्, कृष्णले भने। आफू अलिकति भिज्नु परे पनि उनीहरू आफूसँग भएको बाँड्छन्।"
+     }
+    },
+    {
+     "img": "c16-p4.jpg",
+     "alt": "In a kitchen, a boy holds just one laddoo and covers the rest of the plate with a cloth to save them for his family, licking his lips but holding back.",
+     "text": {
+      "en": "They have self-control, Krishna said. When a plate of laddoos sits right there, they take one and save the rest to share. Wanting something is fine. Choosing wisely is strength.",
+      "mr": "त्यांच्यात संयम असतो, कृष्ण म्हणाला. समोर लाडवांचं ताट असलं तरी ते एकच घेतात आणि बाकीचे वाटण्यासाठी ठेवतात. काही हवंसं वाटणं ठीक आहे. शहाणपणाने निवडणं हीच ताकद.",
+      "gu": "તેમનામાં સંયમ હોય છે, કૃષ્ણે કહ્યું. સામે લાડુની થાળી હોય તોય તેઓ એક જ લે છે અને બાકીના વહેંચવા માટે રાખે છે. કંઈક જોઈએ એવું લાગવું બરાબર છે. સમજદારીથી પસંદ કરવું એ જ શક્તિ છે.",
+      "ne": "उनीहरूमा संयम हुन्छ, कृष्णले भने। अगाडि लड्डुको थाल हुँदा पनि उनीहरू एउटा मात्र लिन्छन् र बाँकी बाँड्न राख्छन्। केही चाहनु ठीक हो। बुद्धिमानीसँग रोज्नु नै शक्ति हो।"
+     }
+    },
+    {
+     "img": "c16-p5.jpg",
+     "alt": "In a living room, a girl stands near a broken clay flower pot and tells her mother the truth, a little worried, and the mother hugs her warmly.",
+     "text": {
+      "en": "They are truthful, Krishna said, even when it is hard. When a pot breaks, they say, I did it, I am sorry. And the truth makes hearts closer, not further apart.",
+      "mr": "ते खरं बोलतात, कृष्ण म्हणाला, कठीण असलं तरी. कुंडी फुटली तर ते म्हणतात, माझ्याकडून झालं, माफ करा. आणि खरं बोलल्याने मनं दूर नाही, तर जवळ येतात.",
+      "gu": "તેઓ સાચું બોલે છે, કૃષ્ણે કહ્યું, ભલે અઘરું હોય. કૂંડું તૂટે તો તેઓ કહે છે, મારાથી થયું, માફ કરજો. અને સાચું બોલવાથી હૃદય દૂર નહીં, પણ નજીક આવે છે.",
+      "ne": "उनीहरू सत्य बोल्छन्, कृष्णले भने, गाह्रो भए पनि। गमला फुट्दा उनीहरू भन्छन्, मबाट भयो, माफ गर्नुहोस्। अनि सत्यले मनहरूलाई टाढा होइन, नजिक ल्याउँछ।"
+     }
+    },
+    {
+     "img": "c16-p6.jpg",
+     "alt": "In a park, a small boy has fallen off his bicycle and sits teary; one child kneels to comfort him, another lifts the bicycle and a girl offers her water bottle.",
+     "text": {
+      "en": "And they are full of compassion, Krishna said. They never want to hurt anyone. When someone falls, they do not laugh. They run to help.",
+      "mr": "आणि ते करुणेने भरलेले असतात, कृष्ण म्हणाला. त्यांना कोणालाही दुखवायचं नसतं. कोणी पडलं तर ते हसत नाहीत. ते मदतीला धावतात.",
+      "gu": "અને તેઓ કરુણાથી ભરેલા હોય છે, કૃષ્ણે કહ્યું. તેઓ ક્યારેય કોઈને દુઃખ પહોંચાડવા માગતા નથી. કોઈ પડે તો તેઓ હસતા નથી. તેઓ મદદ કરવા દોડે છે.",
+      "ne": "अनि उनीहरू करुणाले भरिएका हुन्छन्, कृष्णले भने। उनीहरू कसैलाई चोट पुर्याउन चाहँदैनन्। कोही लड्दा उनीहरू हाँस्दैनन्। मद्दत गर्न दौडिन्छन्।"
+     }
+    },
+    {
+     "img": "c16-p7.jpg",
+     "alt": "In a playroom, a boy in a red shirt sits proudly on a big heap of toys with arms crossed, keeping them all, while three children nearby look disappointed.",
+     "text": {
+      "en": "The thorny path has qualities too, Krishna said: pride, greed, harshness and anger. Like a boy who sits on all the toys and says, these are mine, I am the best. Nobody is happy there, not even him.",
+      "mr": "काटेरी वाटेवरही काही गुण असतात, कृष्ण म्हणाला: गर्व, लोभ, कठोरपणा आणि राग. सगळ्या खेळण्यांवर बसून, ही माझी आहेत, मीच सर्वात भारी, असं म्हणणाऱ्या मुलासारखं. तिथे कोणीच आनंदी नसतं, तो स्वतःसुद्धा नाही.",
+      "gu": "કાંટાળા માર્ગના પણ ગુણ હોય છે, કૃષ્ણે કહ્યું: ઘમંડ, લોભ, કઠોરતા અને ગુસ્સો. બધાં રમકડાં પર બેસીને, આ મારાં છે, હું જ શ્રેષ્ઠ છું, એવું કહેતા છોકરાની જેમ. ત્યાં કોઈ ખુશ નથી હોતું, તે પોતે પણ નહીં.",
+      "ne": "काँडे बाटोका पनि गुण हुन्छन्, कृष्णले भने: घमण्ड, लोभ, कठोरता र रिस। सबै खेलौनामाथि बसेर, यी मेरा हुन्, म नै सबैभन्दा राम्रो, भन्ने केटाजस्तै। त्यहाँ कोही पनि खुसी हुँदैन, ऊ आफैँ पनि।"
+     }
+    },
+    {
+     "img": "c16-p8.jpg",
+     "alt": "In the same playroom, the boy in the red shirt smiles and starts handing toys down to the other children, who sit together on the rug building and laughing.",
+     "text": {
+      "en": "But anyone can change paths, Krishna said. The boy looked at his sad friends and began handing out the toys. Soon everyone was building and laughing together, and he was happiest of all.",
+      "mr": "पण कोणीही वाट बदलू शकतो, कृष्ण म्हणाला. त्या मुलाने आपल्या उदास मित्रांकडे पाहिलं आणि खेळणी वाटायला सुरुवात केली. लवकरच सगळे मिळून खेळू आणि हसू लागले, आणि तो सगळ्यात जास्त आनंदी होता.",
+      "gu": "પણ કોઈ પણ માર્ગ બદલી શકે છે, કૃષ્ણે કહ્યું. છોકરાએ પોતાના ઉદાસ મિત્રો તરફ જોયું અને રમકડાં વહેંચવા લાગ્યો. થોડી વારમાં બધા સાથે રમતા અને હસતા હતા, અને તે સૌથી વધુ ખુશ હતો.",
+      "ne": "तर जोसुकैले बाटो बदल्न सक्छ, कृष्णले भने। केटाले आफ्ना उदास साथीहरूलाई हेर्यो र खेलौना बाँड्न थाल्यो। छिट्टै सबै सँगै खेल्दै र हाँस्दै थिए, र ऊ सबैभन्दा खुसी थियो।"
+     }
+    },
+    {
+     "img": "c16-p9.jpg",
+     "alt": "The golden chariot rolls happily along the bright flowery path through sunshine and fruit trees, petals floating in the air, toward a cheerful village.",
+     "text": {
+      "en": "Arjuna laughed. Then I choose the flower path, he said. Krishna smiled and turned the horses that way. You can choose it again every single day, he said.",
+      "mr": "अर्जुन हसला. मग मी फुलांची वाट निवडतो, तो म्हणाला. कृष्ण हसला आणि त्याने घोडे त्या दिशेला वळवले. तू ती रोज पुन्हा पुन्हा निवडू शकतोस, तो म्हणाला.",
+      "gu": "અર્જુન હસ્યો. તો હું ફૂલોનો માર્ગ પસંદ કરું છું, તેણે કહ્યું. કૃષ્ણ હસ્યા અને ઘોડા એ તરફ વાળ્યા. તું તેને રોજ ફરી ફરી પસંદ કરી શકે છે, તેમણે કહ્યું.",
+      "ne": "अर्जुन हाँसे। त्यसो भए म फूलको बाटो रोज्छु, उनले भने। कृष्ण मुस्कुराए र घोडाहरू त्यतै मोडे। तिमी यसलाई हरेक दिन फेरि फेरि रोज्न सक्छौ, उनले भने।"
+     }
+    },
+    {
+     "img": "c16-p10.jpg",
+     "alt": "Today in a neighbourhood park, children of different ages pick up litter, water young saplings and refill a bird bath, helping each other.",
+     "text": {
+      "en": "Today, Meera and her friends spend Saturday morning in the park. They pick up litter, water the new trees and fill the bird bath. Nobody asked them to. They chose the flower path.",
+      "mr": "आज मीरा आणि तिचे मित्र शनिवारची सकाळ बागेत घालवतात. ते कचरा उचलतात, नवीन झाडांना पाणी घालतात आणि पक्ष्यांचं पाणीपात्र भरतात. कोणी सांगितलं नव्हतं. त्यांनी फुलांची वाट निवडली.",
+      "gu": "આજે મીરા અને તેના મિત્રો શનિવારની સવાર બગીચામાં વિતાવે છે. તેઓ કચરો ઉપાડે છે, નવાં વૃક્ષોને પાણી પાય છે અને પક્ષીઓનું પાણીનું પાત્ર ભરે છે. કોઈએ કહ્યું નહોતું. તેમણે ફૂલોનો માર્ગ પસંદ કર્યો.",
+      "ne": "आज मीरा र उनका साथीहरू शनिबारको बिहान पार्कमा बिताउँछन्। उनीहरू फोहोर टिप्छन्, नयाँ रूखमा पानी हाल्छन् र चराको पानी भाँडो भर्छन्। कसैले भनेको थिएन। उनीहरूले फूलको बाटो रोजे।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Courage, giving, self-control, truthfulness and compassion lead to a bright path. Pride, greed and anger lead to thorns. We can choose the kind path every day.",
+    "mr": "धैर्य, उदारता, संयम, सत्य आणि करुणा उजळ वाटेकडे नेतात. गर्व, लोभ आणि राग काट्यांकडे नेतात. आपण रोज चांगली वाट निवडू शकतो.",
+    "gu": "હિંમત, ઉદારતા, સંયમ, સત્ય અને કરુણા ઉજળા માર્ગે લઈ જાય છે. ઘમંડ, લોભ અને ગુસ્સો કાંટા તરફ લઈ જાય છે. આપણે રોજ દયાળુ માર્ગ પસંદ કરી શકીએ છીએ.",
+    "ne": "साहस, उदारता, संयम, सत्य र करुणाले उज्यालो बाटोतिर लैजान्छन्। घमण्ड, लोभ र रिसले काँडातिर लैजान्छन्। हामी हरेक दिन असल बाटो रोज्न सक्छौँ।"
+   },
+   "wonder": {
+    "en": "Which kind quality do you want to practise this week?",
+    "mr": "या आठवड्यात तुला कोणता चांगला गुण आचरणात आणायचा आहे?",
+    "gu": "આ અઠવાડિયે તું કયો સારો ગુણ આચરવા માગે છે?",
+    "ne": "यो हप्ता तिमी कुन असल गुण अभ्यास गर्न चाहन्छौ?"
+   }
   }
  ],
  "complete": false
