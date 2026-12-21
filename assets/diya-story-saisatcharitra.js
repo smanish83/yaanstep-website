@@ -3081,6 +3081,250 @@
     "gu": "તને ગમતી કોઈ વ્યક્તિ માટે તું પોતાના હાથે કઈ ભેટ બનાવી શકે?",
     "ne": "तिमीले माया गर्ने कसैका लागि तिमी आफ्नै हातले कुन उपहार बनाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 27: Trust, Not the Stars",
+    "mr": "अध्याय २७: ग्रहांवर नव्हे, विश्वासावर",
+    "gu": "અધ્યાય ૨૭: ગ્રહો પર નહીં, વિશ્વાસ પર",
+    "ne": "अध्याय २७: ग्रहमा होइन, भरोसामा"
+   },
+   "pages": [
+    {
+     "img": "c27-p1.jpg",
+     "alt": "A South Indian pilgrim family arrives at the Shirdi mosque courtyard with bundles and small cymbals; the wife in a green silk sari looks lovingly toward the mosque.",
+     "text": {
+      "en": "In 1916, a family of singers from Madras stopped at Shirdi on their way to Banaras: a husband, his wife, their daughter and an aunt. Some of them had heard that Baba gave money to visitors, and they hoped to get some. But the wife came only because she loved Baba.",
+      "mr": "१९१६ मध्ये मद्रासहून आलेलं गायकांचं एक कुटुंब बनारसला जाताना शिर्डीत थांबलं: पती, पत्नी, त्यांची मुलगी आणि एक मावशी. बाबा पाहुण्यांना पैसे देतात असं काहींनी ऐकलं होतं, आणि त्यांना काही मिळेल अशी आशा होती. पण पत्नी मात्र फक्त बाबांवरच्या प्रेमापोटी आली होती.",
+      "gu": "૧૯૧૬માં મદ્રાસથી આવેલો ગાયકોનો એક પરિવાર બનારસ જતાં શિરડીમાં રોકાયો: પતિ, પત્ની, તેમની દીકરી અને એક માસી. બાબા મુલાકાતીઓને પૈસા આપે છે એવું કેટલાકે સાંભળ્યું હતું, અને તેમને કંઈક મળશે એવી આશા હતી. પણ પત્ની તો ફક્ત બાબા પરના પ્રેમથી આવી હતી.",
+      "ne": "सन् १९१६ मा मद्राससँग आएको गायकहरूको एउटा परिवार बनारस जाँदै गर्दा शिरडीमा रोकियो: श्रीमान्, श्रीमती, उनीहरूकी छोरी र एक काकी। बाबाले पाहुनालाई पैसा दिनुहुन्छ भन्ने कोहीले सुनेका थिए, र केही पाइन्छ कि भन्ने आशा थियो। तर श्रीमती भने बाबाप्रतिको मायाले मात्र आएकी थिइन्।"
+     }
+    },
+    {
+     "img": "c27-p2.jpg",
+     "alt": "At the noon aarti, the wife in a green silk sari sees young blue-skinned Lord Rama with a bow in a golden glow where Sai Baba sits, while her husband looks puzzled.",
+     "text": {
+      "en": "At the noon aarti, the wife looked at Baba and saw Lord Rama sitting there instead! Tears of joy filled her eyes. When she told her husband, he only laughed. He thought she was imagining it.",
+      "mr": "दुपारच्या आरतीला पत्नीने बाबांकडे पाहिलं, तर तिथे तिला प्रभू राम बसलेले दिसले! तिचे डोळे आनंदाश्रूंनी भरले. तिने पतीला सांगितलं, तेव्हा तो फक्त हसला. तिला भास झाला असेल, असं त्याला वाटलं.",
+      "gu": "બપોરની આરતીમાં પત્નીએ બાબા તરફ જોયું, તો ત્યાં તેને ભગવાન રામ બેઠેલા દેખાયા! તેની આંખો આનંદનાં આંસુથી ભરાઈ ગઈ. તેણે પતિને કહ્યું, ત્યારે તે ફક્ત હસ્યો. તેને ભ્રમ થયો હશે, એવું તેને લાગ્યું.",
+      "ne": "दिउँसोको आरतीमा श्रीमतीले बाबातिर हेरिन्, त त्यहाँ भगवान् राम बसेको देखिन्! उनका आँखा खुसीका आँसुले भरिए। उनले श्रीमान्‌लाई भनिन्, तर उनी हाँसे मात्र। उनलाई भ्रम भएको होला भनेर उनले सोचे।"
+     }
+    },
+    {
+     "img": "c27-p3.jpg",
+     "alt": "A dreamy night scene: the husband with a dark moustache sits worried inside a dream-like wooden enclosure among clouds, and Sai Baba kindly opens the little gate for him.",
+     "text": {
+      "en": "That night the husband had a strange dream. He was shut in, and could not get out, and he felt very afraid. Then Baba came and gently opened the gate and set him free.",
+      "mr": "त्या रात्री पतीला एक विचित्र स्वप्न पडलं. तो कुठेतरी कोंडला गेला होता, बाहेर पडता येत नव्हतं, आणि त्याला खूप भीती वाटत होती. मग बाबा आले, त्यांनी हळुवारपणे दार उघडलं आणि त्याला मोकळं केलं.",
+      "gu": "તે રાતે પતિને એક વિચિત્ર સપનું આવ્યું. તે ક્યાંક પુરાઈ ગયો હતો, બહાર નીકળી શકતો નહોતો, અને તેને ખૂબ ડર લાગતો હતો. પછી બાબા આવ્યા, તેમણે ધીમેથી દરવાજો ખોલ્યો અને તેને છોડાવ્યો.",
+      "ne": "त्यो रात श्रीमान्‌ले एउटा अनौठो सपना देखे। उनी कतै थुनिएका थिए, बाहिर निस्कन सकेका थिएनन्, र उनलाई निकै डर लागेको थियो। अनि बाबा आउनुभयो, बिस्तारै ढोका खोलिदिनुभयो र उनलाई मुक्त गर्नुभयो।"
+     }
+    },
+    {
+     "img": "c27-p4.jpg",
+     "alt": "Morning in the mosque: Sai Baba places sweets and two silver coins in the hands of the husband, who now bows humbly, while his wife beams beside him.",
+     "text": {
+      "en": "In the morning the husband came to the mosque with a changed heart. Baba smiled and gave him sweets and two rupees with his blessing. He no longer laughed at his wife. Now he believed too.",
+      "mr": "सकाळी पती बदललेल्या मनाने मशिदीत आला. बाबांनी हसून त्याला गोड खाऊ आणि दोन रुपये आशीर्वादासह दिले. आता तो पत्नीला हसला नाही. आता त्याचाही विश्वास बसला होता.",
+      "gu": "સવારે પતિ બદલાયેલા મનથી મસ્જિદે આવ્યો. બાબાએ હસીને તેને મીઠાઈ અને બે રૂપિયા આશીર્વાદ સાથે આપ્યા. હવે તે પત્ની પર હસ્યો નહીં. હવે તેનો પણ વિશ્વાસ બેઠો હતો.",
+      "ne": "बिहान श्रीमान् बदलिएको मनले मस्जिद आए। बाबाले मुस्कुराउँदै उनलाई मिठाई र दुई रुपियाँ आशीर्वादसहित दिनुभयो। अब उनी श्रीमतीमाथि हाँसेनन्। अब उनलाई पनि विश्वास भयो।"
+     }
+    },
+    {
+     "img": "c27-p5.jpg",
+     "alt": "In a Bandra home, a mother in a blue sari writes devotional songs, her teenage son studies a thick medical book looking worried, and a man in a black cap frowns over a folded chart.",
+     "text": {
+      "en": "In Bandra lived Mrs Tendulkar, who wrote songs in praise of Baba. Her son Babu was studying hard to become a doctor. But some astrologers looked at his stars and said: This is not a good year. He will not pass. Babu felt like giving up.",
+      "mr": "वांद्र्याला सौ. तेंडुलकर राहत, ज्या बाबांच्या स्तुतीची गाणी लिहीत. त्यांचा मुलगा बाबू डॉक्टर होण्यासाठी खूप अभ्यास करत होता. पण काही ज्योतिषांनी त्याचे ग्रह पाहून सांगितलं: हे वर्ष चांगलं नाही. तो पास होणार नाही. बाबूला सगळं सोडून द्यावंसं वाटू लागलं.",
+      "gu": "બાંદ્રામાં શ્રીમતી તેંડુલકર રહેતાં, જે બાબાની સ્તુતિનાં ગીતો લખતાં. તેમનો દીકરો બાબુ ડૉક્ટર બનવા ખૂબ મહેનતથી ભણતો હતો. પણ કેટલાક જ્યોતિષીઓએ તેના ગ્રહો જોઈને કહ્યું: આ વર્ષ સારું નથી. તે પાસ નહીં થાય. બાબુને બધું છોડી દેવાનું મન થયું.",
+      "ne": "बान्द्रामा श्रीमती तेन्डुलकर बस्थिन्, जसले बाबाको स्तुतिका गीत लेख्थिन्। उनको छोरो बाबु डाक्टर बन्न खुब मेहनतले पढ्दै थियो। तर केही ज्योतिषीले उसका ग्रह हेरेर भने: यो वर्ष राम्रो छैन। ऊ पास हुँदैन। बाबुलाई सबै छोडिदिऊँ जस्तो लाग्यो।"
+     }
+    },
+    {
+     "img": "c27-p6.jpg",
+     "alt": "In the mosque, Sai Baba speaks kindly to the mother in a blue sari, brushing away a worry with one hand and pointing gently upward, and she smiles with relief.",
+     "text": {
+      "en": "His mother went to Shirdi. Baba said: Tell your son to forget about the stars and the predictions. Tell him to keep studying calmly, and to trust me. He will pass. She went home happy, and Babu studied with new heart.",
+      "mr": "त्याची आई शिर्डीला गेली. बाबा म्हणाले: तुझ्या मुलाला सांग, ग्रह आणि भविष्य विसरून जा. शांतपणे अभ्यास करत राहा, आणि माझ्यावर विश्वास ठेव. तो पास होईल. आई आनंदाने घरी परतली, आणि बाबूने नव्या उत्साहाने अभ्यास केला.",
+      "gu": "તેની માતા શિરડી ગઈ. બાબાએ કહ્યું: તારા દીકરાને કહેજે, ગ્રહો અને ભવિષ્યવાણી ભૂલી જા. શાંતિથી ભણતો રહે, અને મારા પર વિશ્વાસ રાખ. તે પાસ થશે. માતા આનંદથી ઘરે પાછી ફરી, અને બાબુએ નવા ઉત્સાહથી અભ્યાસ કર્યો.",
+      "ne": "उसकी आमा शिरडी गइन्। बाबाले भन्नुभयो: छोरालाई भन, ग्रह र भविष्यवाणी बिर्सिदेऊ। शान्त भएर पढिरहू, र ममाथि भरोसा राख। ऊ पास हुन्छ। आमा खुसी भएर घर फर्किन्, र बाबुले नयाँ जोशका साथ पढ्यो।"
+     }
+    },
+    {
+     "img": "c27-p7.jpg",
+     "alt": "At home, the teenage son opens the door to a smiling messenger boy who hands him a folded note, and his face lights up while his mother claps happily behind him.",
+     "text": {
+      "en": "After the written exam, Babu still worried that he had done badly, so he did not even go for the spoken exam. Then a note came from the examiner: You have passed the written test. Please come for the spoken one! Babu went, and he passed both. Doubts had tested his faith, but faith won.",
+      "mr": "लेखी परीक्षेनंतरही आपण नापास होऊ अशी बाबूला भीती वाटत होती, म्हणून तो तोंडी परीक्षेला गेलाच नाही. मग परीक्षकांकडून निरोप आला: तुम्ही लेखी परीक्षेत पास झाला आहात. तोंडी परीक्षेला या! बाबू गेला, आणि दोन्ही परीक्षांत पास झाला. शंकांनी त्याच्या विश्वासाची परीक्षा घेतली, पण विश्वास जिंकला.",
+      "gu": "લેખિત પરીક્ષા પછી પણ બાબુને ડર હતો કે તે નાપાસ થશે, એટલે તે મૌખિક પરીક્ષામાં ગયો જ નહીં. પછી પરીક્ષક તરફથી સંદેશ આવ્યો: તમે લેખિત પરીક્ષામાં પાસ થયા છો. મૌખિક પરીક્ષા માટે આવો! બાબુ ગયો, અને બંને પરીક્ષામાં પાસ થયો. શંકાઓએ તેના વિશ્વાસની કસોટી કરી, પણ વિશ્વાસ જીત્યો.",
+      "ne": "लिखित परीक्षापछि पनि बाबुलाई आफू फेल हुन्छु भन्ने डर थियो, त्यसैले ऊ मौखिक परीक्षामा गएन। अनि परीक्षकबाट सन्देश आयो: तपाईं लिखित परीक्षामा पास हुनुभएको छ। मौखिक परीक्षामा आउनुहोस्! बाबु गयो, र दुवैमा पास भयो। शङ्काले उसको भरोसाको परीक्षा लियो, तर भरोसा जित्यो।"
+     }
+    },
+    {
+     "img": "c27-p8.jpg",
+     "alt": "In the mosque at lunch, a village woman sets down a basket of green flat beans, and Sai Baba happily eats only the cooked beans, leaving the rice, while a devotee in a black cap watches, amazed.",
+     "text": {
+      "en": "Far away in Bikaner, Captain Hate dreamed that Baba asked him: Have you forgotten me? He said: How can a child forget its mother? He sent money with a friend so that some fresh vegetables could be offered to Baba. In Shirdi, a woman came with a basket of green beans, which were cooked. Baba ate the beans happily, and left the rice.",
+      "mr": "दूर बिकानेरला कॅप्टन हाटे यांना स्वप्नात बाबांनी विचारलं: मला विसरलास का? ते म्हणाले: मूल आईला कसं विसरेल? त्यांनी एका मित्राकडे पैसे पाठवले, म्हणजे बाबांना ताज्या भाज्यांचा नैवेद्य दाखवता येईल. शिर्डीत एक बाई वालपापडीच्या शेंगांची टोपली घेऊन आली, आणि त्यांची भाजी केली. बाबांनी आनंदाने ती भाजी खाल्ली, आणि भात तसाच ठेवला.",
+      "gu": "દૂર બિકાનેરમાં કેપ્ટન હાટેને સપનામાં બાબાએ પૂછ્યું: મને ભૂલી ગયો? તેમણે કહ્યું: બાળક માને કેવી રીતે ભૂલે? તેમણે એક મિત્ર સાથે પૈસા મોકલ્યા, જેથી બાબાને તાજી શાકભાજીનો પ્રસાદ ધરી શકાય. શિરડીમાં એક બહેન વાલપાપડીની શીંગોની ટોપલી લઈને આવ્યાં, અને તેનું શાક બન્યું. બાબાએ આનંદથી તે શાક ખાધું, અને ભાત એમ જ રહેવા દીધો.",
+      "ne": "टाढा बिकानेरमा क्याप्टेन हाटेलाई सपनामा बाबाले सोध्नुभयो: मलाई बिर्सियौ? उनले भने: बच्चाले आमालाई कसरी बिर्सन्छ? उनले एक साथीमार्फत पैसा पठाए, ताकि बाबालाई ताजा तरकारी चढाउन सकियोस्। शिरडीमा एक महिला सिमीको टोकरी लिएर आइन्, र त्यसको तरकारी पकाइयो। बाबाले खुसीसाथ त्यो तरकारी खानुभयो, र भात त्यत्तिकै छाड्नुभयो।"
+     }
+    },
+    {
+     "img": "c27-p9.jpg",
+     "alt": "In the mosque, Sai Baba playfully flicks a silver coin with his thumb while Shama holds a small coin up reverently near a little shrine shelf with a lamp.",
+     "text": {
+      "en": "Captain Hate also wished for a rupee touched by Baba. Baba playfully flicked it up with his thumb and sent it back with his blessing. Another devotee, Waman, offered a coin with pictures of Rama, Sita, Lakshman and Hanuman on it. Baba kept it and asked Shama to place it in the shrine, to be worshipped.",
+      "mr": "कॅप्टन हाटे यांना बाबांनी स्पर्श केलेला एक रुपयाही हवा होता. बाबांनी तो गमतीने अंगठ्याने उडवला आणि आशीर्वादासह परत पाठवला. वामन नावाच्या दुसऱ्या भक्ताने राम, सीता, लक्ष्मण आणि हनुमानाची चित्रं असलेलं एक नाणं दिलं. बाबांनी ते ठेवून घेतलं आणि शामांना ते देवघरात पूजेसाठी ठेवायला सांगितलं.",
+      "gu": "કેપ્ટન હાટેને બાબાએ સ્પર્શેલો એક રૂપિયો પણ જોઈતો હતો. બાબાએ તે રમૂજમાં અંગૂઠાથી ઉછાળ્યો અને આશીર્વાદ સાથે પાછો મોકલ્યો. વામન નામના બીજા ભક્તે રામ, સીતા, લક્ષ્મણ અને હનુમાનનાં ચિત્રોવાળો એક સિક્કો આપ્યો. બાબાએ તે રાખી લીધો અને શામાને તે પૂજા માટે દેવસ્થાનમાં રાખવા કહ્યું.",
+      "ne": "क्याप्टेन हाटेलाई बाबाले छोएको एक रुपियाँ पनि चाहिएको थियो। बाबाले रमाइलो गर्दै बुढीऔँलाले त्यो उफार्नुभयो र आशीर्वादसहित फिर्ता पठाउनुभयो। वामन नामका अर्का भक्तले राम, सीता, लक्ष्मण र हनुमानका चित्र भएको एउटा सिक्का दिए। बाबाले त्यो राख्नुभयो र शामालाई पूजाका लागि पूजाकोठामा राख्न भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c27-p10.jpg",
+     "alt": "Today: in a sunny classroom, a boy with short curly hair in a yellow shirt writes a test calmly with a confident smile, a small good-luck bracelet set aside on his desk.",
+     "text": {
+      "en": "Today, Ved had a spelling test. His friend said: Today is an unlucky day! Ved felt nervous. Then he remembered how Baba told Babu to forget the stars and just keep studying. Ved had practised every evening. He took a deep breath, trusted his hard work, and did his best.",
+      "mr": "आज वेदची शुद्धलेखनाची परीक्षा होती. त्याचा मित्र म्हणाला: आजचा दिवस वाईट आहे! वेद घाबरला. मग त्याला आठवलं की बाबांनी बाबूला ग्रह विसरून फक्त अभ्यास करत राहायला सांगितलं होतं. वेदने रोज संध्याकाळी सराव केला होता. त्याने दीर्घ श्वास घेतला, आपल्या मेहनतीवर विश्वास ठेवला, आणि सर्वोत्तम प्रयत्न केला.",
+      "gu": "આજે વેદની જોડણીની પરીક્ષા હતી. તેના મિત્રએ કહ્યું: આજનો દિવસ અશુભ છે! વેદ ગભરાયો. પછી તેને યાદ આવ્યું કે બાબાએ બાબુને ગ્રહો ભૂલીને બસ ભણતા રહેવા કહ્યું હતું. વેદે રોજ સાંજે મહાવરો કર્યો હતો. તેણે ઊંડો શ્વાસ લીધો, પોતાની મહેનત પર વિશ્વાસ રાખ્યો, અને પૂરો પ્રયત્ન કર્યો.",
+      "ne": "आज वेदको हिज्जेको परीक्षा थियो। उसको साथीले भन्यो: आजको दिन अशुभ छ! वेद डरायो। अनि उसलाई याद आयो, बाबाले बाबुलाई ग्रह बिर्सेर पढिरहन भन्नुभएको थियो। वेदले हरेक साँझ अभ्यास गरेको थियो। उसले लामो सास लियो, आफ्नो मेहनतमा भरोसा गर्‍यो, र सक्दो प्रयास गर्‍यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba changed doubting hearts with kindness, not with scolding. He told people not to be frightened by predictions about the stars, but to keep working hard and to trust. He accepted small, loving gifts and treasured them.",
+    "mr": "बाबांनी शंका घेणारी मनं रागावून नव्हे तर प्रेमाने बदलली. ग्रहांच्या भविष्यांनी घाबरू नका, तर मेहनत करत राहा आणि विश्वास ठेवा, असं त्यांनी सांगितलं. प्रेमाने दिलेल्या छोट्या भेटी त्यांनी स्वीकारल्या आणि जपल्या.",
+    "gu": "બાબાએ શંકા કરતાં મનને ઠપકાથી નહીં પણ પ્રેમથી બદલ્યાં. ગ્રહોની ભવિષ્યવાણીથી ડરશો નહીં, પણ મહેનત કરતા રહો અને વિશ્વાસ રાખો, એવું તેમણે કહ્યું. પ્રેમથી આપેલી નાની ભેટો તેમણે સ્વીકારી અને સાચવી.",
+    "ne": "बाबाले शङ्का गर्ने मनलाई गाली गरेर होइन, मायाले बदल्नुभयो। ग्रहका भविष्यवाणीदेखि नडराऊ, बरु मेहनत गरिरहू र भरोसा राख भनेर उहाँले सिकाउनुभयो। मायाले दिइएका साना उपहार उहाँले स्वीकार्नुभयो र जोगाउनुभयो।"
+   },
+   "wonder": {
+    "en": "When you feel nervous about something, what helps you feel brave and keep trying?",
+    "mr": "एखाद्या गोष्टीची भीती वाटते, तेव्हा तुला धीर धरून प्रयत्न करत राहायला कशाने मदत होते?",
+    "gu": "કોઈ વાતનો ડર લાગે, ત્યારે તને હિંમત રાખીને પ્રયત્ન ચાલુ રાખવામાં શું મદદ કરે છે?",
+    "ne": "कुनै कुराको डर लाग्दा, तिमीलाई साहस राखेर प्रयास गरिरहन केले मदत गर्छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 28: The Promise Kept",
+    "mr": "अध्याय २८: पाळलेलं वचन",
+    "gu": "અધ્યાય ૨૮: પાળેલું વચન",
+    "ne": "अध्याय २८: पालना गरिएको वाचा"
+   },
+   "pages": [
+    {
+     "img": "c28-p1.jpg",
+     "alt": "Before a small hill temple of the Goddess with red flags, a worried priest in a red turban and red-bordered shawl sits with folded hands, praying.",
+     "text": {
+      "en": "In Vani, in the hills near Nashik, lived Kakaji Vaidya, a priest at the temple of the Goddess. Though he served her every day, his mind was very troubled and he could find no peace. He prayed to the Goddess for help.",
+      "mr": "नाशिकजवळच्या डोंगरांत वणीला काकाजी वैद्य नावाचे देवीच्या मंदिराचे पुजारी राहत. रोज देवीची सेवा करूनही त्यांचं मन खूप अस्वस्थ होतं, आणि त्यांना शांती मिळत नव्हती. त्यांनी देवीकडे मदतीसाठी प्रार्थना केली.",
+      "gu": "નાશિક પાસેના ડુંગરોમાં વણીમાં કાકાજી વૈદ્ય નામના દેવીના મંદિરના પૂજારી રહેતા. રોજ દેવીની સેવા કરવા છતાં તેમનું મન ખૂબ અશાંત હતું, અને તેમને શાંતિ મળતી નહોતી. તેમણે દેવીને મદદ માટે પ્રાર્થના કરી.",
+      "ne": "नासिकनजिकका पहाडमा वणीमा काकाजी वैद्य नामका देवीको मन्दिरका पुजारी बस्थे। हरेक दिन देवीको सेवा गरे पनि उनको मन निकै अशान्त थियो, र शान्ति पाउन सकेका थिएनन्। उनले देवीसँग मदतका लागि प्रार्थना गरे।"
+     }
+    },
+    {
+     "img": "c28-p2.jpg",
+     "alt": "At night, the priest sleeps on a mat while above him in a glowing dream cloud a kind Mother Goddess in a red sari with a golden crown raises a hand in blessing and points into the distance.",
+     "text": {
+      "en": "That night the Goddess came to him in a dream and said: Go to Baba. Your mind will become calm. But she did not say which Baba!",
+      "mr": "त्या रात्री देवी त्यांच्या स्वप्नात आली आणि म्हणाली: बाबांकडे जा. तुझं मन शांत होईल. पण कोणत्या बाबांकडे, ते तिने सांगितलं नाही!",
+      "gu": "તે રાતે દેવી તેમના સપનામાં આવ્યાં અને કહ્યું: બાબા પાસે જા. તારું મન શાંત થશે. પણ કયા બાબા પાસે, તે તેમણે કહ્યું નહીં!",
+      "ne": "त्यो रात देवी उनको सपनामा आइन् र भनिन्: बाबाकहाँ जाऊ। तिम्रो मन शान्त हुनेछ। तर कुन बाबाकहाँ, त्यो उनले भनिनन्!"
+     }
+    },
+    {
+     "img": "c28-p3.jpg",
+     "alt": "The priest in a red turban stands at an old stone Shiva temple by a river holding a small brass pot, his face still unhappy and unsettled.",
+     "text": {
+      "en": "Kakaji thought she meant Lord Shiva, so he went to the Shiva temple at Tryambakeshwar and stayed there for days. But his mind was still restless. Then the Goddess came to him again and said: I meant Sai Baba of Shirdi.",
+      "mr": "देवीला शंकर म्हणायचं असेल, असं काकाजींना वाटलं, म्हणून ते त्र्यंबकेश्वरला शंकराच्या मंदिरात गेले आणि काही दिवस राहिले. पण त्यांचं मन तरीही अस्वस्थच होतं. मग देवी पुन्हा आली आणि म्हणाली: मला शिर्डीचे साईबाबा म्हणायचे होते.",
+      "gu": "દેવી શિવની વાત કરતાં હશે, એવું કાકાજીને લાગ્યું, એટલે તેઓ ત્ર્યંબકેશ્વરમાં શિવના મંદિરે ગયા અને થોડા દિવસ રહ્યા. પણ તેમનું મન તોય અશાંત જ હતું. પછી દેવી ફરી આવ્યાં અને કહ્યું: મારો અર્થ શિરડીના સાંઈબાબા હતો.",
+      "ne": "देवीले शिवलाई भनेकी होलिन् भनेर काकाजीले सोचे, त्यसैले उनी त्र्यम्बकेश्वरको शिव मन्दिर गए र केही दिन बसे। तर उनको मन अझै अशान्त थियो। अनि देवी फेरि आइन् र भनिन्: मैले शिरडीका साईंबाबा भनेकी थिएँ।"
+     }
+    },
+    {
+     "img": "c28-p4.jpg",
+     "alt": "In a simple Shirdi home, Shama sits beside his elderly mother in a maroon sari, who taps her forehead as she remembers, holding out a small cloth bundle with a silver gleam.",
+     "text": {
+      "en": "Meanwhile in Shirdi, Shama's old mother suddenly remembered something. Long ago, when Shama was very sick as a child, she had promised the Goddess of Vani a small silver offering if he got well. He did get well, but the promise was forgotten for many years!",
+      "mr": "इकडे शिर्डीत शामांच्या वृद्ध आईला अचानक काहीतरी आठवलं. फार पूर्वी शामा लहानपणी खूप आजारी होते, तेव्हा त्यांनी वणीच्या देवीला नवस बोलला होता की बरा झाला तर चांदीचं छोटं अर्पण देईन. शामा बरे झाले, पण तो नवस अनेक वर्षं विसरला गेला!",
+      "gu": "આ તરફ શિરડીમાં શામાનાં વૃદ્ધ માતાને અચાનક કંઈક યાદ આવ્યું. ઘણા સમય પહેલાં શામા નાનપણમાં ખૂબ બીમાર હતા, ત્યારે તેમણે વણીની દેવીની માનતા માની હતી કે સાજો થશે તો ચાંદીનું નાનું અર્પણ ચડાવીશ. શામા સાજા થઈ ગયા, પણ તે માનતા ઘણાં વર્ષો ભુલાઈ ગઈ!",
+      "ne": "उता शिरडीमा शामाकी वृद्ध आमालाई अचानक केही याद आयो। धेरै पहिले शामा सानो छँदा निकै बिरामी हुँदा, उनले वणीकी देवीसँग भाकल गरेकी थिइन्, निको भए चाँदीको सानो भेटी चढाउनेछु। शामा निको भए, तर त्यो भाकल धेरै वर्षसम्म बिर्सियो!"
+     }
+    },
+    {
+     "img": "c28-p5.jpg",
+     "alt": "In the mosque, Sai Baba points far away toward the hills, telling Shama, who holds a small cloth bundle, to go himself.",
+     "text": {
+      "en": "Shama asked Baba what to do. Baba said: A promise made to God must be kept. Do not send it with someone else. Go to Vani yourself and offer it with your own hands.",
+      "mr": "शामांनी बाबांना काय करावं ते विचारलं. बाबा म्हणाले: देवाला दिलेलं वचन पाळलंच पाहिजे. ते दुसऱ्याकडे पाठवू नकोस. स्वतः वणीला जा आणि आपल्या हातांनी अर्पण कर.",
+      "gu": "શામાએ બાબાને શું કરવું તે પૂછ્યું. બાબાએ કહ્યું: ભગવાનને આપેલું વચન પાળવું જ જોઈએ. તે બીજા સાથે ન મોકલતો. જાતે વણી જા અને તારા પોતાના હાથે અર્પણ કર.",
+      "ne": "शामाले बाबालाई के गर्ने भनेर सोधे। बाबाले भन्नुभयो: भगवान्‌लाई दिएको वाचा पूरा गर्नैपर्छ। अरूमार्फत नपठाऊ। आफैँ वणी जाऊ र आफ्नै हातले चढाऊ।"
+     }
+    },
+    {
+     "img": "c28-p6.jpg",
+     "alt": "At the doorway of a hillside house, the priest in a red turban greets Shama, who has just arrived with a small bundle; both look surprised and happy.",
+     "text": {
+      "en": "So Shama travelled to Vani and went to the priest's house. When Kakaji heard that Shama had come from Sai Baba of Shirdi, he was overjoyed. The Goddess had sent him to Baba, and now Baba's friend had come right to his door!",
+      "mr": "म्हणून शामा वणीला गेले आणि पुजाऱ्यांच्या घरी पोहोचले. शामा शिर्डीच्या साईबाबांकडून आले आहेत, हे ऐकून काकाजींना खूप आनंद झाला. देवीने त्यांना बाबांकडे पाठवलं होतं, आणि आता बाबांचा मित्रच त्यांच्या दारात आला होता!",
+      "gu": "એટલે શામા વણી ગયા અને પૂજારીના ઘરે પહોંચ્યા. શામા શિરડીના સાંઈબાબા પાસેથી આવ્યા છે, તે સાંભળીને કાકાજીને ખૂબ આનંદ થયો. દેવીએ તેમને બાબા પાસે મોકલ્યા હતા, અને હવે બાબાના મિત્ર જ તેમના બારણે આવ્યા હતા!",
+      "ne": "त्यसैले शामा वणी गए र पुजारीको घर पुगे। शामा शिरडीका साईंबाबाकहाँबाट आएका हुन् भनेर सुन्दा काकाजी निकै खुसी भए। देवीले उनलाई बाबाकहाँ पठाएकी थिइन्, र अब बाबाका साथी नै उनको ढोकामा आइपुगेका थिए!"
+     }
+    },
+    {
+     "img": "c28-p7.jpg",
+     "alt": "In the Shirdi mosque, the priest in a red turban sits before Sai Baba with folded hands, his face now calm and peaceful, while Shama smiles nearby.",
+     "text": {
+      "en": "Shama kept his mother's promise, and the two of them travelled to Shirdi together. The moment Kakaji saw Baba, his troubled mind became completely calm, just as the Goddess had said. He stayed in Shirdi for twelve happy days.",
+      "mr": "शामांनी आईचा नवस फेडला, आणि दोघं मिळून शिर्डीला आले. बाबांना पाहताक्षणी, देवीने सांगितल्याप्रमाणे, काकाजींचं अस्वस्थ मन पूर्ण शांत झालं. ते बारा आनंदी दिवस शिर्डीत राहिले.",
+      "gu": "શામાએ માતાની માનતા પૂરી કરી, અને બંને સાથે શિરડી આવ્યા. બાબાને જોતાં જ, દેવીએ કહ્યું હતું તેમ, કાકાજીનું અશાંત મન પૂરેપૂરું શાંત થઈ ગયું. તેઓ બાર આનંદભર્યા દિવસ શિરડીમાં રહ્યા.",
+      "ne": "शामाले आमाको भाकल पूरा गरे, र दुवै जना सँगै शिरडी आए। बाबालाई देख्नासाथ, देवीले भनेझैँ, काकाजीको अशान्त मन पूरै शान्त भयो। उनी बाह्र खुसीका दिन शिरडीमा बसे।"
+     }
+    },
+    {
+     "img": "c28-p8.jpg",
+     "alt": "On a country road, a horse-drawn tonga carrying a man in a maroon turban stops beside a young man in a cream turban walking toward Shirdi, and they greet each other with smiles.",
+     "text": {
+      "en": "Another time, Baba dreamed of his friend Khushalchand from the nearby village of Rahata, and asked Kakasaheb Dixit to go and fetch him. On the way, Dixit's cart met Khushalchand's son, who was already walking to Shirdi! They went back together, and Khushalchand was deeply touched that Baba had remembered him.",
+      "mr": "आणखी एकदा बाबांना जवळच्या राहाता गावातल्या आपल्या मित्राचं, खुशालचंदांचं स्वप्न पडलं, आणि त्यांनी काकासाहेब दीक्षितांना त्यांना घेऊन यायला सांगितलं. वाटेत दीक्षितांच्या टांग्याला खुशालचंदांचा मुलगा भेटला, जो आधीच शिर्डीकडे चालत निघाला होता! ते सगळे एकत्र गेले, आणि बाबांनी आठवण काढली म्हणून खुशालचंद भारावून गेले.",
+      "gu": "બીજી એક વાર બાબાને પાસેના રાહાતા ગામના પોતાના મિત્ર ખુશાલચંદનું સપનું આવ્યું, અને તેમણે કાકાસાહેબ દીક્ષિતને તેમને લઈ આવવા કહ્યું. રસ્તામાં દીક્ષિતના ટાંગાને ખુશાલચંદનો દીકરો મળ્યો, જે પહેલેથી શિરડી તરફ ચાલતો નીકળ્યો હતો! તેઓ સાથે ગયા, અને બાબાએ યાદ કર્યા તેથી ખુશાલચંદ ગદગદ થઈ ગયા.",
+      "ne": "अर्को पटक बाबाले नजिकको राहाता गाउँका आफ्ना साथी खुशालचन्दको सपना देख्नुभयो, र काकासाहेब दीक्षितलाई उनलाई लिन जान भन्नुभयो। बाटोमा दीक्षितको टाँगाले खुशालचन्दको छोरालाई भेट्यो, जो पहिल्यै शिरडीतिर हिँड्दै थियो! उनीहरू सँगै गए, र बाबाले सम्झनुभएकोमा खुशालचन्द भावुक भए।"
+     }
+    },
+    {
+     "img": "c28-p9.jpg",
+     "alt": "On a busy Bombay street, a man in a saffron turban with a black moustache stops at a shop window and stares in amazement at a framed painted picture of Sai Baba.",
+     "text": {
+      "en": "In Bombay, a man named Ramlal from Punjab dreamed of a holy man who called him to Shirdi. He did not know who it was. Then one day he saw a picture of Sai Baba in a shop window. It was the face from his dream! He went to Shirdi, and stayed near Baba for the rest of his life.",
+      "mr": "मुंबईत पंजाबहून आलेल्या रामलाल नावाच्या माणसाला स्वप्नात एक संत दिसले, जे त्यांना शिर्डीला बोलावत होते. ते कोण होते, हे त्यांना कळलं नाही. मग एके दिवशी त्यांनी एका दुकानाच्या काचेमागे साईबाबांचं चित्र पाहिलं. स्वप्नातला तोच चेहरा होता! ते शिर्डीला गेले, आणि आयुष्यभर बाबांच्या जवळच राहिले.",
+      "gu": "મુંબઈમાં પંજાબથી આવેલા રામલાલ નામના માણસને સપનામાં એક સંત દેખાયા, જે તેમને શિરડી બોલાવતા હતા. તેઓ કોણ હતા, તે તેમને ખબર ન પડી. પછી એક દિવસ તેમણે એક દુકાનના કાચ પાછળ સાંઈબાબાનું ચિત્ર જોયું. સપનાનો એ જ ચહેરો હતો! તેઓ શિરડી ગયા, અને જીવનભર બાબા પાસે જ રહ્યા.",
+      "ne": "मुम्बईमा पन्जाबबाट आएका रामलाल नामका मानिसले सपनामा एक सन्त देखे, जसले उनलाई शिरडी बोलाउँदै हुनुहुन्थ्यो। उहाँ को हुनुहुन्थ्यो, उनलाई थाहा भएन। अनि एक दिन उनले एउटा पसलको सिसाभित्र साईंबाबाको चित्र देखे। सपनाको ठ्याक्कै त्यही अनुहार थियो! उनी शिरडी गए, र जीवनभर बाबाकै नजिक बसे।"
+     }
+    },
+    {
+     "img": "c28-p10.jpg",
+     "alt": "Today: on a sunny balcony full of potted plants, a girl with two puffy pigtails in a red dress waters the plants with a small green can while her grandfather smiles proudly from his chair.",
+     "text": {
+      "en": "Today, Siya remembered a promise she had made last week: to water Grandpa's plants every morning while his knee got better. She had forgotten for two days! Like Shama keeping his mother's promise, she ran to the balcony with her little watering can. Grandpa smiled: A promise kept makes the flowers bloom!",
+      "mr": "आज सियाला मागच्या आठवड्यात दिलेलं एक वचन आठवलं: आजोबांचा गुडघा बरा होईपर्यंत रोज सकाळी त्यांच्या झाडांना पाणी घालायचं. ती दोन दिवस विसरली होती! शामांनी आईचा नवस पाळला, तसंच तीही आपली छोटी झारी घेऊन बाल्कनीत धावली. आजोबा हसले: पाळलेल्या वचनानेच फुलं फुलतात!",
+      "gu": "આજે સિયાને ગયા અઠવાડિયે આપેલું એક વચન યાદ આવ્યું: દાદાનો ઘૂંટણ સારો થાય ત્યાં સુધી રોજ સવારે તેમના છોડને પાણી પાવું. તે બે દિવસ ભૂલી ગઈ હતી! શામાએ માતાની માનતા પાળી, તેમ તે પણ પોતાની નાની ઝારી લઈને બાલ્કનીમાં દોડી. દાદા હસ્યા: પાળેલા વચનથી જ ફૂલો ખીલે છે!",
+      "ne": "आज सियालाई गएको हप्ता गरेको एउटा वाचा याद आयो: हजुरबुबाको घुँडा निको नहुन्जेल हरेक बिहान उहाँका बोटबिरुवामा पानी हाल्ने। ऊ दुई दिन बिर्सिएकी थिई! शामाले आमाको भाकल पूरा गरेझैँ, ऊ पनि आफ्नो सानो हजारी लिएर बार्दलीतिर दौडिई। हजुरबुबा मुस्कुराउनुभयो: पूरा गरिएको वाचाले नै फूल फुल्छन्!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba drew people to Shirdi in wonderful ways, through dreams, pictures and friends. He taught that a promise made to God, or to anyone, should be kept, and kept with our own hands. When Kakaji finally met Baba, his worried mind found peace.",
+    "mr": "बाबांनी स्वप्नं, चित्रं आणि मित्र अशा अद्भुत मार्गांनी लोकांना शिर्डीत आणलं. देवाला किंवा कुणालाही दिलेलं वचन पाळलं पाहिजे, आणि ते स्वतःच्या हातांनी पाळलं पाहिजे, असं त्यांनी शिकवलं. शेवटी बाबांना भेटल्यावर काकाजींच्या चिंतित मनाला शांती मिळाली.",
+    "gu": "બાબાએ સપનાં, ચિત્રો અને મિત્રો જેવા અદ્ભુત માર્ગે લોકોને શિરડી બોલાવ્યા. ભગવાનને કે કોઈને પણ આપેલું વચન પાળવું જોઈએ, અને તે જાતે પાળવું જોઈએ, એવું તેમણે શીખવ્યું. છેવટે બાબાને મળ્યા પછી કાકાજીના ચિંતિત મનને શાંતિ મળી.",
+    "ne": "बाबाले सपना, चित्र र साथीजस्ता अचम्मका तरिकाले मानिसलाई शिरडी ल्याउनुभयो। भगवान्‌ वा कसैलाई दिएको वाचा पूरा गर्नुपर्छ, र आफ्नै हातले पूरा गर्नुपर्छ भनेर उहाँले सिकाउनुभयो। अन्त्यमा बाबालाई भेटेपछि काकाजीको चिन्तित मनले शान्ति पायो।"
+   },
+   "wonder": {
+    "en": "Is there a promise you made that you still want to keep?",
+    "mr": "तू दिलेलं असं एखादं वचन आहे का, जे तुला अजून पाळायचं आहे?",
+    "gu": "તેં આપેલું એવું કોઈ વચન છે, જે તારે હજી પાળવું છે?",
+    "ne": "तिमीले गरेको यस्तो कुनै वाचा छ, जुन तिमी अझै पूरा गर्न चाहन्छौ?"
+   }
   }
  ],
  "complete": false
