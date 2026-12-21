@@ -70,7 +70,7 @@ window.YD_SHELVES = [
    { k:'Jain Mahavira ahimsa non-violence kindness Vardhaman Mahavir Jayanti', r:'jain', id:'mahavira', cover:'assets/diya/mahavira/c1-p9.jpg', n:["Mahavira and the Path of Kindness", "महावीर आणि दयेचा मार्ग", "મહાવીર અને દયાનો માર્ગ", "महावीर र दयाको बाटो"] },
    { k:'Jain Meghkumar elephant rabbit forest fire compassion', r:'jain', id:'elephantrabbit', cover:'assets/diya/elephantrabbit/c2-p5.jpg', n:["The Elephant Who Sheltered a Rabbit", "सशाला आसरा देणारा हत्ती", "સસલાને આશરો આપનાર હાથી", "खरायोलाई ओत दिने हात्ती"] } ] },
  { name: ['Jewish stories','ज्यू गोष्टी','યહૂદી વાર્તાઓ','यहुदी कथाहरू'], stories: [
-   { k:'Jewish Judaism Hanukkah festival of lights menorah oil eight days', r:'jewish', n:["Hanukkah, the Festival of Lights", "हनुक्का, दिव्यांचा सण", "હનુક્કા, દીવાઓનો તહેવાર", "हनुक्का, बत्तीहरूको चाड"] },
+   { k:'Jewish Judaism Hanukkah festival of lights menorah oil eight days', r:'jewish', id:'hanukkah', cover:'assets/diya/hanukkah/c2-p9.jpg', n:["Hanukkah, the Festival of Lights", "हनुक्का, दिव्यांचा सण", "હનુક્કા, દીવાઓનો તહેવાર", "हनुक्का, बत्तीहरूको चाड"] },
    { k:'Jewish Judaism Ruth Naomi loyalty kindness harvest', r:'jewish', n:["Ruth and Naomi", "रूथ आणि नाओमी", "રૂથ અને નાઓમી", "रूथ र नाओमी"] } ] },
  { name: ['Parsi stories','पारशी गोष्टी','પારસી વાર્તાઓ','पारसी कथाहरू'], stories: [
    { k:'Parsi Zoroastrian Sanjan Gujarat milk sugar Jadi Rana welcome', r:'parsi', n:["The Bowl of Milk and Sugar", "दूध आणि साखरेचा कटोरा", "દૂધ અને સાકરનો વાટકો", "दूध र चिनीको कचौरा"] } ] },
