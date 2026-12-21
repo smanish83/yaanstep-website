@@ -1961,9 +1961,253 @@
     "gu": "આ અઠવાડિયે તું કયો સારો ગુણ આચરવા માગે છે?",
     "ne": "यो हप्ता तिमी कुन असल गुण अभ्यास गर्न चाहन्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 17: What We Choose Each Day",
+    "mr": "अध्याय १७: रोजच्या आपल्या निवडी",
+    "gu": "અધ્યાય ૧૭: રોજની આપણી પસંદગીઓ",
+    "ne": "अध्याय १७: हरेक दिनका हाम्रा छनोट"
+   },
+   "pages": [
+    {
+     "img": "c17-p1.jpg",
+     "alt": "The golden chariot rests by a river near a village; Arjuna leans toward Krishna with a curious face and open hands, and Krishna smiles, about to answer.",
+     "text": {
+      "en": "Arjuna asked, What about people who do good things but do not know all the rules? Krishna smiled. What you truly believe in your heart shapes you, he said. And you can see it in small everyday things.",
+      "mr": "अर्जुनाने विचारलं, जे लोक चांगलं करतात पण सगळे नियम जाणत नाहीत, त्यांचं काय? कृष्ण हसला. मनापासून तू ज्यावर विश्वास ठेवतोस, तेच तुला घडवतं, तो म्हणाला. आणि ते रोजच्या छोट्या गोष्टींत दिसतं.",
+      "gu": "અર્જુને પૂછ્યું, જે લોકો સારું કરે છે પણ બધા નિયમો જાણતા નથી, તેમનું શું? કૃષ્ણ હસ્યા. તું દિલથી જેમાં માને છે, તે જ તને ઘડે છે, તેમણે કહ્યું. અને તે રોજની નાની વાતોમાં દેખાય છે.",
+      "ne": "अर्जुनले सोधे, जसले राम्रो गर्छन् तर सबै नियम जान्दैनन्, उनीहरूको के हुन्छ? कृष्ण मुस्कुराए। तिमी मनैदेखि जे विश्वास गर्छौ, त्यसैले तिमीलाई बनाउँछ, उनले भने। अनि त्यो हरेक दिनका साना कुरामा देखिन्छ।"
+     }
+    },
+    {
+     "img": "c17-p2.jpg",
+     "alt": "A girl sits at a sunny kitchen table happily eating a fresh, colourful meal of dal, rice, cucumber, carrot, a banana and an orange, with a glass of water.",
+     "text": {
+      "en": "Look at food, Krishna said. Fresh, simple, healthy food like dal, rice, vegetables and fruit makes the body strong and the mind bright and calm. That is the bright kind of food.",
+      "mr": "अन्नाकडे बघ, कृष्ण म्हणाला. डाळ, भात, भाज्या आणि फळं असं ताजं, साधं, पौष्टिक अन्न शरीर मजबूत करतं आणि मन उजळ, शांत ठेवतं. तेच उजळ प्रकारचं अन्न.",
+      "gu": "ખોરાક તરફ જો, કૃષ્ણે કહ્યું. દાળ, ભાત, શાકભાજી અને ફળ જેવો તાજો, સાદો, પૌષ્ટિક ખોરાક શરીરને મજબૂત અને મનને ઉજળું, શાંત બનાવે છે. એ જ ઉજળા પ્રકારનો ખોરાક છે.",
+      "ne": "खानालाई हेर, कृष्णले भने। दाल, भात, तरकारी र फलफूलजस्ता ताजा, साधारण, स्वस्थ खानाले शरीर बलियो र मन उज्यालो, शान्त बनाउँछ। त्यही उज्यालो किसिमको खाना हो।"
+     }
+    },
+    {
+     "img": "c17-p3.jpg",
+     "alt": "In a living room, one boy sits among piles of crisp packets, sweets and fizzy drinks looking jittery and queasy, while his little brother yawns over a cold plate of old leftovers.",
+     "text": {
+      "en": "Too many crisps, sweets and fizzy drinks make us jumpy and grumpy, like the restless thread. Old, stale food makes us dull and sleepy, like the sleepy thread. A treat now and then is fine, but not every day.",
+      "mr": "खूप चिप्स, मिठाई आणि शीतपेयं आपल्याला अस्वस्थ आणि चिडचिडं करतात, अस्वस्थ धाग्यासारखं. शिळं, जुनं अन्न आपल्याला मंद आणि झोपाळू करतं, झोपाळू धाग्यासारखं. कधीतरी खाऊ ठीक आहे, पण रोज नाही.",
+      "gu": "વધારે પડતી ચિપ્સ, મીઠાઈ અને ઠંડાં પીણાં આપણને બેચેન અને ચીડિયા બનાવે છે, બેચેન દોરાની જેમ. વાસી, જૂનો ખોરાક આપણને મંદ અને ઊંઘાળુ બનાવે છે, ઊંઘાળુ દોરાની જેમ. ક્યારેક નાસ્તો ઠીક છે, પણ રોજ નહીં.",
+      "ne": "धेरै चिप्स, मिठाई र चिसो पेयले हामीलाई बेचैन र झर्केलो बनाउँछन्, बेचैन धागोजस्तै। बासी, पुरानो खानाले हामीलाई मन्द र निद्रालु बनाउँछ, निद्रालु धागोजस्तै। कहिलेकाहीँ खाजा ठीक हो, तर हरेक दिन होइन।"
+     }
+    },
+    {
+     "img": "c17-p4.jpg",
+     "alt": "At a neighbour's doorstep on a cool morning, a girl quietly hands a warm sweater to a smaller girl in a thin dress, who hugs it happily, while an older woman watches from the gate.",
+     "text": {
+      "en": "Giving has three kinds too, Krishna said. The bright kind is quiet and kind: you give because someone needs it, not to be praised, and you do not expect anything back.",
+      "mr": "देण्याचेही तीन प्रकार असतात, कृष्ण म्हणाला. उजळ प्रकार शांत आणि प्रेमळ असतो: कोणाला गरज आहे म्हणून तू देतोस, स्तुतीसाठी नाही, आणि बदल्यात काहीच अपेक्षा ठेवत नाहीस.",
+      "gu": "આપવાના પણ ત્રણ પ્રકાર હોય છે, કૃષ્ણે કહ્યું. ઉજળો પ્રકાર શાંત અને પ્રેમાળ હોય છે: કોઈને જરૂર છે એટલે તું આપે છે, વખાણ માટે નહીં, અને બદલામાં કંઈ અપેક્ષા રાખતો નથી.",
+      "ne": "दिनुका पनि तीन किसिम हुन्छन्, कृष्णले भने। उज्यालो किसिम शान्त र मायालु हुन्छ: कसैलाई चाहिएकाले तिमी दिन्छौ, प्रशंसाका लागि होइन, र बदलामा केही आशा गर्दैनौ।"
+     }
+    },
+    {
+     "img": "c17-p5.jpg",
+     "alt": "On a school sports field, a boy who came last sits sadly on the grass while a friend kneels beside him with a hand on his shoulder, saying something kind.",
+     "text": {
+      "en": "Words matter too, Krishna said. Bright words are true, kind and helpful. When a friend comes last in a race, you do not tease. You say, You tried so hard. Let us practise together.",
+      "mr": "शब्दही महत्त्वाचे असतात, कृष्ण म्हणाला. उजळ शब्द खरे, प्रेमळ आणि उपयोगी असतात. मित्र शर्यतीत शेवटी आला तर तू चिडवत नाहीस. तू म्हणतोस, तू खूप प्रयत्न केलास. चल, आपण मिळून सराव करूया.",
+      "gu": "શબ્દો પણ મહત્ત્વના છે, કૃષ્ણે કહ્યું. ઉજળા શબ્દો સાચા, પ્રેમાળ અને મદદરૂપ હોય છે. મિત્ર દોડમાં છેલ્લો આવે તો તું ચીડવતો નથી. તું કહે છે, તેં ખૂબ પ્રયત્ન કર્યો. ચાલ, આપણે સાથે મહાવરો કરીએ.",
+      "ne": "शब्द पनि महत्त्वपूर्ण हुन्छन्, कृष्णले भने। उज्याला शब्द साँचा, मायालु र उपयोगी हुन्छन्। साथी दौडमा अन्तिम आउँदा तिमी जिस्काउँदैनौ। तिमी भन्छौ, तिमीले धेरै प्रयास गर्यौ। आऊ, सँगै अभ्यास गरौँ।"
+     }
+    },
+    {
+     "img": "c17-p6.jpg",
+     "alt": "In a bedroom, a girl whose block tower was knocked down pauses with her lips closed and a hand on her chest, taking a slow breath, while her little brother looks up, sorry.",
+     "text": {
+      "en": "Self-control of speech means pausing before angry words fly out, Krishna said. Take a breath first. Then the words that come out can be gentle, even when you are upset.",
+      "mr": "वाणीचा संयम म्हणजे रागाचे शब्द बाहेर पडण्याआधी थांबणं, कृष्ण म्हणाला. आधी एक श्वास घे. मग नाराज असलास तरी तोंडून येणारे शब्द सौम्य असू शकतात.",
+      "gu": "વાણીનો સંયમ એટલે ગુસ્સાના શબ્દો નીકળે તે પહેલાં થોભવું, કૃષ્ણે કહ્યું. પહેલાં એક શ્વાસ લે. પછી તું નારાજ હોય તોય મોંમાંથી નીકળતા શબ્દો કોમળ હોઈ શકે છે.",
+      "ne": "बोलीको संयम भनेको रिसका शब्द निस्कनुअघि रोकिनु हो, कृष्णले भने। पहिले एक सास फेर। त्यसपछि रिसाएको बेला पनि निस्कने शब्द कोमल हुन सक्छन्।"
+     }
+    },
+    {
+     "img": "c17-p7.jpg",
+     "alt": "In a sunny courtyard at dawn, children do simple morning stretches on mats beside their grandfather, arms raised toward the rising sun.",
+     "text": {
+      "en": "Self-control of the body means caring for it, Krishna said: waking up on time, keeping clean, moving and stretching, and resting when it is time to rest.",
+      "mr": "शरीराचा संयम म्हणजे त्याची काळजी घेणं, कृष्ण म्हणाला: वेळेवर उठणं, स्वच्छ राहणं, हालचाल करणं, ताणणं, आणि विश्रांतीच्या वेळी विश्रांती घेणं.",
+      "gu": "શરીરનો સંયમ એટલે તેની કાળજી લેવી, કૃષ્ણે કહ્યું: સમયસર ઊઠવું, સ્વચ્છ રહેવું, હલનચલન કરવું, ખેંચાણની કસરત કરવી, અને આરામના સમયે આરામ કરવો.",
+      "ne": "शरीरको संयम भनेको यसको स्याहार गर्नु हो, कृष्णले भने: समयमै उठ्नु, सफा रहनु, चलफिर गर्नु, तन्किनु, र आरामको बेला आराम गर्नु।"
+     }
+    },
+    {
+     "img": "c17-p8.jpg",
+     "alt": "A boy sits at a tidy desk doing homework with calm focus while friends play and a kite flies outside, and a tablet lies face down on the shelf.",
+     "text": {
+      "en": "And self-control of the mind means keeping your attention where you choose, Krishna said. Friends are playing outside and a tablet sits nearby, but you finish your work first, calmly and happily.",
+      "mr": "आणि मनाचा संयम म्हणजे तू ठरवलेल्या ठिकाणी लक्ष ठेवणं, कृष्ण म्हणाला. बाहेर मित्र खेळत आहेत आणि जवळ टॅबलेट आहे, पण तू आधी तुझं काम शांतपणे, आनंदाने पूर्ण करतोस.",
+      "gu": "અને મનનો સંયમ એટલે તેં નક્કી કરેલી જગ્યાએ ધ્યાન રાખવું, કૃષ્ણે કહ્યું. બહાર મિત્રો રમે છે અને નજીક ટેબ્લેટ પડ્યું છે, પણ તું પહેલાં તારું કામ શાંતિથી, આનંદથી પૂરું કરે છે.",
+      "ne": "अनि मनको संयम भनेको आफूले रोजेको ठाउँमा ध्यान राख्नु हो, कृष्णले भने। बाहिर साथीहरू खेलिरहेका छन् र नजिकै ट्याब्लेट छ, तर तिमी पहिले आफ्नो काम शान्त र खुसीसाथ सक्छौ।"
+     }
+    },
+    {
+     "img": "c17-p9.jpg",
+     "alt": "Krishna and Arjuna sit on the riverbank near the resting chariot in soft afternoon light, sharing a leaf plate of fresh fruit and smiling; a heron wades nearby.",
+     "text": {
+      "en": "Krishna and Arjuna shared a leaf plate of fresh fruit by the river. So every small choice counts, Arjuna said, what I eat, what I give, what I say. Yes, Krishna said, and each one can be bright.",
+      "mr": "कृष्ण आणि अर्जुनाने नदीकाठी पानाच्या ताटात ताजी फळं वाटून खाल्ली. म्हणजे प्रत्येक छोटी निवड महत्त्वाची आहे, अर्जुन म्हणाला, मी काय खातो, काय देतो, काय बोलतो. हो, कृष्ण म्हणाला, आणि प्रत्येक निवड उजळ असू शकते.",
+      "gu": "કૃષ્ણ અને અર્જુને નદીકિનારે પાનની થાળીમાં તાજાં ફળ વહેંચીને ખાધાં. એટલે દરેક નાની પસંદગી મહત્ત્વની છે, અર્જુને કહ્યું, હું શું ખાઉં, શું આપું, શું બોલું. હા, કૃષ્ણે કહ્યું, અને દરેક પસંદગી ઉજળી હોઈ શકે છે.",
+      "ne": "कृष्ण र अर्जुनले नदी किनारमा पातको थालमा ताजा फलफूल बाँडेर खाए। मतलब हरेक सानो छनोट महत्त्वपूर्ण छ, अर्जुनले भने, म के खान्छु, के दिन्छु, के बोल्छु। हो, कृष्णले भने, र हरेक छनोट उज्यालो हुन सक्छ।"
+     }
+    },
+    {
+     "img": "c17-p10.jpg",
+     "alt": "Today in a bright kitchen, a boy washes fresh tomatoes, spinach and carrots in a steel bowl while his little sister hands him more and their mother chops beside them.",
+     "text": {
+      "en": "Today, Aarav and his sister help Aai make dinner. They wash fresh tomatoes, spinach and carrots, and talk kindly while they work. It is a bright meal, made with bright hearts.",
+      "mr": "आज आरव आणि त्याची बहीण आईला स्वयंपाकात मदत करतात. ते ताजे टोमॅटो, पालक आणि गाजर धुतात, आणि काम करताना प्रेमाने बोलतात. उजळ मनांनी बनवलेलं हे उजळ जेवण आहे.",
+      "gu": "આજે આરવ અને તેની બહેન મમ્મીને રસોઈમાં મદદ કરે છે. તેઓ તાજાં ટામેટાં, પાલક અને ગાજર ધૂએ છે, અને કામ કરતાં પ્રેમથી વાત કરે છે. ઉજળા હૃદયથી બનેલું આ ઉજળું ભોજન છે.",
+      "ne": "आज आरव र उनकी बहिनी आमालाई खाना पकाउन मद्दत गर्छन्। उनीहरू ताजा गोलभेडा, पालुङ्गो र गाजर धुन्छन्, र काम गर्दै मायालु कुरा गर्छन्। उज्यालो मनले बनाएको यो उज्यालो खाना हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Fresh food, kind giving, true and gentle words, and caring for body and mind are small daily choices that make us bright.",
+    "mr": "ताजं अन्न, प्रेमाने देणं, खरे आणि सौम्य शब्द, आणि शरीर व मनाची काळजी, या रोजच्या छोट्या निवडी आपल्याला उजळ करतात.",
+    "gu": "તાજો ખોરાક, પ્રેમથી આપવું, સાચા અને કોમળ શબ્દો, અને શરીર તથા મનની કાળજી, આ રોજની નાની પસંદગીઓ આપણને ઉજળા બનાવે છે.",
+    "ne": "ताजा खाना, मायालु दान, साँचा र कोमल शब्द, अनि शरीर र मनको स्याहार, यी हरेक दिनका साना छनोटले हामीलाई उज्यालो बनाउँछन्।"
+   },
+   "wonder": {
+    "en": "What kind words could you say to a friend today?",
+    "mr": "आज तू एखाद्या मित्राला कोणते प्रेमळ शब्द बोलू शकतोस?",
+    "gu": "આજે તું કોઈ મિત્રને કયા પ્રેમાળ શબ્દો કહી શકે?",
+    "ne": "आज तिमी कुनै साथीलाई कस्ता मायालु शब्द भन्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 18: Brave and Free",
+    "mr": "अध्याय १८: धैर्यवान आणि मुक्त",
+    "gu": "અધ્યાય ૧૮: બહાદુર અને મુક્ત",
+    "ne": "अध्याय १८: साहसी र मुक्त"
+   },
+   "pages": [
+    {
+     "img": "c18-p1.jpg",
+     "alt": "At early dawn on a quiet open plain, Krishna rests a hand on Arjuna's shoulder in the golden chariot and speaks warmly, and Arjuna listens with a calm, trusting face.",
+     "text": {
+      "en": "The sun was rising when Krishna gave Arjuna the last and most important teaching, the heart of everything he had said. Listen, dear friend, he said. This is for you.",
+      "mr": "सूर्य उगवत होता तेव्हा कृष्णाने अर्जुनाला शेवटची आणि सर्वात महत्त्वाची शिकवण दिली, त्याने सांगितलेल्या सगळ्याचं सार. ऐक प्रिय मित्रा, तो म्हणाला. हे तुझ्यासाठी आहे.",
+      "gu": "સૂરજ ઊગતો હતો ત્યારે કૃષ્ણે અર્જુનને છેલ્લો અને સૌથી મહત્ત્વનો ઉપદેશ આપ્યો, તેમણે કહેલી બધી વાતોનો સાર. સાંભળ વહાલા મિત્ર, તેમણે કહ્યું. આ તારા માટે છે.",
+      "ne": "सूर्य उदाउँदै थियो जब कृष्णले अर्जुनलाई अन्तिम र सबैभन्दा महत्त्वपूर्ण उपदेश दिए, उनले भनेका सबै कुराको सार। सुन प्रिय मित्र, उनले भने। यो तिम्रो लागि हो।"
+     }
+    },
+    {
+     "img": "c18-p2.jpg",
+     "alt": "In a bright home, a girl happily helps her father fold freshly washed clothes on a bed, humming and stacking small neat piles.",
+     "text": {
+      "en": "Do your own work with love, Krishna said. Your work is the thing in front of you right now: helping at home, learning at school, being a good friend. Do it well and do it with a happy heart.",
+      "mr": "तुझं स्वतःचं काम प्रेमाने कर, कृष्ण म्हणाला. तुझं काम म्हणजे आत्ता तुझ्यासमोर असलेली गोष्ट: घरी मदत करणं, शाळेत शिकणं, चांगला मित्र होणं. ते नीट कर आणि आनंदी मनाने कर.",
+      "gu": "તારું પોતાનું કામ પ્રેમથી કર, કૃષ્ણે કહ્યું. તારું કામ એટલે અત્યારે તારી સામે જે છે તે: ઘરે મદદ કરવી, શાળામાં શીખવું, સારો મિત્ર બનવું. તે સારી રીતે કર અને ખુશ હૃદયથી કર.",
+      "ne": "आफ्नो काम मायाले गर, कृष्णले भने। तिम्रो काम भनेको अहिले तिम्रो अगाडि भएको कुरा हो: घरमा मद्दत गर्नु, विद्यालयमा सिक्नु, असल साथी बन्नु। त्यसलाई राम्रोसँग र खुसी मनले गर।"
+     }
+    },
+    {
+     "img": "c18-p3.jpg",
+     "alt": "In a garden, a boy who has just planted a seed walks away with a relaxed smile, swinging his little trowel, while the sun shines and a small rain cloud drifts toward the pot.",
+     "text": {
+      "en": "Then let go of worry about the results, Krishna said. Plant the seed, water it, and walk away smiling. The sun and the rain will do their part. Worrying will not make it grow faster.",
+      "mr": "मग फळाची चिंता सोडून दे, कृष्ण म्हणाला. बी लाव, पाणी घाल आणि हसत निघून जा. सूर्य आणि पाऊस त्यांचं काम करतील. चिंता केल्याने ते लवकर वाढणार नाही.",
+      "gu": "પછી ફળની ચિંતા છોડી દે, કૃષ્ણે કહ્યું. બીજ વાવ, પાણી પા અને હસતાં હસતાં ચાલ્યો જા. સૂરજ અને વરસાદ તેમનું કામ કરશે. ચિંતા કરવાથી તે ઝડપથી નહીં ઊગે.",
+      "ne": "त्यसपछि फलको चिन्ता छोडिदेऊ, कृष्णले भने। बीउ रोप, पानी हाल र मुस्कुराउँदै हिँड। घाम र पानीले आफ्नो काम गर्नेछन्। चिन्ता गरेर यो छिटो बढ्दैन।"
+     }
+    },
+    {
+     "img": "c18-p4.jpg",
+     "alt": "On a stormy night with rain on the window, a little girl sits snuggled safely in her father's arms under a blanket, peaceful and no longer scared, as a lamp glows.",
+     "text": {
+      "en": "And do not be afraid, Krishna said. When a storm comes, a little child runs into a parent's arms and feels safe at once. In the same way, you can always come to me.",
+      "mr": "आणि घाबरू नकोस, कृष्ण म्हणाला. वादळ आलं की लहान मूल आई-बाबांच्या कुशीत धावतं आणि लगेच सुरक्षित वाटतं. तसंच, तू नेहमी माझ्याकडे येऊ शकतोस.",
+      "gu": "અને ગભરાઈશ નહીં, કૃષ્ણે કહ્યું. તોફાન આવે ત્યારે નાનું બાળક માતા-પિતાના ખોળામાં દોડી જાય છે અને તરત સલામત લાગે છે. એ જ રીતે, તું હંમેશાં મારી પાસે આવી શકે છે.",
+      "ne": "अनि नडराऊ, कृष्णले भने। आँधी आउँदा सानो बच्चा आमाबुबाको काखमा दौडिन्छ र तुरुन्तै सुरक्षित महसुस गर्छ। त्यसरी नै, तिमी सधैँ मकहाँ आउन सक्छौ।"
+     }
+    },
+    {
+     "img": "c18-p5.jpg",
+     "alt": "In the golden chariot under soft morning light, Krishna and Arjuna embrace warmly, Arjuna's eyes closed with relief and trust, as flower petals drift in the air.",
+     "text": {
+      "en": "Come to me with all your heart, Krishna said, and I will take care of you. Do not worry about anything. Arjuna hugged his friend, and every worry he had melted away like morning mist.",
+      "mr": "मनापासून माझ्याकडे ये, कृष्ण म्हणाला, आणि मी तुझी काळजी घेईन. कशाचीही चिंता करू नकोस. अर्जुनाने आपल्या मित्राला मिठी मारली, आणि त्याची प्रत्येक चिंता सकाळच्या धुक्यासारखी विरून गेली.",
+      "gu": "પૂરા હૃદયથી મારી પાસે આવ, કૃષ્ણે કહ્યું, અને હું તારી સંભાળ રાખીશ. કશાની ચિંતા ન કર. અર્જુન પોતાના મિત્રને ભેટી પડ્યો, અને તેની દરેક ચિંતા સવારના ધુમ્મસની જેમ ઓગળી ગઈ.",
+      "ne": "पूरा मनले मकहाँ आऊ, कृष्णले भने, र म तिम्रो स्याहार गर्नेछु। कुनै कुराको चिन्ता नगर। अर्जुनले आफ्ना साथीलाई अँगालो हाले, र उनका सबै चिन्ता बिहानको कुहिरोझैँ हराए।"
+     }
+    },
+    {
+     "img": "c18-p6.jpg",
+     "alt": "Low angle close view: Arjuna stands tall and steady in the golden chariot, his face calm, brave and peaceful in the sunrise, while Krishna looks up at him with a proud smile.",
+     "text": {
+      "en": "Then Arjuna stood up tall. My confusion is gone, he said. I remember who I am. I will do what is right, with courage and a calm heart. Krishna smiled. That was all he had hoped for.",
+      "mr": "मग अर्जुन ताठ उभा राहिला. माझा गोंधळ संपला, तो म्हणाला. मी कोण आहे हे मला आठवलं. मी योग्य तेच करीन, धैर्याने आणि शांत मनाने. कृष्ण हसला. त्याला अगदी हेच हवं होतं.",
+      "gu": "પછી અર્જુન ટટ્ટાર ઊભો થયો. મારી મૂંઝવણ દૂર થઈ ગઈ, તેણે કહ્યું. હું કોણ છું તે મને યાદ આવી ગયું. હું સાચું જ કરીશ, હિંમતથી અને શાંત હૃદયથી. કૃષ્ણ હસ્યા. તેમને બસ આ જ જોઈતું હતું.",
+      "ne": "त्यसपछि अर्जुन सोझो उभिए। मेरो अलमल हरायो, उनले भने। म को हुँ भनेर मलाई सम्झना भयो। म साहस र शान्त मनले सही काम गर्नेछु। कृष्ण मुस्कुराए। उनले चाहेको यही थियो।"
+     }
+    },
+    {
+     "img": "c18-p7.jpg",
+     "alt": "A quiet palace room lit by oil lamps: an old king with a white beard sits on a carved seat listening carefully, and an elderly minister in white robes sits beside him, describing what he sees far away.",
+     "text": {
+      "en": "Far away in a quiet palace, an old king who could not see sat listening. Beside him, a wise man named Sanjaya had been given special sight too, and he told the king every word Krishna and Arjuna had said.",
+      "mr": "दूर एका शांत राजवाड्यात, पाहू न शकणारा एक वृद्ध राजा ऐकत बसला होता. त्याच्या शेजारी संजय नावाचा एक ज्ञानी माणूस होता, ज्यालाही दिव्य दृष्टी मिळाली होती. त्याने कृष्ण आणि अर्जुनाचा प्रत्येक शब्द राजाला सांगितला.",
+      "gu": "દૂર એક શાંત મહેલમાં, જોઈ ન શકતા એક વૃદ્ધ રાજા સાંભળતા બેઠા હતા. તેમની બાજુમાં સંજય નામના એક જ્ઞાની માણસ હતા, જેમને પણ દિવ્ય દૃષ્ટિ મળી હતી. તેમણે કૃષ્ણ અને અર્જુનનો દરેક શબ્દ રાજાને કહ્યો.",
+      "ne": "टाढा एउटा शान्त दरबारमा, देख्न नसक्ने एक वृद्ध राजा सुन्दै बसेका थिए। उनको छेउमा सञ्जय नामका एक ज्ञानी मानिस थिए, जसलाई पनि दिव्य दृष्टि दिइएको थियो। उनले कृष्ण र अर्जुनका हरेक शब्द राजालाई सुनाए।"
+     }
+    },
+    {
+     "img": "c18-p8.jpg",
+     "alt": "The elderly minister stands by the palace window with joined palms and eyes shining with happy tears, a joyful smile on his face, golden morning light pouring in.",
+     "text": {
+      "en": "When it was over, Sanjaya joined his palms, his eyes shining with happy tears. Every time I remember these words, he said, my heart fills with joy. Wherever Krishna and Arjuna are together, there is goodness and light.",
+      "mr": "सगळं संपल्यावर संजयने हात जोडले, त्याचे डोळे आनंदाश्रूंनी चमकत होते. हे शब्द आठवले की, तो म्हणाला, माझं मन आनंदाने भरून येतं. जिथे कृष्ण आणि अर्जुन एकत्र असतात, तिथे चांगुलपणा आणि प्रकाश असतो.",
+      "gu": "બધું પૂરું થયું ત્યારે સંજયે હાથ જોડ્યા, તેમની આંખો આનંદનાં આંસુથી ચમકતી હતી. આ શબ્દો યાદ આવે ત્યારે, તેમણે કહ્યું, મારું હૃદય આનંદથી ભરાઈ જાય છે. જ્યાં કૃષ્ણ અને અર્જુન સાથે હોય છે, ત્યાં ભલાઈ અને પ્રકાશ હોય છે.",
+      "ne": "सबै सकिएपछि सञ्जयले हात जोडे, उनका आँखा खुसीका आँसुले चम्किरहेका थिए। यी शब्द सम्झँदा, उनले भने, मेरो मन आनन्दले भरिन्छ। जहाँ कृष्ण र अर्जुन सँगै हुन्छन्, त्यहाँ भलाइ र उज्यालो हुन्छ।"
+     }
+    },
+    {
+     "img": "c18-p9.jpg",
+     "alt": "The golden chariot stands on a green hilltop under a bright blue morning sky with a faint rainbow and birds; Krishna and Arjuna smile at each other like the best of friends.",
+     "text": {
+      "en": "And so the great conversation ended, the one we call the Bhagavad Gita, the Song of God. Two friends in a golden chariot, under a bright new sky, ready for whatever the day would bring.",
+      "mr": "आणि असा तो महान संवाद संपला, ज्याला आपण भगवद्गीता, म्हणजे भगवंताचं गीत म्हणतो. सोनेरी रथातले दोन मित्र, उजळ नव्या आकाशाखाली, दिवस जे आणेल त्यासाठी तयार.",
+      "gu": "અને આમ તે મહાન સંવાદ પૂરો થયો, જેને આપણે ભગવદ્ ગીતા, એટલે ભગવાનનું ગીત કહીએ છીએ. સોનેરી રથમાં બે મિત્રો, ઉજળા નવા આકાશ નીચે, દિવસ જે લાવે તે માટે તૈયાર.",
+      "ne": "अनि यसरी त्यो महान संवाद सकियो, जसलाई हामी भगवद्गीता, अर्थात् भगवानको गीत भन्छौँ। सुनौलो रथमा दुई साथी, उज्यालो नयाँ आकाशमुनि, दिनले जे ल्याए पनि त्यसका लागि तयार।"
+     }
+    },
+    {
+     "img": "c18-p10.jpg",
+     "alt": "Today at a school gate in the morning, a girl with a backpack stands a little nervous before an important day; her mother kneels with a hand on her shoulder, and the girl stands tall and smiles bravely.",
+     "text": {
+      "en": "Today, Meera has a big test at school, and her tummy feels fluttery. Aai holds her shoulder. Just do your best, beta, she says. Meera takes a breath, stands tall like Arjuna, and walks in, brave and free.",
+      "mr": "आज मीराची शाळेत मोठी परीक्षा आहे, आणि तिच्या पोटात फुलपाखरं उडत आहेत. आई तिचा खांदा धरते. फक्त तुझं सर्वोत्तम कर, बाळा, ती म्हणते. मीरा श्वास घेते, अर्जुनासारखी ताठ उभी राहते, आणि धैर्याने, मोकळ्या मनाने आत जाते.",
+      "gu": "આજે મીરાની શાળામાં મોટી પરીક્ષા છે, અને તેના પેટમાં પતંગિયાં ઊડે છે. મમ્મી તેનો ખભો પકડે છે. બસ તારું શ્રેષ્ઠ કર, બેટા, તે કહે છે. મીરા શ્વાસ લે છે, અર્જુનની જેમ ટટ્ટાર ઊભી રહે છે, અને હિંમતથી, હળવા મને અંદર જાય છે.",
+      "ne": "आज मीराको विद्यालयमा ठूलो परीक्षा छ, र उनको पेटमा पुतली उडिरहेका छन्। आमाले उनको काँध समाउनुहुन्छ। आफ्नो सक्दो राम्रो गर, छोरी, उहाँ भन्नुहुन्छ। मीरा सास फेर्छिन्, अर्जुनजस्तै सोझो उभिन्छिन्, र साहसी र हलुका मनले भित्र जान्छिन्।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Do your work with love, let go of worry about results, and know you are never alone. Then you can be brave, calm and free.",
+    "mr": "तुझं काम प्रेमाने कर, फळाची चिंता सोड, आणि तू कधीच एकटा नाहीस हे लक्षात ठेव. मग तू धैर्यवान, शांत आणि मुक्त होऊ शकतोस.",
+    "gu": "તારું કામ પ્રેમથી કર, ફળની ચિંતા છોડ, અને યાદ રાખ કે તું ક્યારેય એકલો નથી. પછી તું બહાદુર, શાંત અને મુક્ત બની શકે છે.",
+    "ne": "आफ्नो काम मायाले गर, फलको चिन्ता छोड, र तिमी कहिल्यै एक्लो छैनौ भन्ने याद राख। त्यसपछि तिमी साहसी, शान्त र मुक्त हुन सक्छौ।"
+   },
+   "wonder": {
+    "en": "What is something you can do your best at, and then stop worrying about?",
+    "mr": "अशी कोणती गोष्ट आहे जी तू सर्वोत्तम करू शकतोस आणि मग तिची चिंता सोडू शकतोस?",
+    "gu": "એવી કઈ વસ્તુ છે જેમાં તું તારું શ્રેષ્ઠ કરી શકે અને પછી તેની ચિંતા છોડી શકે?",
+    "ne": "यस्तो कुन काम छ जुन तिमी सक्दो राम्रो गर्न सक्छौ र त्यसपछि चिन्ता छोड्न सक्छौ?"
+   }
   }
  ],
- "complete": false
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.gita18 = s; })();

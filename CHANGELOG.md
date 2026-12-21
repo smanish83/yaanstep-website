@@ -37,6 +37,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.83.0** (20 Dec 2026): Bhagavad Gita in 18 Chapters is complete: chapters 17 (What We Choose Each Day) and 18 (Brave and Free) added, 10 pages each, all 18 chapters now in four languages.
 - **0.82.0** (20 Dec 2026): Bhagavad Gita in 18 Chapters: chapters 15 (The Upside-Down Tree) and 16 (Two Kinds of Qualities) added, 10 pages each.
 - **0.81.0** (20 Dec 2026): Bhagavad Gita in 18 Chapters: chapters 13 (The Field and the Knower) and 14 (Three Kinds of Mood) added, 10 pages each.
 - **0.80.0** (20 Dec 2026): Bhagavad Gita in 18 Chapters: chapters 11 (Everything in One) and 12 (The Way of Love) added, 10 pages each.
