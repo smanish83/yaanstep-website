@@ -1473,6 +1473,250 @@
     "gu": "ક્યાંક પહોંચવા કે જોડાવા માટે મદદની જરૂર હોય એવો તારો કોઈ મિત્ર છે? તું કેવી રીતે મદદ કરી શકે?",
     "ne": "कतै पुग्न वा सहभागी हुन सहयोग चाहिने कुनै साथी छ? तिमी कसरी सघाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 13: Calming the Storm",
+    "mr": "अध्याय १३: वादळ शांत केलं",
+    "gu": "અધ્યાય ૧૩: તોફાન શાંત કર્યું",
+    "ne": "अध्याय १३: आँधी शान्त पारियो"
+   },
+   "pages": [
+    {
+     "img": "c13-p1.jpg",
+     "alt": "Evening on the lake shore: Jesus steps into a wooden fishing boat with one sail as Peter, Andrew and other disciples push it off the beach, the sun setting behind the hills.",
+     "text": {
+      "en": "One evening, after a long day of teaching, Jesus said to his disciples, Let's go across to the other side of the lake. So they climbed into a fishing boat and pushed off from the shore.",
+      "mr": "एके संध्याकाळी, दिवसभर शिकवल्यानंतर, येशू आपल्या शिष्यांना म्हणाला, चला, सरोवराच्या पलीकडच्या काठावर जाऊया. म्हणून ते एका मासेमारीच्या होडीत बसले आणि किनाऱ्यापासून निघाले.",
+      "gu": "એક સાંજે, આખો દિવસ શીખવ્યા પછી, ઈસુએ પોતાના શિષ્યોને કહ્યું, ચાલો, સરોવરના સામા કિનારે જઈએ. એટલે તેઓ એક માછીમારીની હોડીમાં બેઠા અને કિનારેથી નીકળ્યા.",
+      "ne": "एक साँझ, दिनभरि सिकाएपछि, येशूले आफ्ना चेलाहरूलाई भन्नुभयो, आऊ, तालको पारिपट्टि जाऔँ। त्यसैले उनीहरू एउटा माछा मार्ने डुङ्गामा चढे र किनारबाट निस्किए।"
+     }
+    },
+    {
+     "img": "c13-p2.jpg",
+     "alt": "Twilight on the calm lake: the boat glides along with its sail as Jesus sleeps peacefully at the back with his head on a cushion, and the disciples row quietly.",
+     "text": {
+      "en": "Jesus was very tired. He lay down at the back of the boat, put his head on a cushion, and fell fast asleep. The water was calm, and the first stars came out.",
+      "mr": "येशू खूप थकला होता. तो होडीच्या मागच्या बाजूला उशीवर डोकं ठेवून आडवा झाला आणि गाढ झोपी गेला. पाणी शांत होतं, आणि पहिले तारे दिसू लागले.",
+      "gu": "ઈસુ ખૂબ થાકેલા હતા. તેઓ હોડીના પાછલા ભાગમાં ઓશીકા પર માથું મૂકીને આડા પડ્યા અને ગાઢ ઊંઘી ગયા. પાણી શાંત હતું, અને પહેલા તારા દેખાવા લાગ્યા.",
+      "ne": "येशू धेरै थाक्नुभएको थियो। उहाँ डुङ्गाको पछाडिपट्टि सिरानीमा टाउको राखेर पल्टनुभयो र गहिरो निद्रामा पर्नुभयो। पानी शान्त थियो, र पहिला ताराहरू देखिन थाले।"
+     }
+    },
+    {
+     "img": "c13-p3.jpg",
+     "alt": "On the lake at night, the wind picks up: dark clouds roll in, the sail billows, waves splash over the bow and Peter grabs the rope with a determined face.",
+     "text": {
+      "en": "Suddenly a strong wind came rushing down from the hills. Dark clouds rolled over the moon. The sail flapped wildly, and waves began to splash into the boat. Hold on! shouted Peter.",
+      "mr": "अचानक डोंगरांवरून सोसाट्याचा वारा आला. काळ्या ढगांनी चंद्र झाकला. शीड जोरजोरात फडफडू लागलं, आणि लाटा होडीत उसळू लागल्या. घट्ट धरा! पेत्र ओरडला.",
+      "gu": "અચાનક પહાડો પરથી જોરદાર પવન ધસી આવ્યો. કાળાં વાદળોએ ચંદ્રને ઢાંકી દીધો. સઢ જોરથી ફફડવા લાગ્યો, અને મોજાં હોડીમાં ઊછળવા લાગ્યાં. કસીને પકડો! પીતરે બૂમ પાડી.",
+      "ne": "अचानक डाँडाबाट बलियो हावा हुइँकिँदै आयो। कालो बादलले जून ढाक्यो। पाल जोडजोडले फर्फराउन थाल्यो, र छालहरू डुङ्गाभित्र छचल्किन थाले। कसेर समात! पत्रुस कराए।"
+     }
+    },
+    {
+     "img": "c13-p4.jpg",
+     "alt": "In the storm, big curling waves toss the little boat as the soaked disciples scoop out water with buckets, John clings to the mast and Peter heaves on an oar.",
+     "text": {
+      "en": "The waves grew bigger and bigger. The disciples scooped out water with buckets as fast as they could, but more kept pouring in. Even Peter and Andrew, who had fished on this lake all their lives, had never seen a storm like it.",
+      "mr": "लाटा अधिकाधिक मोठ्या होत गेल्या. शिष्य शक्य तितक्या वेगाने बादल्यांनी पाणी बाहेर काढत होते, पण आणखी पाणी आत येत होतं. आयुष्यभर याच सरोवरात मासेमारी केलेल्या पेत्र आणि अंद्रियानेही असं वादळ कधी पाहिलं नव्हतं.",
+      "gu": "મોજાં મોટાં ને મોટાં થતાં ગયાં. શિષ્યો બને તેટલી ઝડપથી ડોલો વડે પાણી બહાર કાઢતા હતા, પણ વધુ પાણી અંદર આવતું રહ્યું. આખી જિંદગી આ જ સરોવરમાં માછીમારી કરનારા પીતર અને આન્દ્રિયાએ પણ આવું તોફાન ક્યારેય જોયું નહોતું.",
+      "ne": "छालहरू झन् झन् ठूला हुँदै गए। चेलाहरूले सकेसम्म छिटो बाल्टिनले पानी बाहिर फाले, तर झन् पानी भित्र पसिरह्यो। जीवनभर यही तालमा माछा मारेका पत्रुस र अन्द्रियासले पनि यस्तो आँधी कहिल्यै देखेका थिएनन्।"
+     }
+    },
+    {
+     "img": "c13-p5.jpg",
+     "alt": "In the rocking boat with spray flying, Peter and Andrew gently shake Jesus awake as he lies on his cushion; Jesus opens his eyes calmly while they look at him anxiously.",
+     "text": {
+      "en": "And Jesus was still asleep! The disciples woke him. Teacher, don't you care? We are going to sink! Jesus opened his eyes. He was not afraid at all.",
+      "mr": "आणि येशू अजूनही झोपला होता! शिष्यांनी त्याला उठवलं. गुरुजी, तुम्हाला काळजी नाही का? आपण बुडणार आहोत! येशूने डोळे उघडले. तो जरासुद्धा घाबरलेला नव्हता.",
+      "gu": "અને ઈસુ હજી ઊંઘતા હતા! શિષ્યોએ તેમને જગાડ્યા. ગુરુજી, તમને ચિંતા નથી? આપણે ડૂબી જઈશું! ઈસુએ આંખો ખોલી. તેઓ જરાય ડરેલા નહોતા.",
+      "ne": "अनि येशू अझै सुतिरहनुभएको थियो! चेलाहरूले उहाँलाई उठाए। गुरुज्यू, तपाईंलाई चिन्ता छैन? हामी डुब्न लाग्यौँ! येशूले आँखा खोल्नुभयो। उहाँ अलिकति पनि डराउनुभएको थिएन।"
+     }
+    },
+    {
+     "img": "c13-p6.jpg",
+     "alt": "Jesus stands steady in the middle of the tossing boat, robe blowing, and raises an open hand toward the wind and waves as the clouds begin to part above him.",
+     "text": {
+      "en": "Jesus stood up in the rocking boat. He raised his hand to the wind and the waves and said, Peace! Be still!",
+      "mr": "हेलकावे खाणाऱ्या होडीत येशू उभा राहिला. त्याने वारा आणि लाटांकडे हात उंचावला आणि म्हणाला, शांत हो! स्थिर हो!",
+      "gu": "હાલકડોલક થતી હોડીમાં ઈસુ ઊભા થયા. તેમણે પવન અને મોજાં તરફ હાથ ઊંચો કર્યો અને કહ્યું, શાંત થા! સ્થિર થા!",
+      "ne": "हल्लिरहेको डुङ्गामा येशू उभिनुभयो। उहाँले हावा र छालतिर हात उठाउनुभयो र भन्नुभयो, शान्त होऊ! स्थिर होऊ!"
+     }
+    },
+    {
+     "img": "c13-p7.jpg",
+     "alt": "Wide view: the lake is suddenly perfectly calm and smooth as glass under a bright full moon and stars, the clouds drifting away, a tiny boat floating peacefully far away.",
+     "text": {
+      "en": "At once the wind stopped. The waves lay down flat. The whole lake became as smooth as glass, shining under the moon and stars. Everything was perfectly still.",
+      "mr": "लगेच वारा थांबला. लाटा सपाट झाल्या. संपूर्ण सरोवर काचेसारखं गुळगुळीत होऊन चंद्र-ताऱ्यांखाली चमकू लागलं. सगळं अगदी स्तब्ध झालं.",
+      "gu": "તરત જ પવન થંભી ગયો. મોજાં સપાટ થઈ ગયાં. આખું સરોવર કાચ જેવું સુંવાળું બનીને ચંદ્ર અને તારાઓ નીચે ચમકવા લાગ્યું. બધું બિલકુલ સ્થિર થઈ ગયું.",
+      "ne": "तुरुन्तै हावा रोकियो। छालहरू समथर भए। पूरै ताल ऐनाजस्तै चिल्लो भएर जून र ताराका मुनि चम्कन थाल्यो। सबै कुरा पूर्ण रूपमा स्थिर भयो।"
+     }
+    },
+    {
+     "img": "c13-p8.jpg",
+     "alt": "In the still boat under moonlight, the dripping-wet disciples huddle together whispering in amazement, glancing at Jesus, who sits calmly with a gentle smile.",
+     "text": {
+      "en": "Why were you so afraid? Jesus asked gently. Do you still not trust me? The disciples looked at one another in wonder. Who is this? they whispered. Even the wind and the waves obey him!",
+      "mr": "तुम्ही इतके का घाबरलात? येशूने प्रेमाने विचारलं. तुमचा अजूनही माझ्यावर विश्वास नाही का? शिष्यांनी आश्चर्याने एकमेकांकडे पाहिलं. हा कोण आहे? ते कुजबुजले. वारा आणि लाटाही याचं ऐकतात!",
+      "gu": "તમે આટલા કેમ ડરી ગયા? ઈસુએ પ્રેમથી પૂછ્યું. તમને હજી મારા પર વિશ્વાસ નથી? શિષ્યોએ નવાઈથી એકબીજા સામે જોયું. આ કોણ છે? તેઓ ધીમેથી બોલ્યા. પવન અને મોજાં પણ તેનું માને છે!",
+      "ne": "तिमीहरू किन यति धेरै डरायौ? येशूले कोमलसँग सोध्नुभयो। के तिमीहरूलाई अझै ममाथि भरोसा छैन? चेलाहरूले अचम्मले एकअर्कालाई हेरे। यिनी को हुन्? उनीहरूले सुसाए। हावा र छालले पनि यिनको कुरा मान्छन्!"
+     }
+    },
+    {
+     "img": "c13-p9.jpg",
+     "alt": "Pink dawn: the boat glides onto a quiet beach on the far side of the lake as the disciples pull it ashore, relieved and smiling, and Jesus steps onto the sand.",
+     "text": {
+      "en": "In the pink light of morning, the boat reached the other side of the lake. The disciples pulled it onto the sand, tired but safe. They would never forget that night.",
+      "mr": "सकाळच्या गुलाबी प्रकाशात होडी सरोवराच्या पलीकडच्या काठावर पोहोचली. थकलेले पण सुरक्षित शिष्य होडी वाळूवर ओढून घेतले. ती रात्र ते कधीच विसरणार नव्हते.",
+      "gu": "સવારના ગુલાબી પ્રકાશમાં હોડી સરોવરના સામા કિનારે પહોંચી. થાકેલા પણ સલામત શિષ્યોએ હોડીને રેતી પર ખેંચી લીધી. એ રાત તેઓ ક્યારેય ભૂલવાના નહોતા.",
+      "ne": "बिहानको गुलाबी उज्यालोमा डुङ्गा तालको पारिपट्टि पुग्यो। थाकेका तर सुरक्षित चेलाहरूले डुङ्गालाई बालुवामा तानेर निकाले। त्यो रात उनीहरू कहिल्यै बिर्सने थिएनन्।"
+     }
+    },
+    {
+     "img": "c13-p10.jpg",
+     "alt": "Today on a stormy night, with rain on the window and lightning outside, a little boy peeks out from his blanket as his big sister with a torch hugs him and they sing together.",
+     "text": {
+      "en": "Today there is a big thunderstorm. Little Finn is scared and hides under his blanket. His big sister Isla comes in with a torch. Let's sing a song until it passes, she says. Soon Finn is laughing. Storms come, but they don't last forever.",
+      "mr": "आज मोठं गडगडाटी वादळ आलं आहे. छोटा फिन घाबरून आपल्या पांघरुणाखाली लपतो. त्याची मोठी बहीण आयला टॉर्च घेऊन येते. ते संपेपर्यंत आपण गाणं म्हणूया, ती म्हणते. लवकरच फिन हसू लागतो. वादळं येतात, पण ती कायम टिकत नाहीत.",
+      "gu": "આજે મોટું વાવાઝોડું આવ્યું છે. નાનો ફિન ડરીને પોતાના ધાબળા નીચે છુપાઈ જાય છે. તેની મોટી બહેન આયલા ટોર્ચ લઈને આવે છે. એ પૂરું થાય ત્યાં સુધી આપણે ગીત ગાઈએ, તે કહે છે. થોડી વારમાં ફિન હસવા લાગે છે. તોફાન આવે છે, પણ કાયમ રહેતાં નથી.",
+      "ne": "आज ठूलो चट्याङसहितको आँधी आएको छ। सानो फिन डराएर आफ्नो सिरकमुनि लुक्छ। उसकी दिदी आइला टर्च लिएर आउँछे। यो नसकिउन्जेल हामी गीत गाऔँ, ऊ भन्छे। चाँडै फिन हाँस्न थाल्छ। आँधी आउँछन्, तर सधैँ रहँदैनन्।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "When the disciples were frightened, Jesus stayed calm and brought peace. Christians believe that God is with us in the storms of life, and that trust can help us feel calm even when things are hard.",
+    "mr": "शिष्य घाबरले तेव्हा येशू शांत राहिला आणि त्याने शांती आणली. ख्रिस्ती लोक मानतात की आयुष्यातल्या वादळांत देव आपल्यासोबत असतो, आणि गोष्टी कठीण असतानाही विश्वासामुळे आपल्याला शांत वाटू शकतं.",
+    "gu": "શિષ્યો ડરી ગયા ત્યારે ઈસુ શાંત રહ્યા અને શાંતિ લાવ્યા. ખ્રિસ્તીઓ માને છે કે જીવનનાં તોફાનોમાં ભગવાન આપણી સાથે છે, અને મુશ્કેલ સમયમાં પણ વિશ્વાસ આપણને શાંત રાખી શકે છે.",
+    "ne": "चेलाहरू डराउँदा येशू शान्त रहनुभयो र शान्ति ल्याउनुभयो। ख्रीष्टियनहरू मान्छन् कि जीवनका आँधीमा परमेश्वर हामीसँग हुनुहुन्छ, र कठिन बेलामा पनि भरोसाले हामीलाई शान्त महसुस गराउन सक्छ।"
+   },
+   "wonder": {
+    "en": "What helps you feel calm when you are scared?",
+    "mr": "तू घाबरतोस तेव्हा तुला शांत वाटायला कशाने मदत होते?",
+    "gu": "તું ડરે ત્યારે તને શાંત થવામાં શું મદદ કરે છે?",
+    "ne": "तिमी डराउँदा तिमीलाई शान्त हुन केले सघाउँछ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 14: Jairus's Little Daughter",
+    "mr": "अध्याय १४: याईराची छोटी मुलगी",
+    "gu": "અધ્યાય ૧૪: યાઈરની નાની દીકરી",
+    "ne": "अध्याय १४: याइरसकी सानी छोरी"
+   },
+   "pages": [
+    {
+     "img": "c14-p1.jpg",
+     "alt": "On the busy lake shore, Jairus, a respected leader with short grey-brown hair, a rounded beard and a dark blue robe, kneels at Jesus's feet pleading, as Jesus bends toward him kindly.",
+     "text": {
+      "en": "When Jesus came back across the lake, a crowd was waiting. A man named Jairus pushed through and knelt at his feet. Jairus was a leader of the local synagogue. Please come! he begged. My little daughter is very sick.",
+      "mr": "येशू सरोवर ओलांडून परत आला तेव्हा गर्दी वाट पाहत होती. याईर नावाचा एक माणूस गर्दीतून वाट काढत आला आणि त्याच्या पाया पडला. याईर तिथल्या सभास्थानाचा एक प्रमुख होता. कृपया या! त्याने विनवणी केली. माझी छोटी मुलगी खूप आजारी आहे.",
+      "gu": "ઈસુ સરોવર પાર કરીને પાછા આવ્યા ત્યારે ભીડ રાહ જોતી હતી. યાઈર નામનો એક માણસ ભીડમાંથી રસ્તો કરીને આવ્યો અને તેમના પગે પડ્યો. યાઈર ત્યાંના સભાસ્થાનનો એક આગેવાન હતો. કૃપા કરીને આવો! તેણે વિનંતી કરી. મારી નાની દીકરી ખૂબ બીમાર છે.",
+      "ne": "येशू ताल पार गरेर फर्कनुहुँदा भीड पर्खिरहेको थियो। याइरस नामका एक जना भीड छिचोल्दै आए र उहाँको खुट्टामा घुँडा टेके। याइरस त्यहाँको सभाघरका एक अगुवा थिए। कृपया आउनुहोस्! उनले बिन्ती गरे। मेरी सानी छोरी धेरै बिरामी छे।"
+     }
+    },
+    {
+     "img": "c14-p2.jpg",
+     "alt": "Inside a stone house, a twelve-year-old girl with dark braids lies in bed under a woven blanket, looking very tired, as her mother in a dark headscarf places a cool cloth on her forehead.",
+     "text": {
+      "en": "At home, Jairus's daughter lay in bed. She was twelve years old, and she was so ill that she could hardly open her eyes. Her mother sat beside her, gently cooling her forehead with a damp cloth.",
+      "mr": "घरी याईरची मुलगी बिछान्यावर पडून होती. ती बारा वर्षांची होती, आणि इतकी आजारी होती की तिला डोळे उघडणंही जड जात होतं. तिची आई तिच्याशेजारी बसून ओल्या कापडाने हळुवारपणे तिचं कपाळ थंड करत होती.",
+      "gu": "ઘરે યાઈરની દીકરી પથારીમાં સૂતી હતી. તે બાર વર્ષની હતી, અને એટલી બીમાર હતી કે તેને આંખો ખોલવી પણ ભારે પડતી હતી. તેની માતા તેની બાજુમાં બેસીને ભીના કપડાથી હળવેથી તેનું કપાળ ઠંડું કરતી હતી.",
+      "ne": "घरमा याइरसकी छोरी ओछ्यानमा सुतिरहेकी थिई। ऊ बाह्र वर्षकी थिई, र यति बिरामी थिई कि आँखा खोल्न पनि गाह्रो भइरहेको थियो। उसकी आमा छेउमा बसेर भिजेको कपडाले बिस्तारै उसको निधार चिसो पार्दै थिइन्।"
+     }
+    },
+    {
+     "img": "c14-p3.jpg",
+     "alt": "Jairus hurries along a busy street, anxiously leading Jesus by the arm, while a big crowd jostles around them and the disciples try to clear the way.",
+     "text": {
+      "en": "Jesus went with Jairus at once. But the streets were crowded, and people pressed in on every side. Jairus kept looking back anxiously. Please hurry, he thought.",
+      "mr": "येशू लगेच याईरसोबत निघाला. पण रस्ते गर्दीने भरलेले होते, आणि सगळ्या बाजूंनी लोक ढकलत होते. याईर काळजीने सारखा मागे पाहत होता. कृपया लवकर चला, त्याच्या मनात येत होतं.",
+      "gu": "ઈસુ તરત યાઈર સાથે ગયા. પણ રસ્તા ભીડથી ભરેલા હતા, અને ચારે બાજુથી લોકો ધક્કામુક્કી કરતા હતા. યાઈર ચિંતાથી વારંવાર પાછળ જોતો હતો. મહેરબાની કરી જલદી ચાલો, તે મનમાં વિચારતો હતો.",
+      "ne": "येशू तुरुन्तै याइरससँग जानुभयो। तर सडक भीडले भरिएका थिए, र चारैतिरबाट मानिसहरू धकेलिरहेका थिए। याइरस चिन्तित हुँदै बारम्बार पछाडि हेर्थे। कृपया छिटो हिँड्नुहोस्, उनी मनमनै सोच्थे।"
+     }
+    },
+    {
+     "img": "c14-p4.jpg",
+     "alt": "In the pressing crowd, Jesus turns to kindly face a shy woman in a faded green shawl who kneels after touching the edge of his cloak, her face glowing with relief and new health.",
+     "text": {
+      "en": "On the way, a woman who had been ill for twelve long years reached out and touched the edge of Jesus's cloak. At once she felt well! Jesus stopped and smiled at her. Your faith has made you well. Go in peace.",
+      "mr": "वाटेत, बारा वर्षं आजारी असलेल्या एका स्त्रीने हात पुढे करून येशूच्या अंगरख्याच्या काठाला स्पर्श केला. लगेच ती बरी झाली! येशू थांबला आणि तिच्याकडे पाहून हसला. तुझ्या विश्वासाने तू बरी झाली आहेस. शांतीने जा.",
+      "gu": "રસ્તામાં, બાર વર્ષથી બીમાર એક સ્ત્રીએ હાથ લંબાવીને ઈસુના ઝભ્ભાની કિનારને સ્પર્શ કર્યો. તરત જ તે સાજી થઈ ગઈ! ઈસુ અટક્યા અને તેની સામે હસ્યા. તારા વિશ્વાસે તને સાજી કરી છે. શાંતિથી જા.",
+      "ne": "बाटोमा, बाह्र वर्षदेखि बिरामी एक महिलाले हात पसारेर येशूको लबेदाको छेउ छोइन्। तुरुन्तै उनी निको भइन्! येशू रोकिनुभयो र उनलाई हेरेर मुस्कुराउनुभयो। तिम्रो विश्वासले तिमीलाई निको पारेको छ। शान्तिसँग जाऊ।"
+     }
+    },
+    {
+     "img": "c14-p5.jpg",
+     "alt": "In the street, a young servant from Jairus's house arrives with a sad face and speaks quietly to Jairus, whose shoulders drop; Jesus places a steady, comforting hand on his shoulder.",
+     "text": {
+      "en": "Just then, a servant came running from Jairus's house with sad news. It is too late, he said quietly. Don't trouble the teacher any more. But Jesus put a hand on Jairus's shoulder. Don't be afraid, he said. Just trust me.",
+      "mr": "तेवढ्यात याईरच्या घरून एक सेवक दुःखद बातमी घेऊन धावत आला. आता उशीर झाला आहे, तो हळूच म्हणाला. गुरुजींना आणखी त्रास देऊ नका. पण येशूने याईरच्या खांद्यावर हात ठेवला. घाबरू नकोस, तो म्हणाला. फक्त माझ्यावर विश्वास ठेव.",
+      "gu": "એટલામાં યાઈરના ઘરેથી એક સેવક દુઃખદ સમાચાર લઈને દોડતો આવ્યો. હવે મોડું થઈ ગયું છે, તેણે ધીમેથી કહ્યું. ગુરુજીને હવે વધુ તકલીફ ન આપશો. પણ ઈસુએ યાઈરના ખભા પર હાથ મૂક્યો. ડરીશ નહીં, તેમણે કહ્યું. બસ મારા પર વિશ્વાસ રાખ.",
+      "ne": "त्यही बेला याइरसको घरबाट एक सेवक दुःखद खबर लिएर दौडँदै आए। अब ढिला भइसक्यो, उनले बिस्तारै भने। गुरुज्यूलाई अब दुःख नदिनुहोस्। तर येशूले याइरसको काँधमा हात राख्नुभयो। नडराऊ, उहाँले भन्नुभयो। केवल ममाथि भरोसा राख।"
+     }
+    },
+    {
+     "img": "c14-p6.jpg",
+     "alt": "Outside Jairus's stone house, a few neighbours stand sadly with heads bowed; Jesus calmly raises a gentle hand to them as some shake their heads, and Jairus looks at him with fragile hope.",
+     "text": {
+      "en": "At the house, neighbours were weeping. Why are you crying? Jesus asked gently. The child is not gone. She is only sleeping. Some of the people shook their heads. They did not believe him.",
+      "mr": "घरी शेजारी रडत होते. तुम्ही का रडत आहात? येशूने प्रेमाने विचारलं. मुलगी गेलेली नाही. ती फक्त झोपली आहे. काही लोकांनी मान हलवली. त्यांचा त्याच्यावर विश्वास बसला नाही.",
+      "gu": "ઘરે પડોશીઓ રડતા હતા. તમે કેમ રડો છો? ઈસુએ પ્રેમથી પૂછ્યું. દીકરી ગઈ નથી. તે ફક્ત ઊંઘે છે. કેટલાક લોકોએ માથું ધુણાવ્યું. તેમને તેમના પર વિશ્વાસ ન બેઠો.",
+      "ne": "घरमा छिमेकीहरू रोइरहेका थिए। तिमीहरू किन रोइरहेका छौ? येशूले कोमलसँग सोध्नुभयो। केटी गएकी छैन। ऊ त सुतेकी मात्र छे। केही मानिसले टाउको हल्लाए। उनीहरूले उहाँलाई पत्याएनन्।"
+     }
+    },
+    {
+     "img": "c14-p7.jpg",
+     "alt": "In the girl's quiet bedroom, Jesus sits on the edge of her bed and gently takes her hand as she lies peacefully with eyes closed; her parents stand close, holding each other.",
+     "text": {
+      "en": "Jesus went into the quiet room with the girl's mother and father, and with Peter, James and John. He sat beside the bed and took the girl's hand. Little girl, he said softly, get up.",
+      "mr": "येशू मुलीच्या आई-वडिलांसोबत आणि पेत्र, याकोब आणि योहानसोबत त्या शांत खोलीत गेला. तो बिछान्याशेजारी बसला आणि त्याने मुलीचा हात हातात घेतला. बाळा, तो हळुवारपणे म्हणाला, ऊठ.",
+      "gu": "ઈસુ દીકરીનાં માતા-પિતા અને પીતર, યાકૂબ અને યોહાન સાથે એ શાંત ઓરડામાં ગયા. તેઓ પથારીની બાજુમાં બેઠા અને દીકરીનો હાથ પકડ્યો. નાની દીકરી, તેમણે હળવેથી કહ્યું, ઊઠ.",
+      "ne": "येशू केटीका आमाबुबा र पत्रुस, याकूब र यूहन्नासँग त्यो शान्त कोठामा जानुभयो। उहाँ ओछ्यानको छेउमा बस्नुभयो र केटीको हात समात्नुभयो। सानी नानी, उहाँले बिस्तारै भन्नुभयो, उठ।"
+     }
+    },
+    {
+     "img": "c14-p8.jpg",
+     "alt": "The girl with dark braids opens her eyes and sits up in bed, smiling and rosy-cheeked, holding Jesus's hand, as her parents gasp with joy and sunshine floods the room.",
+     "text": {
+      "en": "And the girl opened her eyes! She sat up and smiled, her cheeks rosy and well again. Her mother and father could hardly believe it. They gasped and laughed and cried, all at once.",
+      "mr": "आणि मुलीने डोळे उघडले! ती उठून बसली आणि हसली, तिचे गाल गुलाबी आणि पुन्हा निरोगी झाले होते. तिच्या आई-वडिलांचा विश्वासच बसेना. ते एकाच वेळी आश्चर्यचकित झाले, हसले आणि रडले.",
+      "gu": "અને દીકરીએ આંખો ખોલી! તે બેઠી થઈ અને હસી, તેના ગાલ ગુલાબી અને ફરી તંદુરસ્ત હતા. તેનાં માતા-પિતાને વિશ્વાસ જ ન આવ્યો. તેઓ એકસાથે નવાઈ પામ્યાં, હસ્યાં અને રડ્યાં.",
+      "ne": "अनि केटीले आँखा खोली! ऊ उठेर बसी र मुस्कुराई, उसका गाला गुलाबी र फेरि स्वस्थ थिए। उसका आमाबुबालाई पत्यारै लागेन। उनीहरू एकैसाथ छक्क परे, हाँसे र रोए।"
+     }
+    },
+    {
+     "img": "c14-p9.jpg",
+     "alt": "In the family's sunny courtyard, the healthy girl eats warm bread and figs and laughs as her father hugs her from behind and her mother pours her a cup of milk.",
+     "text": {
+      "en": "Give her something to eat, Jesus said with a smile. Soon the girl was sitting in the sunny courtyard, munching warm bread and figs, while her father hugged her tight and the neighbours peeped over the wall in amazement.",
+      "mr": "तिला काहीतरी खायला द्या, येशू हसून म्हणाला. लवकरच ती मुलगी उन्हात अंगणात बसून गरम भाकरी आणि अंजीर खात होती, तिचे वडील तिला घट्ट मिठी मारत होते, आणि शेजारी आश्चर्याने भिंतीवरून डोकावत होते.",
+      "gu": "તેને કંઈક ખાવા આપો, ઈસુએ હસીને કહ્યું. થોડી વારમાં એ દીકરી તડકાવાળા આંગણામાં બેસીને ગરમ રોટલી અને અંજીર ખાતી હતી, તેના પિતા તેને કસીને ભેટતા હતા, અને પડોશીઓ નવાઈથી દીવાલ પરથી ડોકિયાં કરતા હતા.",
+      "ne": "उसलाई केही खान देऊ, येशूले मुस्कुराउँदै भन्नुभयो। चाँडै ती केटी घाम लागेको आँगनमा बसेर तातो रोटी र नेभारा खाँदै थिई, उसका बुबाले उसलाई कसेर अँगालो हालिरहेका थिए, र छिमेकीहरू अचम्मले पर्खालमाथिबाट चियाइरहेका थिए।"
+     }
+    },
+    {
+     "img": "c14-p10.jpg",
+     "alt": "Today a girl with short black hair in a red raincoat visits her sick friend at home in bed, giving him a handmade card with a drawing of flowers and a sun, and he smiles brightly.",
+     "text": {
+      "en": "Today, Mia's friend Sam has been sick at home all week. Mia makes him a card with a big smiling sun and flowers, and her mum takes her to visit. Sam's whole face lights up. A visit can be the best medicine for a sad heart.",
+      "mr": "आज मियाचा मित्र सॅम आठवडाभर आजारी असल्याने घरीच आहे. मिया त्याच्यासाठी मोठा हसरा सूर्य आणि फुलं काढलेलं कार्ड बनवते, आणि तिची आई तिला त्याला भेटायला घेऊन जाते. सॅमचा चेहरा आनंदाने उजळतो. दुःखी मनासाठी भेट हेच सगळ्यात चांगलं औषध असू शकतं.",
+      "gu": "આજે મિયાનો મિત્ર સેમ આખું અઠવાડિયું બીમાર હોવાથી ઘરે છે. મિયા તેના માટે મોટા હસતા સૂરજ અને ફૂલોવાળું કાર્ડ બનાવે છે, અને તેની મમ્મી તેને મળવા લઈ જાય છે. સેમનો આખો ચહેરો ખીલી ઊઠે છે. દુઃખી મન માટે મુલાકાત જ સૌથી સારી દવા બની શકે.",
+      "ne": "आज मियाको साथी स्याम हप्ताभरि बिरामी भएर घरमै छ। मियाले उसका लागि ठूलो मुस्कुराउँदो घाम र फूल भएको कार्ड बनाउँछे, र उसकी आमाले उसलाई भेट्न लैजान्छिन्। स्यामको पूरै अनुहार उज्यालो हुन्छ। दुःखी मनका लागि भेट नै सबैभन्दा राम्रो औषधि हुन सक्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus took time for a worried father, a woman no one noticed and a sick little girl. Christians believe that God cares about every person, and that we should never give up hope.",
+    "mr": "येशूने एका काळजीत असलेल्या वडिलांसाठी, कोणाचंच लक्ष नसलेल्या एका स्त्रीसाठी आणि एका आजारी छोट्या मुलीसाठी वेळ काढला. ख्रिस्ती लोक मानतात की देवाला प्रत्येक व्यक्तीची काळजी असते, आणि आपण कधीच आशा सोडू नये.",
+    "gu": "ઈસુએ એક ચિંતાતુર પિતા, કોઈનું ધ્યાન ન ગયું હોય એવી એક સ્ત્રી અને એક બીમાર નાની દીકરી માટે સમય કાઢ્યો. ખ્રિસ્તીઓ માને છે કે ભગવાનને દરેક વ્યક્તિની ચિંતા છે, અને આપણે ક્યારેય આશા ન છોડવી જોઈએ.",
+    "ne": "येशूले एक चिन्तित बुबा, कसैले वास्ता नगरेकी एक महिला र एउटी बिरामी सानी केटीका लागि समय निकाल्नुभयो। ख्रीष्टियनहरू मान्छन् कि परमेश्वरलाई हरेक व्यक्तिको वास्ता छ, र हामीले कहिल्यै आशा छाड्नु हुँदैन।"
+   },
+   "wonder": {
+    "en": "Who do you know who is sick or sad? How could you show them you care?",
+    "mr": "तुझ्या ओळखीत कोण आजारी किंवा दुःखी आहे? तुला त्यांची काळजी आहे हे तू कसं दाखवू शकतोस?",
+    "gu": "તારી ઓળખમાં કોણ બીમાર કે દુઃખી છે? તને તેમની ચિંતા છે એ તું કેવી રીતે બતાવી શકે?",
+    "ne": "तिमीले चिनेका मध्ये को बिरामी वा दुःखी छ? तिमीलाई उनीहरूको वास्ता छ भनेर कसरी देखाउन सक्छौ?"
+   }
   }
  ],
  "complete": false
