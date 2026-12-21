@@ -2205,6 +2205,250 @@
     "gu": "કોઈ તને માફ કરીને પાછો અપનાવે ત્યારે તને કેવું લાગે છે?",
     "ne": "कसैले तिमीलाई माफ गरेर फेरि अँगाल्दा तिमीलाई कस्तो लाग्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 19: Martha and Mary",
+    "mr": "अध्याय १९: मार्था आणि मरीया",
+    "gu": "અધ્યાય ૧૯: માર્થા અને મરિયમ",
+    "ne": "अध्याय १९: मार्था र मरियम"
+   },
+   "pages": [
+    {
+     "img": "c19-p1.jpg",
+     "alt": "Jesus and his disciples walk up a sunny road to the village of Bethany, where a cheerful woman in an orange headscarf waves from her blue door.",
+     "text": {
+      "en": "In the little village of Bethany lived two sisters, Martha and Mary, and their brother Lazarus. They were good friends of Jesus. One sunny day, Martha saw Jesus and his disciples coming up the road. Come in, come in! she called.",
+      "mr": "बेथानी नावाच्या छोट्या गावात मार्था आणि मरीया या दोन बहिणी आणि त्यांचा भाऊ लाजर राहत होते. ते येशूचे चांगले मित्र होते. एका उन्हाळ्या दिवशी मार्थाने येशू आणि त्याच्या शिष्यांना रस्त्याने येताना पाहिलं. या, या, आत या! तिने हाक मारली.",
+      "gu": "બેથાનિયા નામના નાના ગામમાં માર્થા અને મરિયમ નામની બે બહેનો અને તેમનો ભાઈ લાજરસ રહેતાં હતાં. તેઓ ઈસુના સારા મિત્રો હતાં. એક તડકાવાળા દિવસે માર્થાએ ઈસુ અને તેમના શિષ્યોને રસ્તે આવતા જોયા. આવો, આવો, અંદર આવો! તેણે બૂમ પાડી.",
+      "ne": "बेथानिया भन्ने सानो गाउँमा मार्था र मरियम नामका दुई दिदीबहिनी र उनीहरूका भाइ लाजरस बस्थे। उनीहरू येशूका असल साथी थिए। एक घमाइलो दिन मार्थाले येशू र उहाँका चेलाहरूलाई बाटोमा आउँदै गरेको देखिन्। आउनुहोस्, आउनुहोस्, भित्र आउनुहोस्! उनले बोलाइन्।"
+     }
+    },
+    {
+     "img": "c19-p2.jpg",
+     "alt": "Inside a cosy stone house, Martha welcomes Jesus and the disciples, while her younger sister Mary in lavender holds a jug and bowl of water.",
+     "text": {
+      "en": "Martha welcomed everyone into her home and showed them where to sit. Her younger sister Mary brought water so the guests could wash their dusty hands and feet after the long walk.",
+      "mr": "मार्थाने सगळ्यांचं घरात स्वागत केलं आणि त्यांना बसायची जागा दाखवली. तिची धाकटी बहीण मरीया पाणी घेऊन आली, जेणेकरून लांबच्या प्रवासानंतर पाहुण्यांना धुळीने भरलेले हात-पाय धुता येतील.",
+      "gu": "માર્થાએ બધાનું ઘરમાં સ્વાગત કર્યું અને તેમને બેસવાની જગ્યા બતાવી. તેની નાની બહેન મરિયમ પાણી લઈ આવી, જેથી લાંબી મુસાફરી પછી મહેમાનો ધૂળવાળા હાથ-પગ ધોઈ શકે.",
+      "ne": "मार्थाले सबैलाई घरमा स्वागत गरिन् र बस्ने ठाउँ देखाइन्। उनकी बहिनी मरियम पानी लिएर आइन्, ताकि लामो यात्रापछि पाहुनाहरूले धुलाम्मे हात-खुट्टा धुन सकून्।"
+     }
+    },
+    {
+     "img": "c19-p3.jpg",
+     "alt": "In a busy kitchen corner, Martha with flour on her hands stirs a bubbling pot and holds a tray of flatbread, a pot lid clattering.",
+     "text": {
+      "en": "Then Martha hurried into the kitchen. There was so much to do! Bread to bake, vegetables to chop, a big pot of stew to stir. She rushed from the oven to the table and back again.",
+      "mr": "मग मार्था घाईघाईने स्वयंपाकघरात गेली. खूप काम करायचं होतं! भाकरी भाजायची, भाज्या चिरायच्या, मोठ्या भांड्यातला रस्सा ढवळायचा. ती चुलीपासून टेबलापर्यंत आणि परत अशी धावपळ करत होती.",
+      "gu": "પછી માર્થા ઉતાવળે રસોડામાં ગઈ. ઘણું કામ કરવાનું હતું! રોટલી શેકવાની, શાક સમારવાનું, મોટા વાસણમાં રસો હલાવવાનો. તે ચૂલાથી ટેબલ સુધી અને પાછી દોડાદોડ કરતી હતી.",
+      "ne": "त्यसपछि मार्था हतार गर्दै भान्सामा गइन्। धेरै काम गर्नु थियो! रोटी पकाउनु, तरकारी काट्नु, ठूलो भाँडामा झोल चलाउनु। उनी चुलोदेखि टेबलसम्म र फेरि फर्केर दौडधुप गरिरहेकी थिइन्।"
+     }
+    },
+    {
+     "img": "c19-p4.jpg",
+     "alt": "In the main room, Mary in lavender sits on the rug at Jesus's feet with her chin on her hands, listening with shining eyes.",
+     "text": {
+      "en": "But Mary sat down on the rug at Jesus's feet. She rested her chin in her hands and listened to every word he said about God's love. She did not want to miss a thing.",
+      "mr": "पण मरीया गालिच्यावर येशूच्या पायाशी बसली. ती हनुवटी हातांवर टेकवून देवाच्या प्रेमाबद्दल तो सांगत असलेला प्रत्येक शब्द ऐकत होती. तिला एकही गोष्ट चुकवायची नव्हती.",
+      "gu": "પણ મરિયમ ગાલીચા પર ઈસુના પગ પાસે બેસી ગઈ. તે હડપચી હાથ પર ટેકવીને ભગવાનના પ્રેમ વિશે તેઓ જે કંઈ કહેતા હતા તે દરેક શબ્દ સાંભળતી હતી. તેને એક પણ વાત ચૂકવી નહોતી.",
+      "ne": "तर मरियम गलैँचामा येशूको खुट्टानेर बसिन्। उनी चिउँडो हातमा अडेस लगाएर परमेश्वरको प्रेमबारे उहाँले भन्नुभएको हरेक शब्द सुनिरहेकी थिइन्। उनी एउटा कुरा पनि छुटाउन चाहन्नथिइन्।"
+     }
+    },
+    {
+     "img": "c19-p5.jpg",
+     "alt": "Martha peeks from the kitchen doorway with flour on her cheeks and a spoon in her hand, a pile of pots beside her, looking tired and a little cross.",
+     "text": {
+      "en": "Martha peeked out of the kitchen. Her cheeks were covered in flour, and the pile of pots was getting taller and taller. There was her sister, just sitting! Martha began to feel tired and a little cross.",
+      "mr": "मार्थाने स्वयंपाकघरातून डोकावून पाहिलं. तिच्या गालांना पीठ लागलं होतं, आणि भांड्यांचा ढीग उंच उंच होत होता. आणि तिची बहीण तिथे नुसती बसली होती! मार्थाला थकवा आणि थोडा राग येऊ लागला.",
+      "gu": "માર્થાએ રસોડામાંથી ડોકિયું કર્યું. તેના ગાલ પર લોટ લાગ્યો હતો, અને વાસણોનો ઢગલો ઊંચો ને ઊંચો થતો જતો હતો. અને તેની બહેન ત્યાં બસ બેઠી હતી! માર્થાને થાક અને થોડો ગુસ્સો આવવા લાગ્યો.",
+      "ne": "मार्थाले भान्साबाट चियाइन्। उनका गालामा पिठो लागेको थियो, र भाँडाको थुप्रो अग्लो हुँदै गइरहेको थियो। अनि उनकी बहिनी त्यहाँ बसिमात्र रहेकी थिइन्! मार्थालाई थकाइ र अलिअलि रिस लाग्न थाल्यो।"
+     }
+    },
+    {
+     "img": "c19-p6.jpg",
+     "alt": "Martha stands near Jesus with one floury hand on her hip, gesturing toward Mary, who looks up a little surprised; Jesus listens calmly.",
+     "text": {
+      "en": "She came to Jesus with her hand on her hip. Lord, don't you see that my sister has left me to do all the work by myself? Please tell her to come and help me!",
+      "mr": "ती कमरेवर हात ठेवून येशूकडे आली. प्रभू, माझ्या बहिणीने सगळं काम माझ्या एकटीवर सोडलं आहे, हे तुम्हाला दिसत नाही का? कृपया तिला माझी मदत करायला सांगा!",
+      "gu": "તે કમર પર હાથ રાખીને ઈસુ પાસે આવી. પ્રભુ, મારી બહેને બધું કામ મારા એકલી પર છોડી દીધું છે, એ તમને દેખાતું નથી? કૃપા કરીને તેને મારી મદદ કરવાનું કહો!",
+      "ne": "उनी कम्मरमा हात राखेर येशूकहाँ आइन्। प्रभु, मेरी बहिनीले सबै काम मलाई एक्लैलाई छाडेकी छिन्, के तपाईं देख्नुहुन्न? कृपया उनलाई मलाई सघाउन भन्नुहोस्!"
+     }
+    },
+    {
+     "img": "c19-p7.jpg",
+     "alt": "Jesus gently takes Martha's floury hand in both of his with a loving smile, and Martha's tired face softens.",
+     "text": {
+      "en": "Jesus took Martha's floury hand and smiled at her kindly. Martha, Martha, he said gently, you are worried and busy about so many things. But only one thing really matters. Mary has chosen it, and it will not be taken away from her.",
+      "mr": "येशूने मार्थाचा पिठाने भरलेला हात हातात घेतला आणि तिच्याकडे प्रेमाने हसून पाहिलं. मार्था, मार्था, तो हळुवारपणे म्हणाला, तू खूप गोष्टींची काळजी करतेस आणि धावपळ करतेस. पण खरंच महत्त्वाची एकच गोष्ट आहे. मरीयेने ती निवडली आहे, आणि ती तिच्याकडून काढून घेतली जाणार नाही.",
+      "gu": "ઈસુએ માર્થાનો લોટવાળો હાથ પકડ્યો અને તેની સામે પ્રેમથી હસ્યા. માર્થા, માર્થા, તેમણે હળવેથી કહ્યું, તું ઘણી બધી બાબતોની ચિંતા અને દોડધામ કરે છે. પણ ખરેખર મહત્ત્વની એક જ વાત છે. મરિયમે તે પસંદ કરી છે, અને તે તેની પાસેથી લઈ લેવાશે નહીં.",
+      "ne": "येशूले मार्थाको पिठो लागेको हात समात्नुभयो र उनलाई मायालु मुस्कानले हेर्नुभयो। मार्था, मार्था, उहाँले कोमलसँग भन्नुभयो, तिमी धेरै कुराको चिन्ता र दौडधुप गर्छ्यौ। तर साँच्चै महत्त्वपूर्ण कुरा एउटै छ। मरियमले त्यही रोजेकी छिन्, र त्यो उनीबाट खोसिनेछैन।"
+     }
+    },
+    {
+     "img": "c19-p8.jpg",
+     "alt": "Martha has hung up her apron and sits beside Mary on the rug, shoulders touching, both smiling and listening to Jesus.",
+     "text": {
+      "en": "Martha thought for a moment. Then she smiled, took off her apron and hung it on the peg. She sat down beside her sister, and together they listened. The pots could wait a little while.",
+      "mr": "मार्थाने क्षणभर विचार केला. मग ती हसली, तिने आपलं ॲप्रन काढून खुंटीला अडकवलं. ती आपल्या बहिणीशेजारी बसली, आणि दोघी मिळून ऐकू लागल्या. भांडी थोडा वेळ थांबू शकत होती.",
+      "gu": "માર્થાએ થોડી વાર વિચાર્યું. પછી તે હસી, પોતાનું એપ્રન કાઢીને ખીંટીએ ટાંગ્યું. તે પોતાની બહેનની બાજુમાં બેઠી, અને બંને સાથે મળીને સાંભળવા લાગી. વાસણો થોડી વાર રાહ જોઈ શકતાં હતાં.",
+      "ne": "मार्थाले एकछिन सोचिन्। त्यसपछि उनी मुस्कुराइन्, आफ्नो एप्रन फुकालेर किलामा झुन्ड्याइन्। उनी आफ्नी बहिनीको छेउमा बसिन्, र दुवैजना सँगै सुन्न थाले। भाँडाहरू केही बेर पर्खन सक्थे।"
+     }
+    },
+    {
+     "img": "c19-p9.jpg",
+     "alt": "In the evening lamplight everyone shares a simple meal around a low table, and Martha and Mary pass a bowl to each other, laughing.",
+     "text": {
+      "en": "Later, when it was time to eat, the two sisters worked side by side, laughing together. Everyone shared a simple supper of bread, stew and fruit. It was the happiest meal of all.",
+      "mr": "नंतर जेवायची वेळ झाली तेव्हा दोघी बहिणींनी हसत-खेळत शेजारी शेजारी काम केलं. सगळ्यांनी मिळून भाकरी, रस्सा आणि फळं असं साधं जेवण घेतलं. ते सगळ्यात आनंदाचं जेवण होतं.",
+      "gu": "પછી જમવાનો સમય થયો ત્યારે બંને બહેનોએ હસતાં હસતાં સાથે મળીને કામ કર્યું. બધાએ સાથે રોટલી, રસો અને ફળનું સાદું ભોજન લીધું. એ સૌથી આનંદનું ભોજન હતું.",
+      "ne": "पछि खाने बेला भयो, दुवै दिदीबहिनीले हाँस्दै सँगसँगै काम गरे। सबैले मिलेर रोटी, झोल र फलफूलको साधारण खाना खाए। त्यो सबैभन्दा रमाइलो भोजन थियो।"
+     }
+    },
+    {
+     "img": "c19-p10.jpg",
+     "alt": "Today in a bright living room, a girl with a blonde ponytail has put down her duster and sits beside her grandma on the sofa, both laughing over mugs of cocoa.",
+     "text": {
+      "en": "Today, Grandma has come to visit, and Freya is busy tidying her toys so the house looks perfect. Come and sit with me, says Grandma, patting the sofa. Freya puts down her duster. They drink cocoa and laugh at Grandma's stories. The tidying can wait.",
+      "mr": "आज आजी भेटायला आल्या आहेत, आणि घर नीटनेटकं दिसावं म्हणून फ्रेया आपली खेळणी आवरण्यात गुंग आहे. ये, माझ्याजवळ बस, आजी सोफ्यावर थोपटत म्हणतात. फ्रेया हातातलं डस्टर खाली ठेवते. त्या कोको पितात आणि आजीच्या गोष्टींवर हसतात. आवराआवर थांबू शकते.",
+      "gu": "આજે દાદીમા મળવા આવ્યાં છે, અને ઘર ચોખ્ખું દેખાય એ માટે ફ્રેયા પોતાનાં રમકડાં ગોઠવવામાં વ્યસ્ત છે. આવ, મારી પાસે બેસ, દાદીમા સોફા પર હાથ થપથપાવીને કહે છે. ફ્રેયા ઝાપટિયું નીચે મૂકે છે. તેઓ કોકો પીએ છે અને દાદીમાની વાતો પર હસે છે. સાફસૂફી રાહ જોઈ શકે.",
+      "ne": "आज हजुरआमा भेट्न आउनुभएको छ, र घर सफा देखियोस् भनेर फ्रेया आफ्ना खेलौना मिलाउन व्यस्त छे। आऊ, मेरो छेउमा बस, हजुरआमा सोफामा थपथपाउँदै भन्नुहुन्छ। फ्रेयाले झारन तल राख्छे। उनीहरू कोको पिउँछन् र हजुरआमाका कथामा हाँस्छन्। सफाइ पर्खन सक्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Martha worked hard because she loved her guests, but Jesus reminded her that spending time with him mattered most. Christians believe that being busy is fine, but we should always make time to be still, listen to God and enjoy the people we love.",
+    "mr": "मार्थाने पाहुण्यांवरच्या प्रेमापोटी खूप काम केलं, पण येशूने तिला आठवण करून दिली की त्याच्यासोबत वेळ घालवणं सगळ्यात महत्त्वाचं आहे. ख्रिस्ती लोक मानतात की कामात असणं चांगलं आहे, पण शांत बसून देवाचं ऐकायला आणि आपल्या प्रिय माणसांसोबत आनंद घ्यायला आपण नेहमी वेळ काढला पाहिजे.",
+    "gu": "માર્થાએ મહેમાનો પ્રત્યેના પ્રેમને લીધે ખૂબ કામ કર્યું, પણ ઈસુએ તેને યાદ અપાવ્યું કે તેમની સાથે સમય ગાળવો સૌથી મહત્ત્વનું છે. ખ્રિસ્તીઓ માને છે કે કામમાં વ્યસ્ત રહેવું સારું છે, પણ શાંત બેસીને ભગવાનને સાંભળવા અને આપણાં પ્રિયજનો સાથે આનંદ માણવા આપણે હંમેશાં સમય કાઢવો જોઈએ.",
+    "ne": "मार्थाले पाहुनाप्रतिको मायाले धेरै काम गरिन्, तर येशूले उनलाई सम्झाउनुभयो कि उहाँसँग समय बिताउनु सबैभन्दा महत्त्वपूर्ण छ। ख्रीष्टियनहरू मान्छन् कि काममा व्यस्त हुनु ठीकै हो, तर शान्त भएर परमेश्वरको कुरा सुन्न र आफ्ना प्रियजनसँग रमाउन हामीले सधैँ समय निकाल्नुपर्छ।"
+   },
+   "wonder": {
+    "en": "When do you feel too busy? What helps you slow down and enjoy the moment?",
+    "mr": "तुला कधी खूप घाई असल्यासारखं वाटतं? हळू होऊन तो क्षण अनुभवायला तुला कशाने मदत होते?",
+    "gu": "તને ક્યારે બહુ ઉતાવળ હોય એવું લાગે છે? ધીમા પડીને એ પળ માણવામાં તને શું મદદ કરે છે?",
+    "ne": "तिमीलाई कहिले धेरै व्यस्त भएजस्तो लाग्छ? बिस्तारै भएर त्यो पल रमाउन तिमीलाई केले सघाउँछ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 20: Let the Children Come to Me",
+    "mr": "अध्याय २०: मुलांना माझ्याकडे येऊ द्या",
+    "gu": "અધ્યાય ૨૦: બાળકોને મારી પાસે આવવા દો",
+    "ne": "अध्याय २०: बालबालिकालाई मकहाँ आउन देओ"
+   },
+   "pages": [
+    {
+     "img": "c20-p1.jpg",
+     "alt": "In a village square under a big fig tree, Jesus talks with grown-ups while mothers and fathers walk toward him carrying babies and holding small children's hands.",
+     "text": {
+      "en": "One day, as Jesus sat under a big fig tree talking with the grown-ups, mothers and fathers began to come towards him. They carried their babies and held their little children by the hand. Please bless our children, they hoped.",
+      "mr": "एके दिवशी येशू एका मोठ्या अंजिराच्या झाडाखाली मोठ्या माणसांशी बोलत बसला होता, तेव्हा आई-वडील त्याच्याकडे येऊ लागले. त्यांनी आपल्या बाळांना कडेवर घेतलं होतं आणि छोट्या मुलांचे हात धरले होते. आमच्या मुलांना आशीर्वाद द्या, अशी त्यांना आशा होती.",
+      "gu": "એક દિવસ ઈસુ એક મોટા અંજીરના ઝાડ નીચે મોટેરાઓ સાથે વાત કરતા બેઠા હતા, ત્યારે માતા-પિતા તેમની પાસે આવવા લાગ્યાં. તેમણે પોતાનાં બાળકોને તેડ્યાં હતાં અને નાનાં બાળકોના હાથ પકડ્યા હતા. અમારાં બાળકોને આશીર્વાદ આપો, એવી તેમને આશા હતી.",
+      "ne": "एक दिन येशू एउटा ठूलो नेभाराको रूखमुनि ठूला मानिसहरूसँग कुरा गर्दै बस्नुभएको थियो, त्यही बेला आमाबुबाहरू उहाँतिर आउन थाले। उनीहरूले आफ्ना शिशुलाई काखमा बोकेका थिए र साना केटाकेटीको हात समातेका थिए। हाम्रा बच्चालाई आशिष् दिनुहोस्, भन्ने उनीहरूको आशा थियो।"
+     }
+    },
+    {
+     "img": "c20-p2.jpg",
+     "alt": "Peter and Andrew stand in the way with hands raised, frowning at a group of parents holding small children, who look disappointed.",
+     "text": {
+      "en": "But Peter and Andrew stepped in the way. Not now! they said, holding up their hands. The teacher is very busy with important things. Take the children home.",
+      "mr": "पण पेत्र आणि अंद्रिया मध्ये आडवे आले. आत्ता नाही! हात वर करून ते म्हणाले. गुरुजी महत्त्वाच्या कामांत खूप व्यस्त आहेत. मुलांना घरी घेऊन जा.",
+      "gu": "પણ પીતર અને આન્દ્રિયા વચ્ચે આડા આવ્યા. અત્યારે નહીં! હાથ ઊંચા કરીને તેમણે કહ્યું. ગુરુજી મહત્ત્વનાં કામોમાં બહુ વ્યસ્ત છે. બાળકોને ઘરે લઈ જાઓ.",
+      "ne": "तर पत्रुस र अन्द्रियास बीचमा छेकेर उभिए। अहिले होइन! हात उठाउँदै उनीहरूले भने। गुरुज्यू महत्त्वपूर्ण काममा धेरै व्यस्त हुनुहुन्छ। बच्चाहरूलाई घर लैजाओ।"
+     }
+    },
+    {
+     "img": "c20-p3.jpg",
+     "alt": "A little girl with dark braids and a yellow dress peeks sadly from behind her mother's green skirt as her mother strokes her head and begins to turn away.",
+     "text": {
+      "en": "A little girl with dark braids hid behind her mother's skirt. Her lip wobbled. She had so wanted to meet Jesus. Her mother stroked her hair sadly, and the families began to turn away.",
+      "mr": "काळ्या वेण्या घातलेली एक छोटी मुलगी आपल्या आईच्या घागऱ्यामागे लपली. तिचे ओठ थरथरले. तिला येशूला भेटायची खूप इच्छा होती. आईने दुःखाने तिच्या केसांवरून हात फिरवला, आणि सगळी कुटुंबं परत फिरू लागली.",
+      "gu": "કાળી ચોટલીઓવાળી એક નાની છોકરી પોતાની માતાના ચણિયા પાછળ સંતાઈ ગઈ. તેના હોઠ ધ્રૂજવા લાગ્યા. તેને ઈસુને મળવાની ખૂબ ઇચ્છા હતી. માતાએ દુઃખી મને તેના વાળ પર હાથ ફેરવ્યો, અને બધાં કુટુંબો પાછાં વળવા લાગ્યાં.",
+      "ne": "कालो चुल्ठो बाटेकी एउटी सानी केटी आफ्नी आमाको घाँघरपछाडि लुकी। उसको ओठ काँप्यो। उसलाई येशूलाई भेट्न धेरै मन थियो। आमाले दुःखी हुँदै उसको कपाल मुसारिन्, र सबै परिवार फर्कन थाले।"
+     }
+    },
+    {
+     "img": "c20-p4.jpg",
+     "alt": "Jesus stands up under the fig tree and opens his arms wide to the families, while Peter and Andrew turn around in surprise.",
+     "text": {
+      "en": "But Jesus stood up. Wait! he called. Let the little children come to me. Don't stop them! God's kingdom belongs to people just like them. Peter and Andrew turned around in surprise.",
+      "mr": "पण येशू उभा राहिला. थांबा! त्याने हाक मारली. लहान मुलांना माझ्याकडे येऊ द्या. त्यांना अडवू नका! देवाचं राज्य त्यांच्यासारख्या लोकांचंच आहे. पेत्र आणि अंद्रियाने आश्चर्याने मागे वळून पाहिलं.",
+      "gu": "પણ ઈસુ ઊભા થયા. થોભો! તેમણે બૂમ પાડી. નાનાં બાળકોને મારી પાસે આવવા દો. તેમને રોકશો નહીં! ભગવાનનું રાજ્ય તેમના જેવા લોકોનું જ છે. પીતર અને આન્દ્રિયાએ નવાઈથી પાછળ ફરીને જોયું.",
+      "ne": "तर येशू उभिनुभयो। पर्ख! उहाँले बोलाउनुभयो। साना बालबालिकालाई मकहाँ आउन देओ। उनीहरूलाई नरोक! परमेश्वरको राज्य उनीहरूजस्तै मानिसहरूको हो। पत्रुस र अन्द्रियास अचम्म मान्दै पछाडि फर्के।"
+     }
+    },
+    {
+     "img": "c20-p5.jpg",
+     "alt": "Small children run laughing toward Jesus under the fig tree, while their mothers and fathers follow close behind, smiling.",
+     "text": {
+      "en": "The children's faces lit up! They ran across the square, laughing, towards Jesus, and their mothers and fathers hurried along right behind them, smiling with joy.",
+      "mr": "मुलांचे चेहरे उजळले! ते हसत हसत चौकातून येशूकडे धावले, आणि त्यांचे आई-वडील आनंदाने हसत त्यांच्या अगदी मागोमाग आले.",
+      "gu": "બાળકોના ચહેરા ખીલી ઊઠ્યા! તેઓ હસતાં હસતાં ચોકમાંથી ઈસુ તરફ દોડ્યાં, અને તેમનાં માતા-પિતા આનંદથી હસતાં તેમની બરાબર પાછળ આવ્યાં.",
+      "ne": "बालबालिकाको अनुहार उज्यालो भयो! उनीहरू हाँस्दै चोकबाट येशूतिर दौडे, र उनीहरूका आमाबुबा खुसीले मुस्कुराउँदै ठीक पछिपछि आए।"
+     }
+    },
+    {
+     "img": "c20-p6.jpg",
+     "alt": "Jesus kneels at the children's eye level, smiling as a small boy shows him a little white flower, while other children crowd around and parents stand close behind.",
+     "text": {
+      "en": "Jesus knelt down so he could see them eye to eye. A little boy showed him a white flower he had picked. How beautiful! said Jesus. He listened to each child as if they were the most important person in the world.",
+      "mr": "येशू गुडघे टेकून बसला, म्हणजे तो त्यांच्या डोळ्यांत डोळे घालून पाहू शकेल. एका छोट्या मुलाने त्याने तोडलेलं एक पांढरं फूल त्याला दाखवलं. किती सुंदर! येशू म्हणाला. प्रत्येक मूल जगातली सगळ्यात महत्त्वाची व्यक्ती असल्यासारखं त्याने प्रत्येकाचं ऐकलं.",
+      "gu": "ઈસુ ઘૂંટણિયે બેઠા, જેથી તેઓ તેમની આંખમાં આંખ નાખીને જોઈ શકે. એક નાના છોકરાએ પોતે તોડેલું એક સફેદ ફૂલ તેમને બતાવ્યું. કેટલું સુંદર! ઈસુએ કહ્યું. દરેક બાળક દુનિયાની સૌથી મહત્ત્વની વ્યક્તિ હોય એમ તેમણે દરેકને સાંભળ્યું.",
+      "ne": "येशू घुँडा टेकेर बस्नुभयो, ताकि उहाँ उनीहरूलाई आँखामा आँखा जुधाएर हेर्न सक्नुहुन्छ। एउटा सानो केटाले आफूले टिपेको सेतो फूल उहाँलाई देखायो। कति सुन्दर! येशूले भन्नुभयो। उहाँले हरेक बच्चाको कुरा यसरी सुन्नुभयो, मानौँ ऊ संसारकै सबैभन्दा महत्त्वपूर्ण व्यक्ति हो।"
+     }
+    },
+    {
+     "img": "c20-p7.jpg",
+     "alt": "Jesus gently rests his hands on the heads of the girl with dark braids and a curly-haired boy in a peaceful blessing, their mothers right beside them.",
+     "text": {
+      "en": "Then Jesus gently placed his hands on the children's heads and blessed them. The little girl with dark braids closed her eyes and smiled. She felt warm and loved all the way through.",
+      "mr": "मग येशूने हळुवारपणे मुलांच्या डोक्यावर हात ठेवले आणि त्यांना आशीर्वाद दिला. काळ्या वेण्यांच्या त्या छोट्या मुलीने डोळे मिटले आणि ती हसली. तिला मनापासून उबदार आणि प्रेमळ वाटलं.",
+      "gu": "પછી ઈસુએ હળવેથી બાળકોનાં માથાં પર હાથ મૂક્યા અને તેમને આશીર્વાદ આપ્યા. કાળી ચોટલીઓવાળી એ નાની છોકરીએ આંખો બંધ કરી અને તે હસી. તેને અંદરથી હૂંફ અને પ્રેમનો અનુભવ થયો.",
+      "ne": "त्यसपछि येशूले बिस्तारै बालबालिकाको टाउकोमा हात राख्नुभयो र उनीहरूलाई आशिष् दिनुभयो। कालो चुल्ठो बाटेकी ती सानी केटीले आँखा चिम्लिई र मुस्कुराई। उसलाई भित्रैसम्म न्यानो र माया पाएको महसुस भयो।"
+     }
+    },
+    {
+     "img": "c20-p8.jpg",
+     "alt": "Jesus stands beside a smiling little boy holding his father's hand, pointing to the child while the disciples sit on the ground, listening humbly.",
+     "text": {
+      "en": "Jesus turned to his disciples. Look at this child, he said. Children trust with their whole hearts and love without holding back. Unless you become like them, you will not enter God's kingdom. The disciples sat quietly and thought about it.",
+      "mr": "येशू आपल्या शिष्यांकडे वळला. या मुलाकडे पाहा, तो म्हणाला. मुलं संपूर्ण मनाने विश्वास ठेवतात आणि मनमोकळं प्रेम करतात. तुम्ही त्यांच्यासारखे झाला नाहीत, तर देवाच्या राज्यात प्रवेश करणार नाही. शिष्य शांत बसून त्यावर विचार करू लागले.",
+      "gu": "ઈસુ પોતાના શિષ્યો તરફ વળ્યા. આ બાળકને જુઓ, તેમણે કહ્યું. બાળકો આખા દિલથી વિશ્વાસ કરે છે અને ખુલ્લા મને પ્રેમ કરે છે. તમે તેમના જેવા નહીં બનો, તો ભગવાનના રાજ્યમાં પ્રવેશી શકશો નહીં. શિષ્યો શાંતિથી બેસીને એ વિશે વિચારવા લાગ્યા.",
+      "ne": "येशू आफ्ना चेलाहरूतिर फर्कनुभयो। यो बच्चालाई हेर, उहाँले भन्नुभयो। बालबालिकाले पूरा मनले भरोसा गर्छन् र खुला मनले माया गर्छन्। तिमीहरू उनीहरूजस्तै भएनौ भने परमेश्वरको राज्यमा प्रवेश गर्ने छैनौ। चेलाहरू चुपचाप बसेर त्यसबारे सोच्न थाले।"
+     }
+    },
+    {
+     "img": "c20-p9.jpg",
+     "alt": "At sunset, families walk home happily down the lane, children holding their parents' hands and turning to wave back at Jesus far away under the fig tree.",
+     "text": {
+      "en": "As the sun went down, the families walked home together. The children held their parents' hands and kept turning round to wave. Far away under the fig tree, Jesus waved back.",
+      "mr": "सूर्य मावळत असताना कुटुंबं एकत्र घरी परतली. मुलांनी आपल्या आई-वडिलांचे हात धरले होते आणि ती सारखी मागे वळून हात हलवत होती. दूर अंजिराच्या झाडाखाली येशूनेही हात हलवला.",
+      "gu": "સૂરજ આથમતો હતો ત્યારે કુટુંબો સાથે ઘરે પાછાં ફર્યાં. બાળકોએ પોતાનાં માતા-પિતાના હાથ પકડ્યા હતા અને તેઓ વારંવાર પાછળ ફરીને હાથ હલાવતાં હતાં. દૂર અંજીરના ઝાડ નીચે ઈસુએ પણ હાથ હલાવ્યો.",
+      "ne": "घाम अस्ताउँदै गर्दा परिवारहरू सँगै घर फर्के। बालबालिकाले आफ्ना आमाबुबाको हात समातेका थिए र बारम्बार पछाडि फर्केर हात हल्लाउँथे। टाढा नेभाराको रूखमुनि येशूले पनि हात हल्लाउनुभयो।"
+     }
+    },
+    {
+     "img": "c20-p10.jpg",
+     "alt": "Today in a park, a girl with red curly hair in a purple dress waves warmly to a shy younger boy in an orange T-shirt, inviting him into a circle game, his dad right behind him.",
+     "text": {
+      "en": "Today, some children are playing a circle game in the park. Malik is new and stands shyly at the edge, holding his dad's hand. Ivy waves to him. Come and play with us! she calls. Malik smiles and runs to join the circle.",
+      "mr": "आज काही मुलं बागेत गोल करून खेळ खेळत आहेत. मलिक नवीन आहे आणि वडिलांचा हात धरून बाजूला लाजत उभा आहे. आयव्ही त्याला हात करते. ये, आमच्यासोबत खेळ! ती हाक मारते. मलिक हसतो आणि धावत गोलात सामील होतो.",
+      "gu": "આજે કેટલાંક બાળકો બગીચામાં ગોળ કૂંડાળું કરીને રમત રમે છે. મલિક નવો છે અને પપ્પાનો હાથ પકડીને બાજુમાં શરમાતો ઊભો છે. આઇવી તેને હાથ હલાવે છે. આવ, અમારી સાથે રમ! તે બૂમ પાડે છે. મલિક હસે છે અને દોડીને કૂંડાળામાં જોડાય છે.",
+      "ne": "आज केही बालबालिका पार्कमा गोलो घेरा बनाएर खेलिरहेका छन्। मलिक नयाँ छ र बुबाको हात समातेर छेउमा लजाउँदै उभिएको छ। आइभीले उसलाई हात हल्लाउँछे। आऊ, हामीसँग खेल! ऊ बोलाउँछे। मलिक मुस्कुराउँछ र दौडेर घेरामा सामेल हुन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "When the disciples tried to send the children away, Jesus welcomed them with open arms. Christians believe that every child is precious to God, and that we can all learn from the way children trust and love.",
+    "mr": "शिष्यांनी मुलांना परत पाठवायचा प्रयत्न केला, तेव्हा येशूने त्यांचं मोकळ्या मनाने स्वागत केलं. ख्रिस्ती लोक मानतात की प्रत्येक मूल देवाला मौल्यवान आहे, आणि मुलं ज्या प्रकारे विश्वास ठेवतात आणि प्रेम करतात त्यातून आपण सगळे शिकू शकतो.",
+    "gu": "શિષ્યોએ બાળકોને પાછાં મોકલવાનો પ્રયત્ન કર્યો, ત્યારે ઈસુએ ખુલ્લા હાથે તેમનું સ્વાગત કર્યું. ખ્રિસ્તીઓ માને છે કે દરેક બાળક ભગવાન માટે અમૂલ્ય છે, અને બાળકો જે રીતે વિશ્વાસ અને પ્રેમ કરે છે તેમાંથી આપણે સૌ શીખી શકીએ.",
+    "ne": "चेलाहरूले बालबालिकालाई फर्काउन खोज्दा येशूले उनीहरूलाई खुला हातले स्वागत गर्नुभयो। ख्रीष्टियनहरू मान्छन् कि हरेक बच्चा परमेश्वरका लागि बहुमूल्य छ, र बालबालिकाले जसरी भरोसा र माया गर्छन्, त्यसबाट हामी सबैले सिक्न सक्छौँ।"
+   },
+   "wonder": {
+    "en": "How can you help someone who feels left out to feel welcome?",
+    "mr": "एकटं पडल्यासारखं वाटणाऱ्या कोणाला तू आपलंसं वाटायला कशी मदत करू शकतोस?",
+    "gu": "એકલું પડી ગયાનું અનુભવતી કોઈ વ્યક્તિને આવકાર્યાનો અનુભવ કરાવવામાં તું કેવી રીતે મદદ કરી શકે?",
+    "ne": "छुटेको महसुस गर्ने कसैलाई स्वागत भएको अनुभूति दिलाउन तिमी कसरी सघाउन सक्छौ?"
+   }
   }
  ],
  "complete": false
