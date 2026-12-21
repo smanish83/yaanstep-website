@@ -1717,6 +1717,250 @@
     "gu": "તારી ઓળખમાં કોણ બીમાર કે દુઃખી છે? તને તેમની ચિંતા છે એ તું કેવી રીતે બતાવી શકે?",
     "ne": "तिमीले चिनेका मध्ये को बिरामी वा दुःखी छ? तिमीलाई उनीहरूको वास्ता छ भनेर कसरी देखाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 15: Five Loaves and Two Fish",
+    "mr": "अध्याय १५: पाच भाकरी आणि दोन मासे",
+    "gu": "અધ્યાય ૧૫: પાંચ રોટલી અને બે માછલી",
+    "ne": "अध्याय १५: पाँच रोटी र दुई माछा"
+   },
+   "pages": [
+    {
+     "img": "c15-p1.jpg",
+     "alt": "A huge crowd of families sits on a grassy hillside by the lake, listening to Jesus as he teaches from a rock.",
+     "text": {
+      "en": "Word about Jesus spread everywhere. One day, thousands of people followed him to a grassy hillside beside the lake. Mothers, fathers, grandparents and children all sat and listened as he taught them about God's love.",
+      "mr": "येशूबद्दलची बातमी सगळीकडे पसरली. एके दिवशी हजारो लोक त्याच्या मागे सरोवराकाठच्या एका हिरव्यागार टेकडीवर आले. आई, वडील, आजी-आजोबा आणि मुलं सगळे बसून ऐकत होते, आणि तो त्यांना देवाच्या प्रेमाबद्दल शिकवत होता.",
+      "gu": "ઈસુ વિશેની વાત બધે ફેલાઈ ગઈ. એક દિવસ હજારો લોકો તેમની પાછળ સરોવર કાંઠેની એક લીલીછમ ટેકરી પર આવ્યા. માતાઓ, પિતાઓ, દાદા-દાદી અને બાળકો બધાં બેસીને સાંભળતાં હતાં, અને તેઓ તેમને ભગવાનના પ્રેમ વિશે શીખવતા હતા.",
+      "ne": "येशूको बारेमा खबर जताततै फैलियो। एक दिन हजारौँ मानिसहरू उहाँको पछि लागेर तालको छेउको एउटा हरियो डाँडामा आए। आमा, बुबा, हजुरआमा-हजुरबुबा र केटाकेटी सबै बसेर सुनिरहेका थिए, र उहाँ उनीहरूलाई परमेश्वरको प्रेमबारे सिकाउँदै हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c15-p2.jpg",
+     "alt": "At sunset Peter and Andrew talk to Jesus with worried faces, pointing at the huge crowd where small children look hungry.",
+     "text": {
+      "en": "The sun began to set. Peter and Andrew came to Jesus looking worried. It is getting late, they said. The people are hungry, and there is nowhere to buy food out here. Send them away to find something to eat.",
+      "mr": "सूर्य मावळू लागला. पेत्र आणि अंद्रिया काळजीत येशूकडे आले. उशीर होत आहे, ते म्हणाले. लोकांना भूक लागली आहे, आणि इथे कुठे अन्न विकत मिळत नाही. त्यांना काहीतरी खायला शोधायला पाठवून द्या.",
+      "gu": "સૂરજ આથમવા લાગ્યો. પીતર અને આન્દ્રિયા ચિંતામાં ઈસુ પાસે આવ્યા. મોડું થઈ રહ્યું છે, તેમણે કહ્યું. લોકોને ભૂખ લાગી છે, અને અહીં ક્યાંય ખાવાનું વેચાતું મળતું નથી. તેમને કંઈક ખાવાનું શોધવા મોકલી દો.",
+      "ne": "घाम अस्ताउन थाल्यो। पत्रुस र अन्द्रियास चिन्तित हुँदै येशूकहाँ आए। ढिलो हुँदैछ, उनीहरूले भने। मानिसहरूलाई भोक लागेको छ, र यहाँ कतै खाना किन्न पाइँदैन। उनीहरूलाई केही खान खोज्न पठाइदिनुहोस्।"
+     }
+    },
+    {
+     "img": "c15-p3.jpg",
+     "alt": "The disciple Philip in a mustard robe shrugs as he holds open a tiny purse with only two coins, looking at the crowd.",
+     "text": {
+      "en": "You give them something to eat, said Jesus. Philip opened his little money bag and shook his head. Even if we worked for months, we could not buy enough bread for all these people!",
+      "mr": "तुम्हीच त्यांना काहीतरी खायला द्या, येशू म्हणाला. फिलिप्पाने आपली छोटी पैशांची थैली उघडली आणि मान हलवली. आपण कित्येक महिने काम केलं तरी या सगळ्या लोकांसाठी पुरेशी भाकरी विकत घेता येणार नाही!",
+      "gu": "તમે જ તેમને કંઈક ખાવાનું આપો, ઈસુએ કહ્યું. ફિલિપે પોતાની નાની પૈસાની થેલી ખોલી અને માથું ધુણાવ્યું. આપણે મહિનાઓ સુધી કામ કરીએ તોય આ બધા લોકો માટે પૂરતી રોટલી ખરીદી ન શકાય!",
+      "ne": "तिमीहरू नै उनीहरूलाई केही खान देओ, येशूले भन्नुभयो। फिलिपले आफ्नो सानो पैसाको थैली खोले र टाउको हल्लाए। हामीले महिनौँ काम गरे पनि यी सबै मानिसका लागि पुग्ने रोटी किन्न सकिँदैन!"
+     }
+    },
+    {
+     "img": "c15-p4.jpg",
+     "alt": "Andrew brings forward a cheerful boy in an orange tunic who holds a small basket with five round loaves and two fish.",
+     "text": {
+      "en": "Then Andrew came back with a boy. This boy has five small loaves of bread and two little fish, he said. But how far will that go among so many?",
+      "mr": "मग अंद्रिया एका मुलाला घेऊन परत आला. या मुलाकडे पाच छोट्या भाकरी आणि दोन छोटे मासे आहेत, तो म्हणाला. पण इतक्या लोकांना ते कसं पुरणार?",
+      "gu": "પછી આન્દ્રિયા એક છોકરાને લઈને પાછો આવ્યો. આ છોકરા પાસે પાંચ નાની રોટલી અને બે નાની માછલી છે, તેણે કહ્યું. પણ આટલા બધા લોકોમાં એ કેટલું ચાલશે?",
+      "ne": "त्यसपछि अन्द्रियास एउटा केटालाई लिएर फर्किए। यो केटासँग पाँचवटा साना रोटी र दुईवटा साना माछा छन्, उनले भने। तर यति धेरै मानिसलाई यसले कसरी पुग्छ र?"
+     }
+    },
+    {
+     "img": "c15-p5.jpg",
+     "alt": "Jesus kneels down and smiles gratefully as the boy in the orange tunic hands him the little basket of bread and fish.",
+     "text": {
+      "en": "The boy did not keep his lunch for himself. He held out his basket to Jesus with a big smile. Jesus knelt down and took it gratefully. Thank you, he said.",
+      "mr": "त्या मुलाने आपलं जेवण स्वतःसाठी ठेवलं नाही. त्याने मोठ्या हसऱ्या चेहऱ्याने आपली टोपली येशूपुढे धरली. येशूने गुडघे टेकून ती कृतज्ञतेने घेतली. धन्यवाद, तो म्हणाला.",
+      "gu": "એ છોકરાએ પોતાનું ભોજન પોતાના માટે ન રાખ્યું. તેણે મોટા સ્મિત સાથે પોતાની ટોપલી ઈસુ સામે ધરી. ઈસુએ ઘૂંટણિયે પડીને આભારથી એ લીધી. આભાર, તેમણે કહ્યું.",
+      "ne": "त्यो केटाले आफ्नो खाजा आफ्नै लागि राखेन। उसले ठूलो मुस्कानसहित आफ्नो टोकरी येशूतिर बढायो। येशूले घुँडा टेकेर कृतज्ञतासाथ त्यो लिनुभयो। धन्यवाद, उहाँले भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c15-p6.jpg",
+     "alt": "A wide view of hundreds of families sitting in neat round groups on the green hillside at sunset, like patches of a quilt.",
+     "text": {
+      "en": "Ask everyone to sit down on the grass, said Jesus. So the people sat down in groups, big and small, all over the green hillside, like patches on a giant blanket. Everyone wondered what would happen next.",
+      "mr": "सगळ्यांना गवतावर बसायला सांगा, येशू म्हणाला. मग लोक हिरव्या टेकडीवर सगळीकडे लहान-मोठ्या गटांत बसले, जणू एखाद्या मोठ्या गोधडीवरचे तुकडे. पुढे काय होणार याचं सगळ्यांना कुतूहल वाटत होतं.",
+      "gu": "બધાને ઘાસ પર બેસવાનું કહો, ઈસુએ કહ્યું. એટલે લોકો લીલી ટેકરી પર બધે નાનાં-મોટાં જૂથોમાં બેસી ગયાં, જાણે કોઈ મોટી ગોદડીનાં ટુકડા. હવે શું થશે એની બધાને નવાઈ હતી.",
+      "ne": "सबैलाई घाँसमा बस्न भन, येशूले भन्नुभयो। त्यसैले मानिसहरू हरियो डाँडाभरि साना-ठूला समूहमा बसे, मानौँ कुनै ठूलो कम्बलका टुक्राहरू। अब के हुन्छ भनेर सबैलाई कौतूहल लागिरहेको थियो।"
+     }
+    },
+    {
+     "img": "c15-p7.jpg",
+     "alt": "Jesus holds up a round loaf toward the glowing evening sky to give thanks, as the boy in the orange tunic watches.",
+     "text": {
+      "en": "Jesus took the five loaves and the two fish. He looked up to heaven and thanked God for the food. Then he broke the bread into pieces and gave it to his disciples to share.",
+      "mr": "येशूने त्या पाच भाकरी आणि दोन मासे घेतले. त्याने आकाशाकडे पाहून अन्नासाठी देवाचे आभार मानले. मग त्याने भाकरीचे तुकडे केले आणि वाटण्यासाठी शिष्यांना दिले.",
+      "gu": "ઈસુએ એ પાંચ રોટલી અને બે માછલી લીધી. તેમણે આકાશ તરફ જોઈને ખોરાક માટે ભગવાનનો આભાર માન્યો. પછી તેમણે રોટલીના ટુકડા કર્યા અને વહેંચવા માટે શિષ્યોને આપ્યા.",
+      "ne": "येशूले ती पाँच रोटी र दुई माछा लिनुभयो। उहाँले स्वर्गतिर हेरेर खानाका लागि परमेश्वरलाई धन्यवाद दिनुभयो। त्यसपछि उहाँले रोटी टुक्रा पारेर बाँड्नका लागि चेलाहरूलाई दिनुभयो।"
+     }
+    },
+    {
+     "img": "c15-p8.jpg",
+     "alt": "Peter and Andrew carry baskets full of bread and fish among families on the grass, handing food to smiling children.",
+     "text": {
+      "en": "The disciples went from group to group, handing out bread and fish. And something wonderful happened. The baskets never ran out! Every child, every parent and every grandparent ate until they were full.",
+      "mr": "शिष्य एका गटाकडून दुसऱ्या गटाकडे जाऊन भाकरी आणि मासे वाटू लागले. आणि एक अद्भुत गोष्ट घडली. टोपल्या कधीच रिकाम्या झाल्या नाहीत! प्रत्येक मूल, प्रत्येक आई-वडील आणि प्रत्येक आजी-आजोबा पोटभर जेवले.",
+      "gu": "શિષ્યો એક જૂથથી બીજા જૂથ પાસે જઈને રોટલી અને માછલી વહેંચવા લાગ્યા. અને એક અદ્ભુત વાત બની. ટોપલીઓ ક્યારેય ખાલી ન થઈ! દરેક બાળક, દરેક માતા-પિતા અને દરેક દાદા-દાદીએ પેટ ભરીને ખાધું.",
+      "ne": "चेलाहरू एक समूहबाट अर्को समूहमा गएर रोटी र माछा बाँड्न थाले। अनि एउटा अचम्मको कुरा भयो। टोकरीहरू कहिल्यै रित्तिएनन्! हरेक केटाकेटी, हरेक आमाबुबा र हरेक हजुरआमा-हजुरबुबाले पेटभरि खाए।"
+     }
+    },
+    {
+     "img": "c15-p9.jpg",
+     "alt": "At dusk the disciples gather leftover bread into a long row of full baskets, and the boy in the orange tunic laughs as he helps.",
+     "text": {
+      "en": "Afterwards, the disciples gathered up the leftover pieces so that nothing would be wasted. They filled twelve big baskets! The boy laughed with joy. His little lunch, shared with Jesus, had fed thousands of people.",
+      "mr": "नंतर काहीही वाया जाऊ नये म्हणून शिष्यांनी उरलेले तुकडे गोळा केले. त्यांनी बारा मोठ्या टोपल्या भरल्या! तो मुलगा आनंदाने हसला. येशूसोबत वाटलेल्या त्याच्या छोट्याशा जेवणाने हजारो लोकांची भूक भागवली होती.",
+      "gu": "પછી કંઈ બગડે નહીં એ માટે શિષ્યોએ વધેલા ટુકડા ભેગા કર્યા. તેમણે બાર મોટી ટોપલીઓ ભરી! એ છોકરો આનંદથી હસ્યો. ઈસુ સાથે વહેંચેલા તેના નાના ભોજને હજારો લોકોને જમાડ્યા હતા.",
+      "ne": "पछि केही खेर नजाओस् भनेर चेलाहरूले बाँकी टुक्राहरू जम्मा गरे। उनीहरूले बाह्रवटा ठूला टोकरी भरे! त्यो केटा खुसीले हाँस्यो। येशूसँग बाँडेको उसको सानो खाजाले हजारौँ मानिसको भोक मेटाएको थियो।"
+     }
+    },
+    {
+     "img": "c15-p10.jpg",
+     "alt": "Today in a school lunch room, a girl with wavy auburn hair in a green cardigan shares half her sandwich and apple slices with a new boy in a blue jumper.",
+     "text": {
+      "en": "Today, Omar is new at school, and he has forgotten his lunch. Ella sees him sitting alone with nothing to eat. She breaks her sandwich in half and shares her apple slices too. Something small, shared with love, can go a long way.",
+      "mr": "आज ओमर शाळेत नवीन आहे, आणि तो आपला डबा विसरला आहे. एला त्याला काहीही न खाता एकटा बसलेला पाहते. ती आपल्या सँडविचचे दोन भाग करते आणि सफरचंदाच्या फोडीही वाटून देते. प्रेमाने वाटलेली छोटीशी गोष्टही खूप मोठं काम करू शकते.",
+      "gu": "આજે ઓમર શાળામાં નવો છે, અને તે પોતાનો નાસ્તો ભૂલી ગયો છે. એલા તેને કંઈ ખાધા વગર એકલો બેઠેલો જુએ છે. તે પોતાની સેન્ડવિચના બે ભાગ કરે છે અને સફરજનની ચીરીઓ પણ વહેંચે છે. પ્રેમથી વહેંચેલી નાની વસ્તુ પણ ઘણું કામ કરી શકે છે.",
+      "ne": "आज ओमर विद्यालयमा नयाँ छ, र ऊ आफ्नो खाजा बिर्सेर आएको छ। एलाले उसलाई केही नखाई एक्लै बसेको देख्छे। ऊ आफ्नो स्यान्डविच आधा भाँच्छे र स्याउका टुक्रा पनि बाँड्छे। मायासँग बाँडेको सानो कुराले पनि धेरै काम गर्न सक्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The boy gave the little he had, and Jesus used it to feed thousands. Christians believe that when we share what we have, even something small, God can turn it into something great.",
+    "mr": "त्या मुलाने त्याच्याकडे जे थोडं होतं ते दिलं, आणि येशूने त्यातून हजारो लोकांना जेवू घातलं. ख्रिस्ती लोक मानतात की आपल्याकडे जे आहे ते आपण वाटतो, अगदी छोटीशी गोष्टसुद्धा, तेव्हा देव त्यातून काहीतरी महान घडवू शकतो.",
+    "gu": "એ છોકરા પાસે જે થોડું હતું તે તેણે આપ્યું, અને ઈસુએ તેનાથી હજારો લોકોને જમાડ્યા. ખ્રિસ્તીઓ માને છે કે આપણી પાસે જે છે તે આપણે વહેંચીએ, ભલે નાની વસ્તુ હોય, ત્યારે ભગવાન તેમાંથી કંઈક મહાન બનાવી શકે છે.",
+    "ne": "त्यो केटासँग जे थोरै थियो, उसले त्यही दियो, र येशूले त्यसैबाट हजारौँलाई खुवाउनुभयो। ख्रीष्टियनहरू मान्छन् कि हामीसँग भएको कुरा बाँड्दा, सानो कुरा भए पनि, परमेश्वरले त्यसलाई केही महान् बनाउन सक्नुहुन्छ।"
+   },
+   "wonder": {
+    "en": "What is one small thing you could share with someone this week?",
+    "mr": "या आठवड्यात तू कोणासोबत कोणती एक छोटी गोष्ट वाटू शकतोस?",
+    "gu": "આ અઠવાડિયે તું કોઈની સાથે કઈ એક નાની વસ્તુ વહેંચી શકે?",
+    "ne": "यो हप्ता तिमी कसैसँग कुन एउटा सानो कुरा बाँड्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 16: Walking on the Water",
+    "mr": "अध्याय १६: पाण्यावर चालणं",
+    "gu": "અધ્યાય ૧૬: પાણી પર ચાલવું",
+    "ne": "अध्याय १६: पानीमाथि हिँडाइ"
+   },
+   "pages": [
+    {
+     "img": "c16-p1.jpg",
+     "alt": "In the purple twilight, the disciples push the fishing boat into the lake while Jesus waves goodbye from the shore.",
+     "text": {
+      "en": "After everyone had eaten, Jesus told his disciples, Take the boat and go ahead of me to the other side. I will send the people home. So the disciples pushed off into the twilight, waving goodbye.",
+      "mr": "सगळे जेवल्यानंतर येशू शिष्यांना म्हणाला, होडी घेऊन माझ्या आधी पलीकडे जा. मी लोकांना घरी पाठवतो. म्हणून शिष्य हात हलवत संधिप्रकाशात निघाले.",
+      "gu": "બધાએ જમી લીધા પછી ઈસુએ શિષ્યોને કહ્યું, હોડી લઈને મારી પહેલાં સામે કિનારે જાઓ. હું લોકોને ઘરે મોકલું છું. એટલે શિષ્યો હાથ હલાવતા સાંજના આછા અજવાળામાં નીકળ્યા.",
+      "ne": "सबैले खाइसकेपछि येशूले चेलाहरूलाई भन्नुभयो, डुङ्गा लिएर मभन्दा अगाडि पारि जाओ। म मानिसहरूलाई घर पठाउँछु। त्यसैले चेलाहरू हात हल्लाउँदै साँझको धमिलो उज्यालोमा निस्किए।"
+     }
+    },
+    {
+     "img": "c16-p2.jpg",
+     "alt": "Jesus kneels alone on a starry hilltop beside an olive tree, praying, with the lake and a tiny boat far below.",
+     "text": {
+      "en": "Then Jesus climbed up the hill by himself to pray. Night fell, and the stars came out. He stayed there alone with God for a long, long time, talking and listening in the quiet.",
+      "mr": "मग येशू एकटाच प्रार्थना करायला टेकडीवर चढला. रात्र झाली, आणि तारे दिसू लागले. तो खूप वेळ तिथे एकटा देवासोबत राहिला, शांततेत बोलत आणि ऐकत.",
+      "gu": "પછી ઈસુ એકલા પ્રાર્થના કરવા ટેકરી પર ચઢ્યા. રાત પડી, અને તારા દેખાવા લાગ્યા. તેઓ ઘણો લાંબો સમય ત્યાં એકલા ભગવાન સાથે રહ્યા, શાંતિમાં વાત કરતા અને સાંભળતા.",
+      "ne": "त्यसपछि येशू एक्लै प्रार्थना गर्न डाँडामाथि उक्लनुभयो। रात पर्यो, र ताराहरू देखिन थाले। उहाँ धेरै लामो समयसम्म त्यहाँ एक्लै परमेश्वरसँग रहनुभयो, शान्तिमा कुरा गर्दै र सुन्दै।"
+     }
+    },
+    {
+     "img": "c16-p3.jpg",
+     "alt": "At night in the middle of the lake, the disciples pull hard on the oars against a strong wind and choppy waves.",
+     "text": {
+      "en": "Out on the lake, a strong wind blew against the boat. The disciples rowed and rowed, but the waves kept pushing them back. Hour after hour they pulled on the oars, tired and wet.",
+      "mr": "सरोवरात मध्यावर होडीच्या विरुद्ध दिशेने जोराचा वारा वाहू लागला. शिष्य वल्ही मारत राहिले, पण लाटा त्यांना मागे ढकलत होत्या. तासन् तास ते थकलेले आणि भिजलेले वल्ही ओढत राहिले.",
+      "gu": "સરોવરની વચ્ચે હોડીની સામે જોરદાર પવન ફૂંકાવા લાગ્યો. શિષ્યો હલેસાં મારતા રહ્યા, પણ મોજાં તેમને પાછળ ધકેલતાં હતાં. કલાકો સુધી તેઓ થાકેલા અને ભીના હલેસાં ખેંચતા રહ્યા.",
+      "ne": "तालको बीचमा डुङ्गाको विपरीत दिशाबाट बलियो हावा चल्यो। चेलाहरू बल्ला चलाइरहे, तर छालहरूले उनीहरूलाई पछाडि धकेलिरहे। घण्टौँसम्म उनीहरू थाकेका र भिजेका भए पनि बल्ला तानिरहे।"
+     }
+    },
+    {
+     "img": "c16-p4.jpg",
+     "alt": "Before dawn, seen from inside the boat, startled disciples point at a small glowing figure in a white robe walking on the waves far away.",
+     "text": {
+      "en": "Just before dawn, one of the disciples pointed across the water. Look! Someone was walking towards them, right on top of the waves! The disciples were frightened. Is it a ghost? they cried.",
+      "mr": "पहाट होण्याआधी एका शिष्याने पाण्यापलीकडे बोट दाखवलं. पाहा! कोणीतरी अगदी लाटांवरून त्यांच्याकडे चालत येत होतं! शिष्य घाबरले. हे भूत आहे का? ते ओरडले.",
+      "gu": "પરોઢ થતાં પહેલાં એક શિષ્યે પાણી તરફ આંગળી ચીંધી. જુઓ! કોઈ સીધું મોજાં પર ચાલીને તેમની તરફ આવતું હતું! શિષ્યો ડરી ગયા. શું એ ભૂત છે? તેમણે બૂમ પાડી.",
+      "ne": "बिहान हुनुअघि एक जना चेलाले पानीपारि औँल्याए। हेर! कोही छालमाथि हिँड्दै उनीहरूतिर आइरहेको थियो! चेलाहरू डराए। के यो भूत हो? उनीहरू कराए।"
+     }
+    },
+    {
+     "img": "c16-p5.jpg",
+     "alt": "At dawn Jesus stands on the gently rolling water near the boat, raising one hand in a calm, friendly greeting.",
+     "text": {
+      "en": "But it was Jesus! He smiled and called out to them. Take courage! It is me. Don't be afraid.",
+      "mr": "पण तो येशू होता! तो हसला आणि त्यांना हाक मारली. धीर धरा! मीच आहे. घाबरू नका.",
+      "gu": "પણ એ ઈસુ હતા! તેઓ હસ્યા અને તેમને બૂમ પાડી. હિંમત રાખો! એ હું છું. ડરશો નહીં.",
+      "ne": "तर उहाँ येशू हुनुहुन्थ्यो! उहाँ मुस्कुराउनुभयो र उनीहरूलाई बोलाउनुभयो। हिम्मत गर! म नै हुँ। नडराओ।"
+     }
+    },
+    {
+     "img": "c16-p6.jpg",
+     "alt": "Peter, brave and a little nervous, swings his leg over the side of the boat and puts his bare foot onto the water.",
+     "text": {
+      "en": "Peter called back, Lord, if it is really you, tell me to come to you on the water. Come, said Jesus. So Peter climbed over the side of the boat and put his foot down on the water.",
+      "mr": "पेत्राने परत हाक मारली, प्रभू, खरंच तुम्ही असाल तर मला पाण्यावरून तुमच्याकडे यायला सांगा. ये, येशू म्हणाला. मग पेत्र होडीच्या कडेवरून उतरला आणि त्याने पाण्यावर पाय ठेवला.",
+      "gu": "પીતરે સામે બૂમ પાડી, પ્રભુ, જો ખરેખર તમે જ હો, તો મને પાણી પર ચાલીને તમારી પાસે આવવાનું કહો. આવ, ઈસુએ કહ્યું. એટલે પીતર હોડીની કિનારી પરથી ઊતર્યો અને પાણી પર પગ મૂક્યો.",
+      "ne": "पत्रुसले जवाफमा बोलाए, प्रभु, साँच्चै तपाईं हो भने मलाई पानीमाथि हिँडेर तपाईंकहाँ आउन भन्नुहोस्। आऊ, येशूले भन्नुभयो। त्यसैले पत्रुस डुङ्गाको छेउबाट ओर्लिए र पानीमाथि खुट्टा राखे।"
+     }
+    },
+    {
+     "img": "c16-p7.jpg",
+     "alt": "Peter walks on the lake water with arms out for balance and an amazed smile, toward Jesus who holds out his hands in welcome.",
+     "text": {
+      "en": "And Peter walked on the water! One step, two steps, three steps, towards Jesus. He could hardly believe it. As long as he kept his eyes on Jesus, he stayed on top of the water.",
+      "mr": "आणि पेत्र पाण्यावर चालू लागला! एक पाऊल, दोन पावलं, तीन पावलं, येशूकडे. त्याचा स्वतःवर विश्वासच बसेना. जोपर्यंत त्याची नजर येशूवर होती, तोपर्यंत तो पाण्यावर टिकून राहिला.",
+      "gu": "અને પીતર પાણી પર ચાલવા લાગ્યો! એક ડગલું, બે ડગલાં, ત્રણ ડગલાં, ઈસુ તરફ. તેને પોતાને જ વિશ્વાસ ન આવ્યો. જ્યાં સુધી તેની નજર ઈસુ પર હતી, ત્યાં સુધી તે પાણી પર ટકી રહ્યો.",
+      "ne": "अनि पत्रुस पानीमाथि हिँडे! एक पाइला, दुई पाइला, तीन पाइला, येशूतिर। उनलाई आफैँलाई पत्यार लागेन। जबसम्म उनको नजर येशूमा थियो, तबसम्म उनी पानीमाथि टिकिरहे।"
+     }
+    },
+    {
+     "img": "c16-p8.jpg",
+     "alt": "Peter has sunk to his knees in the water and reaches up, surprised, as Jesus, standing steady, firmly takes his hand.",
+     "text": {
+      "en": "But then Peter looked at the wind and the waves, and he got scared. He began to sink! Lord, save me! he cried. At once Jesus reached out and caught his hand. Why did you doubt? he asked gently.",
+      "mr": "पण मग पेत्राने वारा आणि लाटांकडे पाहिलं, आणि तो घाबरला. तो बुडू लागला! प्रभू, मला वाचवा! तो ओरडला. लगेच येशूने हात पुढे करून त्याचा हात धरला. तू शंका का घेतलीस? त्याने प्रेमाने विचारलं.",
+      "gu": "પણ પછી પીતરે પવન અને મોજાં તરફ જોયું, અને તે ડરી ગયો. તે ડૂબવા લાગ્યો! પ્રભુ, મને બચાવો! તેણે બૂમ પાડી. તરત જ ઈસુએ હાથ લંબાવીને તેનો હાથ પકડી લીધો. તેં શંકા કેમ કરી? તેમણે પ્રેમથી પૂછ્યું.",
+      "ne": "तर त्यसपछि पत्रुसले हावा र छालतिर हेरे, र उनी डराए। उनी डुब्न थाले! प्रभु, मलाई बचाउनुहोस्! उनी कराए। तुरुन्तै येशूले हात बढाएर उनको हात समात्नुभयो। तिमीले किन शङ्का गर्यौ? उहाँले कोमलसँग सोध्नुभयो।"
+     }
+    },
+    {
+     "img": "c16-p9.jpg",
+     "alt": "At sunrise on a calm lake, Jesus and a dripping-wet, smiling Peter sit in the boat as the other disciples gather round in wonder.",
+     "text": {
+      "en": "Jesus and Peter climbed into the boat, and the wind stopped. The lake grew calm, and the sun rose golden over the water. The disciples gathered round in wonder. Truly, you are the Son of God, they said.",
+      "mr": "येशू आणि पेत्र होडीत चढले, आणि वारा थांबला. सरोवर शांत झालं, आणि पाण्यावर सोनेरी सूर्य उगवला. शिष्य आश्चर्याने भोवती जमले. खरोखर, तुम्ही देवाचे पुत्र आहात, ते म्हणाले.",
+      "gu": "ઈસુ અને પીતર હોડીમાં ચઢ્યા, અને પવન થંભી ગયો. સરોવર શાંત થઈ ગયું, અને પાણી પર સોનેરી સૂરજ ઊગ્યો. શિષ્યો નવાઈથી આસપાસ ભેગા થયા. ખરેખર, તમે ભગવાનના પુત્ર છો, તેમણે કહ્યું.",
+      "ne": "येशू र पत्रुस डुङ्गामा चढे, र हावा रोकियो। ताल शान्त भयो, र पानीमाथि सुनौलो घाम उदायो। चेलाहरू अचम्म मान्दै वरिपरि भेला भए। साँच्चै, तपाईं परमेश्वरका पुत्र हुनुहुन्छ, उनीहरूले भने।"
+     }
+    },
+    {
+     "img": "c16-p10.jpg",
+     "alt": "Today in a park, a small boy in a blue helmet wobbles on a bicycle without training wheels as his white-haired grandpa runs beside him, holding the seat.",
+     "text": {
+      "en": "Today, Jonah is learning to ride his bike without training wheels. He wobbles and feels scared. Look ahead, not down, says Grandpa, holding the seat. I'm right here. Jonah looks ahead, keeps pedalling, and off he goes!",
+      "mr": "आज जोना सपोर्ट चाकांशिवाय सायकल चालवायला शिकत आहे. तो डगमगतो आणि त्याला भीती वाटते. खाली नाही, समोर बघ, आजोबा सीट धरून म्हणतात. मी इथेच आहे. जोना समोर पाहतो, पायडल मारत राहतो, आणि सायकल पुढे जाते!",
+      "gu": "આજે જોના સપોર્ટ પૈડાં વગર સાઇકલ ચલાવતાં શીખે છે. તે ડગમગે છે અને તેને ડર લાગે છે. નીચે નહીં, આગળ જો, દાદા સીટ પકડીને કહે છે. હું અહીં જ છું. જોના આગળ જુએ છે, પેડલ મારતો રહે છે, અને સાઇકલ ચાલવા લાગે છે!",
+      "ne": "आज जोना सहारा पाङ्ग्राबिना साइकल चलाउन सिक्दैछ। ऊ डगमगाउँछ र उसलाई डर लाग्छ। तल होइन, अगाडि हेर, हजुरबुबा सिट समातेर भन्नुहुन्छ। म यहीँ छु। जोना अगाडि हेर्छ, पेडल चलाइरहन्छ, अनि साइकल अगाडि बढ्छ!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Peter could walk on the water while he kept his eyes on Jesus, and when he began to sink, Jesus caught him. Christians believe that when we feel afraid, we can trust God to hold us.",
+    "mr": "पेत्राची नजर येशूवर होती तोपर्यंत तो पाण्यावर चालू शकला, आणि तो बुडू लागला तेव्हा येशूने त्याला सावरलं. ख्रिस्ती लोक मानतात की आपल्याला भीती वाटते तेव्हा देव आपल्याला सांभाळेल यावर आपण विश्वास ठेवू शकतो.",
+    "gu": "પીતરની નજર ઈસુ પર હતી ત્યાં સુધી તે પાણી પર ચાલી શક્યો, અને તે ડૂબવા લાગ્યો ત્યારે ઈસુએ તેને પકડી લીધો. ખ્રિસ્તીઓ માને છે કે આપણને ડર લાગે ત્યારે ભગવાન આપણને સંભાળશે એવો વિશ્વાસ રાખી શકીએ.",
+    "ne": "पत्रुसको नजर येशूमा रहुन्जेल उनी पानीमाथि हिँड्न सके, र डुब्न थाल्दा येशूले उनलाई समात्नुभयो। ख्रीष्टियनहरू मान्छन् कि डर लाग्दा परमेश्वरले हामीलाई सम्हाल्नुहुन्छ भनेर भरोसा गर्न सकिन्छ।"
+   },
+   "wonder": {
+    "en": "What is something brave you would like to try? Who could help you feel safe?",
+    "mr": "तुला कोणती धाडसी गोष्ट करून बघायला आवडेल? तुला सुरक्षित वाटायला कोण मदत करू शकेल?",
+    "gu": "તને કઈ હિંમતભરી વસ્તુ કરી જોવી ગમશે? તને સલામત લાગે એમાં કોણ મદદ કરી શકે?",
+    "ne": "तिमी कुन साहसी काम गरेर हेर्न चाहन्छौ? तिमीलाई सुरक्षित महसुस गराउन कसले सघाउन सक्छ?"
+   }
   }
  ],
  "complete": false
