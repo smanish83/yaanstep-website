@@ -24,7 +24,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offs
 .big svg,.big .nopic{width:140px;height:140px;margin:0 auto;font-size:1.6rem}.big .w{font-size:3.2rem;font-weight:800;line-height:1.3}.big .p{font-size:1.4rem}.big .e{font-size:1.1rem;color:var(--muted)}
 .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.opts button{min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-color:var(--line)}
 .opts button.ok{border-color:#2E8B4E;background:#E8F5EC}.opts button.try{border-color:#8C97D6;background:#EEF0FA}
-#gtabs button{min-height:40px;padding:6px 10px;font-size:.92rem}#msg{min-height:1.6em;font-weight:700}.ys-version{font-size:.8rem;color:var(--muted);text-align:center;margin:28px 0 8px;user-select:none}
+#gtabs button{min-height:40px;padding:6px 10px;font-size:.92rem}#msg{min-height:1.6em;font-weight:700}.lt .w{font-size:2.6rem}.hl{color:#C8402F}.ys-version{font-size:.8rem;color:var(--muted);text-align:center;margin:28px 0 8px;user-select:none}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -37,9 +37,18 @@ button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offs
 <div id="fixbox" class="note" hidden><strong>To hear <span id="fixlang"></span> words, this device needs a voice for that language.</strong><ul style="margin:.4rem 0 0 1.1rem;padding:0"><li><strong>Windows computer:</strong> the easiest way is to open this page in Microsoft Edge, which comes with voices for these languages. To use Chrome instead: open Windows Settings, then Time &amp; language, then Language &amp; region, choose Add a language, pick the language, tick Text-to-speech if it is offered, install, then close and reopen the browser.</li><li><strong>Android phone or tablet:</strong> open Settings, search for Text-to-speech, open the Google speech settings, choose Install voice data and download the language. Then reload this page.</li><li><strong>iPhone or iPad:</strong> open Settings, then Accessibility, then Spoken Content, then Voices, and download a voice if the language is listed.</li></ul><p style="margin:.4rem 0 0">Not every device offers every language. Until then, read the word aloud from the English letters under it.</p></div>
 
 <section id="home">
-<div class="row"><button id="play" class="primary">Play: hear and tap</button><button id="surprise">Surprise me</button></div>
+<div class="row"><button id="play" class="primary">Play: hear and tap</button><button id="surprise">Surprise me</button><button id="letters">Meet the letters</button></div>
 <div class="row" id="gtabs"></div>
 <div id="groups"></div>
+</section>
+
+<section id="lettersec" hidden>
+<h2>Meet the letters: the vowels</h2>
+<p class="e" id="lnote">Tap a letter to see it at the start of a word and hear it. Reading only, no writing.</p>
+<div class="grid" id="lgrid"></div>
+<div class="big" id="lbig" hidden aria-live="polite"><div class="w" id="lletter"></div><div class="p" id="lsound"></div><div class="w" id="lword" style="font-size:2.4rem"></div><div class="p" id="lsay"></div><div class="e" id="lmean"></div>
+<div class="row" style="justify-content:center"><button id="lhear" class="primary">Hear it</button></div></div>
+<div class="row" style="justify-content:space-between"><button id="lprev">Back one</button><button id="lback">All words</button><button id="lnext">Next letter</button></div>
 </section>
 
 <section id="card" hidden aria-live="polite">
@@ -59,8 +68,8 @@ button:focus-visible,select:focus-visible{outline:3px solid #E8A33D;outline-offs
 <p class="ys-version" id="ver">Yaanstep Akshar draft</p>
 </main>
 <script src="assets/pictures.js"></script>
-<script src="assets/akshar-words.js?v=0.2.0"></script>
-<script src="assets/akshar.js?v=0.2.0"></script>
+<script src="assets/akshar-words.js?v=0.3.0"></script>
+<script src="assets/akshar.js?v=0.3.0"></script>
 <script src="assets/thanks.js" defer></script>
 <script src="assets/site-config.js"></script><script src="assets/site-flags.js"></script>
 </body>

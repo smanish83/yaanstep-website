@@ -1,7 +1,7 @@
 /* Yaanstep Akshar draft: word cards and a hear-and-tap game. Nothing is sent anywhere; only the chosen language is kept in this browser. */
 (function () {
   'use strict';
-  var VERSION='0.2.0';
+  var VERSION='0.3.0';
   var $ = function (id) { return document.getElementById(id); };
   var LANGS = window.YA_LANGS, WORDS = window.YA_WORDS, GROUPS = window.YA_GROUPS;
   var PICS = Object.assign({}, window.YS_PICTURES || {}, window.YA_PICTURES || {});
@@ -16,7 +16,7 @@
   function voiceNote() { var ok = !!voiceFor(); $('voicenote').textContent = ok ? '' : 'This device has no ' + L().name + ' voice yet.'; $('fix').hidden = ok; if (ok) $('fixbox').hidden = true; else $('fixlang').textContent = L().name; }
   function say(w) { var v = voiceFor(); if (!v) return; try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(w[lang][0]); u.voice = v; u.lang = v.lang; u.rate = 0.8; speechSynthesis.speak(u); } catch (e) {} }
 
-  function show(id) { ['home', 'card', 'game'].forEach(function (x) { $(x).hidden = x !== id; }); }
+  function show(id) { ['home', 'card', 'game', 'lettersec'].forEach(function (x) { $(x).hidden = x !== id; }); }
   function renderHome() {
     var tabs = '';
     GROUPS.forEach(function (g, gi) { var n = WORDS.filter(function (w) { return w.g === gi; }).length; tabs += '<button data-g="' + gi + '" aria-pressed="' + (gi === grp) + '">' + g + ' <span class="e">' + n + '</span></button>'; });
@@ -60,10 +60,33 @@
   }
   $('play').onclick = startGame; $('ghear').onclick = function () { if (target) say(target); }; $('gexit').onclick = function () { try { speechSynthesis.cancel(); } catch (e) {} show('home'); };
 
+
+  /* Meet the letters: vowels, each at the start of a simple word. Reading only. */
+  var lcur = 0;
+  function VOW() { return (window.YA_VOWELS || {})[lang] || []; }
+  function sayText(t) { var v = voiceFor(); if (!v) return; try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.voice = v; u.lang = v.lang; u.rate = 0.7; speechSynthesis.speak(u); } catch (e) {} }
+  function renderLetters() {
+    $('lgrid').innerHTML = VOW().map(function (x, i) { return '<button class="tile lt" data-i="' + i + '" aria-label="' + x[1] + ', as in ' + x[4] + '"><span class="w" lang="' + lang + '">' + x[0] + '</span><span class="p">' + x[1] + '</span></button>'; }).join('');
+    Array.prototype.forEach.call($('lgrid').children, function (b) { b.onclick = function () { openLetter(+b.dataset.i); }; });
+  }
+  function openLetter(i) {
+    var V = VOW(); if (!V.length) return; lcur = (i + V.length) % V.length; var x = V[lcur];
+    $('lbig').hidden = false; $('lletter').textContent = x[0]; $('lletter').lang = lang; $('lsound').textContent = x[1];
+    $('lword').innerHTML = '<span class="hl">' + x[2].slice(0, x[0].length) + '</span>' + x[2].slice(x[0].length); $('lword').lang = lang;
+    $('lsay').textContent = x[3]; $('lmean').textContent = x[4];
+    sayText(x[0] + ', ' + x[2]);
+    try { $('lbig').scrollIntoView({ block: 'nearest' }); } catch (e) {}
+  }
+  $('letters').onclick = function () { renderLetters(); $('lbig').hidden = true; show('lettersec'); };
+  $('lhear').onclick = function () { var x = VOW()[lcur]; if (x) sayText(x[0] + ', ' + x[2]); };
+  $('lnext').onclick = function () { openLetter(lcur + 1); };
+  $('lprev').onclick = function () { openLetter(lcur - 1); };
+  $('lback').onclick = function () { show('home'); };
+
   var sel = $('lang');
   sel.innerHTML = LANGS.map(function (l) { return '<option value="' + l.id + '">' + l.name + ' (' + l.own + ')</option>'; }).join('');
   sel.value = lang;
-  sel.onchange = function () { lang = sel.value; try { localStorage.setItem('akshar-lang', lang); } catch (e) {} voiceNote(); renderHome(); show('home'); };
+  sel.onchange = function () { lang = sel.value; try { localStorage.setItem('akshar-lang', lang); } catch (e) {} voiceNote(); renderHome(); renderLetters(); $('lbig').hidden = true; show('home'); };
   renderHome(); loadVoices();
   try { speechSynthesis.onvoiceschanged = loadVoices; } catch (e) {}
 })();
