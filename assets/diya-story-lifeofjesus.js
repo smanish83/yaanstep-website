@@ -253,6 +253,250 @@
     "gu": "જેને જગ્યા, બેઠક કે મિત્રની જરૂર હોય, તેના માટે તું જગ્યા કેવી રીતે કરી શકે?",
     "ne": "जसलाई ठाउँ, बस्ने आसन वा साथी चाहिन्छ, उसका लागि तिमी कसरी ठाउँ बनाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 3: Shepherds and the Wise Men's Star",
+    "mr": "अध्याय ३: मेंढपाळ आणि ज्ञानी लोकांचा तारा",
+    "gu": "અધ્યાય ૩: ભરવાડો અને જ્ઞાનીઓનો તારો",
+    "ne": "अध्याय ३: गोठालाहरू र ज्ञानीहरूको तारा"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "Night on the hills outside Bethlehem: an old shepherd with a lantern, a younger shepherd and a shepherd boy guide their sheep into a round stone sheepfold.",
+     "text": {
+      "en": "That same night, on the hills outside Bethlehem, some shepherds were looking after their sheep. The shepherd boy counted the lambs as they went into the stone sheepfold. It was a quiet, ordinary night, or so they thought.",
+      "mr": "त्याच रात्री बेथलेहेमबाहेरच्या टेकड्यांवर काही मेंढपाळ आपल्या मेंढरांची राखण करत होते. मेंढपाळ मुलगा दगडी वाड्यात जाणारी कोकरं मोजत होता. ती एक शांत, साधी रात्र होती, असं त्यांना वाटत होतं.",
+      "gu": "એ જ રાતે બેથલેહેમ બહારની ટેકરીઓ પર કેટલાક ભરવાડો પોતાનાં ઘેટાંની સંભાળ રાખતા હતા. ભરવાડ છોકરો પથ્થરના વાડામાં જતાં ઘેટાંનાં બચ્ચાં ગણતો હતો. એ એક શાંત, સામાન્ય રાત હતી, એવું તેમને લાગતું હતું.",
+      "ne": "त्यही रात बेथलेहेम बाहिरका डाँडाहरूमा केही गोठालाहरू आफ्ना भेडा हेरिरहेका थिए। गोठाला केटाले ढुङ्गाको खोरभित्र जाने पाठाहरू गनिरहेको थियो। त्यो एउटा शान्त, साधारण रात थियो, उनीहरूलाई यस्तै लागेको थियो।"
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "The night sky above the sheepfold bursts with soft golden light and a gentle angel of light appears; the shepherds shield their eyes and the boy clings to the old shepherd.",
+     "text": {
+      "en": "Suddenly the sky blazed with light, and an angel appeared. The shepherds were terrified! Do not be afraid, said the angel. I bring you good news of great joy for all people. Tonight in Bethlehem a Saviour has been born!",
+      "mr": "अचानक आकाश प्रकाशाने उजळलं, आणि एक देवदूत प्रकट झाला. मेंढपाळ खूप घाबरले! घाबरू नका, देवदूत म्हणाला. मी तुमच्यासाठी सगळ्या लोकांसाठी असलेली मोठ्या आनंदाची बातमी आणली आहे. आज रात्री बेथलेहेममध्ये एका तारणाऱ्याचा जन्म झाला आहे!",
+      "gu": "અચાનક આકાશ પ્રકાશથી ઝળહળી ઊઠ્યું, અને એક દેવદૂત પ્રગટ થયો. ભરવાડો ખૂબ ડરી ગયા! ડરશો નહીં, દેવદૂતે કહ્યું. હું તમારા માટે બધા લોકો માટેના મોટા આનંદના સમાચાર લાવ્યો છું. આજે રાતે બેથલેહેમમાં એક તારણહારનો જન્મ થયો છે!",
+      "ne": "अचानक आकाश उज्यालोले झलमल्ल भयो, र एक स्वर्गदूत देखा परे। गोठालाहरू धेरै डराए! नडराओ, स्वर्गदूतले भने। म तिमीहरूका लागि सबै मानिसका निम्ति ठूलो आनन्दको शुभ समाचार ल्याएको छु। आज राति बेथलेहेममा एक मुक्तिदाता जन्मनुभएको छ!"
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "The shepherds run eagerly down a winding hill path at night toward Bethlehem with lanterns and staffs, the boy racing ahead carrying a small white lamb, a sheepdog bounding beside them.",
+     "text": {
+      "en": "You will find the baby wrapped in cloths and lying in a manger, said the angel. Then the sky was filled with singing: Glory to God, and peace on earth! When the light faded, the shepherds looked at each other. Let's go and see! They ran all the way.",
+      "mr": "तुम्हाला कापडात गुंडाळलेलं आणि गव्हाणीत झोपलेलं बाळ सापडेल, देवदूत म्हणाला. मग आकाश गाण्याने भरून गेलं: देवाचा गौरव असो, आणि पृथ्वीवर शांती! प्रकाश विरल्यावर मेंढपाळांनी एकमेकांकडे पाहिलं. चला, जाऊन पाहूया! ते संपूर्ण रस्ता धावत गेले.",
+      "gu": "તમને કપડામાં લપેટાયેલું અને ગમાણમાં સૂતેલું બાળક મળશે, દેવદૂતે કહ્યું. પછી આકાશ ગીતોથી ભરાઈ ગયું: ભગવાનનો મહિમા થાઓ, અને પૃથ્વી પર શાંતિ! પ્રકાશ ઝાંખો થયો ત્યારે ભરવાડોએ એકબીજા સામે જોયું. ચાલો, જઈને જોઈએ! તેઓ આખો રસ્તો દોડતા ગયા.",
+      "ne": "तिमीहरूले कपडामा बेरिएर डुँडमा सुतेको बालक भेट्टाउनेछौ, स्वर्गदूतले भने। त्यसपछि आकाश गीतले भरियो: परमेश्वरको महिमा होस्, र पृथ्वीमा शान्ति! उज्यालो हराएपछि गोठालाहरूले एकअर्कालाई हेरे। जाऔँ, हेरौँ! उनीहरू पूरै बाटो दौडिँदै गए।"
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "From the stable doorway, the shepherds stand in wonder as the boy shyly holds out his lamb; inside, Mary lifts the baby a little so they can see and Joseph welcomes them.",
+     "text": {
+      "en": "They found the stable, and there was the baby, lying in the manger, just as the angel had said. The shepherds took off their head-cloths and stood very still. The shepherd boy held out his little lamb, as if to say, welcome to the world.",
+      "mr": "त्यांना गोठा सापडला, आणि देवदूताने सांगितल्याप्रमाणेच तिथे गव्हाणीत बाळ झोपलेलं होतं. मेंढपाळांनी आपली डोक्यावरची कापडं काढली आणि ते अगदी स्तब्ध उभे राहिले. मेंढपाळ मुलाने आपलं छोटं कोकरू पुढे केलं, जणू म्हणत होता, जगात तुझं स्वागत आहे.",
+      "gu": "તેમને ગમાણ મળી ગઈ, અને દેવદૂતે કહ્યું હતું તેમ જ ત્યાં ગમાણમાં બાળક સૂતેલું હતું. ભરવાડોએ માથાનાં કપડાં ઉતાર્યાં અને સાવ સ્થિર ઊભા રહ્યા. ભરવાડ છોકરાએ પોતાનું નાનું ઘેટું આગળ ધર્યું, જાણે કહેતો હોય, દુનિયામાં તારું સ્વાગત છે.",
+      "ne": "उनीहरूले गोठ भेट्टाए, र स्वर्गदूतले भनेझैँ त्यहाँ डुँडमा बालक सुतिरहेको थियो। गोठालाहरूले टाउकोका कपडा फुकाले र एकदमै स्थिर उभिए। गोठाला केटाले आफ्नो सानो पाठो अघि सार्यो, मानौँ भन्दै थियो, संसारमा तिम्रो स्वागत छ।"
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "Early morning in the Bethlehem market, the shepherds excitedly tell the townspeople the news as a baker and women with baskets listen amazed.",
+     "text": {
+      "en": "In the morning, the shepherds told everyone they met about the angel and the baby. People were amazed. Mary listened quietly and kept all these things in her heart, thinking about them again and again.",
+      "mr": "सकाळी मेंढपाळांनी भेटेल त्या प्रत्येकाला देवदूताबद्दल आणि बाळाबद्दल सांगितलं. लोक थक्क झाले. मरियेने शांतपणे सगळं ऐकलं आणि या सगळ्या गोष्टी मनात जपून ठेवल्या, पुन्हा पुन्हा त्यांचा विचार करत.",
+      "gu": "સવારે ભરવાડોએ જે મળ્યું તે દરેકને દેવદૂત અને બાળક વિશે કહ્યું. લોકો નવાઈ પામ્યા. મરિયમે શાંતિથી બધું સાંભળ્યું અને આ બધી વાતો હૃદયમાં સાચવી રાખી, ફરી ફરી તેના વિશે વિચારતી.",
+      "ne": "बिहान गोठालाहरूले भेटेका सबैलाई स्वर्गदूत र बालकबारे सुनाए। मानिसहरू छक्क परे। मरियमले चुपचाप सबै सुनिन् र यी सबै कुरा मनमा सुरक्षित राखिन्, बारम्बार तिनबारे सोच्दै।"
+     }
+    },
+    {
+     "img": "c3-p6.jpg",
+     "alt": "In a stone tower room in a faraway eastern city at night, three wise men gather around a brass globe of the heavens, gazing through an arched window at a new bright star.",
+     "text": {
+      "en": "Far away in the east lived wise men who studied the stars. One night they saw a new star, brighter than any they had ever seen. A great king has been born! they said. We must go and honour him.",
+      "mr": "दूर पूर्वेकडे तारे अभ्यासणारे काही ज्ञानी लोक राहत. एका रात्री त्यांना एक नवा तारा दिसला, त्यांनी कधीही पाहिलेल्या कोणत्याही ताऱ्यापेक्षा तेजस्वी. एका महान राजाचा जन्म झाला आहे! ते म्हणाले. आपण जाऊन त्याला वंदन केलं पाहिजे.",
+      "gu": "દૂર પૂર્વમાં તારાઓનો અભ્યાસ કરનારા કેટલાક જ્ઞાનીઓ રહેતા. એક રાતે તેમને એક નવો તારો દેખાયો, તેમણે ક્યારેય જોયેલા કોઈ પણ તારા કરતાં તેજસ્વી. એક મહાન રાજાનો જન્મ થયો છે! તેમણે કહ્યું. આપણે જઈને તેને વંદન કરવું જોઈએ.",
+      "ne": "टाढा पूर्वमा ताराको अध्ययन गर्ने केही ज्ञानीहरू बस्थे। एक रात उनीहरूले एउटा नयाँ तारा देखे, उनीहरूले कहिल्यै देखेका कुनै पनि ताराभन्दा चम्किलो। एक महान् राजा जन्मनुभएको छ! उनीहरूले भने। हामीले गएर उहाँलाई सम्मान गर्नुपर्छ।"
+     }
+    },
+    {
+     "img": "c3-p7.jpg",
+     "alt": "A long caravan crosses rocky desert hills and a river valley at golden sunrise: the three wise men ride camels with colourful saddle blankets, followed by servants and pack camels.",
+     "text": {
+      "en": "So the wise men packed precious gifts and set off on a very long journey. Day after day they crossed deserts, hills and rivers on their camels, following the star across the sky.",
+      "mr": "म्हणून ज्ञानी लोकांनी मौल्यवान भेटवस्तू बांधल्या आणि एका खूप लांबच्या प्रवासाला निघाले. दिवसामागून दिवस ते आपल्या उंटांवरून वाळवंटं, डोंगर आणि नद्या पार करत आकाशातल्या ताऱ्यामागे जात राहिले.",
+      "gu": "એટલે જ્ઞાનીઓએ કીમતી ભેટો બાંધી અને ખૂબ લાંબી મુસાફરીએ નીકળ્યા. દિવસો સુધી તેઓ પોતાનાં ઊંટો પર રણ, પહાડો અને નદીઓ પાર કરતા આકાશના તારાની પાછળ જતા રહ્યા.",
+      "ne": "त्यसैले ज्ञानीहरूले बहुमूल्य उपहार बाँधे र धेरै लामो यात्रामा निस्किए। दिनदिनै उनीहरू आफ्ना ऊँटमा मरुभूमि, पहाड र नदी पार गर्दै आकाशको तारालाई पछ्याउँदै गए।"
+     }
+    },
+    {
+     "img": "c3-p8.jpg",
+     "alt": "Evening outside a small hill town: the wise men stand beside their camels looking up joyfully as the bright star appears over a simple stone house at the end of a lane.",
+     "text": {
+      "en": "In Jerusalem, King Herod heard about them and was jealous, but the wise men did not stay. As they travelled on toward Bethlehem, the star shone again, right over a little house. They were overjoyed!",
+      "mr": "जेरुसलेममध्ये हेरोद राजाला त्यांच्याबद्दल कळलं आणि त्याला मत्सर वाटला, पण ज्ञानी लोक तिथे थांबले नाहीत. ते बेथलेहेमकडे पुढे निघाले तेव्हा तो तारा पुन्हा चमकला, अगदी एका छोट्याशा घरावर. त्यांना खूप आनंद झाला!",
+      "gu": "જેરુસલેમમાં હેરોદ રાજાને તેમના વિશે ખબર પડી અને તેને ઈર્ષ્યા થઈ, પણ જ્ઞાનીઓ ત્યાં રોકાયા નહીં. તેઓ બેથલેહેમ તરફ આગળ વધ્યા ત્યારે તારો ફરી ચમક્યો, બરાબર એક નાના ઘર પર. તેઓ ખૂબ આનંદિત થયા!",
+      "ne": "जेरुसलेममा राजा हेरोदले उनीहरूबारे सुने र डाह गरे, तर ज्ञानीहरू त्यहाँ रोकिएनन्। उनीहरू बेथलेहेमतिर अघि बढ्दा त्यो तारा फेरि चम्कियो, ठ्याक्कै एउटा सानो घरमाथि। उनीहरू अत्यन्तै खुसी भए!"
+     }
+    },
+    {
+     "img": "c3-p9.jpg",
+     "alt": "Inside a simple stone house, Mary holds the one-year-old Jesus on her lap as the three wise men kneel and offer a plain gold chest, a jar of incense and an alabaster jar.",
+     "text": {
+      "en": "Inside they found the child Jesus with his mother Mary. The wise men knelt down and gave their gifts: gold, sweet-smelling frankincense and precious myrrh. Then, warned in a dream, they went home by a different road.",
+      "mr": "आत त्यांना आई मरियेसोबत बाळ येशू दिसला. ज्ञानी लोकांनी गुडघे टेकले आणि आपल्या भेटी दिल्या: सोनं, सुगंधी ऊद आणि मौल्यवान गंधरस. मग स्वप्नात इशारा मिळाल्याने ते दुसऱ्या वाटेने घरी परतले.",
+      "gu": "અંદર તેમને માતા મરિયમ સાથે બાળ ઈસુ મળ્યો. જ્ઞાનીઓએ ઘૂંટણિયે પડીને પોતાની ભેટો આપી: સોનું, સુગંધી લોબાન અને કીમતી બોળ. પછી સપનામાં ચેતવણી મળતાં તેઓ બીજા રસ્તે ઘરે ગયા.",
+      "ne": "भित्र उनीहरूले आमा मरियमसँग बालक येशूलाई भेट्टाए। ज्ञानीहरूले घुँडा टेके र आफ्ना उपहार चढाए: सुन, सुगन्धित धूप र बहुमूल्य मूर्र। त्यसपछि सपनामा चेतावनी पाएर उनीहरू अर्कै बाटो घर फर्के।"
+     }
+    },
+    {
+     "img": "c3-p10.jpg",
+     "alt": "Today in a cosy living room, a freckled boy in a green sweater kneels to give his little cousin his own favourite wooden toy train, loosely wrapped, and she hugs it with delight.",
+     "text": {
+      "en": "Today, Ben wonders what gift to give his little cousin Lily. Then he picks his very favourite toy, his wooden train, and wraps it up. Lily hugs it tight. Ben feels warm inside. The best gifts, he thinks, are the ones that come from the heart.",
+      "mr": "आज बेन विचार करतो की आपल्या छोट्या चुलत बहिणीला, लिलीला, काय भेट द्यावी. मग तो आपलं सगळ्यात आवडतं खेळणं, लाकडी रेल्वेगाडी, निवडतो आणि गुंडाळतो. लिली ती घट्ट मिठीत घेते. बेनला मनातून छान वाटतं. सगळ्यात चांगल्या भेटी, तो विचार करतो, मनापासून दिलेल्या असतात.",
+      "gu": "આજે બેન વિચારે છે કે પોતાની નાની પિતરાઈ બહેન, લિલીને શું ભેટ આપવી. પછી તે પોતાનું સૌથી પ્રિય રમકડું, લાકડાની ટ્રેન, પસંદ કરે છે અને લપેટે છે. લિલી તેને કસીને ભેટી પડે છે. બેનને અંદરથી સારું લાગે છે. સૌથી સારી ભેટો, તે વિચારે છે, દિલથી આપેલી હોય છે.",
+      "ne": "आज बेन सोच्छ, आफ्नी सानी बहिनी लिलीलाई के उपहार दिने। त्यसपछि ऊ आफ्नो सबैभन्दा मन पर्ने खेलौना, काठको रेल, छान्छ र बेर्छ। लिलीले त्यसलाई कसेर अँगालो हाल्छे। बेनलाई भित्रैदेखि न्यानो लाग्छ। सबैभन्दा राम्रा उपहार, ऊ सोच्छ, मनैदेखि दिइएका हुन्छन्।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The good news came first to humble shepherds and then to wise travellers from far away. Christians believe Jesus came for everyone, poor and rich, near and far.",
+    "mr": "ती आनंदाची बातमी आधी साध्या मेंढपाळांना आणि मग दूरवरून आलेल्या ज्ञानी प्रवाशांना मिळाली. ख्रिस्ती लोक मानतात की येशू सगळ्यांसाठी आला, गरीब आणि श्रीमंत, जवळचे आणि दूरचे.",
+    "gu": "એ શુભ સમાચાર પહેલાં સાદા ભરવાડોને અને પછી દૂરથી આવેલા જ્ઞાની મુસાફરોને મળ્યા. ખ્રિસ્તીઓ માને છે કે ઈસુ સૌ માટે આવ્યા, ગરીબ અને અમીર, નજીકના અને દૂરના.",
+    "ne": "त्यो शुभ समाचार पहिले साधारण गोठालाहरूलाई र त्यसपछि टाढाबाट आएका ज्ञानी यात्रीलाई पुग्यो। ख्रीष्टियनहरू मान्छन् कि येशू सबैका लागि आउनुभयो, गरिब र धनी, नजिकका र टाढाका।"
+   },
+   "wonder": {
+    "en": "If you could give a gift from your heart to someone, what would it be?",
+    "mr": "तू कोणाला मनापासून एखादी भेट द्यायची ठरवलीस, तर ती कोणती असेल?",
+    "gu": "તું કોઈને દિલથી ભેટ આપી શકે, તો તે શું હોય?",
+    "ne": "तिमीले कसैलाई मनैदेखि उपहार दिन सक्ने भए, त्यो के हुन्थ्यो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 4: Simeon and Anna in the Temple",
+    "mr": "अध्याय ४: मंदिरातले शिमोन आणि हन्ना",
+    "gu": "અધ્યાય ૪: મંદિરમાં શિમયોન અને હાન્ના",
+    "ne": "अध्याय ४: मन्दिरमा शिमियोन र हन्ना"
+   },
+   "pages": [
+    {
+     "img": "c4-p1.jpg",
+     "alt": "In Jerusalem, Mary carrying the baby and Joseph carrying a small cage with two white turtledoves climb the great stone steps of the huge pale-stone Temple among worshippers.",
+     "text": {
+      "en": "Let's go back a little. Before the wise men came, when baby Jesus was only about six weeks old, Mary and Joseph took him to the great Temple in Jerusalem, as Jewish families did, to thank God for their first son. They were poor, so they brought the offering of poor families: two little doves.",
+      "mr": "थोडं मागे जाऊया. ज्ञानी लोक येण्याआधी, बाळ येशू फक्त सहा आठवड्यांचा असताना, ज्यू कुटुंबांच्या प्रथेप्रमाणे, पहिल्या मुलासाठी देवाचे आभार मानायला मरिया आणि योसेफ त्याला जेरुसलेमच्या मोठ्या मंदिरात घेऊन गेले. ते गरीब होते, म्हणून त्यांनी गरीब कुटुंबांचं अर्पण नेलं: दोन छोटी कबुतरं.",
+      "gu": "ચાલો થોડા પાછળ જઈએ. જ્ઞાનીઓ આવ્યા તે પહેલાં, બાળ ઈસુ માત્ર છ અઠવાડિયાનો હતો ત્યારે, યહૂદી પરિવારોના રિવાજ મુજબ, પહેલા દીકરા માટે ભગવાનનો આભાર માનવા મરિયમ અને યૂસફ તેને જેરુસલેમના મોટા મંદિરમાં લઈ ગયા. તેઓ ગરીબ હતાં, એટલે તેઓ ગરીબ પરિવારોનું અર્પણ લાવ્યાં: બે નાનાં કબૂતર.",
+      "ne": "अलिकति पछाडि फर्कौँ। ज्ञानीहरू आउनुअघि, बालक येशू करिब छ हप्ताका मात्र हुँदा, यहुदी परिवारको चलनअनुसार, पहिलो छोराका लागि परमेश्वरलाई धन्यवाद दिन मरियम र योसेफ उहाँलाई जेरुसलेमको ठूलो मन्दिरमा लिएर गए। उनीहरू गरिब थिए, त्यसैले गरिब परिवारको भेटी ल्याए: दुईवटा साना ढुकुर।"
+     }
+    },
+    {
+     "img": "c4-p2.jpg",
+     "alt": "In a sunlit Temple courtyard, very old Simeon with a long white beard, a cream robe and a blue shawl over his head leans on a walking stick and waits patiently, face turned up hopefully.",
+     "text": {
+      "en": "In the Temple there was a very old man named Simeon. He was good and kind, and he loved God. God had promised Simeon that he would not die before he saw the one who would save God's people. So every day, Simeon waited and hoped.",
+      "mr": "मंदिरात शिमोन नावाचा एक खूप वृद्ध माणूस होता. तो चांगला आणि दयाळू होता, आणि त्याचं देवावर प्रेम होतं. देवाने शिमोनला वचन दिलं होतं की देवाच्या लोकांना तारणाऱ्याला पाहिल्याशिवाय त्याचा मृत्यू होणार नाही. म्हणून रोज शिमोन वाट पाहत आणि आशा करत राहिला.",
+      "gu": "મંદિરમાં શિમયોન નામના એક ખૂબ વૃદ્ધ માણસ હતા. તેઓ સારા અને દયાળુ હતા, અને ભગવાનને પ્રેમ કરતા. ભગવાને શિમયોનને વચન આપ્યું હતું કે ભગવાનના લોકોને બચાવનારને જોયા વિના તેમનું મૃત્યુ નહીં થાય. એટલે દરરોજ શિમયોન રાહ જોતા અને આશા રાખતા.",
+      "ne": "मन्दिरमा शिमियोन नामका एक धेरै वृद्ध मानिस थिए। उनी असल र दयालु थिए, र परमेश्वरलाई माया गर्थे। परमेश्वरले शिमियोनलाई वचन दिनुभएको थियो कि परमेश्वरका मानिसलाई बचाउनेलाई नदेखी उनको मृत्यु हुने छैन। त्यसैले हरेक दिन शिमियोन पर्खिन्थे र आशा गर्थे।"
+     }
+    },
+    {
+     "img": "c4-p3.jpg",
+     "alt": "In the Temple courtyard, old Simeon notices Mary, Joseph and the baby; his face lights up with wonder and he hurries toward them with open arms.",
+     "text": {
+      "en": "That very morning, Simeon felt God's Spirit nudge him to go into the Temple courts. When he saw Mary and Joseph with the tiny baby, his heart leapt. This is the one! he whispered, and he hurried toward them.",
+      "mr": "त्याच दिवशी सकाळी शिमोनला देवाच्या आत्म्याने मंदिराच्या अंगणात जायची प्रेरणा दिली. मरिया आणि योसेफला त्या इवल्याशा बाळासोबत पाहताच त्याचं मन आनंदाने उचंबळलं. हाच तो! तो कुजबुजला, आणि घाईने त्यांच्याकडे गेला.",
+      "gu": "એ જ સવારે શિમયોનને ભગવાનના આત્માએ મંદિરના આંગણામાં જવાની પ્રેરણા આપી. મરિયમ અને યૂસફને નાનકડા બાળક સાથે જોતાં જ તેમનું હૃદય ઊછળ્યું. આ જ એ છે! તેઓ ધીમેથી બોલ્યા, અને ઉતાવળે તેમની તરફ ગયા.",
+      "ne": "त्यही बिहान शिमियोनलाई परमेश्वरको आत्माले मन्दिरको आँगनमा जान प्रेरित गर्नुभयो। मरियम र योसेफलाई सानो बालकसँग देख्नासाथ उनको मन उफ्रियो। यिनै हुन्! उनले सुसाए, र हतार हतार उनीहरूतिर गए।"
+     }
+    },
+    {
+     "img": "c4-p4.jpg",
+     "alt": "Close view: old Simeon holds the tiny baby wrapped in white carefully in his arms, tears of joy in his eyes, face lifted toward a soft beam of sunlight between the Temple columns.",
+     "text": {
+      "en": "Simeon took the baby gently in his arms. With tears of joy he said: Now, Lord, I can rest in peace, for I have seen with my own eyes the one you promised. He will be a light for all the nations of the world.",
+      "mr": "शिमोनने हळुवारपणे बाळाला आपल्या हातांत घेतलं. आनंदाश्रूंनी तो म्हणाला: आता, प्रभू, मी शांतीने विसावू शकतो, कारण तू वचन दिलेल्याला मी माझ्या डोळ्यांनी पाहिलं आहे. तो जगातल्या सगळ्या राष्ट्रांसाठी प्रकाश ठरेल.",
+      "gu": "શિમયોને હળવેથી બાળકને પોતાના હાથમાં લીધો. આનંદનાં આંસુ સાથે તેમણે કહ્યું: હવે, પ્રભુ, હું શાંતિથી વિશ્રામ કરી શકું છું, કારણ કે તમે જેનું વચન આપ્યું હતું તેને મેં મારી આંખે જોયો છે. તે દુનિયાની બધી પ્રજાઓ માટે પ્રકાશ બનશે.",
+      "ne": "शिमियोनले बिस्तारै बालकलाई आफ्नो काखमा लिए। खुसीका आँसुसहित उनले भने: अब, प्रभु, म शान्तिसँग विश्राम लिन सक्छु, किनकि तपाईंले वचन दिनुभएकालाई मैले आफ्नै आँखाले देखेँ। उहाँ संसारका सबै जातिका लागि ज्योति हुनुहुनेछ।"
+     }
+    },
+    {
+     "img": "c4-p5.jpg",
+     "alt": "In the Temple courtyard, Simeon has given the baby back to Mary and raises a hand in blessing over Mary and Joseph, who listen with bowed heads and wondering faces.",
+     "text": {
+      "en": "Mary and Joseph were amazed at Simeon's words. Simeon blessed them both. Then he told Mary gently that her son would bring great joy, but that one day her own heart would also feel sorrow. Mary held her baby close.",
+      "mr": "शिमोनचे शब्द ऐकून मरिया आणि योसेफ थक्क झाले. शिमोनने दोघांना आशीर्वाद दिला. मग त्याने मरियेला हळुवारपणे सांगितलं की तिचा मुलगा मोठा आनंद आणेल, पण एके दिवशी तिच्याही मनाला दुःख होईल. मरियेने आपल्या बाळाला जवळ धरलं.",
+      "gu": "શિમયોનના શબ્દો સાંભળીને મરિયમ અને યૂસફ નવાઈ પામ્યાં. શિમયોને બંનેને આશીર્વાદ આપ્યા. પછી તેમણે મરિયમને હળવેથી કહ્યું કે તેનો દીકરો મોટો આનંદ લાવશે, પણ એક દિવસ તેના હૃદયને પણ દુઃખ થશે. મરિયમે પોતાના બાળકને છાતીએ લગાડ્યો.",
+      "ne": "शिमियोनका कुरा सुनेर मरियम र योसेफ छक्क परे। शिमियोनले दुवैलाई आशीर्वाद दिए। त्यसपछि उनले मरियमलाई कोमलसँग भने कि उनको छोराले ठूलो आनन्द ल्याउनेछ, तर एक दिन उनको आफ्नै मनले पनि दुःख महसुस गर्नेछ। मरियमले आफ्नो बालकलाई नजिकै समातिन्।"
+     }
+    },
+    {
+     "img": "c4-p6.jpg",
+     "alt": "In a quiet shaded corner of the Temple colonnade, tiny, very old Anna with white hair under a purple shawl kneels on a small mat in peaceful prayer, doves nearby.",
+     "text": {
+      "en": "There was also a very old woman named Anna, who was eighty-four. She was a prophet. She had lived for many years as a widow, and she spent all her days in the Temple, praying and worshipping God, night and day.",
+      "mr": "तिथे हन्ना नावाची एक खूप वृद्ध स्त्रीही होती, तिचं वय चौऱ्याऐंशी होतं. ती एक संदेष्टी होती. अनेक वर्षं ती विधवा म्हणून जगली होती, आणि रात्रंदिवस प्रार्थना आणि देवाची उपासना करत तिचे सगळे दिवस मंदिरातच जात.",
+      "gu": "ત્યાં હાન્ના નામનાં એક ખૂબ વૃદ્ધ સ્ત્રી પણ હતાં, તેમની ઉંમર ચોર્યાસી વર્ષ હતી. તેઓ એક પ્રબોધિકા હતાં. ઘણાં વર્ષોથી તેઓ વિધવા તરીકે રહેતાં, અને રાતદિવસ પ્રાર્થના અને ભગવાનની ઉપાસના કરતાં તેમના બધા દિવસ મંદિરમાં જ જતા.",
+      "ne": "त्यहाँ हन्ना नामकी एक धेरै वृद्ध महिला पनि थिइन्, उनी चौरासी वर्षकी थिइन्। उनी एक अगमवक्ता थिइन्। धेरै वर्षदेखि उनी विधवा थिइन्, र रातदिन प्रार्थना र परमेश्वरको आराधना गर्दै उनका सबै दिन मन्दिरमै बित्थे।"
+     }
+    },
+    {
+     "img": "c4-p7.jpg",
+     "alt": "In the Temple courtyard, old Anna has come over to Mary and the baby, hands clasped with joy, and a small crowd of worshippers gathers to look at the baby with wonder.",
+     "text": {
+      "en": "Anna came over at that very moment. When she saw the baby, her face shone. She thanked God, and then she told everyone who was waiting for God's promise: The one we have hoped for has come!",
+      "mr": "त्याच क्षणी हन्ना तिथे आली. बाळाला पाहताच तिचा चेहरा उजळला. तिने देवाचे आभार मानले, आणि मग देवाच्या वचनाची वाट पाहणाऱ्या प्रत्येकाला तिने सांगितलं: ज्याची आपण आशा करत होतो, तो आला आहे!",
+      "gu": "એ જ ક્ષણે હાન્ના ત્યાં આવ્યાં. બાળકને જોતાં જ તેમનો ચહેરો ચમકી ઊઠ્યો. તેમણે ભગવાનનો આભાર માન્યો, અને પછી ભગવાનના વચનની રાહ જોનારા દરેકને કહ્યું: જેની આપણે આશા રાખતા હતા, તે આવી ગયો છે!",
+      "ne": "त्यही बेला हन्ना त्यहाँ आइन्। बालकलाई देख्नासाथ उनको अनुहार चम्कियो। उनले परमेश्वरलाई धन्यवाद दिइन्, र परमेश्वरको वचनको प्रतीक्षा गर्ने सबैलाई भनिन्: जसको हामीले आशा गरेका थियौँ, उहाँ आउनुभएको छ!"
+     }
+    },
+    {
+     "img": "c4-p8.jpg",
+     "alt": "In the evening, Joseph leads the grey donkey carrying Mary and the baby along a winding road through the hills, a town glowing on a far hill behind them.",
+     "text": {
+      "en": "When everything was done, Mary, Joseph and the baby set off for home. Mary thought about the shepherds, the wise men, Simeon and Anna. So many people had been waiting for this little child.",
+      "mr": "सगळं झाल्यावर मरिया, योसेफ आणि बाळ घरी जायला निघाले. मरिया मेंढपाळांचा, ज्ञानी लोकांचा, शिमोन आणि हन्नाचा विचार करत होती. किती लोक या छोट्याशा बाळाची वाट पाहत होते.",
+      "gu": "બધું પૂરું થયું ત્યારે મરિયમ, યૂસફ અને બાળક ઘરે જવા નીકળ્યાં. મરિયમ ભરવાડો, જ્ઞાનીઓ, શિમયોન અને હાન્ના વિશે વિચારતી હતી. કેટલા બધા લોકો આ નાનકડા બાળકની રાહ જોતા હતા.",
+      "ne": "सबै काम सकिएपछि मरियम, योसेफ र बालक घर फर्कन हिँडे। मरियम गोठालाहरू, ज्ञानीहरू, शिमियोन र हन्नाबारे सोचिरहेकी थिइन्। कति धेरै मानिस यो सानो बालकको प्रतीक्षामा थिए।"
+     }
+    },
+    {
+     "img": "c4-p9.jpg",
+     "alt": "In Joseph's sunny carpenter workshop in Nazareth, toddler Jesus with dark curls plays with wooden blocks and wood shavings while Joseph planes a board and Mary watches from the doorway.",
+     "text": {
+      "en": "Later, the family made their home again in Nazareth. Jesus played among the wood shavings in Joseph's workshop. The Bible says he grew strong and wise, and God's kindness was with him.",
+      "mr": "नंतर कुटुंबाने पुन्हा नासरेथमध्ये आपलं घर वसवलं. येशू योसेफच्या कार्यशाळेत लाकडाच्या ढलप्यांमध्ये खेळायचा. बायबल सांगतं की तो बलवान आणि ज्ञानी होत गेला, आणि देवाची कृपा त्याच्यावर होती.",
+      "gu": "પછી પરિવારે ફરી નાઝરેથમાં પોતાનું ઘર વસાવ્યું. ઈસુ યૂસફની કાર્યશાળામાં લાકડાનાં છોડિયાં વચ્ચે રમતો. બાઇબલ કહે છે કે તે બળવાન અને જ્ઞાની થતો ગયો, અને ભગવાનની કૃપા તેના પર હતી.",
+      "ne": "पछि परिवारले फेरि नासरतमा आफ्नो घर बसाल्यो। येशू योसेफको कार्यशालाका काठका छिलकाबीच खेल्नुहुन्थ्यो। बाइबल भन्छ, उहाँ बलियो र बुद्धिमान् हुँदै जानुभयो, र परमेश्वरको अनुग्रह उहाँमाथि थियो।"
+     }
+    },
+    {
+     "img": "c4-p10.jpg",
+     "alt": "Today in a home for elderly people, a girl in a yellow cardigan and her mother bring her baby brother to her great-grandmother, who holds him with shining, happy eyes.",
+     "text": {
+      "en": "Today, Grace and her mum take baby Noah to meet Great-Nana Rose for the first time. Nana Rose is ninety-one. She holds Noah and her eyes sparkle. I have waited so long to meet you, she whispers. Grace sees how much joy one small baby can bring.",
+      "mr": "आज ग्रेस आणि तिची आई बाळ नोआला पहिल्यांदाच पणजी रोझला भेटायला घेऊन जातात. पणजी रोझ एक्याण्णव वर्षांच्या आहेत. त्या नोआला कुशीत घेतात आणि त्यांचे डोळे चमकतात. तुला भेटायची मी किती वाट पाहिली, त्या कुजबुजतात. एक छोटंसं बाळ किती आनंद देऊ शकतं हे ग्रेसला दिसतं.",
+      "gu": "આજે ગ્રેસ અને તેની મમ્મી બાળ નોઆને પહેલી વાર પરદાદી રોઝને મળવા લઈ જાય છે. પરદાદી રોઝ એકાણું વર્ષનાં છે. તેઓ નોઆને ખોળામાં લે છે અને તેમની આંખો ચમકે છે. તને મળવા મેં કેટલી રાહ જોઈ, તેઓ ધીમેથી કહે છે. એક નાનું બાળક કેટલો આનંદ લાવી શકે એ ગ્રેસ જુએ છે.",
+      "ne": "आज ग्रेस र उसकी आमाले बालक नोआलाई पहिलो पटक जिज्यू आमा रोजलाई भेटाउन लैजान्छन्। जिज्यू आमा रोज एकानब्बे वर्षकी हुनुहुन्छ। उहाँ नोआलाई काखमा लिनुहुन्छ र उहाँका आँखा चम्कन्छन्। तिमीलाई भेट्न मैले कति पर्खेँ, उहाँ सुसाउनुहुन्छ। एउटा सानो बच्चाले कति आनन्द दिन सक्छ भनेर ग्रेसले देख्छे।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Simeon and Anna waited patiently for many years and never stopped hoping. Patience and hope can bring great joy, and old people have so much wisdom to share.",
+    "mr": "शिमोन आणि हन्ना यांनी अनेक वर्षं धीराने वाट पाहिली आणि कधीच आशा सोडली नाही. धीर आणि आशा मोठा आनंद देऊ शकतात, आणि वृद्ध लोकांकडे वाटण्यासारखं खूप शहाणपण असतं.",
+    "gu": "શિમયોન અને હાન્નાએ ઘણાં વર્ષ ધીરજથી રાહ જોઈ અને ક્યારેય આશા ન છોડી. ધીરજ અને આશા મોટો આનંદ લાવી શકે છે, અને વૃદ્ધો પાસે વહેંચવા જેવું ઘણું ડહાપણ હોય છે.",
+    "ne": "शिमियोन र हन्नाले धेरै वर्ष धैर्यसाथ पर्खिए र कहिल्यै आशा छाडेनन्। धैर्य र आशाले ठूलो आनन्द ल्याउन सक्छ, र वृद्धहरूसँग बाँड्न लायक धेरै बुद्धि हुन्छ।"
+   },
+   "wonder": {
+    "en": "Which older person in your life could you visit or listen to this week?",
+    "mr": "या आठवड्यात तू तुझ्या आयुष्यातल्या कोणत्या वडीलधाऱ्या व्यक्तीला भेटू शकतोस किंवा त्यांचं ऐकू शकतोस?",
+    "gu": "આ અઠવાડિયે તું તારા જીવનની કઈ વડીલ વ્યક્તિને મળી શકે કે તેમની વાત સાંભળી શકે?",
+    "ne": "यो हप्ता तिमी आफ्नो जीवनका कुन वृद्ध व्यक्तिलाई भेट्न वा उहाँको कुरा सुन्न सक्छौ?"
+   }
   }
  ],
  "complete": false

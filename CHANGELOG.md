@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.94.0** (20 Dec 2026): The Life of Jesus: chapters 3 and 4 added (Shepherds and the Wise Men's Star; Simeon and Anna in the Temple). 4 of 30 chapters done.
 - **0.93.0** (20 Dec 2026): New book begun: The Life of Jesus (chapters 1 and 2 of 30): Mary's Good News, and The Baby in the Manger.
 - **0.92.0** (20 Dec 2026): New story: One Garden, Many Flowers (Baha'i), 2 chapters: Flowers of One Garden, and Gardeners Together with a children's class, service and a neighbourhood garden.
 - **0.91.0** (20 Dec 2026): New story: The Bowl of Milk and Sugar (Parsi, told as a tradition from the Qissa-i Sanjan), 2 chapters: Sugar in the Milk, and Good Thoughts, Good Words, Good Deeds with Navroz.
