@@ -2593,6 +2593,250 @@
     "gu": "તું તારો નાસ્તો કોની સાથે વહેંચી શકે, અને ખાતાં પહેલાં આભાર કેવી રીતે કહીશ?",
     "ne": "तिमी आफ्नो खाजा कोसँग बाँड्न सक्छौ, र खानुअघि कसरी धन्यवाद भन्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 23: Half a Loaf and Four Mangoes",
+    "mr": "अध्याय २३: अर्धी भाकरी आणि चार आंबे",
+    "gu": "અધ્યાય ૨૩: અડધો રોટલો અને ચાર કેરી",
+    "ne": "अध्याय २३: आधा रोटी र चार आँप"
+   },
+   "pages": [
+    {
+     "img": "c23-p1.jpg",
+     "alt": "At night by an oil lamp, Hemadpant in spectacles and a black cap sits at a low desk writing, with a humble, grateful face.",
+     "text": {
+      "en": "Hemadpant wrote that he was not clever enough to write Baba's story by himself. Baba's blessing made the words come. Baba asks only one thing of us, he wrote: love him with your whole heart, and he will look after you.",
+      "mr": "हेमाडपंतांनी लिहिलं की बाबांची कथा स्वतःच्या बळावर लिहिण्याइतके ते हुशार नव्हते. बाबांच्या आशीर्वादानेच शब्द सुचले. त्यांनी लिहिलं, बाबा आपल्याकडून एकच गोष्ट मागतात: पूर्ण मनाने त्यांच्यावर प्रेम करा, आणि ते आपली काळजी घेतील.",
+      "gu": "હેમાડપંતે લખ્યું કે બાબાની કથા પોતાના બળે લખી શકે એટલા હોશિયાર તેઓ નહોતા. બાબાના આશીર્વાદથી જ શબ્દો સૂઝ્યા. તેમણે લખ્યું, બાબા આપણી પાસે એક જ વસ્તુ માગે છે: પૂરા દિલથી તેમને પ્રેમ કરો, અને તેઓ આપણી સંભાળ રાખશે.",
+      "ne": "हेमाडपन्तले लेखे, बाबाको कथा आफ्नै बलले लेख्न सक्ने गरी उनी बुद्धिमान् थिएनन्। बाबाको आशीर्वादले नै शब्द फुरे। उनले लेखे, बाबा हामीसँग एउटै कुरा माग्नुहुन्छ: पूरा मनले उहाँलाई माया गर, र उहाँले हाम्रो हेरचाह गर्नुहुन्छ।"
+     }
+    },
+    {
+     "img": "c23-p2.jpg",
+     "alt": "On festival day outside the Shirdi mosque, a cheerful plump merchant in a pink turban raises a tall saffron flag on a bamboo pole, while poor people and wandering fakirs eat from leaf plates and Sai Baba watches happily.",
+     "text": {
+      "en": "Damu Anna was a craftsman from Ahmednagar. Every year at the Ram Navami festival, he brought a bright flag for Shirdi and fed the poor people and wandering fakirs who came. He did this happily for many, many years.",
+      "mr": "दामू अण्णा हे अहमदनगरचे एक कारागीर होते. दरवर्षी रामनवमीच्या उत्सवात ते शिर्डीसाठी एक सुंदर ध्वज आणत आणि येणाऱ्या गरीब लोकांना आणि फकिरांना जेवू घालत. अनेक, अनेक वर्षं त्यांनी हे आनंदाने केलं.",
+      "gu": "દામુ અણ્ણા અહમદનગરના એક કારીગર હતા. દર વર્ષે રામનવમીના ઉત્સવમાં તેઓ શિરડી માટે એક સુંદર ધ્વજ લાવતા અને આવનારા ગરીબો અને ફકીરોને જમાડતા. ઘણાં, ઘણાં વર્ષો સુધી તેમણે આ આનંદથી કર્યું.",
+      "ne": "दामु अण्णा अहमदनगरका एक कालिगढ थिए। हरेक वर्ष रामनवमीको उत्सवमा उनी शिरडीका लागि एउटा सुन्दर ध्वजा ल्याउँथे र आउने गरिब मानिस र फकिरहरूलाई खुवाउँथे। धेरै, धेरै वर्षसम्म उनले यो खुसीसाथ गरे।"
+     }
+    },
+    {
+     "img": "c23-p3.jpg",
+     "alt": "In a merchant's house, the plump man in a pink turban sits looking tempted and worried while a city friend in a dark coat spreads his arms over big bales of cotton, dreaming of riches.",
+     "text": {
+      "en": "One day a friend from Bombay said: Let us buy and sell cotton together. We will make a huge fortune! Damu Anna felt tempted, but also unsure. So he wrote a letter to Shama and asked him to find out what Baba thought.",
+      "mr": "एके दिवशी मुंबईचा एक मित्र म्हणाला: आपण मिळून कापसाचा व्यापार करू. आपल्याला खूप मोठा फायदा होईल! दामू अण्णांना मोह झाला, पण मनात शंकाही होती. म्हणून त्यांनी शामांना पत्र लिहून बाबांचं मत विचारायला सांगितलं.",
+      "gu": "એક દિવસ મુંબઈના એક મિત્રએ કહ્યું: આપણે સાથે મળીને કપાસનો વેપાર કરીએ. આપણને ખૂબ મોટો નફો થશે! દામુ અણ્ણાને લાલચ થઈ, પણ મનમાં શંકા પણ હતી. એટલે તેમણે શામાને પત્ર લખીને બાબાનો અભિપ્રાય પૂછવા કહ્યું.",
+      "ne": "एक दिन मुम्बईका एक साथीले भने: हामी मिलेर कपासको व्यापार गरौँ। हामीलाई निकै ठूलो नाफा हुन्छ! दामु अण्णालाई लोभ लाग्यो, तर मनमा शङ्का पनि थियो। त्यसैले उनले शामालाई चिठी लेखेर बाबाको विचार सोध्न भने।"
+     }
+    },
+    {
+     "img": "c23-p4.jpg",
+     "alt": "In the mosque, Sai Baba holds up half a round flat bread and points to the sky, shaking his head gently, while Shama listens holding a folded letter.",
+     "text": {
+      "en": "When Shama read the letter aloud, Baba laughed and said: He wants to catch the sky! He already has half a loaf of bread. Why is he not happy with that? Tell him to be content with what God has given him.",
+      "mr": "शामांनी पत्र मोठ्याने वाचलं, तेव्हा बाबा हसून म्हणाले: त्याला आकाश पकडायचं आहे! त्याच्याकडे आधीच अर्धी भाकरी आहे. त्यात तो आनंदी का नाही? त्याला सांग, देवाने जे दिलं आहे त्यात समाधान मान.",
+      "gu": "શામાએ પત્ર મોટેથી વાંચ્યો, ત્યારે બાબા હસીને બોલ્યા: તેને આકાશ પકડવું છે! તેની પાસે પહેલેથી અડધો રોટલો છે. તેમાં તે ખુશ કેમ નથી? તેને કહે, ભગવાને જે આપ્યું છે તેમાં સંતોષ રાખ.",
+      "ne": "शामाले चिठी ठूलो स्वरमा पढ्दा बाबा हाँस्दै भन्नुभयो: उसलाई आकाश समात्नु छ! उससँग पहिल्यै आधा रोटी छ। त्यसमा ऊ किन खुसी छैन? उसलाई भन, भगवान्‌ले जे दिनुभएको छ, त्यसमा सन्तोष गर।"
+     }
+    },
+    {
+     "img": "c23-p5.jpg",
+     "alt": "In the mosque, the plump merchant in a pink turban presses Sai Baba's legs with a small dream of gold coins glowing above his head, while Baba raises a hand kindly but firmly to refuse.",
+     "text": {
+      "en": "Damu Anna came to Shirdi himself and pressed Baba's legs. Secretly he thought: If Baba says yes, I will give him a share of the profit. Baba read his mind and said: I do not want any of that. Damu Anna smiled and dropped the plan.",
+      "mr": "दामू अण्णा स्वतः शिर्डीला आले आणि बाबांचे पाय चेपू लागले. मनातल्या मनात त्यांनी ठरवलं: बाबा हो म्हणाले, तर मी फायद्यातला वाटा त्यांना देईन. बाबांनी त्यांचं मन ओळखलं आणि म्हणाले: मला यातलं काहीच नको. दामू अण्णा हसले आणि त्यांनी तो बेत सोडून दिला.",
+      "gu": "દામુ અણ્ણા પોતે શિરડી આવ્યા અને બાબાના પગ દબાવવા લાગ્યા. મનમાં તેમણે વિચાર્યું: બાબા હા પાડે, તો નફામાંથી હિસ્સો હું તેમને આપીશ. બાબાએ તેમનું મન વાંચી લીધું અને કહ્યું: મારે આમાંથી કંઈ નથી જોઈતું. દામુ અણ્ણા હસ્યા અને તેમણે તે યોજના છોડી દીધી.",
+      "ne": "दामु अण्णा आफैँ शिरडी आए र बाबाको खुट्टा थिच्न थाले। मनमनै उनले सोचे: बाबाले हुन्छ भन्नुभयो भने म नाफाको भाग उहाँलाई दिन्छु। बाबाले उनको मन पढ्नुभयो र भन्नुभयो: मलाई यसमा केही चाहिँदैन। दामु अण्णा मुस्कुराए र त्यो योजना छाडे।"
+     }
+    },
+    {
+     "img": "c23-p6.jpg",
+     "alt": "Heavy rain pours on a grain market where traders look dismayed at damp sacks, while the plump merchant in a pink turban stands under a dry porch with a thankful hand on his heart.",
+     "text": {
+      "en": "Later he thought of trading grain instead. Baba warned: You will buy dear and sell cheap. So he did not. Soon heavy rains came, grain prices fell, and many traders lost a lot. The cotton deal failed too. Damu Anna was safe, and his faith in Baba grew strong.",
+      "mr": "नंतर त्यांनी धान्याच्या व्यापाराचा विचार केला. बाबांनी सावध केलं: तू महाग घेशील आणि स्वस्त विकशील. म्हणून त्यांनी तो केला नाही. लवकरच मोठा पाऊस आला, धान्याचे भाव पडले, आणि अनेक व्यापाऱ्यांचं मोठं नुकसान झालं. कापसाचा व्यवहारही फसला. दामू अण्णा वाचले, आणि बाबांवरची त्यांची श्रद्धा दृढ झाली.",
+      "gu": "પછી તેમણે અનાજના વેપારનો વિચાર કર્યો. બાબાએ ચેતવ્યા: તું મોંઘું ખરીદીશ અને સસ્તું વેચીશ. એટલે તેમણે તે ન કર્યું. થોડા સમયમાં ભારે વરસાદ આવ્યો, અનાજના ભાવ ઘટ્યા, અને ઘણા વેપારીઓને મોટું નુકસાન થયું. કપાસનો સોદો પણ નિષ્ફળ ગયો. દામુ અણ્ણા બચી ગયા, અને બાબા પરની તેમની શ્રદ્ધા દૃઢ થઈ.",
+      "ne": "पछि उनले अन्नको व्यापार गर्ने सोचे। बाबाले सावधान गराउनुभयो: तिमी महँगोमा किन्छौ र सस्तोमा बेच्छौ। त्यसैले उनले गरेनन्। छिट्टै ठूलो पानी पर्‍यो, अन्नको भाउ घट्यो, र धेरै व्यापारीलाई ठूलो घाटा भयो। कपासको सौदा पनि असफल भयो। दामु अण्णा जोगिए, र बाबाप्रतिको उनको श्रद्धा बलियो भयो।"
+     }
+    },
+    {
+     "img": "c23-p7.jpg",
+     "alt": "In the mosque, a big basket of ripe golden mangoes has arrived; Shama beams beside it while Sai Baba places exactly four mangoes into a small clay pot, smiling mysteriously.",
+     "text": {
+      "en": "One day about three hundred ripe mangoes arrived in Shirdi as a gift, sent from Goa in Shama's name. Baba shared them out, but he kept four mangoes aside in a little pot and said: These four are for Damu Anna.",
+      "mr": "एके दिवशी गोव्याहून शामांच्या नावाने भेट म्हणून जवळपास तीनशे पिकलेले आंबे शिर्डीत आले. बाबांनी ते वाटले, पण चार आंबे एका छोट्या मडक्यात बाजूला ठेवले आणि म्हणाले: हे चार दामू अण्णांसाठी आहेत.",
+      "gu": "એક દિવસ ગોવાથી શામાના નામે ભેટ તરીકે લગભગ ત્રણસો પાકી કેરી શિરડી આવી. બાબાએ તે વહેંચી, પણ ચાર કેરી એક નાની માટલીમાં બાજુએ રાખી અને કહ્યું: આ ચાર દામુ અણ્ણા માટે છે.",
+      "ne": "एक दिन गोवाबाट शामाको नाममा कोसेलीस्वरूप झन्डै तीन सय पाकेका आँप शिरडी आइपुगे। बाबाले ती बाँड्नुभयो, तर चारवटा आँप एउटा सानो माटोको भाँडोमा छुट्टै राख्नुभयो र भन्नुभयो: यी चारवटा दामु अण्णाका लागि हुन्।"
+     }
+    },
+    {
+     "img": "c23-p8.jpg",
+     "alt": "Sai Baba smiles kindly and hands the small clay pot with four golden mangoes to the plump merchant in a pink turban, who receives it with both hands and shining, hopeful eyes.",
+     "text": {
+      "en": "Damu Anna and his wife had long wished for children, but none had come. Baba gave him the four mangoes and said: Do not eat them yourself. Give them to your wife. In time, children came to their home, and the family was filled with joy.",
+      "mr": "दामू अण्णा आणि त्यांच्या पत्नीला खूप दिवसांपासून मुलं हवी होती, पण झाली नव्हती. बाबांनी त्यांना चार आंबे दिले आणि म्हणाले: हे तू स्वतः खाऊ नकोस. तुझ्या पत्नीला दे. कालांतराने त्यांच्या घरी मुलं झाली, आणि घर आनंदाने भरून गेलं.",
+      "gu": "દામુ અણ્ણા અને તેમનાં પત્નીને લાંબા સમયથી બાળકો જોઈતાં હતાં, પણ થયાં નહોતાં. બાબાએ તેમને ચાર કેરી આપી અને કહ્યું: આ તું પોતે ન ખાતો. તારી પત્નીને આપજે. સમય જતાં તેમના ઘરે બાળકો આવ્યાં, અને ઘર આનંદથી ભરાઈ ગયું.",
+      "ne": "दामु अण्णा र उनकी पत्नीलाई धेरै समयदेखि सन्तान चाहिएको थियो, तर भएको थिएन। बाबाले उनलाई चारवटा आँप दिनुभयो र भन्नुभयो: यी आफैँ नखाऊ। आफ्नी पत्नीलाई देऊ। समय बित्दै जाँदा उनको घरमा सन्तान आए, र घर खुसीले भरियो।"
+     }
+    },
+    {
+     "img": "c23-p9.jpg",
+     "alt": "Under a mango tree in spring, many tiny blossoms drift to the ground and only a few green mangoes remain, as Sai Baba points up and explains gently to the merchant in a pink turban.",
+     "text": {
+      "en": "Damu Anna once asked: Baba, so many people come to you. Do they all gain? Baba pointed to a mango tree in bloom. Many blossoms fall, he said, and only a few become fruit. And when Damu Anna asked what would happen when Baba was gone, Baba said: Whenever you think of me, I will be with you.",
+      "mr": "एकदा दामू अण्णांनी विचारलं: बाबा, तुमच्याकडे इतके लोक येतात. सगळ्यांना लाभ होतो का? बाबांनी मोहोर आलेल्या आंब्याच्या झाडाकडे बोट दाखवलं. बराच मोहोर गळून पडतो, ते म्हणाले, आणि थोड्याचीच फळं होतात. आणि बाबा नसतील तेव्हा काय, असं विचारल्यावर बाबा म्हणाले: तू जेव्हा माझी आठवण करशील, तेव्हा मी तुझ्यासोबत असेन.",
+      "gu": "એક વાર દામુ અણ્ણાએ પૂછ્યું: બાબા, તમારી પાસે આટલા બધા લોકો આવે છે. બધાને લાભ થાય છે? બાબાએ મોરથી ભરેલા આંબા તરફ આંગળી ચીંધી. ઘણો મોર ખરી પડે છે, તેમણે કહ્યું, અને થોડાનાં જ ફળ બને છે. અને બાબા નહીં હોય ત્યારે શું, એમ પૂછતાં બાબાએ કહ્યું: તું જ્યારે મને યાદ કરીશ, ત્યારે હું તારી સાથે હોઈશ.",
+      "ne": "एक पटक दामु अण्णाले सोधे: बाबा, तपाईंकहाँ यति धेरै मानिस आउँछन्। के सबैलाई लाभ हुन्छ? बाबाले मुजुराले भरिएको आँपको रूखतिर औँला देखाउनुभयो। धेरै मुजुरा झर्छन्, उहाँले भन्नुभयो, र थोरै मात्र फल बन्छन्। अनि बाबा नहुँदा के हुन्छ भनेर सोध्दा बाबाले भन्नुभयो: जब तिमी मलाई सम्झन्छौ, म तिमीसँग हुनेछु।"
+     }
+    },
+    {
+     "img": "c23-p10.jpg",
+     "alt": "Today: outside a shop window full of shiny new bicycles, a boy in a red jacket smiles contentedly beside his own older blue bicycle decorated with colourful streamers, while his grandmother smiles proudly.",
+     "text": {
+      "en": "Today, Aryan saw shiny new bicycles in a shop window. For a moment he wanted one badly. Then he remembered Baba's words about half a loaf. He smiled, tied new colourful streamers on his own old bike, and said: Mine is still the best one for me!",
+      "mr": "आज आर्यनने दुकानाच्या काचेमागे चकचकीत नव्या सायकली पाहिल्या. क्षणभर त्याला एक हवीशी वाटली. मग त्याला अर्ध्या भाकरीबद्दलचे बाबांचे शब्द आठवले. त्याने हसून आपल्या जुन्या सायकलला नव्या रंगीत झिरमिळ्या बांधल्या आणि म्हणाला: माझ्यासाठी माझीच सायकल सगळ्यात छान आहे!",
+      "gu": "આજે આર્યને દુકાનના કાચ પાછળ ચમકતી નવી સાઇકલો જોઈ. એક ક્ષણ માટે તેને એક જોઈતી લાગી. પછી તેને અડધા રોટલા વિશેના બાબાના શબ્દો યાદ આવ્યા. તેણે હસીને પોતાની જૂની સાઇકલ પર નવી રંગીન ઝાલર બાંધી અને કહ્યું: મારા માટે મારી જ સાઇકલ સૌથી સરસ છે!",
+      "ne": "आज आर्यनले पसलको सिसाभित्र चम्किला नयाँ साइकल देख्यो। एकछिन उसलाई एउटा निकै चाहियो। त्यसपछि उसलाई आधा रोटीबारे बाबाका कुरा याद आए। उसले मुस्कुराउँदै आफ्नो पुरानो साइकलमा नयाँ रङ्गीन फित्ता बाँध्यो र भन्यो: मेरा लागि मेरै साइकल सबैभन्दा राम्रो हो!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba taught Damu Anna to be content with what he had instead of chasing more and more, and his advice kept him safe. Baba cared for his devotees' hopes too, and promised to be with them whenever they remember him.",
+    "mr": "जास्तीत जास्त मिळवण्यामागे धावण्याऐवजी आपल्याकडे जे आहे त्यात समाधान मानायला बाबांनी दामू अण्णांना शिकवलं, आणि त्यांच्या सल्ल्याने ते सुरक्षित राहिले. बाबांनी भक्तांच्या आशांचीही काळजी घेतली, आणि आठवण केली की मी सोबत असेन, असं वचन दिलं.",
+    "gu": "વધુ ને વધુ મેળવવા પાછળ દોડવાને બદલે પોતાની પાસે જે છે તેમાં સંતોષ રાખતાં બાબાએ દામુ અણ્ણાને શીખવ્યું, અને તેમની સલાહથી તેઓ સલામત રહ્યા. બાબાએ ભક્તોની આશાઓની પણ સંભાળ રાખી, અને યાદ કરે ત્યારે સાથે રહેવાનું વચન આપ્યું.",
+    "ne": "झन् झन् धेरै पाउन दौडनुको सट्टा आफूसँग जे छ त्यसमा सन्तोष गर्न बाबाले दामु अण्णालाई सिकाउनुभयो, र उहाँको सल्लाहले उनी सुरक्षित रहे। बाबाले भक्तहरूका आशाको पनि हेरचाह गर्नुभयो, र सम्झँदा साथमा हुने वचन दिनुभयो।"
+   },
+   "wonder": {
+    "en": "What do you already have that makes you happy, even if it is not new?",
+    "mr": "तुझ्याकडे आधीपासून अशी कोणती गोष्ट आहे जी नवी नसली तरी तुला आनंद देते?",
+    "gu": "તારી પાસે પહેલેથી એવી કઈ વસ્તુ છે જે નવી ન હોય તો પણ તને ખુશ કરે છે?",
+    "ne": "तिमीसँग पहिल्यैदेखि कुन कुरा छ, जुन नयाँ नभए पनि तिमीलाई खुसी बनाउँछ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 24: Remember Your Own Teacher",
+    "mr": "अध्याय २४: आपल्या गुरूंना विसरू नका",
+    "gu": "અધ્યાય ૨૪: પોતાના ગુરુને ભૂલશો નહીં",
+    "ne": "अध्याय २४: आफ्ना गुरुलाई नबिर्स"
+   },
+   "pages": [
+    {
+     "img": "c24-p1.jpg",
+     "alt": "At dawn, Hemadpant sits with eyes closed and hands folded at his heart, tears of joy on his cheeks, with flowers and sandalwood paste before him and a soft glow from his chest.",
+     "text": {
+      "en": "Hemadpant wrote about a worship that needs no shop or market. Tears of joy are the water, love is the sandalwood, and a thankful heart is the flower. He said a true teacher opens our eyes to see what really matters.",
+      "mr": "हेमाडपंतांनी एका अशा पूजेबद्दल लिहिलं जिला दुकान किंवा बाजार लागत नाही. आनंदाश्रू हेच पाणी, प्रेम हेच चंदन, आणि कृतज्ञ मन हेच फूल. ते म्हणाले की खरा गुरू आपले डोळे उघडतो, म्हणजे खरं महत्त्वाचं काय ते दिसतं.",
+      "gu": "હેમાડપંતે એક એવી પૂજા વિશે લખ્યું જેને દુકાન કે બજારની જરૂર નથી. આનંદનાં આંસુ એ જ પાણી, પ્રેમ એ જ ચંદન, અને આભારી હૃદય એ જ ફૂલ. તેમણે કહ્યું કે સાચા ગુરુ આપણી આંખો ખોલે છે, જેથી ખરેખર મહત્ત્વનું શું છે તે દેખાય.",
+      "ne": "हेमाडपन्तले पसल वा बजार नचाहिने एउटा पूजाबारे लेखे। खुसीका आँसु नै पानी, माया नै चन्दन, र कृतज्ञ मन नै फूल। उनले भने, साँचो गुरुले हाम्रा आँखा खोलिदिन्छन्, ताकि साँच्चै महत्त्वपूर्ण के हो भनेर देखियोस्।"
+     }
+    },
+    {
+     "img": "c24-p2.jpg",
+     "alt": "Inside an old steam train compartment, a cheerful family chats excitedly while a quiet young man in a sky-blue turban with tulsi beads sits by the window, smiling as he decides to join them.",
+     "text": {
+      "en": "A devotee called Pant already had his own guru, his spiritual teacher. One day he met some relatives on a train who were going to Shirdi. He had not planned to go, but after asking his own guru's permission, he happily joined them.",
+      "mr": "पंत नावाच्या एका भक्ताचे स्वतःचे गुरू होते. एके दिवशी आगगाडीत त्यांना शिर्डीला निघालेले काही नातेवाईक भेटले. त्यांचा जायचा बेत नव्हता, पण आपल्या गुरूंची परवानगी घेऊन ते आनंदाने त्यांच्यासोबत निघाले.",
+      "gu": "પંત નામના એક ભક્તના પોતાના ગુરુ હતા. એક દિવસ ટ્રેનમાં તેમને શિરડી જતાં કેટલાંક સગાં મળ્યાં. તેમનો જવાનો વિચાર નહોતો, પણ પોતાના ગુરુની રજા લઈને તેઓ આનંદથી તેમની સાથે જોડાયા.",
+      "ne": "पन्त नामका एक भक्तका आफ्नै गुरु थिए। एक दिन रेलमा उनले शिरडी जाँदै गरेका केही नातेदार भेटे। उनको जाने योजना थिएन, तर आफ्ना गुरुको अनुमति लिएर उनी खुसीसाथ उनीहरूसँग गए।"
+     }
+    },
+    {
+     "img": "c24-p3.jpg",
+     "alt": "In the mosque, the young man in a sky-blue turban sits up dazed as a devotee sprinkles water from a brass pot and his relatives gather around with concern, while Sai Baba watches calmly.",
+     "text": {
+      "en": "In the mosque, Pant suddenly fainted! Everyone was worried. Someone sprinkled cool water on his head, and soon he opened his eyes and sat up.",
+      "mr": "मशिदीत पंत अचानक बेशुद्ध पडले! सगळे काळजीत पडले. कुणीतरी त्यांच्या डोक्यावर थंड पाणी शिंपडलं, आणि थोड्याच वेळात त्यांनी डोळे उघडले आणि ते उठून बसले.",
+      "gu": "મસ્જિદમાં પંત અચાનક બેભાન થઈ ગયા! બધા ચિંતામાં પડી ગયા. કોઈએ તેમના માથા પર ઠંડું પાણી છાંટ્યું, અને થોડી વારમાં તેમણે આંખો ખોલી અને બેઠા થયા.",
+      "ne": "मस्जिदमा पन्त अचानक बेहोस भए! सबै चिन्तित भए। कसैले उनको टाउकोमा चिसो पानी छर्क्यो, र छिट्टै उनले आँखा खोले र उठेर बसे।"
+     }
+    },
+    {
+     "img": "c24-p4.jpg",
+     "alt": "The young man in a sky-blue turban bows gratefully with folded hands while Sai Baba blesses him with a raised hand and a warm smile.",
+     "text": {
+      "en": "Baba said kindly: Stay steady. Hold on to your own guru with all your heart, and never let go. Pant understood. Baba was not asking him to change teachers. He was reminding him to be faithful to his own. Pant never forgot this kindness.",
+      "mr": "बाबा प्रेमाने म्हणाले: स्थिर राहा. आपल्या गुरूंना पूर्ण मनाने धरून राहा, आणि कधीच सोडू नकोस. पंतांना समजलं. बाबा त्यांना गुरू बदलायला सांगत नव्हते. ते त्यांना आपल्या गुरूंशी निष्ठावान राहायची आठवण करून देत होते. पंत ही कृपा कधीच विसरले नाहीत.",
+      "gu": "બાબાએ પ્રેમથી કહ્યું: સ્થિર રહે. પોતાના ગુરુને પૂરા દિલથી પકડી રાખ, અને ક્યારેય ન છોડ. પંતને સમજાયું. બાબા તેમને ગુરુ બદલવાનું નહોતા કહેતા. તેઓ પોતાના ગુરુ પ્રત્યે વફાદાર રહેવાની યાદ અપાવતા હતા. પંત આ કૃપા ક્યારેય ભૂલ્યા નહીં.",
+      "ne": "बाबाले मायालु भएर भन्नुभयो: स्थिर रहू। आफ्ना गुरुलाई पूरा मनले समातिराख, र कहिल्यै नछाड। पन्तले बुझे। बाबाले उनलाई गुरु बदल्न भनिरहनुभएको थिएन। उहाँ आफ्नै गुरुप्रति निष्ठावान् रहन सम्झाइरहनुभएको थियो। पन्तले यो कृपा कहिल्यै बिर्सेनन्।"
+     }
+    },
+    {
+     "img": "c24-p5.jpg",
+     "alt": "In a crowded hall at night, the singer Das Ganu sings a kirtan with small cymbals, while a worried father in a black cap, a mother in a green sari and their quiet little boy listen with growing hope.",
+     "text": {
+      "en": "In Bombay lived Mr Pitale. His little son was often very unwell, and no doctor could help. One evening the family heard Das Ganu sing about Baba's kindness and healing. Hope rose in their hearts, and they set off for Shirdi.",
+      "mr": "मुंबईत पितळे नावाचे गृहस्थ राहत. त्यांचा छोटा मुलगा नेहमी खूप आजारी असे, आणि कोणताही डॉक्टर मदत करू शकत नव्हता. एका संध्याकाळी त्या कुटुंबाने दास गणूंना बाबांच्या कृपेबद्दल आणि बरं करण्याबद्दल गाताना ऐकलं. त्यांच्या मनात आशा जागी झाली, आणि ते शिर्डीला निघाले.",
+      "gu": "મુંબઈમાં પિતળે નામના સજ્જન રહેતા. તેમનો નાનો દીકરો વારંવાર ખૂબ બીમાર રહેતો, અને કોઈ ડૉક્ટર મદદ કરી શકતા નહોતા. એક સાંજે તે પરિવારે દાસ ગણુને બાબાની કૃપા અને સાજા કરવા વિશે ગાતા સાંભળ્યા. તેમના મનમાં આશા જાગી, અને તેઓ શિરડી જવા નીકળ્યા.",
+      "ne": "मुम्बईमा पितळे नामका सज्जन बस्थे। उनको सानो छोरा प्रायः निकै बिरामी हुन्थ्यो, र कुनै डाक्टरले मदत गर्न सकेनन्। एक साँझ त्यो परिवारले दास गणुलाई बाबाको कृपा र निको पार्ने शक्तिबारे गाउँदै गरेको सुने। उनीहरूको मनमा आशा जाग्यो, र उनीहरू शिरडीतिर लागे।"
+     }
+    },
+    {
+     "img": "c24-p6.jpg",
+     "alt": "In the mosque, a worried mother in a green sari holds her tired little boy wrapped in a shawl while the father looks anxious, and Sai Baba raises a calm, reassuring palm.",
+     "text": {
+      "en": "When they placed the boy at Baba's feet, he suddenly became very ill again. His mother was frightened. Baba said gently: Do not be afraid. Take him to your room and wait patiently. In half an hour he will be well.",
+      "mr": "त्यांनी मुलाला बाबांच्या पायाशी ठेवलं, तेव्हा तो अचानक पुन्हा खूप आजारी झाला. त्याची आई घाबरली. बाबा हळुवारपणे म्हणाले: घाबरू नका. त्याला खोलीत घेऊन जा आणि धीराने थांबा. अर्ध्या तासात तो बरा होईल.",
+      "gu": "તેમણે દીકરાને બાબાના ચરણોમાં મૂક્યો, ત્યારે તે અચાનક ફરી ખૂબ બીમાર થઈ ગયો. તેની મા ગભરાઈ ગઈ. બાબાએ હળવેથી કહ્યું: ગભરાશો નહીં. તેને ઓરડામાં લઈ જાઓ અને ધીરજથી રાહ જુઓ. અડધા કલાકમાં તે સાજો થઈ જશે.",
+      "ne": "उनीहरूले छोरालाई बाबाको चरणमा राख्दा ऊ अचानक फेरि निकै बिरामी भयो। उसकी आमा डराइन्। बाबाले बिस्तारै भन्नुभयो: नडराऊ। उसलाई कोठामा लैजाऊ र धैर्य गरेर पर्ख। आधा घण्टामा ऊ निको हुन्छ।"
+     }
+    },
+    {
+     "img": "c24-p7.jpg",
+     "alt": "In a simple lodging room, the little boy sits up bright-eyed and smiling, playing with a wooden top, while his mother hugs him with joyful tears and his father laughs with relief.",
+     "text": {
+      "en": "They waited patiently, just as Baba said. In half an hour the boy sat up, smiling and well! His parents cried tears of joy. They brought sweets and fruit to thank Baba, and from that time the boy grew stronger.",
+      "mr": "बाबांनी सांगितल्याप्रमाणे ते धीराने थांबले. अर्ध्या तासात मुलगा उठून बसला, हसरा आणि बरा! त्याच्या आई-वडिलांना आनंदाश्रू आले. बाबांचे आभार मानण्यासाठी त्यांनी मिठाई आणि फळं आणली, आणि तेव्हापासून मुलगा अधिकाधिक बरा होत गेला.",
+      "gu": "બાબાએ કહ્યું તેમ તેઓ ધીરજથી રાહ જોતા રહ્યા. અડધા કલાકમાં દીકરો બેઠો થયો, હસતો અને સાજો! તેનાં માતા-પિતાની આંખમાં આનંદનાં આંસુ આવ્યાં. બાબાનો આભાર માનવા તેઓ મીઠાઈ અને ફળ લાવ્યા, અને ત્યારથી દીકરો વધુ ને વધુ સાજો થતો ગયો.",
+      "ne": "बाबाले भन्नुभएझैँ उनीहरू धैर्य गरेर पर्खे। आधा घण्टामा छोरो उठेर बस्यो, हँसिलो र निको! उसका आमाबुबाका आँखामा खुसीका आँसु आए। बाबालाई धन्यवाद दिन उनीहरूले मिठाई र फलफूल ल्याए, र त्यसपछि छोरो झन् झन् बलियो हुँदै गयो।"
+     }
+    },
+    {
+     "img": "c24-p8.jpg",
+     "alt": "In the mosque, Sai Baba places three small silver coins into the open palm of the father in a black cap, who looks puzzled, beside a plate of fruit and sweets.",
+     "text": {
+      "en": "Before they left, Baba put three rupees in Mr Pitale's hand and said: Before, I gave you two. Now take these three and keep them in your prayer place. Mr Pitale was puzzled. He had never met Baba before! What could he mean?",
+      "mr": "निघण्याआधी बाबांनी पितळ्यांच्या हातात तीन रुपये ठेवले आणि म्हणाले: आधी मी तुला दोन दिले होते. आता हे तीन घे आणि देवघरात ठेव. पितळे गोंधळले. ते बाबांना पूर्वी कधीच भेटले नव्हते! बाबांना काय म्हणायचं असेल?",
+      "gu": "નીકળતાં પહેલાં બાબાએ પિતળેના હાથમાં ત્રણ રૂપિયા મૂક્યા અને કહ્યું: પહેલાં મેં તને બે આપ્યા હતા. હવે આ ત્રણ લે અને પૂજાની જગ્યાએ રાખ. પિતળે મૂંઝાયા. તેઓ બાબાને પહેલાં ક્યારેય મળ્યા નહોતા! બાબા શું કહેવા માગતા હશે?",
+      "ne": "निस्कनुअघि बाबाले पितळेको हातमा तीन रुपियाँ राखिदिनुभयो र भन्नुभयो: पहिले मैले तिमीलाई दुई दिएको थिएँ। अब यी तीन लेऊ र पूजा गर्ने ठाउँमा राख। पितळे अलमलिए। उनले बाबालाई पहिले कहिल्यै भेटेका थिएनन्! बाबाको भनाइ के होला?"
+     }
+    },
+    {
+     "img": "c24-p9.jpg",
+     "alt": "At home, a kind elderly grandmother in a maroon sari sits by a small, dusty home shrine with two old silver coins, explaining softly to her grown son in a black cap, who listens amazed.",
+     "text": {
+      "en": "At home, his old mother explained. Years ago, a saint called Akkalkot Maharaj gave your father two rupees to keep in our prayer place. We worshipped them for a while, then forgot. Baba is reminding us! Mr Pitale was amazed, and the family began their prayers again.",
+      "mr": "घरी त्यांच्या वृद्ध आईने समजावलं. फार वर्षांपूर्वी अक्कलकोट महाराज नावाच्या संतांनी तुझ्या वडिलांना देवघरात ठेवण्यासाठी दोन रुपये दिले होते. काही काळ आपण त्यांची पूजा केली, मग विसरलो. बाबा आपल्याला आठवण करून देत आहेत! पितळे थक्क झाले, आणि कुटुंबाने पुन्हा पूजा सुरू केली.",
+      "gu": "ઘરે તેમનાં વૃદ્ધ માતાએ સમજાવ્યું. ઘણાં વર્ષો પહેલાં અક્કલકોટ મહારાજ નામના સંતે તારા પિતાને પૂજાની જગ્યાએ રાખવા બે રૂપિયા આપ્યા હતા. થોડો સમય આપણે તેની પૂજા કરી, પછી ભૂલી ગયા. બાબા આપણને યાદ અપાવે છે! પિતળે ચકિત થઈ ગયા, અને પરિવારે ફરી પૂજા શરૂ કરી.",
+      "ne": "घरमा उनकी वृद्ध आमाले बुझाइन्। धेरै वर्षअघि अक्कलकोट महाराज नामका सन्तले तिम्रा बुबालाई पूजा गर्ने ठाउँमा राख्न दुई रुपियाँ दिनुभएको थियो। केही समय हामीले तिनको पूजा गर्‍यौँ, अनि बिर्सियौँ। बाबाले हामीलाई सम्झाइरहनुभएको छ! पितळे छक्क परे, र परिवारले फेरि पूजा सुरु गर्‍यो।"
+     }
+    },
+    {
+     "img": "c24-p10.jpg",
+     "alt": "Today: in a cosy living room, a girl in a pink kurta carefully lights a small clay oil lamp on a shelf, while her grandmother smiles with joy on a video call on a tablet held by her mother.",
+     "text": {
+      "en": "Today, Pari remembered that her grandmother always lit a little lamp every evening, but since moving to a new city, the family had forgotten. Like the Pitale family, Pari decided to start again. She lit the lamp, and Grandma beamed on the video call.",
+      "mr": "आज परीला आठवलं की तिची आजी रोज संध्याकाळी एक छोटा दिवा लावायची, पण नव्या शहरात आल्यापासून घरचे ते विसरले होते. पितळे कुटुंबासारखंच परीने पुन्हा सुरू करायचं ठरवलं. तिने दिवा लावला, आणि व्हिडिओ कॉलवर आजी आनंदाने हसली.",
+      "gu": "આજે પરીને યાદ આવ્યું કે તેનાં દાદી રોજ સાંજે એક નાનો દીવો કરતાં, પણ નવા શહેરમાં આવ્યા પછી ઘરના લોકો તે ભૂલી ગયા હતા. પિતળે પરિવારની જેમ જ પરીએ ફરી શરૂ કરવાનું નક્કી કર્યું. તેણે દીવો કર્યો, અને વીડિયો કૉલ પર દાદી આનંદથી હસ્યાં.",
+      "ne": "आज परीलाई याद आयो, उसकी हजुरआमा हरेक साँझ एउटा सानो दियो बाल्नुहुन्थ्यो, तर नयाँ सहरमा सरेपछि परिवारले त्यो बिर्सिएको थियो। पितळे परिवारजस्तै परीले फेरि सुरु गर्ने निधो गरी। उसले दियो बाली, र भिडियो कलमा हजुरआमा खुसीले मुस्कुराउनुभयो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba never pulled people away from their own teachers or family traditions. He reminded Pant to stay faithful to his own guru, and he gently reminded the Pitale family of the prayers they had forgotten. He also helped a sick child get well and taught his parents patience.",
+    "mr": "बाबांनी लोकांना कधीच त्यांच्या गुरूंपासून किंवा घराण्याच्या परंपरांपासून दूर नेलं नाही. त्यांनी पंतांना आपल्या गुरूंशी निष्ठावान राहायची आठवण दिली, आणि पितळे कुटुंबाला विसरलेल्या पूजेची हळुवार आठवण करून दिली. एका आजारी मुलाला बरं व्हायला मदत केली आणि त्याच्या आई-वडिलांना धीर धरायला शिकवलं.",
+    "gu": "બાબાએ લોકોને ક્યારેય તેમના ગુરુથી કે ઘરની પરંપરાઓથી દૂર ન કર્યા. તેમણે પંતને પોતાના ગુરુ પ્રત્યે વફાદાર રહેવાની યાદ અપાવી, અને પિતળે પરિવારને ભૂલાયેલી પૂજાની હળવેથી યાદ અપાવી. એક બીમાર બાળકને સાજા થવામાં મદદ કરી અને તેનાં માતા-પિતાને ધીરજ રાખતાં શીખવ્યું.",
+    "ne": "बाबाले मानिसलाई कहिल्यै आफ्ना गुरु वा परिवारका परम्पराबाट टाढा लैजानुभएन। उहाँले पन्तलाई आफ्नै गुरुप्रति निष्ठावान् रहन सम्झाउनुभयो, र पितळे परिवारलाई बिर्सिएको पूजा बिस्तारै सम्झाउनुभयो। एउटा बिरामी बच्चालाई निको हुन मदत गर्नुभयो र उसका आमाबुबालाई धैर्य गर्न सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "What good habit or tradition does your family have that you would like to keep alive?",
+    "mr": "तुझ्या घरात अशी कोणती चांगली सवय किंवा परंपरा आहे जी तुला चालू ठेवायला आवडेल?",
+    "gu": "તારા ઘરમાં એવી કઈ સારી ટેવ કે પરંપરા છે જે તને ચાલુ રાખવી ગમશે?",
+    "ne": "तिम्रो परिवारमा कुन असल बानी वा परम्परा छ, जुन तिमी जीवित राख्न चाहन्छौ?"
+   }
   }
  ],
  "complete": false
