@@ -1229,6 +1229,250 @@
     "gu": "આગામી કૌટુંબિક મેળાવડામાં તું શું જોઈને ચૂપચાપ મદદ કરી શકે?",
     "ne": "अर्को पारिवारिक भेलामा तिमी के याद गरेर चुपचाप सघाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 11: The Sermon on the Mount",
+    "mr": "अध्याय ११: डोंगरावरचा उपदेश",
+    "gu": "અધ્યાય ૧૧: પહાડ પરનો ઉપદેશ",
+    "ne": "अध्याय ११: डाँडामाथिको उपदेश"
+   },
+   "pages": [
+    {
+     "img": "c11-p1.jpg",
+     "alt": "A great crowd of people of all ages climbs a green hillside covered with wildflowers above a blue lake, following Jesus up toward the top.",
+     "text": {
+      "en": "News about Jesus spread everywhere. Crowds followed him from towns and villages: farmers, fishermen, mothers, grandparents and lots of children. One day Jesus led them up a green hillside by the lake.",
+      "mr": "येशूची बातमी सगळीकडे पसरली. गावागावांतून लोकांच्या गर्दी त्याच्यामागे येऊ लागल्या: शेतकरी, कोळी, आया, आजी-आजोबा आणि खूप सारी मुलं. एके दिवशी येशू त्यांना सरोवराकाठच्या एका हिरव्या टेकडीवर घेऊन गेला.",
+      "gu": "ઈસુના સમાચાર બધે ફેલાઈ ગયા. નગરો અને ગામડાંમાંથી ટોળાં તેમની પાછળ આવવા લાગ્યાં: ખેડૂતો, માછીમારો, માતાઓ, દાદા-દાદી અને ઘણાં બાળકો. એક દિવસ ઈસુ તેમને સરોવર પાસેની એક લીલી ટેકરી પર લઈ ગયા.",
+      "ne": "येशूको खबर जताततै फैलियो। सहर र गाउँहरूबाट भीड उहाँको पछि लाग्यो: किसान, माछामार, आमाहरू, हजुरबुबा-हजुरआमा र धेरै केटाकेटी। एक दिन येशूले उनीहरूलाई तालछेउको एउटा हरियो डाँडामा लैजानुभयो।"
+     }
+    },
+    {
+     "img": "c11-p2.jpg",
+     "alt": "On a grassy hilltop above the lake, Jesus sits on a large flat rock teaching with an open hand, his disciples close around him and a big crowd listening on the slopes.",
+     "text": {
+      "en": "Jesus sat down on a rock, and his disciples gathered close. The crowd sat on the grass below. Then Jesus began to teach them about what makes a person truly happy and blessed.",
+      "mr": "येशू एका खडकावर बसला, आणि त्याचे शिष्य जवळ जमले. गर्दी खाली गवतावर बसली. मग खऱ्या अर्थाने आनंदी आणि धन्य कोण असतो, याबद्दल येशू त्यांना शिकवू लागला.",
+      "gu": "ઈસુ એક ખડક પર બેઠા, અને તેમના શિષ્યો પાસે ભેગા થયા. ભીડ નીચે ઘાસ પર બેઠી. પછી ખરેખર સુખી અને ધન્ય કોણ છે, તે વિશે ઈસુ તેમને શીખવવા લાગ્યા.",
+      "ne": "येशू एउटा चट्टानमा बस्नुभयो, र उहाँका चेलाहरू नजिकै जम्मा भए। भीड तल घाँसमा बस्यो। त्यसपछि साँच्चै खुसी र धन्य को हो भनेर येशूले उनीहरूलाई सिकाउन थाल्नुभयो।"
+     }
+    },
+    {
+     "img": "c11-p3.jpg",
+     "alt": "On the grassy hillside, a poor widow in a patched shawl and a gentle young shepherd holding a lamb sit side by side, their humble faces lit with hope as they listen.",
+     "text": {
+      "en": "Blessed are the humble and the gentle, said Jesus, for God's kingdom belongs to them. The poor widow and the young shepherd looked up in surprise. Jesus was talking about people just like them.",
+      "mr": "नम्र आणि सौम्य लोक धन्य आहेत, येशू म्हणाला, कारण देवाचं राज्य त्यांचं आहे. गरीब विधवा आणि तरुण मेंढपाळ यांनी आश्चर्याने वर पाहिलं. येशू अगदी त्यांच्यासारख्या लोकांबद्दल बोलत होता.",
+      "gu": "નમ્ર અને કોમળ લોકો ધન્ય છે, ઈસુએ કહ્યું, કારણ કે ભગવાનનું રાજ્ય તેમનું છે. ગરીબ વિધવા અને યુવાન ભરવાડે નવાઈથી ઉપર જોયું. ઈસુ બરાબર તેમના જેવા લોકો વિશે વાત કરતા હતા.",
+      "ne": "नम्र र कोमल मानिसहरू धन्य हुन्, येशूले भन्नुभयो, किनकि परमेश्वरको राज्य उनीहरूकै हो। गरिब विधवा र युवा गोठालाले छक्क परेर माथि हेरे। येशू ठ्याक्कै उनीहरूजस्ता मानिसबारे बोल्दै हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c11-p4.jpg",
+     "alt": "On the hillside, an old man with tears on his cheeks is comforted by a little girl who holds his hand and leans her head on his arm; his face softens into a smile.",
+     "text": {
+      "en": "Blessed are those who are sad, for they will be comforted. Blessed are those who show mercy, for they will be shown mercy. An old man who was grieving felt a small hand slip into his. A little girl sat close to comfort him.",
+      "mr": "जे दुःखी आहेत ते धन्य, कारण त्यांचं सांत्वन होईल. जे दया दाखवतात ते धन्य, कारण त्यांच्यावर दया होईल. शोकात असलेल्या एका वृद्धाला आपल्या हातात एक छोटासा हात जाणवला. एक लहान मुलगी त्याचं सांत्वन करायला जवळ बसली.",
+      "gu": "જેઓ દુઃખી છે તેઓ ધન્ય છે, કારણ કે તેમને દિલાસો મળશે. જેઓ દયા બતાવે છે તેઓ ધન્ય છે, કારણ કે તેમના પર દયા થશે. શોકમાં ડૂબેલા એક વૃદ્ધને પોતાના હાથમાં એક નાનો હાથ લાગ્યો. એક નાની છોકરી તેમને દિલાસો આપવા પાસે બેઠી.",
+      "ne": "जो दुःखी छन् तिनीहरू धन्य हुन्, किनकि उनीहरूले सान्त्वना पाउनेछन्। जो दया देखाउँछन् तिनीहरू धन्य हुन्, किनकि उनीहरूमाथि दया हुनेछ। शोकमा डुबेका एक वृद्धले आफ्नो हातमा एउटा सानो हात महसुस गरे। एउटी सानी केटी उनलाई सान्त्वना दिन नजिकै बसी।"
+     }
+    },
+    {
+     "img": "c11-p5.jpg",
+     "alt": "On the hillside, two boys who had been quarrelling over a ball now shake hands and smile, a little embarrassed, while their mothers watch with relief.",
+     "text": {
+      "en": "Blessed are the peacemakers, for they will be called children of God. Two boys who had been fighting over a ball looked at each other. Slowly, they shook hands. Their mothers smiled.",
+      "mr": "शांती घडवणारे धन्य, कारण त्यांना देवाची मुलं म्हटलं जाईल. चेंडूवरून भांडणाऱ्या दोन मुलांनी एकमेकांकडे पाहिलं. हळूच त्यांनी हात मिळवले. त्यांच्या आया हसल्या.",
+      "gu": "શાંતિ સ્થાપનારા ધન્ય છે, કારણ કે તેઓ ભગવાનનાં બાળકો કહેવાશે. દડા માટે ઝઘડતા બે છોકરાઓએ એકબીજા સામે જોયું. ધીમેથી તેમણે હાથ મિલાવ્યા. તેમની માતાઓ હસી.",
+      "ne": "शान्ति ल्याउनेहरू धन्य हुन्, किनकि उनीहरू परमेश्वरका सन्तान कहलाउनेछन्। बलका लागि झगडा गरिरहेका दुई केटाले एकअर्कालाई हेरे। बिस्तारै उनीहरूले हात मिलाए। उनीहरूका आमाहरू मुस्कुराए।"
+     }
+    },
+    {
+     "img": "c11-p6.jpg",
+     "alt": "At dusk on the hillside, Jesus holds up a small glowing oil lamp whose light spreads over the faces of children around him; a hilltop town glows behind, and a child holds a pinch of salt.",
+     "text": {
+      "en": "You are like salt that makes food taste good, Jesus said. You are like light for the whole world. Nobody lights a lamp and hides it under a basket! Let your good deeds shine so that others can see them.",
+      "mr": "तुम्ही अन्नाला चव आणणाऱ्या मिठासारखे आहात, येशू म्हणाला. तुम्ही संपूर्ण जगासाठी प्रकाशासारखे आहात. कोणीही दिवा लावून तो टोपलीखाली लपवत नाही! तुमची चांगली कृत्यं अशी चमकू द्या की इतरांना ती दिसतील.",
+      "gu": "તમે ખોરાકને સ્વાદ આપતા મીઠા જેવા છો, ઈસુએ કહ્યું. તમે આખી દુનિયા માટે પ્રકાશ જેવા છો. કોઈ દીવો પ્રગટાવીને ટોપલી નીચે છુપાવતું નથી! તમારાં સારાં કાર્યોને એવી રીતે ચમકવા દો કે બીજાઓ તેને જોઈ શકે.",
+      "ne": "तिमीहरू खानालाई स्वादिलो बनाउने नुनजस्तै हौ, येशूले भन्नुभयो। तिमीहरू सारा संसारका लागि उज्यालोजस्तै हौ। कसैले बत्ती बालेर टोकरीमुनि लुकाउँदैन! तिम्रा असल कामहरू यसरी चम्कन देऊ कि अरूले देखून्।"
+     }
+    },
+    {
+     "img": "c11-p7.jpg",
+     "alt": "On the hillside at lunchtime, a girl with a braid breaks her flatbread in half and offers it to a boy who had teased her earlier; he takes it, surprised, then smiles shyly.",
+     "text": {
+      "en": "Then Jesus said something surprising. Love even those who are unkind to you. Treat other people the way you would like them to treat you. A girl looked at the boy who had teased her that morning. She broke her bread and shared it with him.",
+      "mr": "मग येशूने एक आश्चर्यकारक गोष्ट सांगितली. जे तुमच्याशी वाईट वागतात त्यांच्यावरही प्रेम करा. इतरांनी तुमच्याशी जसं वागावं असं तुम्हाला वाटतं, तसंच तुम्ही त्यांच्याशी वागा. सकाळी चिडवणाऱ्या मुलाकडे एका मुलीने पाहिलं. तिने आपली भाकरी मोडून त्याच्यासोबत वाटून घेतली.",
+      "gu": "પછી ઈસુએ એક નવાઈ ભરી વાત કહી. જેઓ તમારી સાથે ખરાબ વર્તે છે તેમને પણ પ્રેમ કરો. બીજાઓ તમારી સાથે જેમ વર્તે એમ તમે ઇચ્છો, તેમ જ તમે તેમની સાથે વર્તો. સવારે ચીડવનાર છોકરા તરફ એક છોકરીએ જોયું. તેણે પોતાની રોટલી તોડીને તેની સાથે વહેંચી.",
+      "ne": "त्यसपछि येशूले एउटा अचम्मको कुरा भन्नुभयो। तिमीसँग नराम्रो व्यवहार गर्नेलाई पनि माया गर। अरूले तिमीसँग जस्तो व्यवहार गरून् भन्ने चाहन्छौ, तिमी पनि उनीहरूसँग त्यस्तै व्यवहार गर। बिहान जिस्काउने केटातिर एउटी केटीले हेरी। उसले आफ्नो रोटी भाँचेर उसँग बाँडी।"
+     }
+    },
+    {
+     "img": "c11-p8.jpg",
+     "alt": "On the flowery hillside, Jesus kneels among children and points up at little birds flying in the blue sky and at purple and red wildflowers swaying in the grass.",
+     "text": {
+      "en": "Don't worry so much, Jesus told them. Look at the birds. They don't plant or store food, yet God feeds them. Look at the wildflowers. They are more beautiful than a king's robes. God cares for you even more.",
+      "mr": "इतकी काळजी करू नका, येशूने त्यांना सांगितलं. पक्ष्यांकडे पाहा. ते पेरत नाहीत की अन्न साठवत नाहीत, तरीही देव त्यांना खायला देतो. रानफुलांकडे पाहा. ती राजाच्या वस्त्रांपेक्षाही सुंदर आहेत. देवाला तुमची त्याहूनही जास्त काळजी आहे.",
+      "gu": "આટલી બધી ચિંતા ન કરો, ઈસુએ તેમને કહ્યું. પક્ષીઓને જુઓ. તેઓ વાવતાં નથી કે અનાજ ભેગું કરતાં નથી, છતાં ભગવાન તેમને ખવડાવે છે. જંગલી ફૂલોને જુઓ. તે રાજાનાં વસ્ત્રો કરતાં પણ સુંદર છે. ભગવાનને તમારી એનાથી પણ વધુ ચિંતા છે.",
+      "ne": "यति धेरै चिन्ता नगर, येशूले उनीहरूलाई भन्नुभयो। चराहरूलाई हेर। तिनीहरू बीउ छर्दैनन् न अन्न थुपार्छन्, तैपनि परमेश्वरले तिनीहरूलाई खुवाउनुहुन्छ। जङ्गली फूलहरूलाई हेर। ती राजाका लुगाभन्दा पनि सुन्दर छन्। परमेश्वरले तिमीहरूको त्योभन्दा पनि बढी हेरचाह गर्नुहुन्छ।"
+     }
+    },
+    {
+     "img": "c11-p9.jpg",
+     "alt": "At sunset on the quiet hilltop, Jesus kneels in prayer with eyes closed and hands open, and his disciples kneel around him copying how he prays.",
+     "text": {
+      "en": "Teach us how to pray, said the disciples. So Jesus taught them a simple prayer, now called the Lord's Prayer. In it, they call God Father, ask for each day's bread, ask to be forgiven as they forgive others, and ask for help to keep away from what is wrong.",
+      "mr": "आम्हाला प्रार्थना कशी करायची ते शिकवा, शिष्य म्हणाले. म्हणून येशूने त्यांना एक साधी प्रार्थना शिकवली, जिला आज प्रभूची प्रार्थना म्हणतात. त्यात ते देवाला पिता म्हणतात, रोजची भाकरी मागतात, जसे ते इतरांना क्षमा करतात तशी क्षमा मागतात, आणि वाईटापासून दूर राहण्यासाठी मदत मागतात.",
+      "gu": "અમને પ્રાર્થના કેવી રીતે કરવી તે શીખવો, શિષ્યોએ કહ્યું. એટલે ઈસુએ તેમને એક સાદી પ્રાર્થના શીખવી, જેને આજે પ્રભુની પ્રાર્થના કહે છે. તેમાં તેઓ ભગવાનને પિતા કહે છે, રોજની રોટલી માગે છે, જેમ તેઓ બીજાને માફ કરે છે તેમ માફી માગે છે, અને ખોટાથી દૂર રહેવા મદદ માગે છે.",
+      "ne": "हामीलाई प्रार्थना गर्न सिकाउनुहोस्, चेलाहरूले भने। त्यसैले येशूले उनीहरूलाई एउटा सरल प्रार्थना सिकाउनुभयो, जसलाई आज प्रभुको प्रार्थना भनिन्छ। त्यसमा उनीहरू परमेश्वरलाई पिता भन्छन्, दैनिक रोटी माग्छन्, आफूले अरूलाई क्षमा गरेझैँ क्षमा माग्छन्, र गलत कुराबाट टाढा रहन मद्दत माग्छन्।"
+     }
+    },
+    {
+     "img": "c11-p10.jpg",
+     "alt": "Today at bedtime in a cosy bedroom with a night light, a girl in a soft headscarf sits on her bed with her father, both with hands folded and eyes closed in a quiet thank-you prayer.",
+     "text": {
+      "en": "Today at bedtime, Ama and her dad say thank you for the good things in their day: their food, their home, their friends. Ama is still a little cross with her friend Kofi. But I forgive him, she says. Then she falls asleep feeling light and peaceful.",
+      "mr": "आज झोपताना आमा आणि तिचे बाबा दिवसातल्या चांगल्या गोष्टींसाठी आभार मानतात: त्यांचं अन्न, त्यांचं घर, त्यांचे मित्र. आमा अजूनही तिच्या मित्रावर, कोफीवर, थोडी रागावलेली आहे. पण मी त्याला माफ करते, ती म्हणते. मग हलकं आणि शांत वाटून तिला झोप लागते.",
+      "gu": "આજે સૂતી વખતે આમા અને તેના પપ્પા દિવસની સારી વાતો માટે આભાર માને છે: તેમનું ભોજન, તેમનું ઘર, તેમના મિત્રો. આમા હજી પોતાના મિત્ર કોફી પર થોડી નારાજ છે. પણ હું તેને માફ કરું છું, તે કહે છે. પછી હળવું અને શાંત લાગતાં તે સૂઈ જાય છે.",
+      "ne": "आज सुत्ने बेला आमा र उसका बुबा दिनका असल कुराका लागि धन्यवाद दिन्छन्: उनीहरूको खाना, उनीहरूको घर, उनीहरूका साथी। आमा अझै आफ्नो साथी कोफीसँग अलिकति रिसाएकी छे। तर म उसलाई माफ गर्छु, ऊ भन्छे। त्यसपछि हलुका र शान्त महसुस गर्दै ऊ निदाउँछे।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "In the Sermon on the Mount, Jesus turned ideas upside down: the gentle, the sad and the peacemakers are blessed, and we should love even unkind people. Christians still try to live by these words today.",
+    "mr": "डोंगरावरच्या उपदेशात येशूने सगळ्या कल्पना उलट्या केल्या: सौम्य, दुःखी आणि शांती घडवणारे धन्य आहेत, आणि वाईट वागणाऱ्यांवरही आपण प्रेम करावं. ख्रिस्ती लोक आजही या शब्दांनुसार जगण्याचा प्रयत्न करतात.",
+    "gu": "પહાડ પરના ઉપદેશમાં ઈસુએ વિચારોને ઊલટા કરી દીધા: કોમળ, દુઃખી અને શાંતિ સ્થાપનારા ધન્ય છે, અને ખરાબ વર્તનારને પણ આપણે પ્રેમ કરવો જોઈએ. ખ્રિસ્તીઓ આજે પણ આ શબ્દો પ્રમાણે જીવવાનો પ્રયત્ન કરે છે.",
+    "ne": "डाँडामाथिको उपदेशमा येशूले विचारलाई उल्टो पारिदिनुभयो: कोमल, दुःखी र शान्ति ल्याउनेहरू धन्य हुन्, र नराम्रो व्यवहार गर्नेलाई पनि हामीले माया गर्नुपर्छ। ख्रीष्टियनहरू आज पनि यी वचनअनुसार बाँच्ने प्रयास गर्छन्।"
+   },
+   "wonder": {
+    "en": "Which of these teachings would be hardest for you, and which would you like to try this week?",
+    "mr": "यातली कोणती शिकवण पाळणं तुला सगळ्यात कठीण वाटेल, आणि या आठवड्यात तू कोणती करून पाहशील?",
+    "gu": "આમાંથી કયો ઉપદેશ પાળવો તને સૌથી અઘરો લાગે, અને આ અઠવાડિયે તું કયો અજમાવવા માગે છે?",
+    "ne": "यीमध्ये कुन शिक्षा पालना गर्न तिमीलाई सबैभन्दा गाह्रो हुन्छ, र यो हप्ता तिमी कुन प्रयास गर्न चाहन्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 12: The Friends Who Opened the Roof",
+    "mr": "अध्याय १२: छप्पर उघडणारे मित्र",
+    "gu": "અધ્યાય ૧૨: છાપરું ખોલનારા મિત્રો",
+    "ne": "अध्याय १२: छानो खोल्ने साथीहरू"
+   },
+   "pages": [
+    {
+     "img": "c12-p1.jpg",
+     "alt": "In Capernaum, a small stone house with a flat roof is so packed that crowds spill out of the doorway into the street, everyone straining to see Jesus teaching inside.",
+     "text": {
+      "en": "One day Jesus was teaching in a house in the town of Capernaum. So many people came that the house was packed full. People even stood outside the door, trying to hear.",
+      "mr": "एके दिवशी येशू कफर्णहूम गावातल्या एका घरात शिकवत होता. इतके लोक आले की घर खच्चून भरलं. ऐकण्याचा प्रयत्न करत लोक दाराबाहेरही उभे होते.",
+      "gu": "એક દિવસ ઈસુ કફરનાહૂમ નગરના એક ઘરમાં શીખવતા હતા. એટલા બધા લોકો આવ્યા કે ઘર ખીચોખીચ ભરાઈ ગયું. સાંભળવાના પ્રયત્નમાં લોકો દરવાજાની બહાર પણ ઊભા હતા.",
+      "ne": "एक दिन येशू कफर्नहुम सहरको एउटा घरमा सिकाउँदै हुनुहुन्थ्यो। यति धेरै मानिस आए कि घर खचाखच भरियो। सुन्ने कोसिसमा मानिसहरू ढोकाबाहिर पनि उभिएका थिए।"
+     }
+    },
+    {
+     "img": "c12-p2.jpg",
+     "alt": "Four loyal friends carry a young man with short curly hair lying on a woven mat; they reach the packed doorway but the crowd blocks the way.",
+     "text": {
+      "en": "Four friends had a friend who could not walk. We must take him to Jesus! they said. They carried him on his mat all the way to the house. But the crowd was so big that they couldn't even get near the door.",
+      "mr": "चार मित्रांचा एक मित्र होता जो चालू शकत नव्हता. आपण त्याला येशूकडे नेलंच पाहिजे! ते म्हणाले. ते त्याला त्याच्या चटईवरून उचलून संपूर्ण रस्ता त्या घरापर्यंत घेऊन आले. पण गर्दी इतकी मोठी होती की ते दारापर्यंतही पोहोचू शकले नाहीत.",
+      "gu": "ચાર મિત્રોનો એક મિત્ર હતો જે ચાલી શકતો નહોતો. આપણે તેને ઈસુ પાસે લઈ જવો જ જોઈએ! તેમણે કહ્યું. તેઓ તેને તેની સાદડી પર ઊંચકીને આખો રસ્તો એ ઘર સુધી લાવ્યા. પણ ભીડ એટલી મોટી હતી કે તેઓ દરવાજા પાસે પણ ન પહોંચી શક્યા.",
+      "ne": "चार साथीका एक जना साथी थिए जो हिँड्न सक्दैनथे। हामीले उनलाई येशूकहाँ लैजानैपर्छ! उनीहरूले भने। उनीहरूले उनलाई चटाईमा बोकेर पूरै बाटो त्यो घरसम्म ल्याए। तर भीड यति ठूलो थियो कि उनीहरू ढोकानजिक पनि पुग्न सकेनन्।"
+     }
+    },
+    {
+     "img": "c12-p3.jpg",
+     "alt": "The four friends carefully carry the young man on his mat up the narrow outside stone staircase to the flat roof, one pushing from below, one pulling from above.",
+     "text": {
+      "en": "The friends didn't give up. I have an idea! said one. The house had stairs on the outside going up to the flat roof. Carefully, step by step, they carried their friend up to the top.",
+      "mr": "मित्रांनी हार मानली नाही. मला एक कल्पना सुचली! एक जण म्हणाला. घराला बाहेरून सपाट छपरावर जाणारा जिना होता. काळजीपूर्वक, एकेक पायरी चढत, ते आपल्या मित्राला वर घेऊन गेले.",
+      "gu": "મિત્રોએ હાર ન માની. મને એક વિચાર આવ્યો! એકે કહ્યું. ઘરને બહારથી સપાટ છાપરા પર જતી સીડી હતી. ધ્યાનથી, એક એક પગથિયું ચડીને, તેઓ પોતાના મિત્રને ઉપર લઈ ગયા.",
+      "ne": "साथीहरूले हार मानेनन्। मसँग एउटा उपाय छ! एक जनाले भने। घरको बाहिरपट्टि समथर छानोसम्म जाने भर्याङ थियो। होसियारीसाथ, एक-एक खुड्किलो चढ्दै, उनीहरूले आफ्नो साथीलाई माथि पुर्याए।"
+     }
+    },
+    {
+     "img": "c12-p4.jpg",
+     "alt": "On the flat roof, the four friends kneel and pull away branches and dried clay to make a big hole, dust flying and light shining down into the crowded room below.",
+     "text": {
+      "en": "The roof was made of wooden beams, branches and dried clay. The friends began to dig and pull it apart. Dust and bits of straw fell down onto the people inside! Everyone looked up.",
+      "mr": "छप्पर लाकडी वासे, फांद्या आणि वाळलेल्या मातीचं बनलं होतं. मित्र खोदू लागले आणि ते उकलू लागले. आतल्या लोकांवर धूळ आणि गवताचे तुकडे पडू लागले! सगळ्यांनी वर पाहिलं.",
+      "gu": "છાપરું લાકડાના પાટડા, ડાળીઓ અને સૂકી માટીનું બનેલું હતું. મિત્રો ખોદવા લાગ્યા અને તેને ખોલવા લાગ્યા. અંદરના લોકો પર ધૂળ અને ઘાસના ટુકડા પડવા લાગ્યા! બધાએ ઉપર જોયું.",
+      "ne": "छानो काठका दलिन, हाँगा र सुकेको माटोले बनेको थियो। साथीहरूले खन्न र उप्काउन थाले। भित्रका मानिसमाथि धुलो र परालका टुक्रा खस्न थाले! सबैले माथि हेरे।"
+     }
+    },
+    {
+     "img": "c12-p5.jpg",
+     "alt": "Inside the crowded room, everyone looks up in surprise as the young man on his mat is slowly lowered on four ropes through the hole in the roof, and Jesus looks up and smiles.",
+     "text": {
+      "en": "Through the big hole, the friends slowly lowered their friend on his mat with ropes, right down in front of Jesus. The crowd gasped. Jesus looked up at the four faces peeping over the edge and smiled. He saw how much they believed.",
+      "mr": "त्या मोठ्या भोकातून मित्रांनी हळूहळू दोरांनी आपल्या मित्राला चटईसकट खाली उतरवलं, अगदी येशूच्या समोर. गर्दीने श्वास रोखला. काठावरून डोकावणाऱ्या चार चेहऱ्यांकडे येशूने वर पाहिलं आणि तो हसला. त्यांचा विश्वास किती मोठा आहे हे त्याने पाहिलं.",
+      "gu": "એ મોટા કાણામાંથી મિત્રોએ ધીમે ધીમે દોરડાં વડે પોતાના મિત્રને સાદડી સાથે નીચે ઉતાર્યો, બરાબર ઈસુની સામે. ભીડનો શ્વાસ અટકી ગયો. કિનારેથી ડોકિયું કરતા ચાર ચહેરાઓ તરફ ઈસુએ ઉપર જોયું અને હસ્યા. તેમનો વિશ્વાસ કેટલો મોટો છે તે તેમણે જોયું.",
+      "ne": "त्यो ठूलो प्वालबाट साथीहरूले बिस्तारै डोरीले आफ्नो साथीलाई चटाईसहित तल झारे, ठ्याक्कै येशूको अगाडि। भीडले सास रोक्यो। किनारबाट चियाइरहेका चार अनुहारतिर येशूले माथि हेर्नुभयो र मुस्कुराउनुभयो। उनीहरूको विश्वास कति ठूलो छ भनेर उहाँले देख्नुभयो।"
+     }
+    },
+    {
+     "img": "c12-p6.jpg",
+     "alt": "In the crowded room, Jesus kneels beside the young man on his mat and places a kind hand on his shoulder, speaking softly, as the man looks up with hopeful, teary eyes.",
+     "text": {
+      "en": "Jesus knelt beside the man and spoke gently. My friend, your sins are forgiven. Some people in the room grumbled. Who does he think he is? Only God can forgive sins! But Jesus knew what they were thinking.",
+      "mr": "येशू त्या माणसाशेजारी गुडघ्यांवर बसला आणि प्रेमाने बोलला. मित्रा, तुझ्या पापांची क्षमा झाली आहे. खोलीतले काही लोक कुरकुरले. हा स्वतःला कोण समजतो? फक्त देवच पापांची क्षमा करू शकतो! पण ते काय विचार करत आहेत हे येशूला माहीत होतं.",
+      "gu": "ઈસુ એ માણસની બાજુમાં ઘૂંટણિયે બેઠા અને પ્રેમથી બોલ્યા. મિત્ર, તારાં પાપ માફ થયાં છે. ઓરડામાં કેટલાક લોકો બબડ્યા. તે પોતાને સમજે છે શું? ફક્ત ભગવાન જ પાપ માફ કરી શકે! પણ તેઓ શું વિચારે છે તે ઈસુ જાણતા હતા.",
+      "ne": "येशू त्यो मानिसको छेउमा घुँडा टेकेर बस्नुभयो र कोमलसँग बोल्नुभयो। साथी, तिम्रा पाप क्षमा भए। कोठामा केही मानिस गनगन गरे। यिनले आफूलाई के ठानेका छन्? परमेश्वरले मात्र पाप क्षमा गर्न सक्नुहुन्छ! तर उनीहरू के सोच्दै छन् भनेर येशूलाई थाहा थियो।"
+     }
+    },
+    {
+     "img": "c12-p7.jpg",
+     "alt": "In the crowded room, the young man stands up from his mat for the first time, legs a little wobbly but strong, arms out and a huge amazed smile, as Jesus stands beside him.",
+     "text": {
+      "en": "So that you know I have power to forgive, Jesus said, I will show you. He turned to the man. Get up, pick up your mat and go home. And the man stood up! His legs were strong. He could hardly believe it.",
+      "mr": "मला क्षमा करण्याचा अधिकार आहे हे तुम्हाला कळावं म्हणून, येशू म्हणाला, मी तुम्हाला दाखवतो. तो त्या माणसाकडे वळला. ऊठ, तुझी चटई उचल आणि घरी जा. आणि तो माणूस उभा राहिला! त्याचे पाय मजबूत होते. त्याचा स्वतःवरच विश्वास बसेना.",
+      "gu": "મને માફ કરવાનો અધિકાર છે તે તમે જાણો એ માટે, ઈસુએ કહ્યું, હું તમને બતાવું છું. તેઓ એ માણસ તરફ ફર્યા. ઊઠ, તારી સાદડી ઉપાડ અને ઘરે જા. અને એ માણસ ઊભો થયો! તેના પગ મજબૂત હતા. તેને પોતાને જ વિશ્વાસ નહોતો આવતો.",
+      "ne": "मलाई क्षमा गर्ने अधिकार छ भनेर तिमीहरूले थाहा पाओ भनेर, येशूले भन्नुभयो, म देखाउँछु। उहाँ त्यो मानिसतिर फर्कनुभयो। उठ, आफ्नो चटाई उठाऊ र घर जाऊ। अनि त्यो मानिस उठेर उभियो! उसका खुट्टा बलिया थिए। उसलाई आफैँलाई पत्यार लागेन।"
+     }
+    },
+    {
+     "img": "c12-p8.jpg",
+     "alt": "The young man walks out through the doorway into the sunny street carrying his rolled-up mat, beaming, as the crowd parts to let him through, clapping in amazement.",
+     "text": {
+      "en": "The man rolled up his mat, tucked it under his arm, and walked out through the crowd. People moved aside to let him pass. We have never seen anything like this! they said, and they praised God.",
+      "mr": "त्या माणसाने आपली चटई गुंडाळली, काखेत धरली, आणि गर्दीतून चालत बाहेर गेला. त्याला जाऊ देण्यासाठी लोक बाजूला सरकले. आम्ही असं कधीच पाहिलं नव्हतं! ते म्हणाले, आणि त्यांनी देवाची स्तुती केली.",
+      "gu": "એ માણસે પોતાની સાદડી વાળી, બગલમાં દબાવી, અને ભીડમાંથી ચાલીને બહાર ગયો. તેને જવા દેવા લોકો બાજુએ ખસ્યા. અમે આવું ક્યારેય જોયું નથી! તેમણે કહ્યું, અને ભગવાનની સ્તુતિ કરી.",
+      "ne": "त्यो मानिसले आफ्नो चटाई बेर्यो, काखीमा च्याप्यो, र भीडबाट हिँडेर बाहिर निस्क्यो। उसलाई जान दिन मानिसहरू पन्छिए। हामीले यस्तो कहिल्यै देखेका थिएनौँ! उनीहरूले भने, र परमेश्वरको प्रशंसा गरे।"
+     }
+    },
+    {
+     "img": "c12-p9.jpg",
+     "alt": "In the street outside the house, the four friends throw their arms around the healed young man in a big joyful group hug, laughing and crying with happiness.",
+     "text": {
+      "en": "Outside, his four friends were waiting. They threw their arms around him, laughing and crying with joy. They had carried him, climbed a roof and dug a hole for him. Real friends never give up on each other.",
+      "mr": "बाहेर त्याचे चार मित्र वाट पाहत होते. त्यांनी आनंदाने हसत-रडत त्याला मिठी मारली. त्यांनी त्याला उचलून आणलं होतं, छपरावर चढले होते आणि त्याच्यासाठी भोक खणलं होतं. खरे मित्र एकमेकांची साथ कधीच सोडत नाहीत.",
+      "gu": "બહાર તેના ચાર મિત્રો રાહ જોતા હતા. તેમણે આનંદથી હસતાં-રડતાં તેને ભેટી લીધો. તેમણે તેને ઊંચકીને લાવ્યા હતા, છાપરે ચડ્યા હતા અને તેના માટે કાણું ખોદ્યું હતું. સાચા મિત્રો ક્યારેય એકબીજાનો સાથ છોડતા નથી.",
+      "ne": "बाहिर उसका चार साथी पर्खिरहेका थिए। उनीहरूले खुसीले हाँस्दै-रुँदै उसलाई अँगालो हाले। उनीहरूले उसलाई बोकेर ल्याएका थिए, छानोमा चढेका थिए र उसका लागि प्वाल खनेका थिए। साँचा साथीहरूले एकअर्कालाई कहिल्यै छोड्दैनन्।"
+     }
+    },
+    {
+     "img": "c12-p10.jpg",
+     "alt": "Today at school, a boy with a cast on his leg and crutches is helped by three friends: one carries his costume and crutches while two walk him up the ramp to the stage.",
+     "text": {
+      "en": "Today, Tom has a broken leg, and he can't climb the steps to the stage for the class play. He feels left out. But his friends have a plan! Ravi carries his costume, and Lucy and Ben help him up the ramp at the side. The show goes on, with Tom in it.",
+      "mr": "आज टॉमचा पाय मोडला आहे, आणि वर्गाच्या नाटकासाठी तो रंगमंचाच्या पायऱ्या चढू शकत नाही. त्याला एकटं पडल्यासारखं वाटतं. पण त्याच्या मित्रांकडे एक योजना आहे! रवी त्याचा पोशाख घेतो, आणि लूसी आणि बेन त्याला बाजूच्या उतारावरून वर नेतात. नाटक चालू राहतं, आणि त्यात टॉमही असतो.",
+      "gu": "આજે ટોમનો પગ ભાંગેલો છે, અને વર્ગના નાટક માટે તે મંચનાં પગથિયાં ચડી શકતો નથી. તેને એકલું પડી ગયા જેવું લાગે છે. પણ તેના મિત્રો પાસે એક યોજના છે! રવિ તેનો પોશાક લે છે, અને લ્યૂસી અને બેન તેને બાજુના ઢોળાવ પરથી ઉપર લઈ જાય છે. નાટક ચાલુ રહે છે, અને તેમાં ટોમ પણ છે.",
+      "ne": "आज टमको खुट्टा भाँचिएको छ, र कक्षाको नाटकका लागि ऊ मञ्चका खुड्किला चढ्न सक्दैन। उसलाई एक्लो परेजस्तो लाग्छ। तर उसका साथीहरूसँग एउटा योजना छ! रवि उसको पोसाक बोक्छ, र लुसी र बेनले उसलाई छेउको भिरालो बाटोबाट माथि लैजान्छन्। नाटक चलिरहन्छ, र टम पनि त्यसमा छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The four friends would not let anything stop them from helping their friend. Jesus saw their faith and their love. Sometimes being a good friend means finding a creative way to help.",
+    "mr": "आपल्या मित्राला मदत करण्यापासून चार मित्रांनी कशालाच अडवू दिलं नाही. येशूने त्यांचा विश्वास आणि त्यांचं प्रेम पाहिलं. कधी कधी चांगला मित्र असणं म्हणजे मदत करण्याचा एखादा कल्पक मार्ग शोधणं.",
+    "gu": "પોતાના મિત્રને મદદ કરતા ચાર મિત્રોને કશું રોકી શક્યું નહીં. ઈસુએ તેમનો વિશ્વાસ અને તેમનો પ્રેમ જોયો. ક્યારેક સારા મિત્ર હોવું એટલે મદદ કરવાનો કોઈ નવો રસ્તો શોધવો.",
+    "ne": "आफ्नो साथीलाई सघाउनबाट चार साथीलाई कुनै कुराले रोक्न सकेन। येशूले उनीहरूको विश्वास र माया देख्नुभयो। कहिलेकाहीँ असल साथी हुनु भनेको सघाउने कुनै सिर्जनात्मक उपाय खोज्नु हो।"
+   },
+   "wonder": {
+    "en": "Is there a friend who needs help getting somewhere or joining in? How could you help?",
+    "mr": "कुठे जाण्यासाठी किंवा सहभागी होण्यासाठी मदतीची गरज असलेला तुझा एखादा मित्र आहे का? तू कशी मदत करू शकतोस?",
+    "gu": "ક્યાંક પહોંચવા કે જોડાવા માટે મદદની જરૂર હોય એવો તારો કોઈ મિત્ર છે? તું કેવી રીતે મદદ કરી શકે?",
+    "ne": "कतै पुग्न वा सहभागी हुन सहयोग चाहिने कुनै साथी छ? तिमी कसरी सघाउन सक्छौ?"
+   }
   }
  ],
  "complete": false
