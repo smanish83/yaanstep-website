@@ -40,7 +40,8 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
-- **0.119.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 21 and 22 (the onion and the ready heart; Baba's jokes and the hidden chickpeas)
+- **0.119.1** (21 Dec 2026): The Life of Jesus is no longer in the library. Christmas, Good Friday and Easter stay in the calendar without a story button.
+- **0.119.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 21 and 22 (the onion and the ready heart; Baba's jokes and the chickpeas in the sleeve)
 - **0.118.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 19 and 20 (nine gifts of devotion; God lives in every creature)
 - **0.117.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 17 and 18 (two coins of faith and patience; the girl who sang while she worked)
 - **0.116.0** (21 Dec 2026): Diya festival calendar now covers every faith shelf (Eid al-Fitr 10 Mar, Naw-Ruz 21 Mar, Good Friday 26 Mar, Vaisakhi 14 Apr, Mahavir Jayanti 18 Apr, Ridvan 21 Apr, Eid al-Adha 17 May, Parsi New Year 15 Aug, Guru Nanak Jayanti 14 Nov, Hanukkah from the evening of 24 Dec, Christmas 25 Dec 2027), and festivals open the right chapter of their story. Dates checked on 21 Dec 2026 against the India central government 2027 holiday list (as listed on sarkarijobs.com), officeholidays.com, drikpanchang.com, bahai.ca and hebcal.com; Eid dates depend on the moon. Good values now link to 2 to 4 stories from different faiths. The note about later religions is updated.
