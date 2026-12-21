@@ -2449,6 +2449,250 @@
     "gu": "એકલું પડી ગયાનું અનુભવતી કોઈ વ્યક્તિને આવકાર્યાનો અનુભવ કરાવવામાં તું કેવી રીતે મદદ કરી શકે?",
     "ne": "छुटेको महसुस गर्ने कसैलाई स्वागत भएको अनुभूति दिलाउन तिमी कसरी सघाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 21: Zacchaeus",
+    "mr": "अध्याय २१: जक्कय",
+    "gu": "અધ્યાય ૨૧: જાખ્ખી",
+    "ne": "अध्याय २१: जक्कई"
+   },
+   "pages": [
+    {
+     "img": "c21-p1.jpg",
+     "alt": "At a table under an awning in Jericho, Zacchaeus in a teal robe counts coins while a farmer and a mother look unhappy as they pay.",
+     "text": {
+      "en": "In the town of Jericho lived a man named Zacchaeus. He collected taxes, and he was very rich. But he often took more money than he should, so the people of Jericho did not like him at all.",
+      "mr": "यरीहो गावात जक्कय नावाचा एक माणूस राहत होता. तो कर गोळा करत असे, आणि तो खूप श्रीमंत होता. पण तो अनेकदा घ्यायला हवेत त्यापेक्षा जास्त पैसे घेत असे, म्हणून यरीहोच्या लोकांना तो अजिबात आवडत नसे.",
+      "gu": "યરીખો નગરમાં જાખ્ખી નામનો એક માણસ રહેતો હતો. તે કર ઉઘરાવતો, અને તે ખૂબ ધનવાન હતો. પણ તે ઘણી વાર લેવા જોઈએ તેના કરતાં વધારે પૈસા લેતો, એટલે યરીખોના લોકોને તે જરાય ગમતો નહોતો.",
+      "ne": "यरीहो सहरमा जक्कई नाम गरेका एक जना मानिस बस्थे। उनी कर उठाउँथे, र उनी धेरै धनी थिए। तर उनी प्रायः लिनुपर्नेभन्दा बढी पैसा लिन्थे, त्यसैले यरीहोका मानिसहरूलाई उनी पटक्कै मन पर्दैनथे।"
+     }
+    },
+    {
+     "img": "c21-p2.jpg",
+     "alt": "A big crowd lines the street to see Jesus coming, and Zacchaeus stands on tiptoe behind tall people, trying to peek between their shoulders.",
+     "text": {
+      "en": "One day the news spread. Jesus is coming! Everyone rushed to the street to see him. Zacchaeus wanted to see Jesus too, but he was a short man, and the crowd was a wall of shoulders in front of him.",
+      "mr": "एके दिवशी बातमी पसरली. येशू येत आहे! सगळे त्याला पाहायला रस्त्यावर धावले. जक्कयलाही येशूला पाहायचं होतं, पण तो उंचीने लहान होता, आणि समोर गर्दीच्या खांद्यांची जणू भिंतच उभी होती.",
+      "gu": "એક દિવસ સમાચાર ફેલાયા. ઈસુ આવે છે! બધા તેમને જોવા રસ્તા પર દોડ્યા. જાખ્ખીને પણ ઈસુને જોવા હતા, પણ તે કદમાં નીચો હતો, અને સામે ભીડના ખભાની જાણે દીવાલ ઊભી હતી.",
+      "ne": "एक दिन खबर फैलियो। येशू आउँदै हुनुहुन्छ! सबैजना उहाँलाई हेर्न सडकमा दौडे। जक्कई पनि येशूलाई हेर्न चाहन्थे, तर उनी कदमा होचा थिए, र अगाडि भीडका काँधहरूको पर्खालै थियो।"
+     }
+    },
+    {
+     "img": "c21-p3.jpg",
+     "alt": "Zacchaeus runs ahead with his teal robe hitched up, smiling eagerly, toward a huge sycamore fig tree beside the road.",
+     "text": {
+      "en": "Zacchaeus had an idea! He hitched up his fine robe and ran ahead down the road to a big sycamore fig tree with low, wide branches.",
+      "mr": "जक्कयला एक कल्पना सुचली! त्याने आपला सुंदर झगा वर उचलला आणि रस्त्याने पुढे धावत खालच्या रुंद फांद्या असलेल्या एका मोठ्या उंबराच्या झाडाकडे गेला.",
+      "gu": "જાખ્ખીને એક વિચાર આવ્યો! તેણે પોતાનો સુંદર ઝભ્ભો ઊંચો કર્યો અને રસ્તે આગળ દોડીને નીચી, પહોળી ડાળીઓવાળા એક મોટા ગુલરના ઝાડ પાસે ગયો.",
+      "ne": "जक्कईलाई एउटा उपाय सुझ्यो! उनले आफ्नो राम्रो लबेदा माथि उचाले र बाटोमा अगाडि दौडेर होचा, फराकिला हाँगा भएको एउटा ठूलो डुमरीको रूखतिर गए।"
+     }
+    },
+    {
+     "img": "c21-p4.jpg",
+     "alt": "Zacchaeus sits snugly on a high branch, parting the leaves and peering down the road with a hopeful, happy face.",
+     "text": {
+      "en": "Up, up, up he climbed, until he was sitting on a high branch. He parted the leaves and peeked out. Now he could see the whole road! His heart was beating fast.",
+      "mr": "तो वर, वर, आणखी वर चढला, आणि एका उंच फांदीवर जाऊन बसला. त्याने पानं बाजूला करून डोकावून पाहिलं. आता त्याला पूर्ण रस्ता दिसत होता! त्याचं हृदय जोरात धडधडत होतं.",
+      "gu": "તે ઉપર, ઉપર, હજી ઉપર ચઢ્યો, અને એક ઊંચી ડાળી પર જઈને બેઠો. તેણે પાંદડાં ખસેડીને ડોકિયું કર્યું. હવે તેને આખો રસ્તો દેખાતો હતો! તેનું હૃદય જોરથી ધબકતું હતું.",
+      "ne": "उनी माथि, माथि, अझ माथि चढे, र एउटा अग्लो हाँगामा गएर बसे। उनले पातहरू पन्छाएर चियाए। अब उनले पूरै बाटो देख्न सक्थे! उनको मुटु जोडले धड्किरहेको थियो।"
+     }
+    },
+    {
+     "img": "c21-p5.jpg",
+     "alt": "Jesus stops under the tree and looks straight up at Zacchaeus with a warm smile, one hand raised, as the crowd stares in surprise.",
+     "text": {
+      "en": "When Jesus reached the tree, he stopped. He looked straight up into the branches and smiled. Zacchaeus! he called. Hurry and come down. I must stay at your house today!",
+      "mr": "येशू त्या झाडापाशी पोहोचला तेव्हा थांबला. त्याने सरळ वर फांद्यांकडे पाहिलं आणि तो हसला. जक्कय! त्याने हाक मारली. लवकर खाली ये. आज मला तुझ्या घरी राहायचं आहे!",
+      "gu": "ઈસુ એ ઝાડ પાસે પહોંચ્યા ત્યારે અટક્યા. તેમણે સીધું ઉપર ડાળીઓ તરફ જોયું અને હસ્યા. જાખ્ખી! તેમણે બૂમ પાડી. જલદી નીચે આવ. આજે મારે તારા ઘરે રહેવું છે!",
+      "ne": "येशू त्यो रूखनेर पुगेपछि रोकिनुभयो। उहाँले सिधै माथि हाँगातिर हेर्नुभयो र मुस्कुराउनुभयो। जक्कई! उहाँले बोलाउनुभयो। छिटो तल आऊ। आज म तिम्रो घरमा बस्नुपर्छ!"
+     }
+    },
+    {
+     "img": "c21-p6.jpg",
+     "alt": "Zacchaeus scrambles happily down the trunk of the tree, beaming with joy, his teal robe flapping and leaves fluttering down.",
+     "text": {
+      "en": "Zacchaeus could hardly believe his ears. Jesus knew his name, and he wanted to come to his house! He scrambled down the tree so fast that leaves went flying everywhere.",
+      "mr": "जक्कयचा आपल्या कानांवर विश्वासच बसेना. येशूला त्याचं नाव माहीत होतं, आणि त्याला त्याच्या घरी यायचं होतं! तो इतक्या वेगाने झाडावरून खाली उतरला की पानं सगळीकडे उडाली.",
+      "gu": "જાખ્ખીને પોતાના કાન પર વિશ્વાસ જ ન આવ્યો. ઈસુ તેનું નામ જાણતા હતા, અને તેમને તેના ઘરે આવવું હતું! તે એટલી ઝડપથી ઝાડ પરથી નીચે ઊતર્યો કે પાંદડાં બધે ઊડ્યાં.",
+      "ne": "जक्कईलाई आफ्नै कानमा पत्यार लागेन। येशूलाई उनको नाम थाहा थियो, र उहाँ उनको घरमा आउन चाहनुहुन्थ्यो! उनी यति छिटो रूखबाट ओर्लिए कि पातहरू जताततै उडे।"
+     }
+    },
+    {
+     "img": "c21-p7.jpg",
+     "alt": "Jesus walks beside a delighted Zacchaeus toward a fine house, while some townspeople fold their arms and mutter with disapproving frowns.",
+     "text": {
+      "en": "But some people in the crowd folded their arms and grumbled. Why is Jesus going to that man's house? He has cheated so many of us! Jesus heard them, but he kept walking happily beside Zacchaeus.",
+      "mr": "पण गर्दीतले काही लोक हाताची घडी घालून कुरकुरले. येशू त्या माणसाच्या घरी का जात आहे? त्याने आपल्यापैकी कितीतरी लोकांना फसवलं आहे! येशूने ते ऐकलं, पण तो जक्कयसोबत आनंदाने चालत राहिला.",
+      "gu": "પણ ભીડમાંના કેટલાક લોકો હાથ વાળીને બબડ્યા. ઈસુ એ માણસના ઘરે કેમ જાય છે? તેણે આપણામાંના કેટલાય લોકોને છેતર્યા છે! ઈસુએ એ સાંભળ્યું, પણ તેઓ જાખ્ખી સાથે આનંદથી ચાલતા રહ્યા.",
+      "ne": "तर भीडका केही मानिसहरूले हात बाँधेर गनगन गरे। येशू त्यो मानिसको घरमा किन जाँदै हुनुहुन्छ? उसले हामीमध्ये कति जनालाई ठगेको छ! येशूले त्यो सुन्नुभयो, तर उहाँ जक्कईसँग खुसीसाथ हिँडिरहनुभयो।"
+     }
+    },
+    {
+     "img": "c21-p8.jpg",
+     "alt": "At a long table of food in his house, Zacchaeus stands with a hand on his heart, holding out a money bag, as Jesus looks up with a gentle smile.",
+     "text": {
+      "en": "At dinner, Zacchaeus stood up. His heart had changed. Lord, he said, I will give half of everything I own to the poor. And if I have cheated anyone, I will pay them back four times as much!",
+      "mr": "जेवताना जक्कय उभा राहिला. त्याचं मन बदललं होतं. प्रभू, तो म्हणाला, माझ्याकडे जे काही आहे त्यातलं अर्धं मी गरिबांना देईन. आणि मी कोणाला फसवलं असेल, तर त्याला चौपट परत देईन!",
+      "gu": "જમતી વખતે જાખ્ખી ઊભો થયો. તેનું હૃદય બદલાઈ ગયું હતું. પ્રભુ, તેણે કહ્યું, મારી પાસે જે કંઈ છે તેમાંથી અડધું હું ગરીબોને આપીશ. અને જો મેં કોઈને છેતર્યા હોય, તો તેને ચાર ગણું પાછું આપીશ!",
+      "ne": "खाना खाँदा जक्कई उठे। उनको मन बदलिएको थियो। प्रभु, उनले भने, मसँग भएको सबैमध्ये आधा म गरिबलाई दिनेछु। अनि मैले कसैलाई ठगेको छु भने, उसलाई चार गुणा फिर्ता दिनेछु!"
+     }
+    },
+    {
+     "img": "c21-p9.jpg",
+     "alt": "On the sunny street, Zacchaeus happily hands out coins to the farmer, the mother and a poor old man, who look amazed and delighted.",
+     "text": {
+      "en": "Jesus smiled. Today, good things have come to this house! I came to find people who are lost. The next day, Zacchaeus gave money back to everyone he had cheated. The people of Jericho could not believe their eyes!",
+      "mr": "येशू हसला. आज या घरात चांगल्या गोष्टी आल्या आहेत! मी हरवलेल्या लोकांना शोधायला आलो आहे. दुसऱ्या दिवशी जक्कयने ज्यांना फसवलं होतं त्या सगळ्यांना पैसे परत केले. यरीहोच्या लोकांचा आपल्या डोळ्यांवर विश्वासच बसेना!",
+      "gu": "ઈસુ હસ્યા. આજે આ ઘરમાં સારી બાબતો આવી છે! હું ખોવાયેલા લોકોને શોધવા આવ્યો છું. બીજે દિવસે જાખ્ખીએ જેમને છેતર્યા હતા તે બધાને પૈસા પાછા આપ્યા. યરીખોના લોકોને પોતાની આંખો પર વિશ્વાસ જ ન આવ્યો!",
+      "ne": "येशू मुस्कुराउनुभयो। आज यो घरमा असल कुराहरू आएका छन्! म हराएकाहरूलाई खोज्न आएको हुँ। भोलिपल्ट जक्कईले ठगेका सबैलाई पैसा फिर्ता दिए। यरीहोका मानिसहरूलाई आफ्नै आँखामा पत्यार लागेन!"
+     }
+    },
+    {
+     "img": "c21-p10.jpg",
+     "alt": "Today in a back garden, a boy with curly ginger hair and freckles looks sorry as he hands a small red toy car back to a smiling boy in a yellow T-shirt.",
+     "text": {
+      "en": "Today, Theo took Arjun's little red car home without asking, and he has felt bad about it all week. He walks to Arjun's house and gives it back. I'm sorry, he says. Arjun smiles. Thanks for bringing it back. Want to play?",
+      "mr": "आज थिओने अर्जुनची छोटी लाल गाडी न विचारता घरी नेली होती, आणि आठवडाभर त्याला त्याबद्दल वाईट वाटत होतं. तो अर्जुनच्या घरी जाऊन ती परत देतो. मला माफ कर, तो म्हणतो. अर्जुन हसतो. परत आणल्याबद्दल धन्यवाद. खेळूया का?",
+      "gu": "આજે થિયો અર્જુનની નાની લાલ ગાડી પૂછ્યા વગર ઘરે લઈ ગયો હતો, અને આખું અઠવાડિયું તેને એ વાતનું ખરાબ લાગતું હતું. તે અર્જુનના ઘરે જઈને એ પાછી આપે છે. મને માફ કર, તે કહે છે. અર્જુન હસે છે. પાછી લાવવા બદલ આભાર. રમીશું?",
+      "ne": "आज थियोले अर्जुनको सानो रातो गाडी नसोधी घर लगेको थियो, र हप्ताभरि उसलाई त्यसबारे नराम्रो लागिरहेको थियो। ऊ अर्जुनको घर गएर त्यो फिर्ता दिन्छ। मलाई माफ गर, ऊ भन्छ। अर्जुन मुस्कुराउँछ। फिर्ता ल्याएकोमा धन्यवाद। खेलौँ?"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Everyone else saw a cheat, but Jesus saw someone who could change. Christians believe that God's love can change anyone's heart, and that saying sorry and putting things right is part of a new start.",
+    "mr": "बाकी सगळ्यांना एक फसवणारा माणूस दिसला, पण येशूला बदलू शकणारी व्यक्ती दिसली. ख्रिस्ती लोक मानतात की देवाचं प्रेम कोणाचंही मन बदलू शकतं, आणि माफी मागणं व झालेली चूक दुरुस्त करणं हा नव्या सुरुवातीचा भाग आहे.",
+    "gu": "બીજા બધાને એક છેતરનારો માણસ દેખાયો, પણ ઈસુને બદલાઈ શકે એવી વ્યક્તિ દેખાઈ. ખ્રિસ્તીઓ માને છે કે ભગવાનનો પ્રેમ કોઈનું પણ હૃદય બદલી શકે છે, અને માફી માગવી તથા ભૂલ સુધારવી એ નવી શરૂઆતનો ભાગ છે.",
+    "ne": "अरू सबैले एउटा ठग देखे, तर येशूले बदलिन सक्ने व्यक्ति देख्नुभयो। ख्रीष्टियनहरू मान्छन् कि परमेश्वरको प्रेमले जोसुकैको मन बदल्न सक्छ, र माफी माग्नु तथा गल्ती सच्याउनु नयाँ सुरुवातको भाग हो।"
+   },
+   "wonder": {
+    "en": "Have you ever had to put something right? How did you feel afterwards?",
+    "mr": "तुला कधी एखादी चूक दुरुस्त करावी लागली आहे का? नंतर तुला कसं वाटलं?",
+    "gu": "તારે ક્યારેય કોઈ ભૂલ સુધારવી પડી છે? પછી તને કેવું લાગ્યું?",
+    "ne": "तिमीले कहिल्यै कुनै गल्ती सच्याउनुपरेको छ? पछि तिमीलाई कस्तो लाग्यो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 22: Blind Bartimaeus",
+    "mr": "अध्याय २२: दृष्टिहीन बार्तीमय",
+    "gu": "અધ્યાય ૨૨: અંધ બાર્તિમાય",
+    "ne": "अध्याय २२: दृष्टिविहीन बार्तिमाई"
+   },
+   "pages": [
+    {
+     "img": "c22-p1.jpg",
+     "alt": "Beside a dusty road outside Jericho, a thin blind man with curly hair and a grey-streaked beard sits on a faded blue cloak with a wooden bowl, eyes gently closed, listening.",
+     "text": {
+      "en": "Outside the gate of Jericho, a man named Bartimaeus sat beside the road every day. He could not see. He sat on his old blue cloak with a wooden bowl, listening to the footsteps of people passing by and hoping for a little help.",
+      "mr": "यरीहोच्या वेशीबाहेर बार्तीमय नावाचा एक माणूस रोज रस्त्याकडेला बसत असे. त्याला दिसत नव्हतं. तो आपल्या जुन्या निळ्या अंगरख्यावर लाकडी वाटी घेऊन बसायचा, जाणाऱ्या-येणाऱ्या लोकांची पावलं ऐकत, थोड्या मदतीची आशा करत.",
+      "gu": "યરીખોના દરવાજા બહાર બાર્તિમાય નામનો એક માણસ રોજ રસ્તાની બાજુએ બેસતો. તે જોઈ શકતો નહોતો. તે પોતાના જૂના વાદળી ઝભ્ભા પર લાકડાની વાટકી લઈને બેસતો, પસાર થતા લોકોનાં પગલાં સાંભળતો અને થોડી મદદની આશા રાખતો.",
+      "ne": "यरीहोको ढोकाबाहिर बार्तिमाई नाम गरेका एक जना मानिस हरेक दिन बाटोको छेउमा बस्थे। उनी देख्न सक्दैनथे। उनी आफ्नो पुरानो नीलो लबेदामाथि काठको कचौरा लिएर बस्थे, बटुवाका पाइलाहरू सुन्दै र अलिकति मदतको आशा गर्दै।"
+     }
+    },
+    {
+     "img": "c22-p2.jpg",
+     "alt": "Bartimaeus turns toward the noise of a crowd coming in a cloud of dust and touches the arm of a kind woman with a water jar, asking what is happening.",
+     "text": {
+      "en": "One day he heard a great noise of many feet and many voices. What is happening? he asked a woman walking by. It is Jesus of Nazareth! she told him. He is coming this way!",
+      "mr": "एके दिवशी त्याला अनेक पावलांचा आणि अनेक आवाजांचा मोठा गोंगाट ऐकू आला. काय चाललं आहे? त्याने जवळून जाणाऱ्या एका स्त्रीला विचारलं. नासरेथचा येशू आहे! तिने त्याला सांगितलं. तो याच वाटेने येत आहे!",
+      "gu": "એક દિવસ તેને ઘણાં પગલાં અને ઘણા અવાજોનો મોટો ઘોંઘાટ સંભળાયો. શું થઈ રહ્યું છે? તેણે પાસેથી પસાર થતી એક સ્ત્રીને પૂછ્યું. નાઝરેથના ઈસુ છે! તેણે તેને કહ્યું. તેઓ આ જ રસ્તે આવે છે!",
+      "ne": "एक दिन उनले धेरै पाइला र धेरै आवाजको ठूलो हल्ला सुने। के भइरहेको छ? उनले छेउबाट जाँदै गरेकी एक महिलालाई सोधे। नासरतका येशू हुनुहुन्छ! उनले बताइन्। उहाँ यही बाटो आउँदै हुनुहुन्छ!"
+     }
+    },
+    {
+     "img": "c22-p3.jpg",
+     "alt": "Bartimaeus cups his hands around his mouth and calls out loudly, while two nearby men wave at him and press a finger to their lips to hush him.",
+     "text": {
+      "en": "Bartimaeus cupped his hands around his mouth and shouted as loudly as he could. Jesus! Please have mercy on me! Some people nearby frowned. Shh! Be quiet! they told him.",
+      "mr": "बार्तीमयने तोंडाभोवती हात धरले आणि शक्य तितक्या मोठ्याने हाक मारली. येशू! कृपया माझ्यावर दया करा! जवळच्या काही लोकांनी नाक मुरडलं. शूऽ! गप्प बस! ते त्याला म्हणाले.",
+      "gu": "બાર્તિમાયે મોં આસપાસ હાથ રાખ્યા અને બને તેટલી મોટેથી બૂમ પાડી. ઈસુ! કૃપા કરીને મારા પર દયા કરો! પાસેના કેટલાક લોકોએ મોં બગાડ્યું. શશ! ચૂપ રહે! તેમણે તેને કહ્યું.",
+      "ne": "बार्तिमाईले मुखवरिपरि हात राखे र सकेसम्म ठूलो स्वरले कराए। येशू! कृपया ममाथि दया गर्नुहोस्! छेउका केही मानिसहरूले निधार खुम्च्याए। स्स! चुप लाग! उनीहरूले भने।"
+     }
+    },
+    {
+     "img": "c22-p4.jpg",
+     "alt": "Jesus stops in the crowd and points kindly to the roadside, as Peter bends beside Bartimaeus with a friendly hand on his shoulder.",
+     "text": {
+      "en": "But Bartimaeus only shouted louder! Jesus, have mercy on me! And Jesus stopped. Call him here, he said. Peter hurried over and put a hand on his shoulder. Cheer up! Get up! He is calling you!",
+      "mr": "पण बार्तीमय अजूनच मोठ्याने ओरडला! येशू, माझ्यावर दया करा! आणि येशू थांबला. त्याला इकडे बोलवा, तो म्हणाला. पेत्र घाईने त्याच्याकडे गेला आणि त्याच्या खांद्यावर हात ठेवला. धीर धर! ऊठ! तो तुला बोलावत आहे!",
+      "gu": "પણ બાર્તિમાયે તો વધારે મોટેથી બૂમ પાડી! ઈસુ, મારા પર દયા કરો! અને ઈસુ અટક્યા. તેને અહીં બોલાવો, તેમણે કહ્યું. પીતર ઉતાવળે તેની પાસે ગયો અને તેના ખભા પર હાથ મૂક્યો. હિંમત રાખ! ઊઠ! તેઓ તને બોલાવે છે!",
+      "ne": "तर बार्तिमाई झन् ठूलो स्वरले कराए! येशू, ममाथि दया गर्नुहोस्! अनि येशू रोकिनुभयो। उनलाई यहाँ बोलाओ, उहाँले भन्नुभयो। पत्रुस हतारमा उनीकहाँ गए र उनको काँधमा हात राखे। हिम्मत गर! उठ! उहाँले तिमीलाई बोलाउँदै हुनुहुन्छ!"
+     }
+    },
+    {
+     "img": "c22-p5.jpg",
+     "alt": "Full of joy, Bartimaeus throws his faded blue cloak into the air and jumps up, eyes still gently closed, arms reaching forward.",
+     "text": {
+      "en": "Bartimaeus threw off his cloak, jumped to his feet and stepped forward. He did not even stop to pick up his bowl!",
+      "mr": "बार्तीमयने आपला अंगरखा फेकून दिला, उडी मारून उभा राहिला आणि पुढे झाला. तो आपली वाटी उचलायलाही थांबला नाही!",
+      "gu": "બાર્તિમાયે પોતાનો ઝભ્ભો ફેંકી દીધો, કૂદીને ઊભો થયો અને આગળ વધ્યો. તે પોતાની વાટકી ઉપાડવા પણ ન રોકાયો!",
+      "ne": "बार्तिमाईले आफ्नो लबेदा फ्याँकिदिए, उफ्रेर उठे र अगाडि बढे। उनी आफ्नो कचौरा टिप्न पनि रोकिएनन्!"
+     }
+    },
+    {
+     "img": "c22-p6.jpg",
+     "alt": "Andrew, with grey hair and beard, gently guides Bartimaeus by the hand through the parted crowd as people step aside and watch kindly.",
+     "text": {
+      "en": "Andrew took his hand and gently led him through the crowd. People stepped aside to let them pass. Bartimaeus walked eagerly, his other hand reaching forward towards the voice of Jesus.",
+      "mr": "अंद्रियाने त्याचा हात धरला आणि हळुवारपणे त्याला गर्दीतून नेलं. लोक बाजूला होऊन त्यांना वाट करून देऊ लागले. बार्तीमय उत्सुकतेने चालत होता, त्याचा दुसरा हात येशूच्या आवाजाच्या दिशेने पुढे केलेला होता.",
+      "gu": "આન્દ્રિયાએ તેનો હાથ પકડ્યો અને હળવેથી તેને ભીડમાંથી લઈ ગયો. લોકો બાજુએ ખસીને તેમને રસ્તો આપવા લાગ્યા. બાર્તિમાય આતુરતાથી ચાલતો હતો, તેનો બીજો હાથ ઈસુના અવાજ તરફ લંબાયેલો હતો.",
+      "ne": "अन्द्रियासले उनको हात समाते र बिस्तारै भीडबाट लगे। मानिसहरू छेउ लागेर बाटो दिए। बार्तिमाई उत्सुक हुँदै हिँडिरहेका थिए, उनको अर्को हात येशूको आवाजतिर बढाइएको थियो।"
+     }
+    },
+    {
+     "img": "c22-p7.jpg",
+     "alt": "Jesus stands face to face with Bartimaeus, holding his hands, as Bartimaeus lifts his face toward him with hope, eyes still gently closed.",
+     "text": {
+      "en": "Jesus took his hands. What do you want me to do for you? he asked gently. Teacher, said Bartimaeus, I want to see.",
+      "mr": "येशूने त्याचे हात हातात घेतले. मी तुझ्यासाठी काय करावं अशी तुझी इच्छा आहे? त्याने प्रेमाने विचारलं. गुरुजी, बार्तीमय म्हणाला, मला पाहता यावं.",
+      "gu": "ઈસુએ તેના હાથ પકડ્યા. હું તારા માટે શું કરું એવી તારી ઇચ્છા છે? તેમણે પ્રેમથી પૂછ્યું. ગુરુજી, બાર્તિમાયે કહ્યું, હું જોઈ શકું એવું કરો.",
+      "ne": "येशूले उनका हात समात्नुभयो। मैले तिम्रा लागि के गरिदिऊँ भन्ने चाहन्छौ? उहाँले कोमलसँग सोध्नुभयो। गुरुज्यू, बार्तिमाईले भने, म देख्न चाहन्छु।"
+     }
+    },
+    {
+     "img": "c22-p8.jpg",
+     "alt": "Bartimaeus opens his eyes for the first time, clear and sparkling with wonder, and stares at the bright sky, palm trees and crowd, his hands raised in joy.",
+     "text": {
+      "en": "Go, said Jesus. Your faith has made you well. At once Bartimaeus opened his eyes, and he could see! The blue sky, the green palm trees, the faces of the people, and the kind face of Jesus. Tears of joy rolled down his cheeks.",
+      "mr": "जा, येशू म्हणाला. तुझ्या विश्वासाने तू बरा झाला आहेस. लगेच बार्तीमयने डोळे उघडले, आणि त्याला दिसू लागलं! निळं आकाश, हिरवी ताडाची झाडं, लोकांचे चेहरे, आणि येशूचा प्रेमळ चेहरा. त्याच्या गालांवरून आनंदाश्रू ओघळू लागले.",
+      "gu": "જા, ઈસુએ કહ્યું. તારા વિશ્વાસે તને સાજો કર્યો છે. તરત જ બાર્તિમાયે આંખો ખોલી, અને તેને દેખાવા લાગ્યું! વાદળી આકાશ, લીલાં તાડનાં ઝાડ, લોકોના ચહેરા, અને ઈસુનો પ્રેમાળ ચહેરો. તેના ગાલ પરથી આનંદનાં આંસુ વહેવા લાગ્યાં.",
+      "ne": "जाऊ, येशूले भन्नुभयो। तिम्रो विश्वासले तिमीलाई निको पारेको छ। तुरुन्तै बार्तिमाईले आँखा खोले, र उनले देख्न थाले! नीलो आकाश, हरिया खजुरका रूख, मानिसहरूका अनुहार, र येशूको मायालु अनुहार। उनका गालाबाट खुसीका आँसु बग्न थाले।"
+     }
+    },
+    {
+     "img": "c22-p9.jpg",
+     "alt": "Bartimaeus, his eyes now open and shining, skips and dances along behind Jesus and the disciples, arms in the air, as the crowd claps and cheers.",
+     "text": {
+      "en": "Bartimaeus did not go back to his spot by the road. Instead he followed Jesus down the road, dancing and thanking God, and everyone who saw it cheered and praised God too.",
+      "mr": "बार्तीमय रस्त्याकडेच्या आपल्या जागी परत गेला नाही. उलट तो नाचत आणि देवाचे आभार मानत येशूच्या मागे रस्त्याने चालू लागला, आणि ज्यांनी हे पाहिलं त्या सगळ्यांनी आनंदाने जल्लोष करत देवाची स्तुती केली.",
+      "gu": "બાર્તિમાય રસ્તાની બાજુએ પોતાની જગ્યાએ પાછો ન ગયો. ઊલટું, તે નાચતો અને ભગવાનનો આભાર માનતો ઈસુની પાછળ રસ્તે ચાલવા લાગ્યો, અને જેમણે આ જોયું તે બધાએ પણ આનંદથી વધાવીને ભગવાનની સ્તુતિ કરી.",
+      "ne": "बार्तिमाई बाटोको छेउको आफ्नो ठाउँमा फर्किएनन्। बरु उनी नाच्दै र परमेश्वरलाई धन्यवाद दिँदै येशूको पछि लागे, र यो देख्ने सबैले खुसीले जयजयकार गर्दै परमेश्वरको प्रशंसा गरे।"
+     }
+    },
+    {
+     "img": "c22-p10.jpg",
+     "alt": "Today under an autumn tree, a girl in a red coat wears new round purple glasses and looks up in wonder at the bright leaves, her mum kneeling beside her smiling.",
+     "text": {
+      "en": "Today, Rosa gets her very first glasses. As she steps outside, she stops and stares. Mum, I can see every single leaf on the tree! Everything looks so bright and clear. It feels like seeing the world for the first time.",
+      "mr": "आज रोझाला तिचा पहिलावहिला चष्मा मिळतो. बाहेर पाऊल टाकताच ती थांबते आणि बघतच राहते. आई, मला झाडाचं प्रत्येक पान दिसतंय! सगळं किती लख्ख आणि स्पष्ट दिसतंय. जणू पहिल्यांदाच जग पाहत असल्यासारखं वाटतं.",
+      "gu": "આજે રોઝાને તેનાં પહેલવહેલાં ચશ્માં મળે છે. બહાર પગ મૂકતાં જ તે અટકે છે અને જોતી જ રહે છે. મમ્મી, મને ઝાડનું દરેક પાંદડું દેખાય છે! બધું કેટલું ચમકતું અને સ્પષ્ટ દેખાય છે. જાણે પહેલી વાર દુનિયા જોતી હોઉં એવું લાગે છે.",
+      "ne": "आज रोजाले आफ्नो पहिलो चस्मा पाउँछे। बाहिर निस्कनेबित्तिकै ऊ रोकिन्छे र हेरिरहन्छे। आमा, मैले रूखको हरेक पात देख्न सक्छु! सबै कुरा कति चम्किलो र स्पष्ट देखिन्छ। पहिलो पटक संसार देखेजस्तो लाग्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Others told Bartimaeus to be quiet, but he kept calling, and Jesus stopped for him. Christians believe that God always hears us when we call, and that no one is too small or unimportant for God to stop and listen.",
+    "mr": "इतरांनी बार्तीमयला गप्प बसायला सांगितलं, पण तो हाक मारत राहिला, आणि येशू त्याच्यासाठी थांबला. ख्रिस्ती लोक मानतात की आपण हाक मारतो तेव्हा देव नेहमी ऐकतो, आणि देवासाठी कोणीही इतकं लहान किंवा कमी महत्त्वाचं नसतं की तो थांबून ऐकणार नाही.",
+    "gu": "બીજાઓએ બાર્તિમાયને ચૂપ રહેવા કહ્યું, પણ તે બૂમ પાડતો રહ્યો, અને ઈસુ તેના માટે અટક્યા. ખ્રિસ્તીઓ માને છે કે આપણે બોલાવીએ ત્યારે ભગવાન હંમેશાં સાંભળે છે, અને કોઈ પણ એટલું નાનું કે ઓછું મહત્ત્વનું નથી કે ભગવાન તેના માટે અટકીને ન સાંભળે.",
+    "ne": "अरूले बार्तिमाईलाई चुप लाग्न भने, तर उनी बोलाइरहे, र येशू उनका लागि रोकिनुभयो। ख्रीष्टियनहरू मान्छन् कि हामीले पुकार्दा परमेश्वरले सधैँ सुन्नुहुन्छ, र कोही पनि यति सानो वा कम महत्त्वको छैन कि परमेश्वर उसका लागि रोकिएर नसुन्नुहोस्।"
+   },
+   "wonder": {
+    "en": "What is something beautiful you see every day that you might not notice?",
+    "mr": "रोज दिसणारी पण कदाचित तुझ्या लक्षात न येणारी अशी कोणती सुंदर गोष्ट आहे?",
+    "gu": "રોજ દેખાતી પણ કદાચ તારું ધ્યાન ન જતું હોય એવી કઈ સુંદર વસ્તુ છે?",
+    "ne": "हरेक दिन देखिने तर सायद तिमीले ध्यान नदिने कुन सुन्दर कुरा छ?"
+   }
   }
  ],
  "complete": false
