@@ -1229,6 +1229,250 @@
     "gu": "કુદરતમાં તેં જોયેલી સૌથી અદ્ભુત વસ્તુ કઈ છે?",
     "ne": "प्रकृतिमा तिमीले देखेको सबैभन्दा अद्भुत कुरा के हो?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 11: Everything in One",
+    "mr": "अध्याय ११: सगळं काही एकात",
+    "gu": "અધ્યાય ૧૧: બધું એકમાં",
+    "ne": "अध्याय ११: सबै कुरा एउटैमा"
+   },
+   "pages": [
+    {
+     "img": "c11-p1.jpg",
+     "alt": "In the golden chariot with white horses, Arjuna bows with joined palms to blue Krishna, who smiles kindly, under a calm morning sky.",
+     "text": {
+      "en": "Arjuna joined his palms. Dear friend, he said, you have told me that everything lives inside you. If I may, please show me. I want to see it with my own eyes.",
+      "mr": "अर्जुनाने हात जोडले. प्रिय मित्रा, तो म्हणाला, तू सांगितलंस की सगळं काही तुझ्यात आहे. जमलं तर मला दाखव. मला ते माझ्या डोळ्यांनी पाहायचं आहे.",
+      "gu": "અર્જુને હાથ જોડ્યા. વહાલા મિત્ર, તેણે કહ્યું, તેં કહ્યું કે બધું તારામાં રહે છે. શક્ય હોય તો મને બતાવ. મારે તે મારી આંખે જોવું છે.",
+      "ne": "अर्जुनले हात जोडे। प्रिय मित्र, उनले भने, तिमीले भन्यौ सबै कुरा तिमीभित्र छ। सकिन्छ भने मलाई देखाऊ। म यो आफ्नै आँखाले हेर्न चाहन्छु।"
+     }
+    },
+    {
+     "img": "c11-p2.jpg",
+     "alt": "Close view in the chariot: Krishna gently touches Arjuna's forehead with two fingers, and a soft golden glow spreads over Arjuna's closed eyes.",
+     "text": {
+      "en": "Your ordinary eyes cannot see something so big, Krishna said gently. So I will give you special sight. He touched Arjuna's forehead, and a soft golden light filled his eyes.",
+      "mr": "तुझे साधे डोळे इतकं मोठं पाहू शकत नाहीत, कृष्ण हळुवारपणे म्हणाला. म्हणून मी तुला दिव्य दृष्टी देतो. त्याने अर्जुनाच्या कपाळाला स्पर्श केला, आणि त्याच्या डोळ्यांत मऊ सोनेरी प्रकाश भरला.",
+      "gu": "તારી સામાન્ય આંખો આટલું મોટું જોઈ શકતી નથી, કૃષ્ણે નરમાશથી કહ્યું. તેથી હું તને દિવ્ય દૃષ્ટિ આપું છું. તેમણે અર્જુનના કપાળને સ્પર્શ કર્યો, અને તેની આંખોમાં નરમ સોનેરી પ્રકાશ ભરાયો.",
+      "ne": "तिम्रा साधारण आँखाले यति ठूलो कुरा देख्न सक्दैनन्, कृष्णले बिस्तारै भने। त्यसैले म तिमीलाई दिव्य दृष्टि दिन्छु। उनले अर्जुनको निधार छोए, र उनका आँखामा नरम सुनौलो उज्यालो भरियो।"
+     }
+    },
+    {
+     "img": "c11-p3.jpg",
+     "alt": "A vast, gentle glowing form with a peaceful blue face and a peacock feather fills the sky, its body full of galaxies, suns and twinkling stars, with a tiny chariot far below.",
+     "text": {
+      "en": "When Arjuna opened his eyes, he gasped. Krishna's form filled the whole sky. Inside it shone galaxies, suns and more stars than anyone could ever count.",
+      "mr": "अर्जुनाने डोळे उघडले आणि तो थक्क झाला. कृष्णाच्या रूपाने संपूर्ण आकाश भरलं होतं. त्यात आकाशगंगा, सूर्य आणि कोणीच मोजू शकणार नाही इतके तारे चमकत होते.",
+      "gu": "અર્જુને આંખો ખોલી અને તે દંગ રહી ગયો. કૃષ્ણના રૂપથી આખું આકાશ ભરાઈ ગયું હતું. તેમાં આકાશગંગાઓ, સૂર્યો અને કોઈ ગણી ન શકે એટલા તારા ચમકતા હતા.",
+      "ne": "अर्जुनले आँखा खोले र छक्क परे। कृष्णको रूपले पूरै आकाश भरिएको थियो। त्यसभित्र आकाशगंगा, सूर्य र कसैले गन्न नसक्ने जति ताराहरू चम्किरहेका थिए।"
+     }
+    },
+    {
+     "img": "c11-p4.jpg",
+     "alt": "Inside the same gentle glowing form, the whole earth appears like a living painting: snowy mountains, forests, winding rivers, oceans, waterfalls and tiny villages.",
+     "text": {
+      "en": "Arjuna looked closer. There were mountains with snowy tops, green forests, rivers winding to the sea, and tiny villages. The whole earth was there, inside his friend.",
+      "mr": "अर्जुनाने नीट पाहिलं. तिथे बर्फाच्छादित शिखरांचे पर्वत होते, हिरवी जंगलं, समुद्राकडे वळणं घेत जाणाऱ्या नद्या आणि छोटी गावं. संपूर्ण पृथ्वी तिथे होती, त्याच्या मित्रामध्ये.",
+      "gu": "અર્જુને ધ્યાનથી જોયું. ત્યાં બરફવાળા શિખરોના પર્વતો હતા, લીલાં જંગલો, દરિયા તરફ વળાંક લેતી નદીઓ અને નાનાં ગામો. આખી પૃથ્વી ત્યાં હતી, તેના મિત્રની અંદર.",
+      "ne": "अर्जुनले नजिकबाट हेरे। त्यहाँ हिउँले ढाकिएका चुचुरा भएका पहाड, हरिया जंगल, समुद्रतिर बग्ने घुम्ती नदी र साना गाउँहरू थिए। पूरै पृथ्वी त्यहाँ थियो, आफ्नै साथीभित्र।"
+     }
+    },
+    {
+     "img": "c11-p5.jpg",
+     "alt": "Inside the glowing form, elephants, tigers, deer, birds, fish, butterflies and people of every kind float peacefully together in golden light, all smiling.",
+     "text": {
+      "en": "And there were living beings everywhere: elephants and tigers, deer and birds, fish and butterflies, and people of every kind, young and old. All of them together, like one great family.",
+      "mr": "आणि सगळीकडे जीव होते: हत्ती आणि वाघ, हरणं आणि पक्षी, मासे आणि फुलपाखरं, आणि लहान-मोठी सगळ्या प्रकारची माणसं. सगळे एकत्र, एका मोठ्या कुटुंबासारखे.",
+      "gu": "અને બધે જીવો હતા: હાથી અને વાઘ, હરણ અને પક્ષીઓ, માછલીઓ અને પતંગિયાં, અને નાના-મોટા દરેક પ્રકારના લોકો. બધા સાથે, એક મોટા કુટુંબની જેમ.",
+      "ne": "अनि जताततै जीवहरू थिए: हात्ती र बाघ, मृग र चराचुरुङ्गी, माछा र पुतली, अनि सानादेखि ठूला सबै किसिमका मानिसहरू। सबै सँगै, एउटा ठूलो परिवारजस्तै।"
+     }
+    },
+    {
+     "img": "c11-p6.jpg",
+     "alt": "At the foot of the vast starry form, wise sages with white beards and heavenly beings in golden crowns stand on soft clouds with joined palms, bowing with wonder.",
+     "text": {
+      "en": "Wise sages and heavenly beings stood before the great form with joined palms, singing its praise. Even they were filled with wonder.",
+      "mr": "ज्ञानी ऋषी आणि देव त्या महान रूपासमोर हात जोडून उभे होते, त्याची स्तुती गात होते. तेसुद्धा आश्चर्याने भरून गेले होते.",
+      "gu": "જ્ઞાની ઋષિઓ અને દેવો એ મહાન રૂપ સામે હાથ જોડીને ઊભા હતા, તેની સ્તુતિ ગાતા હતા. તેઓ પણ આશ્ચર્યથી ભરાઈ ગયા હતા.",
+      "ne": "ज्ञानी ऋषिहरू र देवताहरू त्यो महान रूपअगाडि हात जोडेर उभिएका थिए, यसको स्तुति गाउँदै। उनीहरू पनि आश्चर्यले भरिएका थिए।"
+     }
+    },
+    {
+     "img": "c11-p7.jpg",
+     "alt": "Arjuna in the golden chariot gazes upward with huge, amazed eyes and joined palms, his hair lifting a little in a shimmering breeze, starry light on his face.",
+     "text": {
+      "en": "Arjuna trembled with wonder. It was beautiful, but it was so very big! His heart beat fast. How could anyone take in the whole universe at once?",
+      "mr": "अर्जुन आश्चर्याने थरथरला. ते सुंदर होतं, पण खूपच मोठं! त्याचं हृदय जोरात धडधडू लागलं. संपूर्ण विश्व एकाच वेळी कोणी कसं पाहू शकेल?",
+      "gu": "અર્જુન આશ્ચર્યથી ધ્રૂજી ઊઠ્યો. તે સુંદર હતું, પણ ખૂબ જ મોટું! તેનું હૃદય જોરથી ધબકવા લાગ્યું. આખું બ્રહ્માંડ એકસાથે કોઈ કેવી રીતે જોઈ શકે?",
+      "ne": "अर्जुन आश्चर्यले काँपे। यो सुन्दर थियो, तर धेरै नै ठूलो! उनको मुटु छिटो धड्कियो। पूरै ब्रह्माण्ड एकै पटक कसैले कसरी हेर्न सक्छ?"
+     }
+    },
+    {
+     "img": "c11-p8.jpg",
+     "alt": "From behind, Arjuna kneels at the front of the golden chariot with arms reaching up toward a soft starry glow in the sky, above green fields and a calm river.",
+     "text": {
+      "en": "Arjuna reached up with open arms. Thank you for showing me, he said softly. Now please, come back as my gentle friend, the one I know and love.",
+      "mr": "अर्जुनाने हात वर पसरले. मला दाखवल्याबद्दल धन्यवाद, तो हळूच म्हणाला. आता कृपा करून पुन्हा माझा प्रेमळ मित्र होऊन ये, ज्याला मी ओळखतो आणि ज्याच्यावर प्रेम करतो.",
+      "gu": "અર્જુને હાથ ઉપર ફેલાવ્યા. મને બતાવવા માટે આભાર, તેણે ધીમેથી કહ્યું. હવે કૃપા કરીને ફરી મારા પ્રેમાળ મિત્ર બનીને આવો, જેને હું ઓળખું છું અને પ્રેમ કરું છું.",
+      "ne": "अर्जुनले हात माथि फैलाए। मलाई देखाएकोमा धन्यवाद, उनले बिस्तारै भने। अब कृपया फेरि मेरो कोमल साथी बनेर आऊ, जसलाई म चिन्छु र माया गर्छु।"
+     }
+    },
+    {
+     "img": "c11-p9.jpg",
+     "alt": "Under an ordinary sunny sky, Krishna in his familiar kind form rests a hand on Arjuna's shoulder in the golden chariot, and both smile with relief and joy.",
+     "text": {
+      "en": "And just like that, the sky was ordinary and sunny again. There sat Krishna, smiling, his hand on Arjuna's shoulder. The one who holds the whole universe was still his kind, close friend.",
+      "mr": "आणि क्षणात आकाश पुन्हा साधं आणि उन्हाचं झालं. तिथे कृष्ण हसत बसला होता, त्याचा हात अर्जुनाच्या खांद्यावर होता. संपूर्ण विश्व धारण करणारा अजूनही त्याचा प्रेमळ, जवळचा मित्र होता.",
+      "gu": "અને પળવારમાં આકાશ ફરી સામાન્ય અને તડકાવાળું થઈ ગયું. ત્યાં કૃષ્ણ હસતા બેઠા હતા, તેમનો હાથ અર્જુનના ખભા પર હતો. આખું બ્રહ્માંડ ધારણ કરનાર હજુ પણ તેનો પ્રેમાળ, નજીકનો મિત્ર હતો.",
+      "ne": "अनि एकैछिनमा आकाश फेरि साधारण र घमाइलो भयो। त्यहाँ कृष्ण मुस्कुराउँदै बसेका थिए, उनको हात अर्जुनको काँधमा थियो। पूरै ब्रह्माण्ड धारण गर्ने उनी अझै पनि अर्जुनका कोमल, नजिकका साथी थिए।"
+     }
+    },
+    {
+     "img": "c11-p10.jpg",
+     "alt": "Today on a rooftop at night, a father and two children lie on a mat under a sky full of stars and the Milky Way; one child points up and the other looks through a small telescope.",
+     "text": {
+      "en": "Today, on a rooftop at night, Aarav and his sister lie under the stars with their father. Every star is a sun, Papa says. Aarav feels very small and very lucky, all at once.",
+      "mr": "आज रात्री गच्चीवर आरव आणि त्याची बहीण बाबांसोबत ताऱ्यांखाली झोपले आहेत. प्रत्येक तारा एक सूर्य आहे, बाबा सांगतात. आरवला एकाच वेळी खूप लहान आणि खूप भाग्यवान वाटतं.",
+      "gu": "આજે રાત્રે અગાસી પર આરવ અને તેની બહેન પપ્પા સાથે તારાઓ નીચે સૂતાં છે. દરેક તારો એક સૂર્ય છે, પપ્પા કહે છે. આરવને એકસાથે ખૂબ નાનો અને ખૂબ નસીબદાર લાગે છે.",
+      "ne": "आज राति छतमा आरव र उनकी बहिनी बुबासँग ताराहरूमुनि पल्टिएका छन्। हरेक तारा एउटा सूर्य हो, बुबा भन्नुहुन्छ। आरवलाई एकै पटक धेरै सानो र धेरै भाग्यमानी महसुस हुन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The whole universe is so big and full of wonder, yet the same love that holds it all is as close as a friend.",
+    "mr": "संपूर्ण विश्व खूप मोठं आणि आश्चर्याने भरलेलं आहे, तरी ते सगळं धारण करणारं प्रेम एखाद्या मित्राइतकं जवळ आहे.",
+    "gu": "આખું બ્રહ્માંડ ખૂબ મોટું અને આશ્ચર્યથી ભરેલું છે, છતાં તે બધું ધારણ કરનાર પ્રેમ એક મિત્ર જેટલો નજીક છે.",
+    "ne": "पूरै ब्रह्माण्ड धेरै ठूलो र आश्चर्यले भरिएको छ, तैपनि त्यो सबै धारण गर्ने माया एउटा साथीजत्तिकै नजिक छ।"
+   },
+   "wonder": {
+    "en": "When you look at the night sky, how do you feel?",
+    "mr": "रात्रीचं आकाश पाहताना तुला कसं वाटतं?",
+    "gu": "રાત્રિનું આકાશ જોતાં તને કેવું લાગે છે?",
+    "ne": "राति आकाश हेर्दा तिमीलाई कस्तो लाग्छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 12: The Way of Love",
+    "mr": "अध्याय १२: प्रेमाचा मार्ग",
+    "gu": "અધ્યાય ૧૨: પ્રેમનો માર્ગ",
+    "ne": "अध्याय १२: मायाको बाटो"
+   },
+   "pages": [
+    {
+     "img": "c12-p1.jpg",
+     "alt": "In the golden chariot with white horses, Arjuna points to the wide sky and then toward Krishna with a thoughtful face, and Krishna listens with a loving smile.",
+     "text": {
+      "en": "Arjuna had one more question. Some people pray to God as a light with no shape, he said. Others love God as a dear one, like you. Which way is best?",
+      "mr": "अर्जुनाचा अजून एक प्रश्न होता. काही लोक देवाला आकार नसलेला प्रकाश मानून प्रार्थना करतात, तो म्हणाला. इतर देवावर तुझ्यासारख्या प्रिय व्यक्तीसारखं प्रेम करतात. कोणता मार्ग सर्वात चांगला?",
+      "gu": "અર્જુનનો એક વધુ પ્રશ્ન હતો. કેટલાક લોકો ભગવાનને આકાર વિનાના પ્રકાશ તરીકે પ્રાર્થે છે, તેણે કહ્યું. બીજા ભગવાનને તમારા જેવા વહાલા સ્વજનની જેમ પ્રેમ કરે છે. કયો માર્ગ શ્રેષ્ઠ છે?",
+      "ne": "अर्जुनसँग अर्को एउटा प्रश्न थियो। कोही मानिसहरू भगवानलाई आकार नभएको उज्यालो मानेर प्रार्थना गर्छन्, उनले भने। अरूले भगवानलाई तिमीजस्तै प्रियजन मानेर माया गर्छन्। कुन बाटो सबैभन्दा राम्रो हो?"
+     }
+    },
+    {
+     "img": "c12-p2.jpg",
+     "alt": "In a sunny courtyard with a tulsi plant, a little boy runs into his mother's arms and they hug, both laughing with joy.",
+     "text": {
+      "en": "Both ways reach me, Krishna said. But for most people, love is the easiest way. Think how a child runs to a mother. The child does not need big words. Love simply knows the way.",
+      "mr": "दोन्ही मार्ग माझ्यापर्यंत पोहोचतात, कृष्ण म्हणाला. पण बहुतेक लोकांसाठी प्रेम हा सर्वात सोपा मार्ग आहे. मूल आईकडे कसं धावत जातं ते बघ. त्याला मोठ्या शब्दांची गरज नसते. प्रेमाला आपोआप वाट सापडते.",
+      "gu": "બંને માર્ગ મારા સુધી પહોંચે છે, કૃષ્ણે કહ્યું. પણ મોટા ભાગના લોકો માટે પ્રેમ સૌથી સરળ માર્ગ છે. બાળક માતા પાસે કેવું દોડી જાય છે તે જો. તેને મોટા શબ્દોની જરૂર નથી. પ્રેમને આપોઆપ રસ્તો મળી જાય છે.",
+      "ne": "दुवै बाटो मसम्म पुग्छन्, कृष्णले भने। तर धेरैजसो मानिसका लागि माया नै सबैभन्दा सजिलो बाटो हो। बच्चा आमातिर कसरी दौडिन्छ, हेर त। उसलाई ठूला शब्द चाहिँदैन। मायाले आफैँ बाटो चिन्छ।"
+     }
+    },
+    {
+     "img": "c12-p3.jpg",
+     "alt": "A wide stone staircase winds up a green hill toward golden light; on different steps children sit with prayer beads, carry a water pot together and share an apple, and one waves at the top.",
+     "text": {
+      "en": "If you cannot think of me all the time, start small, Krishna said. Practise a little each day. If that is hard, do your work as a gift for me. And if even that is hard, simply do your best and let go of the result.",
+      "mr": "तू मला सतत आठवू शकत नसशील तर छोट्या पावलाने सुरुवात कर, कृष्ण म्हणाला. रोज थोडा सराव कर. ते कठीण वाटलं तर तुझं काम मला भेट म्हणून कर. आणि तेही कठीण वाटलं तर फक्त तुझं सर्वोत्तम कर आणि फळाची चिंता सोडून दे.",
+      "gu": "તું મને સતત યાદ ન કરી શકે તો નાના પગલાથી શરૂઆત કર, કૃષ્ણે કહ્યું. રોજ થોડો અભ્યાસ કર. તે અઘરું લાગે તો તારું કામ મને ભેટ તરીકે કર. અને તે પણ અઘરું લાગે તો ફક્ત તારું શ્રેષ્ઠ કર અને ફળની ચિંતા છોડી દે.",
+      "ne": "तिमीले मलाई सधैँ सम्झन सकेनौ भने सानो पाइलाबाट सुरु गर, कृष्णले भने। हरेक दिन अलिअलि अभ्यास गर। त्यो गाह्रो भए आफ्नो काम मलाई उपहार मानेर गर। अनि त्यो पनि गाह्रो भए आफ्नो सक्दो राम्रो गर र फलको चिन्ता छोडिदेऊ।"
+     }
+    },
+    {
+     "img": "c12-p4.jpg",
+     "alt": "On a school playground, two boys shake hands and smile at each other after an argument, a ball at their feet, while friends of many kinds watch happily.",
+     "text": {
+      "en": "Then Krishna told Arjuna about the people he loves most dearly. They hate no one, he said. They are friendly and kind to every being, even to those who have been unkind to them.",
+      "mr": "मग कृष्णाने अर्जुनाला त्याला सर्वात प्रिय असलेल्या लोकांबद्दल सांगितलं. ते कोणाचाही द्वेष करत नाहीत, तो म्हणाला. ते प्रत्येक जीवाशी मैत्रीने आणि दयेने वागतात, त्यांच्याशी वाईट वागलेल्यांशीसुद्धा.",
+      "gu": "પછી કૃષ્ણે અર્જુનને તેમને સૌથી વહાલા લોકો વિશે કહ્યું. તેઓ કોઈને ધિક્કારતા નથી, તેમણે કહ્યું. તેઓ દરેક જીવ સાથે મિત્રતા અને દયાથી વર્તે છે, તેમની સાથે ખરાબ વર્તનાર સાથે પણ.",
+      "ne": "त्यसपछि कृष्णले अर्जुनलाई आफूलाई सबैभन्दा प्यारा मानिसहरूबारे भने। उनीहरू कसैलाई घृणा गर्दैनन्, उनले भने। उनीहरू हरेक प्राणीसँग मित्रता र दयाले व्यवहार गर्छन्, आफूसँग नराम्रो गर्नेहरूसँग पनि।"
+     }
+    },
+    {
+     "img": "c12-p5.jpg",
+     "alt": "On a village lane, a kind girl sets down a bowl of water for a thirsty stray dog and her puppy, while a little bird waits on the wall.",
+     "text": {
+      "en": "They are kind to animals too, Krishna said. They notice who is thirsty, who is tired, who is left out. Their kindness does not ask, what will I get for this?",
+      "mr": "ते प्राण्यांवरही दया करतात, कृष्ण म्हणाला. कोण तहानलेलं आहे, कोण थकलेलं आहे, कोण एकटं पडलं आहे, हे त्यांच्या लक्षात येतं. त्यांची दया विचारत नाही, मला यातून काय मिळेल?",
+      "gu": "તેઓ પ્રાણીઓ પર પણ દયા રાખે છે, કૃષ્ણે કહ્યું. કોણ તરસ્યું છે, કોણ થાકેલું છે, કોણ એકલું પડી ગયું છે, તે તેમના ધ્યાનમાં આવે છે. તેમની દયા પૂછતી નથી, મને આમાંથી શું મળશે?",
+      "ne": "उनीहरू जनावरप्रति पनि दयालु हुन्छन्, कृष्णले भने। को तिर्खाएको छ, को थाकेको छ, को एक्लो परेको छ, उनीहरू याद गर्छन्। उनीहरूको दयाले सोध्दैन, मलाई यसबाट के पाइन्छ?"
+     }
+    },
+    {
+     "img": "c12-p6.jpg",
+     "alt": "In a living room, a little brother holds out a broken toy car with a sorry face, and his older sister smiles and hugs him, forgiving him.",
+     "text": {
+      "en": "They are patient and forgiving, Krishna said. When someone makes a mistake, they do not hold on to anger. They give a hug and let it go.",
+      "mr": "ते सहनशील आणि क्षमाशील असतात, कृष्ण म्हणाला. कोणाकडून चूक झाली तर ते राग धरून ठेवत नाहीत. ते मिठी मारतात आणि विसरून जातात.",
+      "gu": "તેઓ ધીરજવાળા અને ક્ષમાશીલ હોય છે, કૃષ્ણે કહ્યું. કોઈથી ભૂલ થાય તો તેઓ ગુસ્સો પકડી રાખતા નથી. તેઓ ભેટી પડે છે અને ભૂલી જાય છે.",
+      "ne": "उनीहरू धैर्यवान र क्षमाशील हुन्छन्, कृष्णले भने। कसैले गल्ती गर्दा उनीहरू रिस पालेर राख्दैनन्। उनीहरू अँगालो हाल्छन् र बिर्सिदिन्छन्।"
+     }
+    },
+    {
+     "img": "c12-p7.jpg",
+     "alt": "A boy sits happily on a mat on a village porch with a simple plate of rice, dal and chapati and a homemade stick-and-wheel toy, smiling with contentment.",
+     "text": {
+      "en": "They are content, Krishna said. They are happy with what they have, and they say thank you for it. A simple meal and a simple toy can fill their hearts with joy.",
+      "mr": "ते समाधानी असतात, कृष्ण म्हणाला. जे आहे त्यात ते आनंदी असतात आणि त्याबद्दल धन्यवाद म्हणतात. साधं जेवण आणि साधं खेळणंसुद्धा त्यांचं मन आनंदाने भरून टाकतं.",
+      "gu": "તેઓ સંતોષી હોય છે, કૃષ્ણે કહ્યું. જે છે તેમાં તેઓ ખુશ રહે છે અને તે માટે આભાર માને છે. સાદું ભોજન અને સાદું રમકડું પણ તેમનું મન આનંદથી ભરી દે છે.",
+      "ne": "उनीहरू सन्तुष्ट हुन्छन्, कृष्णले भने। जे छ त्यसैमा खुसी हुन्छन् र त्यसका लागि धन्यवाद भन्छन्। साधारण खाना र साधारण खेलौनाले पनि उनीहरूको मन आनन्दले भरिन्छ।"
+     }
+    },
+    {
+     "img": "c12-p8.jpg",
+     "alt": "In a classroom, a girl calmly receives a small medal from one teacher, and nearby the same girl listens calmly as another teacher points out her messy notebook.",
+     "text": {
+      "en": "And they stay the same in praise or blame, Krishna said. When they win a medal, they do not boast. When someone points out a mistake, they do not sulk. They just listen, smile and keep going.",
+      "mr": "आणि स्तुती असो वा टीका, ते सारखेच राहतात, कृष्ण म्हणाला. पदक मिळालं तरी ते बढाई मारत नाहीत. कोणी चूक दाखवली तरी ते रुसत नाहीत. ते फक्त ऐकतात, हसतात आणि पुढे जात राहतात.",
+      "gu": "અને વખાણ હોય કે ટીકા, તેઓ એકસરખા રહે છે, કૃષ્ણે કહ્યું. ચંદ્રક મળે ત્યારે તેઓ બડાઈ મારતા નથી. કોઈ ભૂલ બતાવે ત્યારે તેઓ રિસાતા નથી. તેઓ ફક્ત સાંભળે છે, હસે છે અને આગળ વધતા રહે છે.",
+      "ne": "अनि प्रशंसा होस् वा आलोचना, उनीहरू उस्तै रहन्छन्, कृष्णले भने। पदक पाउँदा उनीहरू घमण्ड गर्दैनन्। कसैले गल्ती देखाउँदा उनीहरू रिसाउँदैनन्। उनीहरू सुन्छन्, मुस्कुराउँछन् र अघि बढिरहन्छन्।"
+     }
+    },
+    {
+     "img": "c12-p9.jpg",
+     "alt": "Krishna warmly embraces Arjuna in the golden chariot, both smiling with eyes closed, as flower petals drift around them in golden light.",
+     "text": {
+      "en": "People like this are very dear to me, Krishna said, and he hugged Arjuna close. Anyone can walk this path, Arjuna. You do not need to be rich or clever. You only need a loving heart.",
+      "mr": "अशी माणसं मला खूप प्रिय आहेत, कृष्ण म्हणाला, आणि त्याने अर्जुनाला जवळ घेऊन मिठी मारली. हा मार्ग कोणीही चालू शकतो, अर्जुना. त्यासाठी श्रीमंत किंवा हुशार असण्याची गरज नाही. फक्त प्रेमळ मन हवं.",
+      "gu": "આવા લોકો મને ખૂબ વહાલા છે, કૃષ્ણે કહ્યું, અને તેમણે અર્જુનને નજીક લઈને ભેટી પડ્યા. આ માર્ગે કોઈ પણ ચાલી શકે છે, અર્જુન. તે માટે ધનવાન કે હોશિયાર હોવાની જરૂર નથી. ફક્ત પ્રેમાળ હૃદય જોઈએ.",
+      "ne": "यस्ता मानिसहरू मलाई धेरै प्यारा छन्, कृष्णले भने, र उनले अर्जुनलाई नजिक तानेर अँगालो हाले। यो बाटोमा जोसुकै हिँड्न सक्छ, अर्जुन। यसका लागि धनी वा चलाख हुनु पर्दैन। मायालु मन मात्र चाहिन्छ।"
+     }
+    },
+    {
+     "img": "c12-p10.jpg",
+     "alt": "Today in a family living room, a boy helps his little sister tie her shoes, a grandmother waters a plant and a cat sleeps on the sofa.",
+     "text": {
+      "en": "Today, Aarav kneels to tie his little sister's shoes, even though he is in a hurry. Dadi smiles as she waters the plant. Small, kind moments like this are the way of love.",
+      "mr": "आज आरव घाईत असूनही आपल्या धाकट्या बहिणीच्या बुटांच्या नाड्या बांधायला खाली बसतो. आजी झाडाला पाणी घालताना हसते. असे छोटे, प्रेमळ क्षण म्हणजेच प्रेमाचा मार्ग.",
+      "gu": "આજે આરવ ઉતાવળમાં હોવા છતાં પોતાની નાની બહેનના બૂટની દોરી બાંધવા નીચે બેસે છે. દાદી છોડને પાણી પાતાં હસે છે. આવી નાની, પ્રેમાળ પળો એ જ પ્રેમનો માર્ગ છે.",
+      "ne": "आज आरव हतारमा भए पनि आफ्नी सानी बहिनीको जुत्ताको तुना बाँध्न घुँडा टेक्छन्। हजुरआमा बिरुवामा पानी हाल्दै मुस्कुराउनुहुन्छ। यस्ता साना, मायालु क्षणहरू नै मायाको बाटो हुन्।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Love is the easiest path. Being kind, patient, forgiving and content, and staying calm in praise or blame, makes us dear to God.",
+    "mr": "प्रेम हा सर्वात सोपा मार्ग आहे. दयाळू, सहनशील, क्षमाशील आणि समाधानी राहणं, आणि स्तुती किंवा टीकेत शांत राहणं, यामुळे आपण देवाला प्रिय होतो.",
+    "gu": "પ્રેમ સૌથી સરળ માર્ગ છે. દયાળુ, ધીરજવાળા, ક્ષમાશીલ અને સંતોષી રહેવું, અને વખાણ કે ટીકામાં શાંત રહેવું, તેનાથી આપણે ભગવાનને વહાલા બનીએ છીએ.",
+    "ne": "माया सबैभन्दा सजिलो बाटो हो। दयालु, धैर्यवान, क्षमाशील र सन्तुष्ट हुनु, अनि प्रशंसा वा आलोचनामा शान्त रहनु, यसैले हामी भगवानका प्यारा बन्छौँ।"
+   },
+   "wonder": {
+    "en": "Which kind thing could you do today without expecting anything back?",
+    "mr": "काहीही परत न मागता तू आज कोणती दयाळू गोष्ट करू शकतोस?",
+    "gu": "કંઈ પાછું ન માગતાં તું આજે કઈ દયાળુ વાત કરી શકે?",
+    "ne": "केही फिर्ता नखोजी तिमीले आज कुन दयालु काम गर्न सक्छौ?"
+   }
   }
  ],
  "complete": false
