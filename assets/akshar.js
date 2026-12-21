@@ -1,7 +1,7 @@
 /* Yaanstep Akshar draft: word cards and a hear-and-tap game. Nothing is sent anywhere; only the chosen language is kept in this browser. */
 (function () {
   'use strict';
-  var VERSION='0.3.1';
+  var VERSION='0.4.0';
   var $ = function (id) { return document.getElementById(id); };
   var LANGS = window.YA_LANGS, WORDS = window.YA_WORDS, GROUPS = window.YA_GROUPS;
   var PICS = Object.assign({}, window.YS_PICTURES || {}, window.YA_PICTURES || {});

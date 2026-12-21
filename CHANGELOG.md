@@ -32,6 +32,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.
 
 ## Yaanstep Akshar
+- **0.4.0** (21 Dec 2026): 25 more words now have a picture (for example door, lamp, rice, roti, mango, elephant, brother, sister, grandmother, eye and foot), so 66 of 73 words have one and the hear-and-tap game can use them. The new pictures are free Twemoji drawings (CC BY 4.0), credited at the bottom of the page.
 - **0.3.1** (21 Dec 2026): Meet the letters: the chosen letter and its word now show above the letter tiles, and the tiles are shorter, so a phone needs less scrolling.
 - **0.3.0** (21 Dec 2026): new "Meet the letters" section: the 11 vowels of each language (Devanagari for Marathi, Hindi and Nepali; Gujarati script for Gujarati), each shown at the start of a simple word with its sound in English letters and a Hear it button. Reading only. Letters and example words are drafts, not yet checked by a speaker.
 - **0.2.0** (19 Dec 2026): 73 words (47 new) in eight groups, including body, colours and numbers. Home page shows one group at a time with tabs, so there is far less scrolling. "Surprise me" opens a random word. When the device has no voice for the language, a "How to fix the sound" button shows steps for Windows, Android and iPhone.
