@@ -3569,6 +3569,250 @@
     "gu": "તારા જીવનમાં પ્રેમાળ શિક્ષક કોણ છે, અને તેમણે તને શું શીખવ્યું?",
     "ne": "तिम्रो जीवनमा मायालु शिक्षक को हुनुहुन्छ, र उहाँले तिमीलाई के सिकाउनुभयो?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 31: The Gift of Udi",
+    "mr": "अध्याय ३१: उदीचा प्रसाद",
+    "gu": "અધ્યાય ૩૧: ઉદીનો પ્રસાદ",
+    "ne": "अध्याय ३१: उदीको प्रसाद"
+   },
+   "pages": [
+    {
+     "img": "c31-p1.jpg",
+     "alt": "Sai Baba sits by the sacred fire and presses a pinch of ash on the forehead of a young traveller in a yellow turban who is about to leave.",
+     "text": {
+      "en": "Baba kept a fire burning in the mosque day and night, called the dhuni. Its soft grey ash was called udi. When people left Shirdi, Baba gave them a little udi. It reminded them that things in this world change, like wood turning to ash, but God's love stays forever.",
+      "mr": "बाबा मशिदीत रात्रंदिवस एक अग्नी तेवत ठेवत, त्याला धुनी म्हणत. त्याच्या मऊ राखाडी राखेला उदी म्हणत. लोक शिर्डीहून निघताना बाबा त्यांना थोडी उदी देत. लाकडाची जशी राख होते, तसं या जगातलं सगळं बदलतं, पण देवाचं प्रेम कायम राहतं, याची ती आठवण करून देई.",
+      "gu": "બાબા મસ્જિદમાં રાતદિવસ એક અગ્નિ પ્રજ્વલિત રાખતા, તેને ધૂની કહેતા. તેની નરમ રાખોડી રાખને ઉદી કહેતા. લોકો શિરડીથી જતા ત્યારે બાબા તેમને થોડી ઉદી આપતા. લાકડાની જેમ રાખ થાય, તેમ આ દુનિયાનું બધું બદલાય છે, પણ ભગવાનનો પ્રેમ કાયમ રહે છે, તેની તે યાદ અપાવતી.",
+      "ne": "बाबा मस्जिदमा रातदिन एउटा आगो बालिराख्नुहुन्थ्यो, जसलाई धुनी भनिन्थ्यो। त्यसको नरम खैरो खरानीलाई उदी भनिन्थ्यो। मानिसहरू शिरडीबाट जाँदा बाबाले उनीहरूलाई अलिकति उदी दिनुहुन्थ्यो। काठ खरानी बनेझैँ यो संसारका सबै कुरा बदलिन्छन्, तर भगवान्‌को माया सधैँ रहन्छ भन्ने कुराको यसले सम्झना दिलाउँथ्यो।"
+     }
+    },
+    {
+     "img": "c31-p2.jpg",
+     "alt": "Sai Baba sings happily by the fire with a hand raised, while devotees and children clap and smile around him.",
+     "text": {
+      "en": "Sometimes Baba sang a cheerful little song about udi in a sweet, clear voice, and everyone around him smiled and clapped along. Devotees believed that udi brought them courage, peace and freedom from worry.",
+      "mr": "कधी कधी बाबा गोड, स्पष्ट आवाजात उदीविषयी एक आनंदी छोटंसं गाणं म्हणत, आणि आजूबाजूचे सगळे हसून टाळ्या वाजवत. उदीमुळे धीर, शांती आणि चिंतेपासून सुटका मिळते, असा भक्तांचा विश्वास होता.",
+      "gu": "ક્યારેક બાબા મીઠા, સ્પષ્ટ અવાજે ઉદી વિશે એક આનંદભર્યું નાનું ગીત ગાતા, અને આસપાસના બધા હસીને તાળીઓ પાડતા. ઉદીથી હિંમત, શાંતિ અને ચિંતામાંથી મુક્તિ મળે છે, એવો ભક્તોનો વિશ્વાસ હતો.",
+      "ne": "कहिलेकाहीँ बाबा मीठो, सफा स्वरमा उदीबारे एउटा रमाइलो सानो गीत गाउनुहुन्थ्यो, र वरिपरिका सबै मुस्कुराउँदै ताली बजाउँथे। उदीले साहस, शान्ति र चिन्ताबाट छुटकारा दिन्छ भन्ने भक्तहरूको विश्वास थियो।"
+     }
+    },
+    {
+     "img": "c31-p3.jpg",
+     "alt": "A cheerful young man in a yellow turban stands at the doorway of a neat guest house, warmly welcoming travellers.",
+     "text": {
+      "en": "Narayan Jani from Nasik worked for someone else. Baba told him: Now start something of your own. Narayan opened a guest house where travellers could rest, and it did very well. He never forgot Baba's advice.",
+      "mr": "नाशिकचे नारायण जानी दुसऱ्याकडे नोकरी करत. बाबा त्यांना म्हणाले: आता स्वतःचं काहीतरी सुरू कर. नारायणांनी प्रवाशांना राहता येईल असं एक अतिथीगृह सुरू केलं, आणि ते छान चाललं. बाबांचा सल्ला ते कधीच विसरले नाहीत.",
+      "gu": "નાશિકના નારાયણ જાની બીજાને ત્યાં નોકરી કરતા. બાબાએ તેમને કહ્યું: હવે પોતાનું કંઈક શરૂ કર. નારાયણે મુસાફરો રોકાઈ શકે એવું એક અતિથિગૃહ શરૂ કર્યું, અને તે સરસ ચાલ્યું. બાબાની સલાહ તેઓ ક્યારેય ભૂલ્યા નહીં.",
+      "ne": "नासिकका नारायण जानी अरूको जागिर गर्थे। बाबाले उनलाई भन्नुभयो: अब आफ्नै केही सुरु गर। नारायणले यात्रुहरू बस्न सक्ने एउटा अतिथि घर खोले, र त्यो राम्रोसँग चल्यो। बाबाको सल्लाह उनले कहिल्यै बिर्सेनन्।"
+     }
+    },
+    {
+     "img": "c31-p4.jpg",
+     "alt": "At night, the man in a yellow turban kneels before a small picture of Sai Baba with a burning incense stick, while his worried friend in a green turban prays beside him.",
+     "text": {
+      "en": "One night a scorpion stung Narayan's friend, and it hurt badly. Narayan had no udi at home. So he prayed in front of Baba's picture and put a little ash from the incense stick on his friend. The book tells that the pain went away. Narayan felt that Baba's love was not far away at all.",
+      "mr": "एका रात्री नारायणांच्या मित्राला विंचू चावला, आणि खूप दुखू लागलं. घरी उदी नव्हती. मग नारायणांनी बाबांच्या चित्रासमोर प्रार्थना केली आणि उदबत्तीची थोडी राख मित्राला लावली. ग्रंथ सांगतो की वेदना थांबली. बाबांचं प्रेम मुळीच दूर नाही, असं नारायणांना वाटलं.",
+      "gu": "એક રાતે નારાયણના મિત્રને વીંછી કરડ્યો, અને ખૂબ દુખવા લાગ્યું. ઘરે ઉદી નહોતી. એટલે નારાયણે બાબાના ચિત્ર સામે પ્રાર્થના કરી અને અગરબત્તીની થોડી રાખ મિત્રને લગાડી. ગ્રંથ કહે છે કે દુખાવો મટી ગયો. બાબાનો પ્રેમ જરાય દૂર નથી, એવું નારાયણને લાગ્યું.",
+      "ne": "एक रात नारायणका साथीलाई बिच्छीले टोक्यो, र निकै दुख्यो। घरमा उदी थिएन। त्यसैले नारायणले बाबाको चित्रअगाडि प्रार्थना गरे र धूपको अलिकति खरानी साथीलाई लगाइदिए। ग्रन्थ भन्छ, पीडा हरायो। बाबाको माया पटक्कै टाढा छैन जस्तो नारायणलाई लाग्यो।"
+     }
+    },
+    {
+     "img": "c31-p5.jpg",
+     "alt": "Sai Baba hands a packet of ash to a traveller in a saffron turban who holds two coins, while Shama writes on a folded paper nearby.",
+     "text": {
+      "en": "Far away in Jamner, Nanasaheb Chandorkar's daughter was about to have a baby, and it was taking a long, hard time. In Shirdi, Baba called a traveller named Ramgirbuva and said: Take this udi and a prayer song to Nanasaheb on your way home. Ramgirbuva had only two rupees. Baba said: Don't worry. God will look after you.",
+      "mr": "दूर जामनेरला नानासाहेब चांदोरकरांच्या मुलीचं बाळंतपण होणार होतं, आणि खूप वेळ लागत होता, त्रास होत होता. शिर्डीत बाबांनी रामगीरबुवा नावाच्या एका प्रवाशाला बोलावलं आणि म्हणाले: घरी जाताना ही उदी आणि एक आरती नानासाहेबांना दे. रामगीरबुवांकडे फक्त दोन रुपये होते. बाबा म्हणाले: काळजी करू नकोस. देव तुझी काळजी घेईल.",
+      "gu": "દૂર જામનેરમાં નાનાસાહેબ ચાંદોરકરની દીકરીને બાળક આવવાનું હતું, અને ઘણો સમય લાગતો હતો, તકલીફ થતી હતી. શિરડીમાં બાબાએ રામગીરબુવા નામના એક મુસાફરને બોલાવ્યા અને કહ્યું: ઘરે જતાં આ ઉદી અને એક આરતી નાનાસાહેબને આપજે. રામગીરબુવા પાસે ફક્ત બે રૂપિયા હતા. બાબાએ કહ્યું: ચિંતા ન કર. ભગવાન તારું ધ્યાન રાખશે.",
+      "ne": "टाढा जामनेरमा नानासाहेब चाँदोरकरकी छोरीको बच्चा जन्मने बेला थियो, र धेरै समय लागिरहेको थियो, गाह्रो भइरहेको थियो। शिरडीमा बाबाले रामगिरबुवा नामका एक यात्रीलाई बोलाएर भन्नुभयो: घर जाँदा यो उदी र एउटा आरती नानासाहेबलाई देऊ। रामगिरबुवासँग दुई रुपियाँ मात्र थियो। बाबाले भन्नुभयो: चिन्ता नगर। भगवान्‌ले तिम्रो ख्याल राख्नुहुन्छ।"
+     }
+    },
+    {
+     "img": "c31-p6.jpg",
+     "alt": "At night on a lantern-lit railway platform, a man in a smart uniform and red turban beckons the surprised traveller toward a horse cart.",
+     "text": {
+      "en": "Ramgirbuva reached Jalgaon station in the middle of the night, still far from Jamner. Suddenly a man in a smart uniform called out: Who is Bapugirbuva from Shirdi? Nanasaheb has sent this cart for you! Ramgirbuva was surprised, but he climbed in, and they drove through the night.",
+      "mr": "रामगीरबुवा मध्यरात्री जळगाव स्टेशनवर पोहोचले, जामनेर अजून खूप दूर होतं. अचानक एका नीटनेटक्या गणवेशातल्या माणसाने हाक मारली: शिर्डीचे बापूगीरबुवा कोण? नानासाहेबांनी तुमच्यासाठी हा टांगा पाठवला आहे! रामगीरबुवांना आश्चर्य वाटलं, पण ते टांग्यात बसले, आणि रात्रभर प्रवास झाला.",
+      "gu": "રામગીરબુવા અડધી રાતે જલગાંવ સ્ટેશને પહોંચ્યા, જામનેર હજી ઘણું દૂર હતું. અચાનક એક વ્યવસ્થિત ગણવેશવાળા માણસે બૂમ પાડી: શિરડીના બાપુગીરબુવા કોણ છે? નાનાસાહેબે તમારા માટે આ ટાંગો મોકલ્યો છે! રામગીરબુવાને નવાઈ લાગી, પણ તેઓ ટાંગામાં બેઠા, અને આખી રાત મુસાફરી કરી.",
+      "ne": "रामगिरबुवा मध्यरातमा जलगाउँ स्टेसन पुगे, जामनेर अझै निकै टाढा थियो। अचानक सफा पोसाक लगाएका एक जनाले बोलाए: शिरडीका बापुगिरबुवा को हुनुहुन्छ? नानासाहेबले तपाईंका लागि यो टाँगा पठाउनुभएको छ! रामगिरबुवा छक्क परे, तर टाँगामा चढे, र रातभरि यात्रा गरे।"
+     }
+    },
+    {
+     "img": "c31-p7.jpg",
+     "alt": "At dawn by a brook, the traveller in a saffron turban turns around in wonder on an empty road where only wheel tracks remain.",
+     "text": {
+      "en": "At dawn they stopped by a little stream to rest. Ramgirbuva stepped away for a moment. When he came back, the cart, the horse and the man in uniform were all gone! Only the town of Jamner lay ahead. He walked on, full of wonder.",
+      "mr": "पहाटे ते विश्रांतीसाठी एका छोट्या ओढ्याजवळ थांबले. रामगीरबुवा क्षणभर बाजूला गेले. परत आले तर टांगा, घोडा आणि गणवेशातला माणूस, सगळे गायब होते! पुढे फक्त जामनेर गाव दिसत होतं. आश्चर्याने भारावून ते पुढे चालत गेले.",
+      "gu": "પરોઢે તેઓ આરામ કરવા એક નાના ઝરણા પાસે રોકાયા. રામગીરબુવા પળવાર માટે બાજુમાં ગયા. પાછા આવ્યા તો ટાંગો, ઘોડો અને ગણવેશવાળો માણસ, બધું ગાયબ હતું! આગળ ફક્ત જામનેર ગામ દેખાતું હતું. આશ્ચર્યથી ભરાઈને તેઓ આગળ ચાલ્યા.",
+      "ne": "बिहान सबेरै उनीहरू आराम गर्न एउटा सानो खोलानजिक रोकिए। रामगिरबुवा केही बेर पर गए। फर्केर आउँदा टाँगा, घोडा र पोसाक लगाएका मानिस, सबै गायब थिए! अगाडि जामनेर सहर मात्र देखिन्थ्यो। अचम्मले भरिएर उनी अगाडि हिँडे।"
+     }
+    },
+    {
+     "img": "c31-p8.jpg",
+     "alt": "Nanasaheb Chandorkar joyfully holds a newborn baby wrapped in yellow cloth, while the traveller folds his hands and two women smile.",
+     "text": {
+      "en": "At Nanasaheb's house, the udi was mixed with water and given to his daughter, and the prayer song was sung. Soon the baby was born safely, and everyone was overjoyed! But Nanasaheb was amazed. He said: I never sent any cart or any man to meet you!",
+      "mr": "नानासाहेबांच्या घरी उदी पाण्यात मिसळून त्यांच्या मुलीला दिली, आणि आरती म्हटली. लवकरच बाळ सुखरूप जन्मलं, आणि सगळ्यांना खूप आनंद झाला! पण नानासाहेब थक्क झाले. ते म्हणाले: मी तर तुम्हाला आणायला कोणताही टांगा किंवा माणूस पाठवला नव्हता!",
+      "gu": "નાનાસાહેબના ઘરે ઉદી પાણીમાં ભેળવીને તેમની દીકરીને આપી, અને આરતી ગાઈ. થોડી વારમાં બાળક સુખરૂપ જન્મ્યું, અને બધાં ખૂબ ખુશ થયાં! પણ નાનાસાહેબ દંગ રહી ગયા. તેમણે કહ્યું: મેં તો તમને લેવા કોઈ ટાંગો કે માણસ મોકલ્યો જ નહોતો!",
+      "ne": "नानासाहेबको घरमा उदी पानीमा मिसाएर उनकी छोरीलाई दिइयो, र आरती गाइयो। चाँडै बच्चा सकुशल जन्मियो, र सबै निकै खुसी भए! तर नानासाहेब छक्क परे। उनले भने: मैले त तपाईंलाई लिन कुनै टाँगा वा मानिस पठाएकै थिइनँ!"
+     }
+    },
+    {
+     "img": "c31-p9.jpg",
+     "alt": "In a stone temple courtyard, a jolly holy man in saffron holds out his palm while a smiling man in a green turban places a coin in it.",
+     "text": {
+      "en": "Another devotee, Haribhau Karnik, wanted to give Baba one more rupee, but he left Shirdi without giving it. On the way home, at the Kala Rama temple in Nasik, a saint named Narsing Maharaj grabbed his hand and said with a grin: Give me my one rupee! Haribhau laughed and gave it happily. He felt Baba had collected his rupee after all!",
+      "mr": "हरिभाऊ कर्णिक नावाच्या दुसऱ्या भक्ताला बाबांना आणखी एक रुपया द्यायचा होता, पण तो न देताच ते शिर्डीहून निघाले. घरी जाताना नाशिकच्या काळाराम मंदिरात नरसिंग महाराज नावाच्या संतांनी त्यांचा हात धरला आणि हसत म्हणाले: माझा एक रुपया दे! हरिभाऊ हसले आणि आनंदाने तो दिला. शेवटी बाबांनीच आपला रुपया घेतला, असं त्यांना वाटलं!",
+      "gu": "હરિભાઉ કર્ણિક નામના બીજા એક ભક્તને બાબાને વધુ એક રૂપિયો આપવો હતો, પણ તે આપ્યા વગર જ તેઓ શિરડીથી નીકળ્યા. ઘરે જતાં નાશિકના કાળારામ મંદિરમાં નરસિંગ મહારાજ નામના સંતે તેમનો હાથ પકડ્યો અને હસીને કહ્યું: મારો એક રૂપિયો આપ! હરિભાઉ હસ્યા અને આનંદથી તે આપ્યો. છેવટે બાબાએ જ પોતાનો રૂપિયો લીધો, એવું તેમને લાગ્યું!",
+      "ne": "हरिभाउ कर्णिक नामका अर्का भक्तले बाबालाई अर्को एक रुपियाँ दिन चाहेका थिए, तर नदिईकनै शिरडीबाट हिँडे। घर जाँदा नासिकको कालाराम मन्दिरमा नरसिङ महाराज नामका सन्तले उनको हात समाते र हाँस्दै भने: मेरो एक रुपियाँ देऊ! हरिभाउ हाँसे र खुसीसाथ दिए। अन्ततः बाबाले नै आफ्नो रुपियाँ लिनुभयो जस्तो उनलाई लाग्यो!"
+     }
+    },
+    {
+     "img": "c31-p10.jpg",
+     "alt": "Today: a girl with curly hair in an orange frock holds up a hand-made card with a flower and hearts, smiling at her grandmother on a video call, while her father sits beside her.",
+     "text": {
+      "en": "Today, Ruhi's grandmother was unwell in another city, and Ruhi could not visit her. The doctor was taking good care of Grandma, but Ruhi wanted to help too. She remembered how Baba's love reached people far away. So she drew a card with a big flower, showed it on a video call, and said a little prayer. Grandma smiled: Your love made me feel better already!",
+      "mr": "आज रुहीच्या आजीला दुसऱ्या शहरात बरं नव्हतं, आणि रुहीला तिला भेटायला जाता येत नव्हतं. डॉक्टर आजीची छान काळजी घेत होते, पण रुहीलाही मदत करायची होती. बाबांचं प्रेम दूरच्या लोकांपर्यंतही पोहोचायचं, हे तिला आठवलं. म्हणून तिने मोठं फूल काढलेलं एक कार्ड बनवलं, व्हिडिओ कॉलवर दाखवलं, आणि एक छोटीशी प्रार्थना केली. आजी हसली: तुझ्या प्रेमानेच मला बरं वाटू लागलंय!",
+      "gu": "આજે રૂહીનાં દાદીને બીજા શહેરમાં સારું નહોતું, અને રૂહી તેમને મળવા જઈ શકે તેમ નહોતી. ડૉક્ટર દાદીની સરસ કાળજી લેતા હતા, પણ રૂહીને પણ મદદ કરવી હતી. બાબાનો પ્રેમ દૂરના લોકો સુધી પણ પહોંચતો, તે તેને યાદ આવ્યું. એટલે તેણે મોટું ફૂલ દોરેલું એક કાર્ડ બનાવ્યું, વિડિયો કૉલ પર બતાવ્યું, અને નાનકડી પ્રાર્થના કરી. દાદી હસ્યાં: તારા પ્રેમથી જ મને સારું લાગવા માંડ્યું!",
+      "ne": "आज रुहीकी हजुरआमा अर्को सहरमा बिरामी हुनुहुन्थ्यो, र रुही उहाँलाई भेट्न जान सक्दिनथी। डाक्टरले हजुरआमाको राम्रो हेरचाह गर्दै हुनुहुन्थ्यो, तर रुही पनि मदत गर्न चाहन्थी। बाबाको माया टाढाका मानिससम्म पनि पुग्थ्यो भन्ने उसलाई याद आयो। त्यसैले उसले ठूलो फूल कोरेको एउटा कार्ड बनाई, भिडियो कलमा देखाई, र सानो प्रार्थना गरी। हजुरआमा मुस्कुराउनुभयो: तिम्रो मायाले नै मलाई सन्चो लाग्न थाल्यो!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Udi reminded Baba's devotees that the things of this world pass, but God's love lasts. Devotees believe Baba's care reached them even far away. When someone is ill, doctors and medicine help the body, and love and prayer help the heart.",
+    "mr": "या जगातल्या गोष्टी नाहीशा होतात, पण देवाचं प्रेम टिकतं, याची उदी बाबांच्या भक्तांना आठवण करून देई. बाबांची काळजी दूर असतानाही आपल्यापर्यंत पोहोचते, असा भक्तांचा विश्वास आहे. कुणी आजारी असेल, तेव्हा डॉक्टर आणि औषधं शरीराला मदत करतात, आणि प्रेम व प्रार्थना मनाला.",
+    "gu": "આ દુનિયાની વસ્તુઓ જતી રહે છે, પણ ભગવાનનો પ્રેમ ટકે છે, તેની ઉદી બાબાના ભક્તોને યાદ અપાવતી. બાબાની કાળજી દૂર હોવા છતાં પોતાના સુધી પહોંચે છે, એવો ભક્તોનો વિશ્વાસ છે. કોઈ બીમાર હોય, ત્યારે ડૉક્ટર અને દવા શરીરને મદદ કરે છે, અને પ્રેમ તથા પ્રાર્થના મનને.",
+    "ne": "यो संसारका कुरा बित्छन्, तर भगवान्‌को माया टिक्छ भन्ने कुरा उदीले बाबाका भक्तहरूलाई सम्झाउँथ्यो। बाबाको हेरचाह टाढा हुँदा पनि आफूसम्म आइपुग्छ भन्ने भक्तहरूको विश्वास छ। कोही बिरामी हुँदा डाक्टर र औषधिले शरीरलाई मदत गर्छन्, र माया र प्रार्थनाले मनलाई।"
+   },
+   "wonder": {
+    "en": "How can you show love to someone who lives far away from you?",
+    "mr": "तुझ्यापासून दूर राहणाऱ्या कुणावर तू प्रेम कसं दाखवू शकतोस किंवा शकतेस?",
+    "gu": "તારાથી દૂર રહેતી કોઈ વ્યક્તિને તું પ્રેમ કેવી રીતે બતાવી શકે?",
+    "ne": "तिमीबाट टाढा बस्ने कसैलाई तिमी माया कसरी देखाउन सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 32: Trust and Care",
+    "mr": "अध्याय ३२: विश्वास आणि काळजी",
+    "gu": "અધ્યાય ૩૨: વિશ્વાસ અને કાળજી",
+    "ne": "अध्याय ३२: भरोसा र हेरचाह"
+   },
+   "pages": [
+    {
+     "img": "c32-p1.jpg",
+     "alt": "A worried couple carry their little son in a blanket into the mosque, and Sai Baba raises his hand in blessing, holding a packet of ash.",
+     "text": {
+      "en": "In Malegaon, a little boy had been ill for a long time, and the treatments had not helped. His worried parents brought him to Shirdi. Baba said kindly: Put udi on him, and trust. He will feel better within a week. The book tells that in a few days the boy was well again.",
+      "mr": "मालेगावात एक लहान मुलगा बराच काळ आजारी होता, आणि उपचारांनी फरक पडत नव्हता. काळजीत पडलेले त्याचे आईवडील त्याला शिर्डीला घेऊन आले. बाबा प्रेमाने म्हणाले: त्याला उदी लावा, आणि विश्वास ठेवा. आठवड्याभरात त्याला बरं वाटेल. ग्रंथ सांगतो की काही दिवसांतच मुलगा बरा झाला.",
+      "gu": "માલેગાંવમાં એક નાનો છોકરો લાંબા સમયથી બીમાર હતો, અને સારવારથી ફરક પડતો નહોતો. ચિંતામાં પડેલાં તેનાં માતાપિતા તેને શિરડી લઈ આવ્યાં. બાબાએ પ્રેમથી કહ્યું: તેને ઉદી લગાડો, અને વિશ્વાસ રાખો. અઠવાડિયામાં તેને સારું લાગશે. ગ્રંથ કહે છે કે થોડા દિવસમાં જ છોકરો સાજો થઈ ગયો.",
+      "ne": "मालेगाउँमा एउटा सानो केटा लामो समयदेखि बिरामी थियो, र उपचारले फरक परेको थिएन। चिन्तित आमाबुबाले उसलाई शिरडी ल्याए। बाबाले मायाले भन्नुभयो: उसलाई उदी लगाइदेऊ, र भरोसा राख। एक हप्तामा उसलाई सन्चो हुन्छ। ग्रन्थ भन्छ, केही दिनमै केटा निको भयो।"
+     }
+    },
+    {
+     "img": "c32-p2.jpg",
+     "alt": "On a town street, a young doctor in a blue turban carrying a doctor's bag frowns doubtfully while two men gossip to him.",
+     "text": {
+      "en": "The boy's uncle was a doctor. He was happy his nephew was well, but when people in town spoke badly about Baba, he began to doubt. Can a holy man really help? he wondered.",
+      "mr": "त्या मुलाचे काका डॉक्टर होते. पुतण्या बरा झाला म्हणून ते खूश होते, पण गावातले लोक बाबांविषयी वाईट बोलू लागले, तेव्हा त्यांच्या मनात शंका आली. एखादा संत खरंच मदत करू शकतो का? असा विचार ते करू लागले.",
+      "gu": "તે છોકરાના કાકા ડૉક્ટર હતા. ભત્રીજો સાજો થયો તેથી તેઓ ખુશ હતા, પણ ગામના લોકો બાબા વિશે ખરાબ બોલવા લાગ્યા, ત્યારે તેમના મનમાં શંકા જાગી. કોઈ સંત ખરેખર મદદ કરી શકે? એવો વિચાર તેઓ કરવા લાગ્યા.",
+      "ne": "त्यो केटाका काका डाक्टर थिए। भतिजो निको भएकोमा उनी खुसी थिए, तर सहरका मानिसले बाबाबारे नराम्रो कुरा गर्न थालेपछि उनको मनमा शङ्का उठ्यो। के कुनै सन्तले साँच्चै मदत गर्न सक्छन्? उनी सोच्न थाले।"
+     }
+    },
+    {
+     "img": "c32-p3.jpg",
+     "alt": "A young doctor in a blue turban stands thoughtfully by the bed of a smiling patient who now sits up drinking water.",
+     "text": {
+      "en": "Later, in Bombay, the doctor seemed to hear a voice for three nights asking: Do you still doubt? He had a patient with a high fever, and he decided: If my patient gets better today, I will go to Shirdi tomorrow. That very day, the fever went down.",
+      "mr": "नंतर मुंबईत, सलग तीन रात्री डॉक्टरांना जणू एक आवाज विचारत होता: अजूनही शंका आहे का? त्यांच्याकडे खूप ताप असलेला एक रुग्ण होता, आणि त्यांनी ठरवलं: आज माझा रुग्ण बरा झाला, तर उद्या मी शिर्डीला जाईन. त्याच दिवशी ताप उतरला.",
+      "gu": "પછી મુંબઈમાં, સતત ત્રણ રાત ડૉક્ટરને જાણે એક અવાજ પૂછતો હતો: હજી પણ શંકા છે? તેમની પાસે ખૂબ તાવવાળો એક દર્દી હતો, અને તેમણે નક્કી કર્યું: આજે મારો દર્દી સાજો થાય, તો કાલે હું શિરડી જઈશ. તે જ દિવસે તાવ ઊતરી ગયો.",
+      "ne": "पछि मुम्बईमा, लगातार तीन रात डाक्टरलाई एउटा आवाजले सोधेजस्तो लाग्यो: अझै शङ्का छ? उनीसँग निकै ज्वरो भएको एक बिरामी थियो, र उनले निर्णय गरे: आज मेरो बिरामी निको भयो भने भोलि म शिरडी जान्छु। त्यही दिन ज्वरो घट्यो।"
+     }
+    },
+    {
+     "img": "c32-p4.jpg",
+     "alt": "In the mosque, the young doctor in a blue turban bows with folded hands as Sai Baba smiles and rests a hand on his head.",
+     "text": {
+      "en": "So the doctor went to Shirdi. He bowed to Baba with an open heart, and stayed for four happy days. He went home with his doubts gone, and soon after, he was given a better job.",
+      "mr": "म्हणून डॉक्टर शिर्डीला गेले. त्यांनी मोकळ्या मनाने बाबांना नमस्कार केला, आणि चार आनंदी दिवस तिथे राहिले. शंका दूर होऊन ते घरी परतले, आणि लवकरच त्यांना बढती मिळाली.",
+      "gu": "એટલે ડૉક્ટર શિરડી ગયા. તેમણે ખુલ્લા મનથી બાબાને પ્રણામ કર્યા, અને ચાર આનંદભર્યા દિવસ ત્યાં રહ્યા. શંકા દૂર થઈને તેઓ ઘરે પાછા ફર્યા, અને થોડા સમયમાં તેમને બઢતી મળી.",
+      "ne": "त्यसैले डाक्टर शिरडी गए। उनले खुला मनले बाबालाई प्रणाम गरे, र चार खुसीका दिन त्यहाँ बसे। शङ्का हटेर उनी घर फर्के, र चाँडै उनको बढुवा भयो।"
+     }
+    },
+    {
+     "img": "c32-p5.jpg",
+     "alt": "A plump friendly man in a mustard turban sits beside Sai Baba with a bandaged leg resting on a cushion, while Baba comforts him.",
+     "text": {
+      "en": "Dr Pillay was one of Baba's dear friends, and Baba called him Bhau, meaning brother. Pillay had a very painful sore leg. Baba said: This trouble will be over in ten days. Trust God, who protects us all. Pillay sat beside Baba and tried to be brave.",
+      "mr": "डॉक्टर पिल्ले हे बाबांच्या प्रिय मित्रांपैकी एक होते, आणि बाबा त्यांना भाऊ म्हणत. पिल्लेंचा पाय खूप दुखत होता. बाबा म्हणाले: हा त्रास दहा दिवसांत संपेल. आपल्या सगळ्यांचं रक्षण करणाऱ्या देवावर विश्वास ठेव. पिल्ले बाबांजवळ बसून धीर धरायचा प्रयत्न करू लागले.",
+      "gu": "ડૉક્ટર પિલ્લે બાબાના પ્રિય મિત્રોમાંના એક હતા, અને બાબા તેમને ભાઉ એટલે કે ભાઈ કહેતા. પિલ્લેનો પગ ખૂબ દુખતો હતો. બાબાએ કહ્યું: આ તકલીફ દસ દિવસમાં પૂરી થશે. આપણા સૌનું રક્ષણ કરનાર ભગવાન પર વિશ્વાસ રાખ. પિલ્લે બાબા પાસે બેસીને હિંમત રાખવાનો પ્રયત્ન કરવા લાગ્યા.",
+      "ne": "डाक्टर पिल्ले बाबाका प्यारा साथीमध्ये एक थिए, र बाबा उनलाई भाउ, अर्थात् दाजु भन्नुहुन्थ्यो। पिल्लेको खुट्टा निकै दुखिरहेको थियो। बाबाले भन्नुभयो: यो दुःख दस दिनमा सकिन्छ। हामी सबैको रक्षा गर्ने भगवान्‌मा भरोसा राख। पिल्ले बाबानजिक बसेर साहस राख्ने कोसिस गर्न थाले।"
+     }
+    },
+    {
+     "img": "c32-p6.jpg",
+     "alt": "A young sweeper with a broom looks very sorry after stumbling near the man with the bandaged leg, while Sai Baba laughs and a crow sits on the window ledge.",
+     "text": {
+      "en": "Baba had joked: A crow will come and peck your leg, and then it will get better! Soon after, Abdul, who swept the mosque, tripped and stepped right on Pillay's sore leg. Ouch! But then the trouble in the leg came out, and it began to heal. Baba laughed: There, the crow has come! In ten days, Pillay was well.",
+      "mr": "बाबांनी गंमतीने म्हटलं होतं: एक कावळा येऊन तुझ्या पायाला चोच मारेल, आणि मग तो बरा होईल! थोड्याच वेळात मशिदीत झाडू मारणारे अब्दुल अडखळले आणि नेमका पिल्लेंच्या दुखऱ्या पायावर त्यांचा पाय पडला. आई गं! पण मग पायातला त्रास बाहेर पडला, आणि पाय बरा होऊ लागला. बाबा हसले: बघ, कावळा आला! दहा दिवसांत पिल्ले बरे झाले.",
+      "gu": "બાબાએ મજાકમાં કહ્યું હતું: એક કાગડો આવીને તારા પગ પર ચાંચ મારશે, અને પછી તે સારો થઈ જશે! થોડી વારમાં મસ્જિદમાં વાળવાનું કામ કરતા અબ્દુલ ઠોકર ખાઈ ગયા અને બરાબર પિલ્લેના દુખતા પગ પર તેમનો પગ પડ્યો. ઓય! પણ પછી પગની તકલીફ બહાર નીકળી ગઈ, અને પગ સારો થવા લાગ્યો. બાબા હસ્યા: જો, કાગડો આવી ગયો! દસ દિવસમાં પિલ્લે સાજા થઈ ગયા.",
+      "ne": "बाबाले ठट्टा गर्दै भन्नुभएको थियो: एउटा काग आएर तिम्रो खुट्टामा ठुँग्नेछ, अनि त्यो निको हुनेछ! केही बेरमै मस्जिदमा कुचो लगाउने अब्दुलको खुट्टा अड्कियो र ठ्याक्कै पिल्लेको दुखेको खुट्टामा टेकियो। आइया! तर त्यसपछि खुट्टाको समस्या बाहिर निस्कियो, र खुट्टा निको हुन थाल्यो। बाबा हाँस्नुभयो: हेर, काग आयो! दस दिनमा पिल्ले निको भए।"
+     }
+    },
+    {
+     "img": "c32-p7.jpg",
+     "alt": "At night in the mosque, Shama kneels anxiously before Sai Baba, who calmly holds out a packet of ash, while a worried younger man holds a lantern.",
+     "text": {
+      "en": "One night, Shama's brother Bapaji came running: his wife had a very high fever. Shama prayed to Baba for help. Baba said calmly: Do not go now in the dark night. Send udi to her, and go in the morning.",
+      "mr": "एका रात्री शामांचे भाऊ बापाजी धावत आले: त्यांच्या पत्नीला खूप ताप आला होता. शामांनी बाबांकडे मदतीसाठी प्रार्थना केली. बाबा शांतपणे म्हणाले: आता अंधाऱ्या रात्री जाऊ नकोस. तिला उदी पाठव, आणि सकाळी जा.",
+      "gu": "એક રાતે શામાના ભાઈ બાપાજી દોડતા આવ્યા: તેમનાં પત્નીને ખૂબ તાવ આવ્યો હતો. શામાએ બાબાને મદદ માટે પ્રાર્થના કરી. બાબાએ શાંતિથી કહ્યું: અત્યારે અંધારી રાતે ન જા. તેને ઉદી મોકલ, અને સવારે જજે.",
+      "ne": "एक रात शामाका भाइ बापाजी दौडँदै आए: उनकी श्रीमतीलाई निकै ज्वरो आएको थियो। शामाले बाबासँग मदतका लागि प्रार्थना गरे। बाबाले शान्त भएर भन्नुभयो: अहिले अँध्यारो रातमा नजाऊ। उनलाई उदी पठाऊ, र बिहान जाऊ।"
+     }
+    },
+    {
+     "img": "c32-p8.jpg",
+     "alt": "In a sunny kitchen, a cheerful young woman in a red sari pours tea while Shama and a younger man stand in the doorway, delighted.",
+     "text": {
+      "en": "The udi was sent, and in the night her fever broke and she slept peacefully. In the morning, when Shama arrived, she was up and making tea! Shama asked Baba: What is this wonderful play of yours? Baba smiled: I am only watching. God is the one who does everything.",
+      "mr": "उदी पाठवली गेली, आणि रात्री तिचा ताप उतरला व तिला शांत झोप लागली. सकाळी शामा पोहोचले, तेव्हा ती उठून चहा करत होती! शामांनी बाबांना विचारलं: ही तुमची कसली अद्भुत लीला? बाबा हसले: मी फक्त पाहतो. सगळं करणारा देवच आहे.",
+      "gu": "ઉદી મોકલવામાં આવી, અને રાતે તેનો તાવ ઊતર્યો અને તેને શાંત ઊંઘ આવી. સવારે શામા પહોંચ્યા, ત્યારે તે ઊઠીને ચા બનાવતી હતી! શામાએ બાબાને પૂછ્યું: આ તમારી કેવી અદ્ભુત લીલા છે? બાબા હસ્યા: હું તો ફક્ત જોઉં છું. બધું કરનાર ભગવાન જ છે.",
+      "ne": "उदी पठाइयो, र रातमा उनको ज्वरो घट्यो र उनी शान्तसँग सुतिन्। बिहान शामा पुग्दा उनी उठेर चिया बनाउँदै थिइन्! शामाले बाबालाई सोधे: यो तपाईंको कस्तो अचम्मको लीला हो? बाबा मुस्कुराउनुभयो: म त हेर्छु मात्र। सबै गर्ने भगवान् नै हुनुहुन्छ।"
+     }
+    },
+    {
+     "img": "c32-p9.jpg",
+     "alt": "In a leafy garden, a gentle father in a dark coat and brown cap holds hands with his happy little daughter in a green frock, who skips and laughs.",
+     "text": {
+      "en": "An Irani gentleman in Bombay had a little daughter who was very ill and could not even speak. Every day, with great patience, he gave her water with a little udi in it, while she was cared for. Slowly, slowly she grew better, until one day she was skipping and laughing again.",
+      "mr": "मुंबईतल्या एका इराणी गृहस्थांची लहान मुलगी खूप आजारी होती, तिला बोलताही येत नव्हतं. तिची काळजी घेतली जात असताना, ते रोज मोठ्या संयमाने तिला थोडी उदी घातलेलं पाणी देत. हळूहळू ती बरी होत गेली, आणि एके दिवशी ती पुन्हा उड्या मारत हसू लागली.",
+      "gu": "મુંબઈમાં એક ઈરાની સજ્જનની નાની દીકરી ખૂબ બીમાર હતી, તે બોલી પણ શકતી નહોતી. તેની સંભાળ લેવાતી હતી ત્યારે, તેઓ રોજ ખૂબ ધીરજથી તેને થોડી ઉદી ભેળવેલું પાણી આપતા. ધીરે ધીરે તે સારી થતી ગઈ, અને એક દિવસ તે ફરી કૂદતી અને હસતી થઈ.",
+      "ne": "मुम्बईका एक इरानी सज्जनकी सानी छोरी निकै बिरामी थिई, बोल्न पनि सक्दिनथी। उसको हेरचाह भइरहँदा उनी हरेक दिन धैर्यपूर्वक उसलाई अलिकति उदी मिसाएको पानी दिन्थे। बिस्तारै बिस्तारै ऊ निको हुँदै गई, र एक दिन ऊ फेरि उफ्रँदै हाँस्न थाली।"
+     }
+    },
+    {
+     "img": "c32-p10.jpg",
+     "alt": "Today: a boy wrapped in a blue blanket in bed takes a spoon of medicine from his mother, who holds a cool cloth, and gives a brave smile.",
+     "text": {
+      "en": "Today, Mihir had a fever and felt grumpy. The doctor had given him medicine, and his mother put a cool cloth on his forehead. Mihir remembered how Baba asked people to trust and be patient. He took his medicine, rested, and said a little prayer with his mother. By the weekend, he was ready to play again!",
+      "mr": "आज मिहिरला ताप आला होता आणि तो चिडचिडा झाला होता. डॉक्टरांनी त्याला औषध दिलं होतं, आणि आईने त्याच्या कपाळावर गार पट्टी ठेवली. बाबा लोकांना विश्वास आणि धीर ठेवायला सांगत, हे मिहिरला आठवलं. त्याने औषध घेतलं, विश्रांती घेतली, आणि आईसोबत एक छोटीशी प्रार्थना केली. आठवड्याच्या शेवटी तो पुन्हा खेळायला तयार होता!",
+      "gu": "આજે મિહિરને તાવ આવ્યો હતો અને તે ચીડિયો થઈ ગયો હતો. ડૉક્ટરે તેને દવા આપી હતી, અને માએ તેના કપાળ પર ઠંડું પોતું મૂક્યું. બાબા લોકોને વિશ્વાસ અને ધીરજ રાખવા કહેતા, તે મિહિરને યાદ આવ્યું. તેણે દવા લીધી, આરામ કર્યો, અને મા સાથે નાનકડી પ્રાર્થના કરી. અઠવાડિયાના અંતે તે ફરી રમવા તૈયાર હતો!",
+      "ne": "आज मिहिरलाई ज्वरो आएको थियो र ऊ झर्किरहेको थियो। डाक्टरले उसलाई औषधि दिनुभएको थियो, र आमाले उसको निधारमा चिसो पट्टी राखिदिनुभयो। बाबाले मानिसलाई भरोसा र धैर्य राख्न भन्नुहुन्थ्यो भन्ने मिहिरलाई याद आयो। उसले औषधि खायो, आराम गर्‍यो, र आमासँग सानो प्रार्थना गर्‍यो। हप्ताको अन्त्यसम्म ऊ फेरि खेल्न तयार थियो!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "These stories show the trust Baba's devotees had in him, and how Baba always said that God, not he, does everything. Trust and patience help us through hard times. When we are ill, we listen to the doctor and take our medicine, and we can pray too.",
+    "mr": "या गोष्टी बाबांच्या भक्तांचा त्यांच्यावरचा विश्वास दाखवतात, आणि सगळं करणारा देव आहे, मी नाही, असं बाबा नेहमी कसं म्हणत, तेही दाखवतात. विश्वास आणि धीर कठीण काळात मदत करतात. आपण आजारी असतो, तेव्हा डॉक्टरांचं ऐकतो आणि औषध घेतो, आणि प्रार्थनाही करू शकतो.",
+    "gu": "આ વાર્તાઓ બાબાના ભક્તોનો તેમના પરનો વિશ્વાસ બતાવે છે, અને બધું કરનાર હું નહીં પણ ભગવાન છે, એવું બાબા હંમેશાં કેવી રીતે કહેતા, તે પણ બતાવે છે. વિશ્વાસ અને ધીરજ મુશ્કેલ સમયમાં મદદ કરે છે. આપણે બીમાર હોઈએ ત્યારે ડૉક્ટરનું સાંભળીએ છીએ અને દવા લઈએ છીએ, અને પ્રાર્થના પણ કરી શકીએ છીએ.",
+    "ne": "यी कथाले बाबाप्रति भक्तहरूको भरोसा देखाउँछन्, र सबै गर्ने म होइन, भगवान् हुनुहुन्छ भनेर बाबा सधैँ कसरी भन्नुहुन्थ्यो, त्यो पनि देखाउँछन्। भरोसा र धैर्यले कठिन समयमा मदत गर्छन्। हामी बिरामी हुँदा डाक्टरको कुरा सुन्छौँ र औषधि खान्छौँ, र प्रार्थना पनि गर्न सक्छौँ।"
+   },
+   "wonder": {
+    "en": "What helps you feel brave and patient when you are not feeling well?",
+    "mr": "तुला बरं वाटत नसतं, तेव्हा धीर आणि संयम ठेवायला तुला कशाने मदत होते?",
+    "gu": "તને સારું ન લાગતું હોય, ત્યારે હિંમત અને ધીરજ રાખવામાં તને શું મદદ કરે છે?",
+    "ne": "तिमीलाई सन्चो नहुँदा, साहस र धैर्य राख्न तिमीलाई केले मदत गर्छ?"
+   }
   }
  ],
  "complete": false
