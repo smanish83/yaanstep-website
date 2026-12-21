@@ -219,6 +219,9 @@
     var pu=window.YD_PLACESUI[lang]||window.YD_PLACESUI.en, pl=$('places'); $('pltitle').textContent=pu.title; $('plintro').textContent=pu.intro; $('plnote').textContent=pu.note; pl.textContent='';
     window.YD_PLACES.filter(relOK).forEach(function(q){ var c=el('article','plcard r-'+q.r), im=document.createElement('img'); im.src='assets/diya/places/'+q.r+'.jpg'; im.alt=tr(q.alt); im.loading='lazy'; im.width=800; im.height=993; c.appendChild(im);
       c.appendChild(el('h3',null,tr(q.n))); var b=el('div','plb'); [['out',pu.out],['inside',pu.inside],['do',pu['do']],['respect',pu.respect]].forEach(function(k){ b.appendChild(el('h4',null,k[1])); b.appendChild(el('p',null,tr(q[k[0]]))); }); c.appendChild(b); pl.appendChild(c); });
+    $('wtitle').textContent=pu.wtitle; $('wintro').textContent=pu.wintro; $('wnote').textContent=pu.mapnote; var wl=$('world'); wl.textContent='';
+    (window.YD_WORLD||[]).filter(relOK).forEach(function(q){ var c=el('article','plcard wcard r-'+q.r); c.appendChild(el('h3',null,tr(q.n))); var b=el('div','plb'); b.appendChild(el('p','wwhere',tr(q.w))); b.appendChild(el('p',null,tr(q.d)));
+      var a=document.createElement('a'); a.className='wmap'; a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q.q); a.target='_blank'; a.rel='noopener noreferrer'; a.textContent=pu.map+' \u2197'; b.appendChild(a); c.appendChild(b); wl.appendChild(c); });
     $('valtitle').textContent=u.values; $('valintro').textContent=u.valuesIntro; var vl=$('vals'); vl.textContent='';
     window.YD_VALUES.forEach(function(v){ var li=el('li',null,tr(v.n));
       var lk=v.links||(v.story?[{s:v.story,c:v.ch||0}]:[]), box=el('span','vlinks');
