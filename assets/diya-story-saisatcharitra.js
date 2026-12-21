@@ -4983,6 +4983,250 @@
     "gu": "અત્યારે તને અઘરી લાગતી એવી કઈ વસ્તુ છે, જે તું એક એક નાનું પગલું ભરીને શીખી શકે?",
     "ne": "अहिले तिमीलाई गाह्रो लाग्ने कुन कुरा तिमी एक-एक सानो पाइला चालेर सिक्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 43: Shama's Journey and the Two Goats",
+    "mr": "अध्याय ४३: शामांची यात्रा आणि दोन शेळ्या",
+    "gu": "અધ્યાય ૪૩: શામાની યાત્રા અને બે બકરીઓ",
+    "ne": "अध्याय ४३: शामाको यात्रा र दुई बाख्रा"
+   },
+   "pages": [
+    {
+     "img": "c43-p1.jpg",
+     "alt": "In the mosque, Kakasaheb Dixit and Nanasaheb Chandorkar sit before Sai Baba holding coconuts, inviting him, while Baba smiles and points to Shama beside him.",
+     "text": {
+      "en": "Kakasaheb Dixit invited Baba to his son's thread ceremony in Nagpur. Nanasaheb Chandorkar invited him to his son's wedding in Gwalior. Baba smiled. He would not travel himself, he said, but Shama would go for him.",
+      "mr": "काकासाहेब दीक्षितांनी बाबांना नागपूरला आपल्या मुलाच्या मुंजीला बोलावलं. नानासाहेब चांदोरकरांनी ग्वाल्हेरला आपल्या मुलाच्या लग्नाला बोलावलं. बाबा हसले. मी स्वतः येणार नाही, ते म्हणाले, पण माझ्याऐवजी शामा येईल.",
+      "gu": "કાકાસાહેબ દીક્ષિતે બાબાને નાગપુરમાં પોતાના દીકરાની જનોઈમાં બોલાવ્યા. નાનાસાહેબ ચાંદોરકરે ગ્વાલિયરમાં પોતાના દીકરાનાં લગ્નમાં બોલાવ્યા. બાબા હસ્યા. હું પોતે નહીં આવું, તેમણે કહ્યું, પણ મારા બદલે શામા આવશે.",
+      "ne": "काकासाहेब दीक्षितले बाबालाई नागपुरमा आफ्नो छोराको व्रतबन्धमा बोलाए। नानासाहेब चान्दोरकरले ग्वालियरमा आफ्नो छोराको बिहेमा बोलाए। बाबा मुस्कुराउनुभयो। म आफैँ आउँदिनँ, उहाँले भन्नुभयो, तर मेरो सट्टा शामा आउनेछ।"
+     }
+    },
+    {
+     "img": "c43-p2.jpg",
+     "alt": "Outside the mosque, Shama stands ready for a journey with a bundle and walking stick, bowing, while Sai Baba blesses him and a young companion carries a small trunk.",
+     "text": {
+      "en": "Shama set off with a friend named Appa Kote. As they left, Baba said something surprising: After Kashi and Prayag, I will be there ahead of you. Shama did not understand it then, but he kept the words in his heart.",
+      "mr": "शामा अप्पा कोते नावाच्या मित्रासोबत निघाले. ते निघताना बाबा एक आश्चर्याची गोष्ट म्हणाले: काशी आणि प्रयागनंतर मी तुझ्या आधी तिथे पोहोचलेलो असेन. तेव्हा शामांना त्याचा अर्थ कळला नाही, पण त्यांनी ते शब्द मनात जपून ठेवले.",
+      "gu": "શામા અપ્પા કોતે નામના મિત્ર સાથે નીકળ્યા. તેઓ નીકળ્યા ત્યારે બાબાએ એક નવાઈની વાત કહી: કાશી અને પ્રયાગ પછી હું તારી પહેલાં ત્યાં પહોંચી ગયો હોઈશ. ત્યારે શામાને તેનો અર્થ ન સમજાયો, પણ તેમણે એ શબ્દો મનમાં સાચવી રાખ્યા.",
+      "ne": "शामा अप्पा कोते नाम गरेका साथीसँग निस्के। निस्कँदा बाबाले एउटा अचम्मको कुरा भन्नुभयो: काशी र प्रयागपछि म तिमीभन्दा अगाडि त्यहाँ पुगिसकेको हुनेछु। त्यतिबेला शामाले त्यसको अर्थ बुझेनन्, तर ती शब्द मनमा सम्हालेर राखे।"
+     }
+    },
+    {
+     "img": "c43-p3.jpg",
+     "alt": "An old steam train crosses green countryside, and Shama and his companion smile out of a carriage window at fields, palm trees and a river.",
+     "text": {
+      "en": "They travelled by train across India. In Nagpur and in Gwalior, they joined the happy family celebrations, and the families gave them gifts and money for their journey. Then they went on to visit holy places in the north.",
+      "mr": "ते रेल्वेने भारतभर प्रवास करत गेले. नागपूर आणि ग्वाल्हेरमध्ये ते आनंदाच्या घरगुती सोहळ्यांत सहभागी झाले, आणि कुटुंबांनी त्यांना पुढच्या प्रवासासाठी भेटी आणि पैसे दिले. मग ते उत्तरेकडच्या तीर्थक्षेत्रांना निघाले.",
+      "gu": "તેઓ ટ્રેનમાં આખા ભારતમાં ફર્યા. નાગપુર અને ગ્વાલિયરમાં તેઓ આનંદના કુટુંબ પ્રસંગોમાં જોડાયા, અને કુટુંબોએ તેમને આગળની યાત્રા માટે ભેટ અને પૈસા આપ્યા. પછી તેઓ ઉત્તરનાં તીર્થધામોની યાત્રાએ ગયા.",
+      "ne": "उनीहरूले रेलमा भारतभरि यात्रा गरे। नागपुर र ग्वालियरमा उनीहरू खुसीका पारिवारिक उत्सवमा सामेल भए, र परिवारहरूले अघिको यात्राका लागि उपहार र पैसा दिए। अनि उनीहरू उत्तरका तीर्थस्थल घुम्न गए।"
+     }
+    },
+    {
+     "img": "c43-p4.jpg",
+     "alt": "On the stone steps of the river Ganga at Kashi, Shama and his companion stand with folded hands, gazing at temples, boats and floating lamps.",
+     "text": {
+      "en": "They stayed for many weeks in Ayodhya, the city of Lord Rama, and about two months in Kashi, on the banks of the holy river Ganga. Every morning they watched lamps float on the water and heard temple bells ring.",
+      "mr": "ते श्रीरामाच्या अयोध्येत अनेक आठवडे राहिले, आणि पवित्र गंगेच्या काठी काशीत जवळपास दोन महिने. रोज सकाळी ते पाण्यावर तरंगणारे दिवे पाहत आणि मंदिरांच्या घंटा ऐकत.",
+      "gu": "તેઓ શ્રીરામની અયોધ્યામાં ઘણાં અઠવાડિયાં રહ્યા, અને પવિત્ર ગંગાના કિનારે કાશીમાં લગભગ બે મહિના. રોજ સવારે તેઓ પાણી પર તરતા દીવા જોતા અને મંદિરોના ઘંટ સાંભળતા.",
+      "ne": "उनीहरू श्रीरामको अयोध्यामा धेरै हप्ता बसे, र पवित्र गङ्गाको किनारमा काशीमा झन्डै दुई महिना। हरेक बिहान उनीहरू पानीमा तैरिने दियो हेर्थे र मन्दिरका घण्टी सुन्थे।"
+     }
+    },
+    {
+     "img": "c43-p5.jpg",
+     "alt": "In an old town street, Shama and his companion look a little worried with their bundles, while a smiling young priest in a saffron turban welcomes them with open arms.",
+     "text": {
+      "en": "Next they went to Gaya. They had heard that many people there were ill, so they arrived feeling a little worried. But a kind local priest, who looked after pilgrims, welcomed them warmly and took them to his big house to stay.",
+      "mr": "मग ते गयेला गेले. तिथे बरेच लोक आजारी आहेत असं त्यांनी ऐकलं होतं, त्यामुळे ते थोडे काळजीत होते. पण यात्रेकरूंची काळजी घेणाऱ्या एका दयाळू पुजाऱ्याने त्यांचं प्रेमाने स्वागत केलं आणि त्यांना आपल्या मोठ्या घरी राहायला नेलं.",
+      "gu": "પછી તેઓ ગયા ગયા. ત્યાં ઘણા લોકો બીમાર છે એવું તેમણે સાંભળ્યું હતું, એટલે તેઓ થોડા ચિંતામાં હતા. પણ યાત્રાળુઓની સંભાળ રાખતા એક દયાળુ પૂજારીએ તેમનું પ્રેમથી સ્વાગત કર્યું અને તેમને પોતાના મોટા ઘરે રહેવા લઈ ગયા.",
+      "ne": "त्यसपछि उनीहरू गया गए। त्यहाँ धेरै मानिस बिरामी छन् भन्ने सुनेकाले उनीहरू अलि चिन्तित थिए। तर तीर्थयात्रीको हेरचाह गर्ने एक दयालु पुजारीले उनीहरूलाई मायाले स्वागत गरे र आफ्नो ठूलो घरमा बस्न लगे।"
+     }
+    },
+    {
+     "img": "c43-p6.jpg",
+     "alt": "In a grand hall, Shama stands with tears of joy before a large garlanded painting of Sai Baba, while the young host watches kindly.",
+     "text": {
+      "en": "In the middle of the priest's grand hall hung a big picture of Sai Baba! Shama's eyes filled with happy tears. He remembered Baba's words: After Kashi and Prayag, I will be there ahead of you. Baba had truly arrived first.",
+      "mr": "पुजाऱ्याच्या भव्य दिवाणखान्याच्या मध्यभागी साईबाबांचं मोठं चित्र लावलेलं होतं! शामांच्या डोळ्यांत आनंदाश्रू आले. त्यांना बाबांचे शब्द आठवले: काशी आणि प्रयागनंतर मी तुझ्या आधी तिथे पोहोचलेलो असेन. बाबा खरंच आधी पोहोचले होते.",
+      "gu": "પૂજારીના ભવ્ય ઓરડાની વચ્ચે સાઈબાબાનું મોટું ચિત્ર લટકતું હતું! શામાની આંખોમાં હરખનાં આંસુ આવ્યાં. તેમને બાબાના શબ્દો યાદ આવ્યા: કાશી અને પ્રયાગ પછી હું તારી પહેલાં ત્યાં પહોંચી ગયો હોઈશ. બાબા ખરેખર પહેલાં પહોંચી ગયા હતા.",
+      "ne": "पुजारीको भव्य कोठाको बीचमा साईबाबाको ठूलो चित्र झुन्डिएको थियो! शामाका आँखामा खुसीका आँसु आए। उनलाई बाबाका शब्द याद आए: काशी र प्रयागपछि म तिमीभन्दा अगाडि त्यहाँ पुगिसकेको हुनेछु। बाबा साँच्चै अगाडि पुगिसक्नुभएको थियो।"
+     }
+    },
+    {
+     "img": "c43-p7.jpg",
+     "alt": "In a festive street, Shama rides smiling in a decorated palanquin beside a gentle painted elephant, while the young host walks ahead and people wave.",
+     "text": {
+      "en": "The priest explained. Twelve years before, he had visited Shirdi, and Shama himself had given him that picture, with Baba's permission! Now the priest was overjoyed to meet Shama again. He welcomed him like a king, with a palanquin and even an elephant.",
+      "mr": "पुजाऱ्यांनी सांगितलं. बारा वर्षांपूर्वी ते शिर्डीला आले होते, आणि बाबांच्या परवानगीने शामांनीच त्यांना ते चित्र दिलं होतं! आता शामांना पुन्हा भेटून पुजाऱ्यांना खूप आनंद झाला. त्यांनी शामांचं राजासारखं स्वागत केलं, पालखी आणि अगदी हत्तीसुद्धा!",
+      "gu": "પૂજારીએ સમજાવ્યું. બાર વર્ષ પહેલાં તેઓ શિરડી આવ્યા હતા, અને બાબાની રજાથી શામાએ પોતે જ તેમને એ ચિત્ર આપ્યું હતું! હવે શામાને ફરી મળીને પૂજારી ખૂબ ખુશ થયા. તેમણે શામાનું રાજાની જેમ સ્વાગત કર્યું, પાલખી અને હાથી પણ!",
+      "ne": "पुजारीले बुझाए। बाह्र वर्षअघि उनी शिर्डी आएका थिए, र बाबाको अनुमतिमा शामाले नै उनलाई त्यो चित्र दिएका थिए! अब शामालाई फेरि भेटेर पुजारी असाध्यै खुसी भए। उनले शामालाई राजाझैँ स्वागत गरे, पालकी र हात्ती समेत!"
+     }
+    },
+    {
+     "img": "c43-p8.jpg",
+     "alt": "In a sunny village lane, Sai Baba pays a young shepherd and pats two little goats, while Shama and a man in a purple turban look surprised.",
+     "text": {
+      "en": "Hemadpant also tells a story about Baba's love for animals. One day Baba saw a shepherd with his goats and bought two of them for thirty-two rupees. That was far more than goats cost, and the devotees were surprised. Why spend so much? they asked.",
+      "mr": "हेमाडपंत बाबांच्या प्राणिप्रेमाची एक गोष्टही सांगतात. एके दिवशी बाबांनी एका मेंढपाळाला शेळ्यांसोबत पाहिलं आणि बत्तीस रुपयांना दोन शेळ्या विकत घेतल्या. ती किंमत खूप जास्त होती, म्हणून भक्तांना आश्चर्य वाटलं. इतके पैसे का? त्यांनी विचारलं.",
+      "gu": "હેમાડપંત બાબાના પ્રાણીપ્રેમની એક વાત પણ કહે છે. એક દિવસ બાબાએ એક ભરવાડને બકરીઓ સાથે જોયો અને બત્રીસ રૂપિયામાં બે બકરીઓ ખરીદી. એ કિંમત ઘણી વધારે હતી, એટલે ભક્તોને નવાઈ લાગી. આટલા પૈસા કેમ? તેમણે પૂછ્યું.",
+      "ne": "हेमाडपन्त बाबाको जनावरप्रतिको मायाको एउटा कथा पनि सुनाउँछन्। एक दिन बाबाले एक गोठालालाई बाख्रासँग देख्नुभयो र बत्तीस रुपैयाँमा दुईवटा बाख्रा किन्नुभयो। त्यो मूल्य निकै धेरै थियो, त्यसैले भक्तहरू छक्क परे। किन यति धेरै पैसा? उनीहरूले सोधे।"
+     }
+    },
+    {
+     "img": "c43-p9.jpg",
+     "alt": "Outside the mosque, Sai Baba lovingly strokes two little goats eating lentils from a clay dish, while a man in a purple turban pours more lentils.",
+     "text": {
+      "en": "Baba said he had no house or family to save money for. He asked Shama and Tatya to buy lentils, and fed the goats with love. Then he told them a story: the book tells that, in an earlier life, these goats had been two brothers who fought over money and became enemies. Baba felt sorry for them, cared for them, and then gave them back to their shepherd.",
+      "mr": "बाबा म्हणाले, माझं घर नाही, कुटुंब नाही, मग पैसे कुणासाठी साठवू? त्यांनी शामा आणि तात्यांना डाळ आणायला सांगितली आणि शेळ्यांना प्रेमाने खाऊ घातलं. मग त्यांनी एक गोष्ट सांगितली: ग्रंथ सांगतो की मागच्या जन्मी या शेळ्या दोन भाऊ होते, जे पैशांवरून भांडले आणि एकमेकांचे शत्रू झाले. बाबांना त्यांची दया आली, त्यांनी त्यांची काळजी घेतली, आणि मग त्यांना मेंढपाळाला परत दिलं.",
+      "gu": "બાબાએ કહ્યું, મારે ઘર નથી, કુટુંબ નથી, તો પૈસા કોના માટે બચાવું? તેમણે શામા અને તાત્યાને દાળ લાવવા કહ્યું અને બકરીઓને પ્રેમથી ખવડાવ્યું. પછી તેમણે એક વાત કહી: ગ્રંથ કહે છે કે ગયા જન્મમાં આ બકરીઓ બે ભાઈઓ હતા, જે પૈસા માટે ઝઘડ્યા અને એકબીજાના દુશ્મન બન્યા. બાબાને તેમની દયા આવી, તેમણે તેમની સંભાળ લીધી, અને પછી તેમને ભરવાડને પાછી આપી.",
+      "ne": "बाबाले भन्नुभयो, मेरो न घर छ न परिवार, अनि पैसा कसका लागि जम्मा गरूँ? उहाँले शामा र तात्यालाई दाल ल्याउन लगाउनुभयो र बाख्रालाई मायाले खुवाउनुभयो। अनि उहाँले एउटा कथा सुनाउनुभयो: ग्रन्थ भन्छ, अघिल्लो जन्ममा यी बाख्रा दुई दाजुभाइ थिए, जो पैसाका लागि झगडा गरेर एकअर्काका शत्रु बने। बाबालाई उनीहरूप्रति दया लाग्यो, उहाँले उनीहरूको हेरचाह गर्नुभयो, अनि गोठालालाई फिर्ता दिनुभयो।"
+     }
+    },
+    {
+     "img": "c43-p10.jpg",
+     "alt": "Today: at a sunny kitchen table, a girl in a purple top and her little brother laugh while their mother cuts a mango into two equal halves.",
+     "text": {
+      "en": "Today, Aarohi and her little brother both wanted the last mango. They started to argue. Then Aarohi stopped. Let us share it, she said. Mumma cut it into two equal halves, and soon they were both laughing with sticky, happy faces.",
+      "mr": "आज आरोही आणि तिच्या लहान भावाला दोघांनाही शेवटचा आंबा हवा होता. ते भांडू लागले. मग आरोही थांबली. आपण वाटून खाऊ, ती म्हणाली. आईने आंब्याचे दोन सारखे भाग केले, आणि थोड्याच वेळात दोघंही चिकट, आनंदी चेहऱ्यांनी हसत होते.",
+      "gu": "આજે આરોહી અને તેના નાના ભાઈ બંનેને છેલ્લી કેરી જોઈતી હતી. તેઓ ઝઘડવા લાગ્યા. પછી આરોહી અટકી. આપણે વહેંચીને ખાઈએ, તેણે કહ્યું. મમ્મીએ કેરીના બે સરખા ભાગ કર્યા, અને થોડી વારમાં બંને ચીકણા, ખુશ ચહેરે હસતાં હતાં.",
+      "ne": "आज आरोही र उसको सानो भाइ दुवैलाई अन्तिम आँप चाहिएको थियो। उनीहरू झगडा गर्न थाले। अनि आरोही रोकिई। हामी बाँडेर खाऔँ, उसले भनी। आमाले आँपलाई दुई बराबर भाग लगाइदिनुभयो, र छिट्टै दुवै टाँसिएका, खुसी अनुहारले हाँस्दै थिए।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba kept his promise to be with Shama, even far away. And the story of the goats shows that fighting over money only brings sorrow, while sharing and kindness bring peace.",
+    "mr": "दूर असतानाही शामांसोबत असण्याचं वचन बाबांनी पाळलं. आणि शेळ्यांची गोष्ट सांगते की पैशांवरून भांडल्याने फक्त दुःख मिळतं, तर वाटून घेणं आणि दया शांती देतात.",
+    "gu": "દૂર હોવા છતાં શામાની સાથે રહેવાનું વચન બાબાએ પાળ્યું. અને બકરીઓની વાત બતાવે છે કે પૈસા માટે ઝઘડવાથી ફક્ત દુઃખ મળે છે, જ્યારે વહેંચવું અને દયા શાંતિ આપે છે.",
+    "ne": "टाढा हुँदा पनि शामासँगै हुने वाचा बाबाले पूरा गर्नुभयो। र बाख्राको कथाले देखाउँछ, पैसाका लागि झगडा गर्दा दुःख मात्र मिल्छ, बाँडचुँड र दयाले शान्ति दिन्छ।"
+   },
+   "wonder": {
+    "en": "Can you remember a time when sharing made everyone happier?",
+    "mr": "वाटून घेतल्याने सगळे जास्त आनंदी झाले, असा एखादा प्रसंग तुला आठवतो का?",
+    "gu": "વહેંચવાથી બધા વધુ ખુશ થયા હોય એવો કોઈ પ્રસંગ તને યાદ છે?",
+    "ne": "बाँडेर सबै झन् खुसी भएको कुनै घटना तिमीलाई याद छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 44: The Snake and the Frog",
+    "mr": "अध्याय ४४: साप आणि बेडूक",
+    "gu": "અધ્યાય ૪૪: સાપ અને દેડકો",
+    "ne": "अध्याय ४४: सर्प र भ्यागुतो"
+   },
+   "pages": [
+    {
+     "img": "c44-p1.jpg",
+     "alt": "In the mosque by the dhuni fire, Sai Baba tells a story with a raised hand, while young devotees listen eagerly.",
+     "text": {
+      "en": "One day, Baba told his devotees a story from his own travels long ago. Everyone gathered close, because Baba's stories always held a lesson.",
+      "mr": "एके दिवशी बाबांनी भक्तांना फार पूर्वीच्या आपल्या प्रवासातली एक गोष्ट सांगितली. सगळे जवळ येऊन बसले, कारण बाबांच्या गोष्टींत नेहमी एक शिकवण असे.",
+      "gu": "એક દિવસ બાબાએ ભક્તોને બહુ પહેલાંના પોતાના પ્રવાસની એક વાત કહી. બધા નજીક આવીને બેઠા, કારણ કે બાબાની વાતોમાં હંમેશાં એક શીખ હોતી.",
+      "ne": "एक दिन बाबाले भक्तहरूलाई धेरै पहिलेको आफ्नो यात्राको एउटा कथा सुनाउनुभयो। सबै नजिक आएर बसे, किनकि बाबाका कथामा सधैँ एउटा शिक्षा हुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c44-p2.jpg",
+     "alt": "By a riverbank under a big tree, Sai Baba rests on a rock while a young traveller in a blue turban greets him, and a small frog sits in the reeds.",
+     "text": {
+      "en": "One morning, Baba said, he had bathed in a river and was resting under a tree. A traveller came by and greeted him kindly. Just then they heard a frog croaking loudly from the reeds. What is that sound? the traveller asked.",
+      "mr": "एका सकाळी, बाबा म्हणाले, नदीत स्नान करून ते एका झाडाखाली विश्रांती घेत होते. एक वाटसरू आला आणि त्याने प्रेमाने नमस्कार केला. तेवढ्यात लव्हाळ्यातून बेडकाचं मोठ्याने ओरडणं ऐकू आलं. हा आवाज कसला? वाटसराने विचारलं.",
+      "gu": "એક સવારે, બાબાએ કહ્યું, નદીમાં સ્નાન કરીને તેઓ એક ઝાડ નીચે આરામ કરતા હતા. એક મુસાફર આવ્યો અને તેણે પ્રેમથી નમસ્તે કર્યા. ત્યાં જ ઘાસમાંથી દેડકાનો જોરથી અવાજ સંભળાયો. આ શેનો અવાજ છે? મુસાફરે પૂછ્યું.",
+      "ne": "एक बिहान, बाबाले भन्नुभयो, नदीमा नुहाएर उहाँ एउटा रूखमुनि आराम गर्दै हुनुहुन्थ्यो। एक यात्री आए र मायाले नमस्कार गरे। त्यत्तिकैमा निउरोबाट भ्यागुताको ठूलो कराइ सुनियो। यो के को आवाज हो? यात्रीले सोधे।"
+     }
+    },
+    {
+     "img": "c44-p3.jpg",
+     "alt": "A young traveller in a blue turban peeks through tall reeds with wide eyes at a big black snake coiled on the sand facing a small green frog.",
+     "text": {
+      "en": "The traveller went to look. In the reeds he saw a big black snake right next to the little frog, and the frog was in great danger. He hurried back to tell Baba.",
+      "mr": "वाटसरू पाहायला गेला. लव्हाळ्यात त्याला लहानशा बेडकाच्या अगदी जवळ एक मोठा काळा साप दिसला, आणि बेडूक मोठ्या संकटात होता. तो घाईने बाबांना सांगायला परत आला.",
+      "gu": "મુસાફર જોવા ગયો. ઘાસમાં તેણે નાનકડા દેડકાની બિલકુલ પાસે એક મોટો કાળો સાપ જોયો, અને દેડકો મોટી મુશ્કેલીમાં હતો. તે ઉતાવળે બાબાને કહેવા પાછો આવ્યો.",
+      "ne": "यात्री हेर्न गए। निउरोमा उनले सानो भ्यागुताको ठीक छेउमा एउटा ठूलो कालो सर्प देखे, र भ्यागुतो ठूलो खतरामा थियो। उनी हतार-हतार बाबालाई भन्न फर्के।"
+     }
+    },
+    {
+     "img": "c44-p4.jpg",
+     "alt": "At the riverbank, Sai Baba stands calmly with a raised hand as the black snake glides into the river and the frog hops away into the bushes.",
+     "text": {
+      "en": "Baba walked up calmly and spoke to them, calling them by name. Veerabhadrappa, Chennabasappa, he said, stop being enemies now! At once the snake let the frog go and slid into the river, and the frog hopped safely into the bushes. The traveller was amazed.",
+      "mr": "बाबा शांतपणे जवळ गेले आणि त्यांना नावाने हाक मारून बोलले. वीरभद्रप्पा, चन्नबसप्पा, ते म्हणाले, आता शत्रुत्व सोडा! लगेच सापाने बेडकाला सोडलं आणि तो नदीत सरकला, आणि बेडूक सुखरूप झुडपात उडी मारून गेला. वाटसरू थक्क झाला.",
+      "gu": "બાબા શાંતિથી પાસે ગયા અને તેમને નામથી બોલાવીને બોલ્યા. વીરભદ્રપ્પા, ચન્નબસપ્પા, તેમણે કહ્યું, હવે દુશ્મની છોડો! તરત જ સાપે દેડકાને છોડી દીધો અને નદીમાં સરકી ગયો, અને દેડકો સલામત રીતે ઝાડીમાં કૂદી ગયો. મુસાફર નવાઈ પામ્યો.",
+      "ne": "बाबा शान्तसँग नजिक जानुभयो र उनीहरूलाई नाम लिएर बोलाउनुभयो। वीरभद्रप्पा, चन्नबसप्पा, उहाँले भन्नुभयो, अब शत्रुता छोड! तुरुन्तै सर्पले भ्यागुतालाई छोड्यो र नदीमा पस्यो, र भ्यागुतो सुरक्षित भएर झाडीमा उफ्रियो। यात्री छक्क परे।"
+     }
+    },
+    {
+     "img": "c44-p5.jpg",
+     "alt": "Beside an old cracked Shiva temple, a plump man in a red turban and silk jacket clutches a money bag greedily while workers wait, puzzled.",
+     "text": {
+      "en": "Then Baba explained. The book tells that, long ago in an earlier life, there was a rich but greedy man. He was given money to repair an old temple of Lord Shiva. But instead of fixing the temple, he kept the money for himself.",
+      "mr": "मग बाबांनी समजावलं. ग्रंथ सांगतो की फार पूर्वी, मागच्या जन्मी, एक श्रीमंत पण लोभी माणूस होता. त्याला शंकराचं एक जुनं मंदिर दुरुस्त करण्यासाठी पैसे दिले होते. पण मंदिर दुरुस्त करण्याऐवजी त्याने ते पैसे स्वतःजवळ ठेवले.",
+      "gu": "પછી બાબાએ સમજાવ્યું. ગ્રંથ કહે છે કે બહુ પહેલાં, ગયા જન્મમાં, એક ધનવાન પણ લોભી માણસ હતો. તેને શિવજીનું એક જૂનું મંદિર સમું કરવા પૈસા આપ્યા હતા. પણ મંદિર સમું કરવાને બદલે તેણે એ પૈસા પોતાની પાસે રાખ્યા.",
+      "ne": "अनि बाबाले बुझाउनुभयो। ग्रन्थ भन्छ, धेरै पहिले, अघिल्लो जन्ममा, एक धनी तर लोभी मानिस थियो। उसलाई भगवान् शिवको एउटा पुरानो मन्दिर मर्मत गर्न पैसा दिइएको थियो। तर मन्दिर मर्मत गर्नुको सट्टा उसले त्यो पैसा आफैँसँग राख्यो।"
+     }
+    },
+    {
+     "img": "c44-p6.jpg",
+     "alt": "A kind young wife in a green sari offers her gold jewellery to her husband in a red turban, who hands over only a tiny pouch, while a poor woman stands by a dry field outside.",
+     "text": {
+      "en": "His kind wife wanted to help the temple, so she gave her gold jewellery. But the greedy man paid very little for it, and instead of money, he gave the temple a dry, useless field. That field had belonged to a poor woman named Dubaki.",
+      "mr": "त्याच्या दयाळू पत्नीला मंदिराला मदत करायची होती, म्हणून तिने आपले सोन्याचे दागिने दिले. पण त्या लोभी माणसाने त्यांची अगदी कमी किंमत दिली, आणि पैशांऐवजी मंदिराला एक कोरडं, निरुपयोगी शेत दिलं. ते शेत दुबकी नावाच्या एका गरीब बाईचं होतं.",
+      "gu": "તેની દયાળુ પત્નીને મંદિરને મદદ કરવી હતી, એટલે તેણે પોતાનાં સોનાનાં ઘરેણાં આપ્યાં. પણ એ લોભી માણસે તેની બહુ ઓછી કિંમત આપી, અને પૈસાને બદલે મંદિરને એક સૂકું, નકામું ખેતર આપ્યું. એ ખેતર દુબકી નામની એક ગરીબ સ્ત્રીનું હતું.",
+      "ne": "उसकी दयालु पत्नी मन्दिरलाई सहयोग गर्न चाहन्थिन्, त्यसैले उनले आफ्ना सुनका गहना दिइन्। तर त्यो लोभी मानिसले त्यसको निकै थोरै मूल्य दियो, र पैसाको सट्टा मन्दिरलाई एउटा सुक्खा, काम नलाग्ने खेत दियो। त्यो खेत दुबकी नाम गरेकी एक गरिब महिलाको थियो।"
+     }
+    },
+    {
+     "img": "c44-p7.jpg",
+     "alt": "Outside a flower-decorated Shiva temple, a young bride and groom sit with garlands by a small fire, while Sai Baba blesses them with a raised hand.",
+     "text": {
+      "en": "Many years passed, and all three left that life. The book tells that they were born again. The greedy man became Veerabhadrappa, his kind wife became Gouri, and poor Dubaki became a young man, Chennabasappa. Baba knew Gouri well, and he blessed her marriage to Veerabhadrappa.",
+      "mr": "अनेक वर्षं गेली, आणि ते तिघंही त्या जन्मातून गेले. ग्रंथ सांगतो की त्यांचा पुन्हा जन्म झाला. लोभी माणूस वीरभद्रप्पा झाला, त्याची दयाळू पत्नी गौरी झाली, आणि गरीब दुबकी चन्नबसप्पा नावाचा तरुण झाली. बाबा गौरीला चांगलं ओळखत, आणि त्यांनी तिच्या वीरभद्रप्पाशी झालेल्या लग्नाला आशीर्वाद दिला.",
+      "gu": "ઘણાં વર્ષો વીત્યાં, અને ત્રણેય એ જન્મમાંથી ગયાં. ગ્રંથ કહે છે કે તેમનો ફરી જન્મ થયો. લોભી માણસ વીરભદ્રપ્પા બન્યો, તેની દયાળુ પત્ની ગૌરી બની, અને ગરીબ દુબકી ચન્નબસપ્પા નામનો યુવાન બની. બાબા ગૌરીને સારી રીતે ઓળખતા, અને તેમણે વીરભદ્રપ્પા સાથેનાં તેનાં લગ્નને આશીર્વાદ આપ્યા.",
+      "ne": "धेरै वर्ष बिते, र ती तीनै जना त्यो जन्मबाट गए। ग्रन्थ भन्छ, उनीहरूको फेरि जन्म भयो। लोभी मानिस वीरभद्रप्पा भयो, उसकी दयालु पत्नी गौरी भइन्, र गरिब दुबकी चन्नबसप्पा नाम गरेको युवक भयो। बाबा गौरीलाई राम्ररी चिन्नुहुन्थ्यो, र उहाँले वीरभद्रप्पासँगको उनको बिहेलाई आशीर्वाद दिनुभयो।"
+     }
+    },
+    {
+     "img": "c44-p8.jpg",
+     "alt": "Before a stone Shiva temple, Sai Baba sits calmly explaining, while Veerabhadrappa stands with arms crossed and Gouri and Chennabasappa listen hopefully.",
+     "text": {
+      "en": "Later, that old temple field became very valuable. Veerabhadrappa wanted all the money for himself. Baba said fairly: The land belongs to God and to the temple. Gouri should look after it, and share part of what it earns with Chennabasappa. Veerabhadrappa grew very angry.",
+      "mr": "पुढे ते जुनं मंदिराचं शेत खूप मौल्यवान झालं. वीरभद्रप्पाला सगळे पैसे स्वतःला हवे होते. बाबांनी न्यायाने सांगितलं: ही जमीन देवाची आणि मंदिराची आहे. गौरीने तिची काळजी घ्यावी, आणि त्यातून मिळणाऱ्यातला काही भाग चन्नबसप्पाला द्यावा. वीरभद्रप्पाला खूप राग आला.",
+      "gu": "પછી એ જૂનું મંદિરનું ખેતર બહુ કીમતી બન્યું. વીરભદ્રપ્પાને બધા પૈસા પોતાના માટે જોઈતા હતા. બાબાએ ન્યાયથી કહ્યું: આ જમીન ભગવાનની અને મંદિરની છે. ગૌરીએ તેની સંભાળ રાખવી, અને તેમાંથી મળતામાંથી થોડો ભાગ ચન્નબસપ્પાને આપવો. વીરભદ્રપ્પાને બહુ ગુસ્સો આવ્યો.",
+      "ne": "पछि त्यो पुरानो मन्दिरको खेत निकै मूल्यवान् भयो। वीरभद्रप्पा सबै पैसा आफैँ लिन चाहन्थ्यो। बाबाले न्यायपूर्वक भन्नुभयो: यो जमिन भगवान् र मन्दिरको हो। गौरीले यसको हेरचाह गरून्, र यसबाट आउने आम्दानीको केही भाग चन्नबसप्पालाई देऊन्। वीरभद्रप्पा निकै रिसायो।"
+     }
+    },
+    {
+     "img": "c44-p9.jpg",
+     "alt": "Under a big tree, a young man in a blue turban kneels with folded hands at Sai Baba's feet, and Baba gently places a hand on his head.",
+     "text": {
+      "en": "Chennabasappa was frightened of Veerabhadrappa's anger, so he came to Baba for protection, and Baba promised to keep him safe. Their quarrel lasted so long, the book tells, that they were born again as a snake and a frog. That is why Baba, keeping his promise, came to save the frog.",
+      "mr": "वीरभद्रप्पाच्या रागाला चन्नबसप्पा घाबरला, म्हणून तो बाबांकडे आश्रयाला आला, आणि बाबांनी त्याचं रक्षण करण्याचं वचन दिलं. ग्रंथ सांगतो की त्यांचं भांडण इतकं लांबलं की ते पुन्हा साप आणि बेडूक म्हणून जन्मले. म्हणूनच आपलं वचन पाळत बाबा बेडकाला वाचवायला आले.",
+      "gu": "વીરભદ્રપ્પાના ગુસ્સાથી ચન્નબસપ્પા ડરી ગયો, એટલે તે બાબા પાસે આશરો લેવા આવ્યો, અને બાબાએ તેનું રક્ષણ કરવાનું વચન આપ્યું. ગ્રંથ કહે છે કે તેમનો ઝઘડો એટલો લાંબો ચાલ્યો કે તેઓ ફરી સાપ અને દેડકા તરીકે જન્મ્યા. એટલે જ પોતાનું વચન પાળીને બાબા દેડકાને બચાવવા આવ્યા.",
+      "ne": "वीरभद्रप्पाको रिसदेखि चन्नबसप्पा डरायो, त्यसैले ऊ बाबाकहाँ शरण लिन आयो, र बाबाले उसको रक्षा गर्ने वाचा गर्नुभयो। ग्रन्थ भन्छ, उनीहरूको झगडा यति लामो चल्यो कि उनीहरू फेरि सर्प र भ्यागुताको रूपमा जन्मे। त्यसैले आफ्नो वाचा पूरा गर्दै बाबा भ्यागुतो बचाउन आउनुभयो।"
+     }
+    },
+    {
+     "img": "c44-p10.jpg",
+     "alt": "Today: on a sunny school playground, a boy in a red T-shirt holding a cricket bat shakes hands with a friend holding a ball, while their teacher smiles.",
+     "text": {
+      "en": "Today, Veer and his friend both grabbed the cricket bat at break time, and each felt angry. Their teacher said, Anger that we hold on to only grows. Let us take turns. Veer batted first, his friend batted next, and by the end of break they were laughing together.",
+      "mr": "आज सुट्टीत वीर आणि त्याच्या मित्राने दोघांनी एकदम क्रिकेटची बॅट धरली, आणि दोघांनाही राग आला. त्यांच्या बाई म्हणाल्या, धरून ठेवलेला राग फक्त वाढतो. आपण आळीपाळीने खेळू. आधी वीरने फलंदाजी केली, मग त्याच्या मित्राने, आणि सुट्टी संपेपर्यंत दोघं एकत्र हसत होते.",
+      "gu": "આજે રિસેસમાં વીર અને તેના મિત્ર બંનેએ એકસાથે ક્રિકેટનું બેટ પકડ્યું, અને બંનેને ગુસ્સો આવ્યો. તેમનાં ટીચરે કહ્યું, પકડી રાખેલો ગુસ્સો ફક્ત વધે છે. ચાલો વારાફરતી રમીએ. પહેલાં વીરે બેટિંગ કરી, પછી તેના મિત્રે, અને રિસેસ પૂરી થતાં સુધીમાં બંને સાથે હસતા હતા.",
+      "ne": "आज विश्रामको बेला वीर र उसको साथी दुवैले एकैसाथ क्रिकेटको ब्याट समाते, र दुवैलाई रिस उठ्यो। उनीहरूकी शिक्षिकाले भन्नुभयो, समातिरहेको रिस झन् बढ्छ मात्र। पालैपालो खेलौँ। पहिले वीरले ब्याटिङ गर्यो, अनि उसको साथीले, र विश्राम सकिँदासम्म दुवै सँगै हाँस्दै थिए।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Greed and anger that we hold on to can grow and hurt us for a long time. Baba keeps his promises, and he teaches us to let go of quarrels and treat others fairly.",
+    "mr": "धरून ठेवलेला लोभ आणि राग वाढत जातो आणि आपल्याला दीर्घकाळ त्रास देतो. बाबा आपली वचनं पाळतात, आणि ते आपल्याला भांडणं सोडून सर्वांशी न्यायाने वागायला शिकवतात.",
+    "gu": "પકડી રાખેલો લોભ અને ગુસ્સો વધતો જાય છે અને આપણને લાંબા સમય સુધી દુઃખ આપે છે. બાબા પોતાનાં વચનો પાળે છે, અને તેઓ આપણને ઝઘડા છોડીને બધા સાથે ન્યાયથી વર્તવાનું શીખવે છે.",
+    "ne": "समातिराखेको लोभ र रिस बढ्दै जान्छ र हामीलाई लामो समयसम्म दुःख दिन्छ। बाबा आफ्ना वाचा पूरा गर्नुहुन्छ, र उहाँ हामीलाई झगडा छोडेर सबैसँग न्यायपूर्वक व्यवहार गर्न सिकाउनुहुन्छ।"
+   },
+   "wonder": {
+    "en": "What helps you let go of anger after a quarrel?",
+    "mr": "भांडणानंतर राग सोडायला तुला कशाची मदत होते?",
+    "gu": "ઝઘડા પછી ગુસ્સો છોડવામાં તને શું મદદ કરે છે?",
+    "ne": "झगडापछि रिस छोड्न तिमीलाई केले मद्दत गर्छ?"
+   }
   }
  ],
  "complete": false
