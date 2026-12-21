@@ -3425,9 +3425,253 @@
     "gu": "તારી ઓળખની કોઈ વ્યક્તિ ઉદાસ હોય ત્યારે તું તેની પાસે કેવી રીતે રહી શકે?",
     "ne": "तिमीले चिनेको कोही उदास हुँदा तिमी उसको नजिक कसरी रहन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 29: Easter Morning",
+    "mr": "अध्याय २९: ईस्टरची सकाळ",
+    "gu": "અધ્યાય ૨૯: ઈસ્ટરની સવાર",
+    "ne": "अध्याय २९: इस्टरको बिहान"
+   },
+   "pages": [
+    {
+     "img": "c29-p1.jpg",
+     "alt": "Before sunrise, three women carrying small clay spice jars walk quietly along a garden path among flowers and olive trees, with sad faces.",
+     "text": {
+      "en": "Very early on Sunday morning, while it was still nearly dark, Mary Magdalene and two other women walked quietly to the garden. They carried jars of sweet spices for Jesus's body. Who will roll the big stone away for us? they wondered sadly.",
+      "mr": "रविवारी पहाटे, अजून जवळजवळ अंधार असतानाच, मग्दालीया मरीया आणि आणखी दोन स्त्रिया शांतपणे बागेकडे निघाल्या. त्यांनी येशूच्या शरीरासाठी सुगंधी मसाल्यांच्या बरण्या आणल्या होत्या. आपल्यासाठी तो मोठा दगड कोण बाजूला करेल? त्या दुःखाने विचार करत होत्या.",
+      "gu": "રવિવારે વહેલી સવારે, હજી લગભગ અંધારું હતું ત્યારે, મગ્દાલાની મરિયમ અને બીજી બે સ્ત્રીઓ શાંતિથી બગીચા તરફ ગઈ. તેઓ ઈસુના શરીર માટે સુગંધી મસાલાની બરણીઓ લાવી હતી. આપણા માટે એ મોટો પથ્થર કોણ ખસેડશે? તેઓ દુઃખથી વિચારતી હતી.",
+      "ne": "आइतबार बिहानै, अझै झन्डै अँध्यारो छँदै, मग्दलीनी मरियम र अरू दुई जना महिला चुपचाप बगैँचातिर गए। उनीहरूले येशूको शरीरका लागि सुगन्धित मसलाका भाँडा बोकेका थिए। हाम्रा लागि त्यो ठूलो ढुङ्गा कसले हटाइदिन्छ? उनीहरू दुःखी हुँदै सोच्दै थिए।"
+     }
+    },
+    {
+     "img": "c29-p2.jpg",
+     "alt": "The three women stop in astonishment on the garden path: the big round stone has been rolled away and the rock tomb stands open.",
+     "text": {
+      "en": "But when they reached the garden, they stopped and stared. The big round stone had already been rolled away! The tomb was open. One of the women was so surprised that she dropped her jar.",
+      "mr": "पण बागेत पोहोचल्यावर त्या थबकल्या आणि बघतच राहिल्या. तो मोठा गोल दगड आधीच बाजूला सरकवलेला होता! कबर उघडी होती. एक स्त्री इतकी आश्चर्यचकित झाली की तिच्या हातातली बरणी खाली पडली.",
+      "gu": "પણ બગીચામાં પહોંચીને તેઓ અટકી ગઈ અને જોતી જ રહી. એ મોટો ગોળ પથ્થર પહેલેથી જ ખસેડાયેલો હતો! કબર ખુલ્લી હતી. એક સ્ત્રી એટલી નવાઈ પામી કે તેના હાથમાંથી બરણી નીચે પડી ગઈ.",
+      "ne": "तर बगैँचामा पुगेपछि उनीहरू टक्क अडिए र हेरिरहे। त्यो ठूलो गोलो ढुङ्गा पहिले नै हटाइएको थियो! चिहान खुला थियो। एउटी महिला यति अचम्ममा परिन् कि उनको हातबाट भाँडो खस्यो।"
+     }
+    },
+    {
+     "img": "c29-p3.jpg",
+     "alt": "Inside the small rock tomb, soft golden light pours in; it is empty, with only neatly folded white linen cloths on a stone shelf.",
+     "text": {
+      "en": "They stepped inside. The tomb was filled with soft morning light, and it was empty! Jesus was not there. Only the white linen cloths lay neatly folded on the stone shelf.",
+      "mr": "त्यांनी आत पाऊल टाकलं. कबर सकाळच्या मंद प्रकाशाने भरली होती, आणि ती रिकामी होती! येशू तिथे नव्हता. फक्त पांढरी तागाची कापडं दगडी ओट्यावर व्यवस्थित घडी करून ठेवलेली होती.",
+      "gu": "તેમણે અંદર પગ મૂક્યો. કબર સવારના આછા પ્રકાશથી ભરેલી હતી, અને તે ખાલી હતી! ઈસુ ત્યાં નહોતા. ફક્ત સફેદ શણનાં કપડાં પથ્થરની છાજલી પર વ્યવસ્થિત ગડી વાળીને મૂકેલાં હતાં.",
+      "ne": "उनीहरू भित्र पसे। चिहान बिहानको मधुरो उज्यालोले भरिएको थियो, र त्यो खाली थियो! येशू त्यहाँ हुनुहुन्नथ्यो। सेता मलमलका कपडाहरू मात्र ढुङ्गाको दलानमा राम्ररी पट्याएर राखिएका थिए।"
+     }
+    },
+    {
+     "img": "c29-p4.jpg",
+     "alt": "A gentle, glowing figure of white and golden light sits on the rolled-away stone, and the three women kneel before it in wonder.",
+     "text": {
+      "en": "Suddenly a gentle figure of shining light appeared, sitting on the stone. Do not be afraid, it said. You are looking for Jesus. He is not here. He is risen, just as he said! Go and tell his friends.",
+      "mr": "अचानक एक सौम्य, तेजस्वी प्रकाशमय आकृती त्या दगडावर बसलेली दिसली. घाबरू नका, ती म्हणाली. तुम्ही येशूला शोधत आहात. तो इथे नाही. तो सांगितल्याप्रमाणे पुन्हा उठला आहे! जा आणि त्याच्या मित्रांना सांगा.",
+      "gu": "અચાનક એક સૌમ્ય, ઝળહળતી પ્રકાશમય આકૃતિ એ પથ્થર પર બેઠેલી દેખાઈ. ડરશો નહીં, તેણે કહ્યું. તમે ઈસુને શોધો છો. તેઓ અહીં નથી. તેમણે કહ્યું હતું તેમ તેઓ ફરી સજીવન થયા છે! જાઓ અને તેમના મિત્રોને કહો.",
+      "ne": "अचानक उज्यालोले चम्किलो एउटा कोमल आकृति त्यो ढुङ्गामा बसेको देखियो। नडराओ, त्यसले भन्यो। तिमीहरू येशूलाई खोज्दैछौ। उहाँ यहाँ हुनुहुन्न। उहाँले भन्नुभएझैँ उहाँ फेरि जीवित हुनुभएको छ! जाओ र उहाँका साथीहरूलाई भन।"
+     }
+    },
+    {
+     "img": "c29-p5.jpg",
+     "alt": "Mary Magdalene stands alone beside the open tomb, crying softly into her hands, as the sun rises behind the olive trees.",
+     "text": {
+      "en": "The other women hurried off, but Mary Magdalene stayed in the garden. She was so confused and sad that she began to cry. Where have they taken him? she whispered.",
+      "mr": "इतर स्त्रिया घाईने निघून गेल्या, पण मग्दालीया मरीया बागेतच थांबली. ती इतकी गोंधळलेली आणि दुःखी होती की ती रडू लागली. त्याला कुठे नेलं आहे? ती हळूच म्हणाली.",
+      "gu": "બીજી સ્ત્રીઓ ઉતાવળે ચાલી ગઈ, પણ મગ્દાલાની મરિયમ બગીચામાં જ રહી. તે એટલી મૂંઝાયેલી અને દુઃખી હતી કે રડવા લાગી. તેમને ક્યાં લઈ ગયા છે? તે ધીમેથી બોલી.",
+      "ne": "अरू महिलाहरू हतार गर्दै गए, तर मग्दलीनी मरियम बगैँचामै रहिन्। उनी यति अलमलिएकी र दुःखी थिइन् कि रुन थालिन्। उहाँलाई कहाँ लगियो? उनले सुसाइन्।"
+     }
+    },
+    {
+     "img": "c29-p6.jpg",
+     "alt": "At sunrise among tall flowers, Mary Magdalene, tears on her cheeks, turns toward a man standing quietly a few steps away, puzzled.",
+     "text": {
+      "en": "Then she turned around and saw a man standing among the flowers in the bright sunrise. Why are you crying? he asked. She thought he must be the gardener. Sir, if you have taken him away, please tell me where.",
+      "mr": "मग तिने मागे वळून पाहिलं, तेव्हा उगवत्या सूर्याच्या प्रकाशात फुलांमध्ये एक माणूस उभा होता. तू का रडतेस? त्याने विचारलं. तिला वाटलं, हा माळी असावा. दादा, तुम्ही त्याला नेलं असेल तर कृपया मला सांगा तो कुठे आहे.",
+      "gu": "પછી તેણે પાછળ ફરીને જોયું, તો ઊગતા સૂરજના પ્રકાશમાં ફૂલો વચ્ચે એક માણસ ઊભો હતો. તું કેમ રડે છે? તેમણે પૂછ્યું. તેને લાગ્યું કે આ માળી હશે. ભાઈ, તમે તેમને લઈ ગયા હો તો કૃપા કરીને મને કહો કે તેઓ ક્યાં છે.",
+      "ne": "त्यसपछि उनी पछाडि फर्किन् र उदाउँदो घामको उज्यालोमा फूलहरूबीच एक जना मानिस उभिएको देखिन्। तिमी किन रोइरहेकी छौ? उहाँले सोध्नुभयो। उनलाई यिनी माली होलान् जस्तो लाग्यो। दाजु, तपाईंले उहाँलाई लानुभएको हो भने कृपया उहाँ कहाँ हुनुहुन्छ भनिदिनुहोस्।"
+     }
+    },
+    {
+     "img": "c29-p7.jpg",
+     "alt": "Mary Magdalene kneels with her hands clasped, her face shining with joy and happy tears, as Jesus smiles down at her in the golden morning light.",
+     "text": {
+      "en": "Mary, he said gently. At the sound of her name, she knew him at once. It was Jesus! Teacher! she cried, her heart bursting with joy. He was alive!",
+      "mr": "मरीया, तो हळुवारपणे म्हणाला. आपलं नाव ऐकताच तिने त्याला लगेच ओळखलं. तो येशू होता! गुरुजी! ती आनंदाने भरलेल्या मनाने ओरडली. तो जिवंत होता!",
+      "gu": "મરિયમ, તેમણે હળવેથી કહ્યું. પોતાનું નામ સાંભળતાં જ તેણે તેમને તરત ઓળખી લીધા. એ ઈસુ હતા! ગુરુજી! તે આનંદથી છલકાતા હૃદયે બોલી ઊઠી. તેઓ જીવતા હતા!",
+      "ne": "मरियम, उहाँले कोमलसँग भन्नुभयो। आफ्नो नाम सुन्नेबित्तिकै उनले उहाँलाई तुरुन्तै चिनिन्। उहाँ येशू हुनुहुन्थ्यो! गुरुज्यू! उनी आनन्दले भरिएको मनले कराइन्। उहाँ जीवित हुनुहुन्थ्यो!"
+     }
+    },
+    {
+     "img": "c29-p8.jpg",
+     "alt": "Mary Magdalene runs joyfully through a narrow stone street, her rose-pink shawl flying, as surprised neighbours with baskets turn to watch.",
+     "text": {
+      "en": "Go and tell my friends, Jesus said. So Mary Magdalene ran all the way back through the streets, her shawl flying behind her. I have seen the Lord! she told the disciples. He is alive!",
+      "mr": "जा आणि माझ्या मित्रांना सांग, येशू म्हणाला. म्हणून मग्दालीया मरीया रस्त्यांवरून धावत परत गेली, तिचा पदर मागे उडत होता. मी प्रभूला पाहिलं आहे! तिने शिष्यांना सांगितलं. तो जिवंत आहे!",
+      "gu": "જા અને મારા મિત્રોને કહે, ઈસુએ કહ્યું. એટલે મગ્દાલાની મરિયમ રસ્તાઓ પરથી દોડતી પાછી ગઈ, તેનો દુપટ્ટો પાછળ ઊડતો હતો. મેં પ્રભુને જોયા છે! તેણે શિષ્યોને કહ્યું. તેઓ જીવતા છે!",
+      "ne": "जाऊ र मेरा साथीहरूलाई भन, येशूले भन्नुभयो। त्यसैले मग्दलीनी मरियम सडकहरू हुँदै दौडँदै फर्किन्, उनको पछ्यौरा पछाडि उडिरहेको थियो। मैले प्रभुलाई देखेँ! उनले चेलाहरूलाई भनिन्। उहाँ जीवित हुनुहुन्छ!"
+     }
+    },
+    {
+     "img": "c29-p9.jpg",
+     "alt": "In the morning garden, Peter and young John race each other down the flower-lined path toward the open tomb, John a step ahead.",
+     "text": {
+      "en": "Peter and John jumped up and raced to the garden. John ran faster and got there first. They saw the empty tomb and the folded cloths with their own eyes. Christians celebrate this wonderful day every year as Easter Sunday.",
+      "mr": "पेत्र आणि योहान उडी मारून उठले आणि बागेकडे धावले. योहान जास्त वेगाने धावला आणि आधी पोहोचला. त्यांनी रिकामी कबर आणि घडी केलेली कापडं आपल्या डोळ्यांनी पाहिली. ख्रिस्ती लोक हा अद्भुत दिवस दरवर्षी ईस्टर संडे म्हणून साजरा करतात.",
+      "gu": "પીતર અને યોહાન ઊછળીને ઊભા થયા અને બગીચા તરફ દોડ્યા. યોહાન વધારે ઝડપથી દોડ્યો અને પહેલો પહોંચ્યો. તેમણે ખાલી કબર અને ગડી વાળેલાં કપડાં પોતાની આંખે જોયાં. ખ્રિસ્તીઓ આ અદ્ભુત દિવસ દર વર્ષે ઈસ્ટર સન્ડે તરીકે ઊજવે છે.",
+      "ne": "पत्रुस र यूहन्ना जुरुक्क उठे र बगैँचातिर दौडे। यूहन्ना छिटो दौडे र पहिले पुगे। उनीहरूले खाली चिहान र पट्याइएका कपडाहरू आफ्नै आँखाले देखे। ख्रीष्टियनहरू यो अद्भुत दिनलाई हरेक वर्ष इस्टर सन्डेको रूपमा मनाउँछन्।"
+     }
+    },
+    {
+     "img": "c29-p10.jpg",
+     "alt": "Today in a spring garden, a blond boy in a green jumper and a girl with two puff buns in a red cardigan gasp at the daffodils and tulips that have bloomed.",
+     "text": {
+      "en": "Today, Felix and Rania run into the garden. In autumn they planted brown, dry bulbs that looked like little stones. Now bright yellow daffodils and red tulips have burst into bloom! Something that looked lifeless has come alive with colour.",
+      "mr": "आज फेलिक्स आणि रानिया धावत बागेत जातात. शरद ऋतूत त्यांनी छोट्या दगडांसारखे दिसणारे तपकिरी, सुकलेले कंद लावले होते. आता तिथे चमकदार पिवळे डॅफोडिल आणि लाल ट्युलिप फुलले आहेत! निर्जीव वाटणारी गोष्ट रंगांनी सजीव झाली आहे.",
+      "gu": "આજે ફેલિક્સ અને રાનિયા દોડીને બગીચામાં જાય છે. પાનખરમાં તેમણે નાના પથ્થર જેવા દેખાતા ભૂરા, સૂકા કંદ વાવ્યા હતા. હવે ત્યાં ચમકતાં પીળાં ડેફોડિલ અને લાલ ટ્યૂલિપ ખીલી ઊઠ્યાં છે! નિર્જીવ લાગતી વસ્તુ રંગોથી જીવંત થઈ ગઈ છે.",
+      "ne": "आज फेलिक्स र रानिया दौडँदै बगैँचामा जान्छन्। शरद ऋतुमा उनीहरूले साना ढुङ्गाजस्ता देखिने खैरा, सुकेका गानाहरू रोपेका थिए। अब त्यहाँ चम्किला पहेँला ड्याफोडिल र राता ट्युलिप फुलेका छन्! निर्जीव जस्तो देखिने कुरा रङले जीवित भएको छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "On Easter morning the tomb was empty, and Jesus's friends met him alive again. Christians believe that Jesus rose from the dead, and that his love is stronger than death. Easter is the most joyful day of the Christian year.",
+    "mr": "ईस्टरच्या सकाळी कबर रिकामी होती, आणि येशूचे मित्र त्याला पुन्हा जिवंत भेटले. ख्रिस्ती लोक मानतात की येशू मरणातून पुन्हा उठला, आणि त्याचं प्रेम मृत्यूपेक्षाही बलवान आहे. ईस्टर हा ख्रिस्ती वर्षातला सगळ्यात आनंदाचा दिवस आहे.",
+    "gu": "ઈસ્ટરની સવારે કબર ખાલી હતી, અને ઈસુના મિત્રો તેમને ફરી જીવતા મળ્યા. ખ્રિસ્તીઓ માને છે કે ઈસુ મરણમાંથી ફરી સજીવન થયા, અને તેમનો પ્રેમ મૃત્યુ કરતાં પણ બળવાન છે. ઈસ્ટર એ ખ્રિસ્તી વર્ષનો સૌથી આનંદનો દિવસ છે.",
+    "ne": "इस्टरको बिहान चिहान खाली थियो, र येशूका साथीहरूले उहाँलाई फेरि जीवित भेटे। ख्रीष्टियनहरू मान्छन् कि येशू मृत्युबाट फेरि जीवित हुनुभयो, र उहाँको प्रेम मृत्युभन्दा पनि बलियो छ। इस्टर ख्रीष्टियन वर्षको सबैभन्दा आनन्दको दिन हो।"
+   },
+   "wonder": {
+    "en": "What is something that makes you feel full of hope and joy?",
+    "mr": "तुला आशा आणि आनंदाने भरून टाकणारी अशी कोणती गोष्ट आहे?",
+    "gu": "તને આશા અને આનંદથી ભરી દે એવી કઈ વસ્તુ છે?",
+    "ne": "तिमीलाई आशा र आनन्दले भरिदिने कुन कुरा छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 30: The Road to Emmaus and Going Home to Heaven",
+    "mr": "अध्याय ३०: अम्माऊसचा रस्ता आणि स्वर्गात परत जाणं",
+    "gu": "અધ્યાય ૩૦: એમ્મૌસનો રસ્તો અને સ્વર્ગમાં પાછા જવું",
+    "ne": "अध्याय ३०: इम्माउसको बाटो र स्वर्ग फर्कनु"
+   },
+   "pages": [
+    {
+     "img": "c30-p1.jpg",
+     "alt": "On a country road between green hills, a sad man in a mustard cloak and a woman in a teal shawl walk slowly as a hooded stranger catches up beside them.",
+     "text": {
+      "en": "That same day, two friends of Jesus, a man named Cleopas and his companion, were walking sadly home to the village of Emmaus. A stranger caught up with them on the road. What are you talking about? he asked. It was Jesus, but they did not recognise him.",
+      "mr": "त्याच दिवशी येशूचे दोन मित्र, क्लयपा नावाचा एक माणूस आणि त्याची सोबतीण, दुःखी मनाने अम्माऊस गावाकडे आपल्या घरी जात होते. रस्त्यात एक अनोळखी माणूस त्यांच्यासोबत चालू लागला. तुम्ही कशाबद्दल बोलत आहात? त्याने विचारलं. तो येशू होता, पण त्यांनी त्याला ओळखलं नाही.",
+      "gu": "એ જ દિવસે ઈસુના બે મિત્રો, ક્લિયોપાસ નામનો એક માણસ અને તેની સાથી, દુઃખી મને એમ્મૌસ ગામે પોતાને ઘરે જતાં હતાં. રસ્તામાં એક અજાણ્યો માણસ તેમની સાથે ચાલવા લાગ્યો. તમે શાની વાત કરો છો? તેણે પૂછ્યું. એ ઈસુ હતા, પણ તેમણે તેમને ઓળખ્યા નહીં.",
+      "ne": "त्यही दिन येशूका दुई साथी, क्लियोपास नाम गरेका एक जना मानिस र उनकी सहयात्री, दुःखी मन लिएर इम्माउस गाउँमा आफ्नो घरतिर जाँदै थिए। बाटोमा एक जना अपरिचित मानिस उनीहरूसँगै हिँड्न थाले। तिमीहरू केको कुरा गर्दैछौ? उनले सोधे। उहाँ येशू हुनुहुन्थ्यो, तर उनीहरूले उहाँलाई चिनेनन्।"
+     }
+    },
+    {
+     "img": "c30-p2.jpg",
+     "alt": "Seen from behind, the three travellers walk side by side into a huge glowing sunset, the hooded stranger gesturing as he talks.",
+     "text": {
+      "en": "As they walked, the stranger explained the old holy writings to them, from Moses and all the prophets, and how they had spoken about Jesus. The two friends listened, and their hearts began to feel warm inside.",
+      "mr": "चालता चालता त्या अनोळखी माणसाने त्यांना मोशेपासून सगळ्या संदेष्ट्यांपर्यंतचे जुने पवित्र लेख समजावून सांगितले, आणि त्यांत येशूबद्दल कसं सांगितलं होतं तेही. दोघं मित्र ऐकत राहिले, आणि त्यांच्या मनात ऊब जाणवू लागली.",
+      "gu": "ચાલતાં ચાલતાં એ અજાણ્યા માણસે તેમને મૂસાથી લઈને બધા પ્રબોધકો સુધીનાં જૂનાં પવિત્ર લખાણો સમજાવ્યાં, અને તેમાં ઈસુ વિશે કેવી રીતે કહેવાયું હતું તે પણ. બંને મિત્રો સાંભળતાં રહ્યાં, અને તેમના હૃદયમાં હૂંફ અનુભવાવા લાગી.",
+      "ne": "हिँड्दाहिँड्दै ती अपरिचितले उनीहरूलाई मोशादेखि सबै अगमवक्ताहरूसम्मका पुराना पवित्र लेखहरू बुझाए, र तिनमा येशूको बारेमा कसरी भनिएको थियो भनेर पनि। दुवै साथी सुनिरहे, र उनीहरूको मन न्यानो हुन थाल्यो।"
+     }
+    },
+    {
+     "img": "c30-p3.jpg",
+     "alt": "At dusk at the doorway of a small village house, Cleopas and the woman warmly invite the hooded stranger to come in and stay.",
+     "text": {
+      "en": "When they reached Emmaus, the sun was setting. The stranger seemed to be going on further. Stay with us, they begged. It is nearly evening, and the day is almost over. So he went in with them.",
+      "mr": "ते अम्माऊसला पोहोचले तेव्हा सूर्य मावळत होता. तो अनोळखी माणूस पुढे जाणार असं वाटत होतं. आमच्यासोबत राहा, त्यांनी आग्रह केला. संध्याकाळ होत आली आहे, आणि दिवस जवळजवळ संपला आहे. म्हणून तो त्यांच्यासोबत आत गेला.",
+      "gu": "તેઓ એમ્મૌસ પહોંચ્યાં ત્યારે સૂરજ આથમતો હતો. એ અજાણ્યો માણસ આગળ જવાનો હોય એવું લાગતું હતું. અમારી સાથે રહો, તેમણે આગ્રહ કર્યો. સાંજ થવા આવી છે, અને દિવસ લગભગ પૂરો થયો છે. એટલે તેઓ તેમની સાથે અંદર ગયા.",
+      "ne": "उनीहरू इम्माउस पुग्दा घाम अस्ताउँदै थियो। ती अपरिचित अझ अगाडि जान लागेजस्ता देखिन्थे। हामीसँगै बस्नुहोस्, उनीहरूले बिन्ती गरे। साँझ पर्न लाग्यो, र दिन झन्डै सकियो। त्यसैले उहाँ उनीहरूसँग भित्र जानुभयो।"
+     }
+    },
+    {
+     "img": "c30-p4.jpg",
+     "alt": "At a small wooden table lit by an oil lamp, Jesus, his face clearly seen and smiling, breaks a round loaf as Cleopas and the woman stare with wide, joyful eyes.",
+     "text": {
+      "en": "At the table, the stranger took the bread, thanked God, broke it and gave it to them. At that very moment, their eyes were opened. It was Jesus! Then, all at once, he was gone from their sight.",
+      "mr": "जेवताना त्या अनोळखी माणसाने भाकरी घेतली, देवाचे आभार मानले, ती मोडली आणि त्यांना दिली. त्याच क्षणी त्यांचे डोळे उघडले. तो येशू होता! आणि मग अचानक तो त्यांच्या नजरेआड झाला.",
+      "gu": "જમતી વખતે એ અજાણ્યા માણસે રોટલી લીધી, ભગવાનનો આભાર માન્યો, તેને તોડીને તેમને આપી. એ જ પળે તેમની આંખો ખૂલી ગઈ. એ ઈસુ હતા! અને પછી અચાનક તેઓ તેમની નજર સામેથી અદૃશ્ય થઈ ગયા.",
+      "ne": "खाने बेला ती अपरिचितले रोटी लिए, परमेश्वरलाई धन्यवाद दिए, भाँचे र उनीहरूलाई दिए। त्यही क्षण उनीहरूका आँखा खुले। उहाँ येशू हुनुहुन्थ्यो! अनि अचानक उहाँ उनीहरूको नजरबाट अलप हुनुभयो।"
+     }
+    },
+    {
+     "img": "c30-p5.jpg",
+     "alt": "Under a starry sky, Cleopas with a glowing lantern and the woman in the teal shawl run joyfully hand in hand along the road toward the distant town.",
+     "text": {
+      "en": "Didn't our hearts feel warm while he talked with us on the road? they said to each other. They jumped up and hurried all the way back to Jerusalem in the dark, laughing with joy, to tell the others.",
+      "mr": "तो रस्त्यात आपल्याशी बोलत होता, तेव्हा आपल्या मनात ऊब जाणवत होती, होय ना? ते एकमेकांना म्हणाले. ते लगेच उठले आणि इतरांना सांगायला अंधारातच आनंदाने हसत घाईघाईने यरुशलेमला परत गेले.",
+      "gu": "તેઓ રસ્તામાં આપણી સાથે વાત કરતા હતા ત્યારે આપણા હૃદયમાં હૂંફ અનુભવાતી હતી, ખરું ને? તેમણે એકબીજાને કહ્યું. તેઓ તરત ઊઠ્યાં અને બીજાઓને કહેવા અંધારામાં જ આનંદથી હસતાં ઉતાવળે યરૂશાલેમ પાછાં ગયાં.",
+      "ne": "बाटोमा उहाँले हामीसँग कुरा गर्दा हाम्रो मन न्यानो भइरहेको थियो, होइन र? उनीहरूले एकअर्कालाई भने। उनीहरू तुरुन्तै उठे र अरूलाई सुनाउन अँध्यारोमै खुसीले हाँस्दै हतार-हतार यरूशलेम फर्के।"
+     }
+    },
+    {
+     "img": "c30-p6.jpg",
+     "alt": "In the lamp-lit upstairs room, the disciples and Cleopas gasp with joy as Jesus stands among them with open, welcoming hands.",
+     "text": {
+      "en": "While they were all talking together in the upstairs room, Jesus himself suddenly stood among them. Peace be with you, he said. The disciples could hardly believe their eyes. Their sadness turned into the greatest joy.",
+      "mr": "ते सगळे वरच्या खोलीत एकत्र बोलत असतानाच अचानक स्वतः येशू त्यांच्यामध्ये उभा राहिला. तुम्हाला शांती असो, तो म्हणाला. शिष्यांचा आपल्या डोळ्यांवर विश्वासच बसेना. त्यांचं दुःख सगळ्यात मोठ्या आनंदात बदललं.",
+      "gu": "તેઓ બધા ઉપલા ઓરડામાં સાથે વાત કરતા હતા ત્યારે અચાનક ઈસુ પોતે તેમની વચ્ચે ઊભા રહ્યા. તમને શાંતિ હો, તેમણે કહ્યું. શિષ્યોને પોતાની આંખો પર વિશ્વાસ જ ન આવ્યો. તેમનું દુઃખ સૌથી મોટા આનંદમાં બદલાઈ ગયું.",
+      "ne": "उनीहरू सबै माथिल्लो कोठामा सँगै कुरा गरिरहेका बेला अचानक येशू आफैँ उनीहरूका बीचमा उभिनुभयो। तिमीहरूलाई शान्ति होस्, उहाँले भन्नुभयो। चेलाहरूलाई आफ्नै आँखामा पत्यार लागेन। उनीहरूको दुःख सबैभन्दा ठूलो आनन्दमा बदलियो।"
+     }
+    },
+    {
+     "img": "c30-p7.jpg",
+     "alt": "Early morning on the shore of the Sea of Galilee, Jesus cooks fish and bread over a small campfire as a soaking-wet Peter wades eagerly toward him.",
+     "text": {
+      "en": "Some days later, by the Sea of Galilee, the disciples had been fishing all night. At sunrise they saw Jesus on the shore, cooking fish and bread over a fire. Peter was so happy that he jumped straight into the water and waded to him! Come and have breakfast, Jesus said.",
+      "mr": "काही दिवसांनी गालील समुद्राजवळ शिष्य रात्रभर मासेमारी करत होते. सूर्योदयाला त्यांनी किनाऱ्यावर येशूला विस्तवावर मासे आणि भाकरी भाजताना पाहिलं. पेत्राला इतका आनंद झाला की त्याने थेट पाण्यात उडी मारली आणि चालत त्याच्याकडे गेला! या, न्याहारी करा, येशू म्हणाला.",
+      "gu": "થોડા દિવસ પછી ગાલીલ સમુદ્ર પાસે શિષ્યો આખી રાત માછીમારી કરતા હતા. સૂર્યોદયે તેમણે કિનારે ઈસુને તાપણા પર માછલી અને રોટલી શેકતા જોયા. પીતરને એટલો આનંદ થયો કે તે સીધો પાણીમાં કૂદી પડ્યો અને ચાલીને તેમની પાસે ગયો! આવો, નાસ્તો કરો, ઈસુએ કહ્યું.",
+      "ne": "केही दिनपछि गालील समुद्रनेर चेलाहरू रातभरि माछा मारिरहेका थिए। घाम उदाउँदा उनीहरूले किनारमा येशूलाई आगोमा माछा र रोटी पकाउँदै गरेको देखे। पत्रुस यति खुसी भए कि उनी सिधै पानीमा हामफाले र हिँडेर उहाँकहाँ गए! आओ, बिहानको खाजा खाओ, येशूले भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c30-p8.jpg",
+     "alt": "On a green hilltop with wildflowers, Jesus stands with both hands raised in blessing over his disciples, Mary his mother and his friends.",
+     "text": {
+      "en": "Forty days after Easter, Jesus led his friends up a hill. He raised his hands and blessed them. Go and tell the whole world about God's love, he said. And remember, I am with you always, to the very end of time.",
+      "mr": "ईस्टरनंतर चाळीस दिवसांनी येशू आपल्या मित्रांना एका टेकडीवर घेऊन गेला. त्याने हात उंचावून त्यांना आशीर्वाद दिला. जा आणि सगळ्या जगाला देवाच्या प्रेमाबद्दल सांगा, तो म्हणाला. आणि लक्षात ठेवा, काळाच्या अंतापर्यंत मी नेहमी तुमच्यासोबत आहे.",
+      "gu": "ઈસ્ટર પછી ચાલીસ દિવસે ઈસુ પોતાના મિત્રોને એક ટેકરી પર લઈ ગયા. તેમણે હાથ ઊંચા કરીને તેમને આશીર્વાદ આપ્યા. જાઓ અને આખી દુનિયાને ભગવાનના પ્રેમ વિશે કહો, તેમણે કહ્યું. અને યાદ રાખો, સમયના અંત સુધી હું હંમેશાં તમારી સાથે છું.",
+      "ne": "इस्टरको चालीस दिनपछि येशूले आफ्ना साथीहरूलाई एउटा डाँडामा लैजानुभयो। उहाँले हात उठाएर उनीहरूलाई आशिष् दिनुभयो। जाओ र सारा संसारलाई परमेश्वरको प्रेमबारे भन, उहाँले भन्नुभयो। र सम्झ, समयको अन्त्यसम्म म सधैँ तिमीहरूसँग छु।"
+     }
+    },
+    {
+     "img": "c30-p9.jpg",
+     "alt": "Seen from the hilltop, Jesus rises gently into soft, glowing golden clouds of light, his hands raised in blessing, as his friends below look up joyfully.",
+     "text": {
+      "en": "Then, as they watched, Jesus was lifted up into the sky, and a soft cloud of golden light hid him from their sight. He had gone home to heaven. His friends were not sad any more. They went back to Jerusalem full of joy, praising God.",
+      "mr": "मग ते बघत असतानाच येशू आकाशात वर उचलला गेला, आणि सोनेरी प्रकाशाच्या एका मऊ ढगाने त्याला त्यांच्या नजरेआड केलं. तो स्वर्गात आपल्या घरी परत गेला होता. त्याचे मित्र आता दुःखी नव्हते. ते देवाची स्तुती करत, आनंदाने भरून यरुशलेमला परत गेले.",
+      "gu": "પછી તેઓ જોતા હતા ત્યારે જ ઈસુ આકાશમાં ઉપર ઊંચકાયા, અને સોનેરી પ્રકાશના એક નરમ વાદળે તેમને તેમની નજરથી ઢાંકી દીધા. તેઓ સ્વર્ગમાં પોતાને ઘરે પાછા ગયા હતા. તેમના મિત્રો હવે દુઃખી નહોતા. તેઓ ભગવાનની સ્તુતિ કરતા, આનંદથી ભરપૂર થઈને યરૂશાલેમ પાછા ગયા.",
+      "ne": "त्यसपछि उनीहरूले हेरिरहँदा येशू आकाशमा माथि उठाइनुभयो, र सुनौलो उज्यालोको एउटा कोमल बादलले उहाँलाई उनीहरूको नजरबाट छोपिदियो। उहाँ स्वर्गमा आफ्नो घर फर्कनुभएको थियो। उहाँका साथीहरू अब दुःखी थिएनन्। उनीहरू परमेश्वरको प्रशंसा गर्दै, आनन्दले भरिएर यरूशलेम फर्के।"
+     }
+    },
+    {
+     "img": "c30-p10.jpg",
+     "alt": "Today at a garden gate, a grandmother with a suitcase hugs her granddaughter and wraps a red knitted scarf around her neck, as the older brother smiles and waves.",
+     "text": {
+      "en": "Today, Grandma's visit is over, and it is time for her to go home. Mira feels a little sad. Grandma wraps her own red scarf around Mira's neck. Every time you wear this, remember I love you, even when I am far away. Oscar waves, and Mira smiles.",
+      "mr": "आज आजींची भेट संपली आहे, आणि त्यांची घरी जायची वेळ झाली आहे. मीराला थोडं वाईट वाटतं. आजी आपला लाल स्कार्फ मीराच्या गळ्याभोवती गुंडाळतात. जेव्हा जेव्हा तू हा घालशील, तेव्हा आठवण ठेव, मी दूर असले तरी माझं तुझ्यावर प्रेम आहे. ऑस्कर हात हलवतो, आणि मीरा हसते.",
+      "gu": "આજે દાદીમાની મુલાકાત પૂરી થઈ છે, અને તેમને ઘરે જવાનો સમય થયો છે. મીરાને થોડું દુઃખ થાય છે. દાદીમા પોતાનો લાલ સ્કાર્ફ મીરાના ગળે વીંટાળે છે. જ્યારે જ્યારે તું આ પહેરે, ત્યારે યાદ રાખજે કે હું દૂર હોઉં તોય તને પ્રેમ કરું છું. ઓસ્કર હાથ હલાવે છે, અને મીરા હસે છે.",
+      "ne": "आज हजुरआमाको भेट सकियो, र उहाँको घर जाने बेला भयो। मीरालाई अलिकति नरमाइलो लाग्छ। हजुरआमाले आफ्नो रातो स्कार्फ मीराको घाँटीमा बेरिदिनुहुन्छ। जहिले यो लगाउँछ्यौ, सम्झ, म टाढा भए पनि तिमीलाई माया गर्छु। अस्कर हात हल्लाउँछ, र मीरा मुस्कुराउँछे।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Jesus's friends met him again on the road, in their room and by the lake, and then he went home to heaven. Christians believe that Jesus is with them always, and that they are called to share God's love with the whole world.",
+    "mr": "येशूचे मित्र त्याला रस्त्यावर, आपल्या खोलीत आणि सरोवराकाठी पुन्हा भेटले, आणि मग तो स्वर्गात आपल्या घरी गेला. ख्रिस्ती लोक मानतात की येशू नेहमी त्यांच्यासोबत असतो, आणि देवाचं प्रेम सगळ्या जगासोबत वाटून घ्यायला त्यांना बोलावलं आहे.",
+    "gu": "ઈસુના મિત્રો તેમને રસ્તામાં, પોતાના ઓરડામાં અને સરોવર કાંઠે ફરી મળ્યા, અને પછી તેઓ સ્વર્ગમાં પોતાને ઘરે ગયા. ખ્રિસ્તીઓ માને છે કે ઈસુ હંમેશાં તેમની સાથે છે, અને ભગવાનનો પ્રેમ આખી દુનિયા સાથે વહેંચવા તેમને બોલાવવામાં આવ્યા છે.",
+    "ne": "येशूका साथीहरूले उहाँलाई बाटोमा, आफ्नो कोठामा र तालको किनारमा फेरि भेटे, र त्यसपछि उहाँ स्वर्गमा आफ्नो घर जानुभयो। ख्रीष्टियनहरू मान्छन् कि येशू सधैँ उनीहरूसँग हुनुहुन्छ, र परमेश्वरको प्रेम सारा संसारसँग बाँड्न उनीहरूलाई बोलाइएको छ।"
+   },
+   "wonder": {
+    "en": "Who loves you even when they are far away? How do you remember them?",
+    "mr": "दूर असतानाही तुझ्यावर कोण प्रेम करतं? तू त्यांची आठवण कशी ठेवतोस?",
+    "gu": "દૂર હોય ત્યારે પણ તને કોણ પ્રેમ કરે છે? તું તેમને કેવી રીતે યાદ કરે છે?",
+    "ne": "टाढा हुँदा पनि तिमीलाई कसले माया गर्छ? तिमी उनीहरूलाई कसरी सम्झन्छौ?"
+   }
   }
  ],
- "complete": false
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.lifeofjesus = s; })();
