@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.85.0** (20 Dec 2026): New story: Honest in the Market, a boy at his grandfather's fruit stall learns the Islamic teaching about the heap of wet grain, 2 chapters of 10 pages in four languages (the Prophet is never drawn).
 - **0.84.0** (20 Dec 2026): New story: The Son Who Came Home, the story Jesus told about a father's welcome (Bible, Luke 15), 2 chapters of 10 pages in four languages.
 - **0.83.0** (20 Dec 2026): Bhagavad Gita in 18 Chapters is complete: chapters 17 (What We Choose Each Day) and 18 (Brave and Free) added, 10 pages each, all 18 chapters now in four languages.
 - **0.82.0** (20 Dec 2026): Bhagavad Gita in 18 Chapters: chapters 15 (The Upside-Down Tree) and 16 (Two Kinds of Qualities) added, 10 pages each.
