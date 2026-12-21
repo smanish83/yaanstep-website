@@ -1861,6 +1861,250 @@
     "gu": "તું એવી કઈ સારી વસ્તુ ધીમે ધીમે, એક એક નાનું પગલું ભરીને શીખી રહ્યો છે?",
     "ne": "तिमी कुन राम्रो कुरा बिस्तारै, एक एक सानो पाइला चालेर सिक्दै छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 17: Two Coins of Faith and Patience",
+    "mr": "अध्याय १७: श्रद्धा आणि सबुरीची दोन नाणी",
+    "gu": "અધ્યાય ૧૭: શ્રદ્ધા અને સબૂરીના બે સિક્કા",
+    "ne": "अध्याय १७: श्रद्धा र धैर्यका दुई सिक्का"
+   },
+   "pages": [
+    {
+     "img": "c17-p1.jpg",
+     "alt": "A worried trader in a dark coat and black cap enters the mosque, and as he sees Sai Baba sitting calmly by the fire, his tense face softens into peace.",
+     "text": {
+      "en": "A trader named Mr Sathe had lost a lot of money in his business, and his heart was heavy with worry. He came to Shirdi, and the moment he saw Baba, he felt calm and peaceful inside, as if a weight had been lifted.",
+      "mr": "साठे नावाच्या एका व्यापाऱ्याचं धंद्यात खूप नुकसान झालं होतं, आणि त्यांचं मन काळजीने जड झालं होतं. ते शिर्डीला आले, आणि बाबांना पाहताक्षणी त्यांना आतून शांत वाटलं, जणू ओझं उतरलं.",
+      "gu": "સાઠે નામના એક વેપારીને ધંધામાં ઘણું નુકસાન થયું હતું, અને તેમનું મન ચિંતાથી ભારે હતું. તેઓ શિરડી આવ્યા, અને બાબાને જોતાં જ તેમને અંદરથી શાંતિ લાગી, જાણે ભાર ઊતરી ગયો.",
+      "ne": "साठे नामका एक व्यापारीलाई व्यापारमा धेरै घाटा लागेको थियो, र उनको मन चिन्ताले गह्रौँ थियो। उनी शिरडी आए, र बाबालाई देख्नासाथ उनलाई भित्रैबाट शान्ति महसुस भयो, मानौँ भारी हट्यो।"
+     }
+    },
+    {
+     "img": "c17-p2.jpg",
+     "alt": "At night, the trader sleeps on a mat beside a closed holy book wrapped in red cloth and a small lamp, while a glowing dream bubble shows Sai Baba explaining, holding the same book.",
+     "text": {
+      "en": "For seven days Sathe read a holy book about the life of a great teacher. On the last night he dreamt that Baba himself sat beside him, explaining the book. When he told the devotees, Baba said: Read it one more week.",
+      "mr": "सात दिवस साठ्यांनी एका महान गुरूंच्या चरित्राचा पवित्र ग्रंथ वाचला. शेवटच्या रात्री त्यांना स्वप्न पडलं की बाबा स्वतः त्यांच्याजवळ बसून तो ग्रंथ समजावून सांगत आहेत. त्यांनी भक्तांना सांगितलं, तेव्हा बाबा म्हणाले: आणखी एक आठवडा वाच.",
+      "gu": "સાત દિવસ સાઠેએ એક મહાન ગુરુના જીવનનો પવિત્ર ગ્રંથ વાંચ્યો. છેલ્લી રાતે તેમને સપનું આવ્યું કે બાબા પોતે તેમની પાસે બેસીને તે ગ્રંથ સમજાવી રહ્યા છે. તેમણે ભક્તોને કહ્યું, ત્યારે બાબાએ કહ્યું: હજુ એક અઠવાડિયું વાંચ.",
+      "ne": "सात दिनसम्म साठेले एक महान् गुरुको जीवनीको पवित्र ग्रन्थ पढे। अन्तिम रात उनले सपना देखे कि बाबा आफैँ उनको छेउमा बसेर त्यो ग्रन्थ बुझाउँदै हुनुहुन्छ। उनले भक्तहरूलाई सुनाउँदा बाबाले भन्नुभयो: अझै एक हप्ता पढ।"
+     }
+    },
+    {
+     "img": "c17-p3.jpg",
+     "alt": "In the mosque, Hemadpant in round spectacles and a black cap gently presses Sai Baba's legs with a slightly envious face, glancing at the happy trader, while Baba smiles knowingly and points to the door.",
+     "text": {
+      "en": "Hemadpant was pressing Baba's legs, and a small jealous thought crept into his mind: I have read that book for years, and nothing like that has happened to me! Baba knew his thought at once. He smiled and said: Go to Shama and bring me fifteen rupees.",
+      "mr": "हेमाडपंत बाबांचे पाय चेपत होते, आणि त्यांच्या मनात एक छोटासा मत्सराचा विचार आला: मी तो ग्रंथ वर्षानुवर्षं वाचतोय, पण मला असं काहीच झालं नाही! बाबांना तो विचार लगेच कळला. ते हसून म्हणाले: शामाकडे जा आणि माझ्यासाठी पंधरा रुपये घेऊन ये.",
+      "gu": "હેમાડપંત બાબાના પગ દબાવતા હતા, અને તેમના મનમાં એક નાનો ઈર્ષ્યાનો વિચાર આવ્યો: હું તે ગ્રંથ વર્ષોથી વાંચું છું, પણ મને આવું કશું થયું નથી! બાબાને તે વિચાર તરત જ સમજાઈ ગયો. તેમણે હસીને કહ્યું: શામા પાસે જા અને મારા માટે પંદર રૂપિયા લઈ આવ.",
+      "ne": "हेमाडपन्त बाबाको खुट्टा थिच्दै थिए, र उनको मनमा सानो ईर्ष्याको विचार पस्यो: म त्यो ग्रन्थ वर्षौँदेखि पढ्छु, तर मलाई यस्तो केही भएन! बाबाले त्यो विचार तुरुन्तै बुझ्नुभयो। उहाँले मुस्कुराउँदै भन्नुभयो: शामाकहाँ गएर मेरा लागि पन्ध्र रुपियाँ ल्याऊ।"
+     }
+    },
+    {
+     "img": "c17-p4.jpg",
+     "alt": "In a simple village house, Shama in a saffron turban laughingly turns out his empty pockets and bows with folded hands, while Hemadpant laughs warmly and folds his hands in return.",
+     "text": {
+      "en": "Shama laughed: I have no money! Instead, take fifteen bows from me. And he bowed with folded hands, fifteen times. Hemadpant laughed too. Then Shama said: Sit down, let me tell you a story about Baba.",
+      "mr": "शामा हसून म्हणाले: माझ्याकडे पैसे नाहीत! त्याऐवजी माझे पंधरा नमस्कार घ्या. आणि त्यांनी हात जोडून पंधरा वेळा नमस्कार केला. हेमाडपंतही हसले. मग शामा म्हणाले: बसा, मी तुम्हाला बाबांची एक गोष्ट सांगतो.",
+      "gu": "શામાએ હસીને કહ્યું: મારી પાસે પૈસા નથી! તેના બદલે મારા પંદર નમસ્કાર લો. અને તેમણે હાથ જોડીને પંદર વાર નમસ્કાર કર્યા. હેમાડપંત પણ હસ્યા. પછી શામાએ કહ્યું: બેસો, હું તમને બાબાની એક વાર્તા કહું.",
+      "ne": "शामाले हाँस्दै भने: मसँग पैसा छैन! बरु मेरो पन्ध्रवटा नमस्कार लिनुहोस्। अनि उनले हात जोडेर पन्ध्र पटक नमस्कार गरे। हेमाडपन्त पनि हाँसे। त्यसपछि शामाले भने: बस्नुहोस्, म तपाईंलाई बाबाको एउटा कथा सुनाउँछु।"
+     }
+    },
+    {
+     "img": "c17-p5.jpg",
+     "alt": "In a simple room, an elderly woman in a white sari sits very still with prayer beads and an untouched plate of food pushed away, eyes closed, while Shama looks in worriedly from the doorway.",
+     "text": {
+      "en": "An old lady named Radhabai once came to Shirdi wanting Baba to whisper a special holy word to her. When he did not, she stopped eating, and said she would not eat until he did. Shama was very worried and begged Baba to help her.",
+      "mr": "राधाबाई नावाच्या एक वृद्ध बाई एकदा शिर्डीला आल्या. बाबांनी आपल्या कानात एक खास पवित्र मंत्र सांगावा, अशी त्यांची इच्छा होती. बाबांनी तसं केलं नाही, तेव्हा त्यांनी जेवण सोडलं आणि म्हणाल्या की मंत्र मिळेपर्यंत त्या जेवणार नाहीत. शामा फार काळजीत पडले आणि त्यांनी बाबांना त्यांना मदत करायची विनंती केली.",
+      "gu": "રાધાબાઈ નામનાં એક વૃદ્ધ બહેન એક વાર શિરડી આવ્યાં. બાબા તેમના કાનમાં એક ખાસ પવિત્ર મંત્ર કહે, એવી તેમની ઇચ્છા હતી. બાબાએ તેમ ન કર્યું, ત્યારે તેમણે ખાવાનું છોડી દીધું અને કહ્યું કે મંત્ર મળે નહીં ત્યાં સુધી તેઓ જમશે નહીં. શામા ખૂબ ચિંતામાં પડ્યા અને બાબાને તેમની મદદ કરવા વિનંતી કરી.",
+      "ne": "राधाबाई नामकी एक वृद्धा एक पटक शिरडी आइन्। बाबाले आफ्नो कानमा एउटा विशेष पवित्र मन्त्र भनिदिनुहोस् भन्ने उनको इच्छा थियो। बाबाले त्यसो नगर्दा उनले खाना छोडिन् र मन्त्र नपाएसम्म नखाने भनिन्। शामा निकै चिन्तित भए र बाबालाई उनलाई मदत गर्न बिन्ती गरे।"
+     }
+    },
+    {
+     "img": "c17-p6.jpg",
+     "alt": "In the mosque, Sai Baba speaks tenderly to the elderly woman in a white sari, holding up two fingers, while behind him a glowing memory shows two small shining coins, one gold and one silver, in an open palm.",
+     "text": {
+      "en": "Baba called her and said gently: Mother, when I was young, my own teacher asked me for just two coins. The first coin was faith, trusting him completely. The second coin was patience, waiting calmly. I gave him both, and he took care of me always.",
+      "mr": "बाबांनी त्यांना बोलावून प्रेमाने सांगितलं: आई, मी लहान होतो, तेव्हा माझ्या गुरूंनी माझ्याकडे फक्त दोन नाणी मागितली. पहिलं नाणं होतं श्रद्धा, म्हणजे त्यांच्यावर पूर्ण विश्वास. दुसरं नाणं होतं सबुरी, म्हणजे शांतपणे वाट पाहणं. मी त्यांना दोन्ही दिली, आणि त्यांनी नेहमी माझी काळजी घेतली.",
+      "gu": "બાબાએ તેમને બોલાવીને પ્રેમથી કહ્યું: મા, હું નાનો હતો ત્યારે મારા ગુરુએ મારી પાસે ફક્ત બે સિક્કા માગ્યા. પહેલો સિક્કો હતો શ્રદ્ધા, એટલે તેમના પર પૂરો વિશ્વાસ. બીજો સિક્કો હતો સબૂરી, એટલે શાંતિથી રાહ જોવી. મેં તેમને બંને આપ્યા, અને તેમણે હંમેશાં મારી સંભાળ રાખી.",
+      "ne": "बाबाले उनलाई बोलाएर मायालु भएर भन्नुभयो: आमा, म सानो हुँदा मेरा गुरुले मसँग दुईवटा सिक्का मात्र माग्नुभयो। पहिलो सिक्का थियो श्रद्धा, अर्थात् उहाँमाथि पूरा भरोसा। दोस्रो सिक्का थियो सबुरी, अर्थात् शान्त भएर पर्खनु। मैले उहाँलाई दुवै दिएँ, र उहाँले सधैँ मेरो हेरचाह गर्नुभयो।"
+     }
+    },
+    {
+     "img": "c17-p7.jpg",
+     "alt": "At sunrise by a calm river, a mother tortoise rests on one sandy bank, gazing lovingly across the water, while her tiny babies walk safely in a line on the opposite bank in a warm glow.",
+     "text": {
+      "en": "Baba said: A mother tortoise lays her eggs on one side of the river and lives on the other. She cannot feed her little ones, but she watches them with love from across the water, and they grow safe and strong. A good teacher looks after us with love in the same way.",
+      "mr": "बाबा म्हणाले: कासवीण नदीच्या एका काठावर अंडी घालते आणि दुसऱ्या काठावर राहते. ती आपल्या पिल्लांना भरवू शकत नाही, पण पलीकडून प्रेमाने त्यांच्याकडे पाहत राहते, आणि ती सुरक्षित आणि बळकट वाढतात. चांगले गुरू आपली तशीच प्रेमाने काळजी घेतात.",
+      "gu": "બાબાએ કહ્યું: કાચબી નદીના એક કિનારે ઈંડાં મૂકે છે અને બીજા કિનારે રહે છે. તે પોતાનાં બચ્ચાંને ખવડાવી શકતી નથી, પણ સામે કિનારેથી પ્રેમથી તેમની તરફ જોતી રહે છે, અને તે સલામત અને મજબૂત બને છે. સારા ગુરુ આપણી એ જ રીતે પ્રેમથી સંભાળ રાખે છે.",
+      "ne": "बाबाले भन्नुभयो: कछुवी नदीको एक किनारमा अण्डा पार्छे र अर्को किनारमा बस्छे। ऊ आफ्ना बच्चालाई खुवाउन सक्दिन, तर पारिबाट मायाले उनीहरूलाई हेरिरहन्छे, र उनीहरू सुरक्षित र बलिया हुर्कन्छन्। असल गुरुले पनि हाम्रो त्यसरी नै मायाले हेरचाह गर्नुहुन्छ।"
+     }
+    },
+    {
+     "img": "c17-p8.jpg",
+     "alt": "At the noon prayer in the mosque, the elderly woman in a white sari smiles peacefully and eats from a small plate while Sai Baba places sugar candy into Hemadpant's cupped hands and devotees clap softly.",
+     "text": {
+      "en": "Radhabai understood. She did not need a secret word; she needed faith and patience. She happily began to eat again. When Hemadpant told this story to Baba at the noon prayer, Baba smiled and gave him a little sugar candy as a blessing.",
+      "mr": "राधाबाईंना समजलं. त्यांना गुप्त मंत्राची गरज नव्हती; त्यांना श्रद्धा आणि सबुरी हवी होती. त्या आनंदाने पुन्हा जेवू लागल्या. हेमाडपंतांनी दुपारच्या आरतीला ही गोष्ट बाबांना सांगितली, तेव्हा बाबांनी हसून आशीर्वाद म्हणून त्यांना थोडी खडीसाखर दिली.",
+      "gu": "રાધાબાઈ સમજી ગયાં. તેમને ગુપ્ત મંત્રની જરૂર નહોતી; તેમને શ્રદ્ધા અને સબૂરીની જરૂર હતી. તેઓ આનંદથી ફરી જમવા લાગ્યાં. હેમાડપંતે બપોરની આરતી વખતે આ વાર્તા બાબાને કહી, ત્યારે બાબાએ હસીને આશીર્વાદ રૂપે તેમને થોડી સાકર આપી.",
+      "ne": "राधाबाईले बुझिन्। उनलाई गोप्य मन्त्र होइन, श्रद्धा र सबुरी चाहिएको थियो। उनी खुसीसाथ फेरि खान थालिन्। हेमाडपन्तले दिउँसोको आरतीमा यो कथा बाबालाई सुनाउँदा बाबाले मुस्कुराउँदै आशीर्वादस्वरूप उनलाई अलिकति मिश्री दिनुभयो।"
+     }
+    },
+    {
+     "img": "c17-p9.jpg",
+     "alt": "Outside the mosque, Sai Baba smiles and puts coins into the hands of two labourers who have just repaired a roof with a ladder, while a devotee gives water to a thirsty traveller and food to a poor man.",
+     "text": {
+      "en": "Baba taught simple ways to live well: Welcome every guest. Give water to the thirsty and food to the hungry. Never shout at someone who asks for help. And when people work for you, pay them quickly and fairly. Once he paid two workers right away himself.",
+      "mr": "बाबांनी चांगलं जगण्याचे साधे मार्ग शिकवले: प्रत्येक पाहुण्याचं स्वागत करा. तहानलेल्याला पाणी आणि भुकेल्याला अन्न द्या. मदत मागणाऱ्यावर कधीही ओरडू नका. आणि लोक तुमच्यासाठी काम करतात, तेव्हा त्यांना लगेच आणि योग्य मजुरी द्या. एकदा त्यांनी स्वतः दोन कामगारांना लगेच मजुरी दिली.",
+      "gu": "બાબાએ સારી રીતે જીવવાના સાદા માર્ગ શીખવ્યા: દરેક મહેમાનનું સ્વાગત કરો. તરસ્યાને પાણી અને ભૂખ્યાને ભોજન આપો. મદદ માગનાર પર ક્યારેય બૂમો ન પાડો. અને લોકો તમારા માટે કામ કરે, ત્યારે તેમને તરત અને યોગ્ય મજૂરી આપો. એક વાર તેમણે પોતે બે મજૂરોને તરત મજૂરી આપી.",
+      "ne": "बाबाले राम्रोसँग बाँच्ने सरल उपाय सिकाउनुभयो: हरेक पाहुनाको स्वागत गर। तिर्खाएकालाई पानी र भोकाएकालाई खाना देऊ। मदत माग्नेमाथि कहिल्यै नकराऊ। अनि मानिसहरूले तिम्रा लागि काम गर्दा उनीहरूलाई तुरुन्तै र उचित ज्याला देऊ। एक पटक उहाँ आफैँले दुई कामदारलाई तुरुन्तै ज्याला दिनुभयो।"
+     }
+    },
+    {
+     "img": "c17-p10.jpg",
+     "alt": "Today: on a hot afternoon at an apartment door, a girl with short curly hair in a yellow t-shirt hands a glass of cold water to a tired delivery man holding a parcel, while her mother watches proudly.",
+     "text": {
+      "en": "Today was very hot. When a tired delivery man brought a parcel to the door, Aditi remembered Baba's words: give water to the thirsty. She ran and brought him a cold glass of water. He drank it and smiled: Thank you, little one. You made my day better.",
+      "mr": "आज खूप उकाडा होता. एक थकलेला डिलिव्हरी करणारा माणूस पार्सल घेऊन दारात आला, तेव्हा अदितीला बाबांचे शब्द आठवले: तहानलेल्याला पाणी द्या. ती धावत गेली आणि त्याच्यासाठी थंड पाण्याचा ग्लास घेऊन आली. त्याने पाणी प्यायलं आणि हसून म्हणाला: धन्यवाद, बाळा. तू माझा दिवस छान केलास.",
+      "gu": "આજે ખૂબ ગરમી હતી. એક થાકેલો ડિલિવરી કરનાર માણસ પાર્સલ લઈને બારણે આવ્યો, ત્યારે અદિતિને બાબાના શબ્દો યાદ આવ્યા: તરસ્યાને પાણી આપો. તે દોડીને તેના માટે ઠંડા પાણીનો ગ્લાસ લઈ આવી. તેણે પાણી પીધું અને હસીને કહ્યું: આભાર, બેટા. તેં મારો દિવસ સારો બનાવી દીધો.",
+      "ne": "आज निकै गर्मी थियो। एक थाकेका डेलिभरी गर्ने मानिस पार्सल लिएर ढोकामा आउँदा अदितिलाई बाबाका शब्द याद आए: तिर्खाएकालाई पानी देऊ। ऊ दौडेर उनका लागि चिसो पानीको गिलास ल्याई। उनले पानी पिए र मुस्कुराउँदै भने: धन्यवाद, नानी। तिमीले मेरो दिन राम्रो बनायौ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba taught that two things matter most: faith, which means trusting with your whole heart, and patience, which means waiting calmly. Like a mother tortoise, a good teacher cares for us with love. Being kind to guests, the thirsty and workers is part of faith too.",
+    "mr": "बाबांनी शिकवलं की दोन गोष्टी सगळ्यात महत्त्वाच्या: श्रद्धा, म्हणजे मनापासून विश्वास, आणि सबुरी, म्हणजे शांतपणे वाट पाहणं. कासविणीसारखे चांगले गुरू आपली प्रेमाने काळजी घेतात. पाहुणे, तहानलेले आणि कामगार यांच्याशी दयाळूपणे वागणं हाही श्रद्धेचाच भाग आहे.",
+    "gu": "બાબાએ શીખવ્યું કે બે વસ્તુ સૌથી મહત્ત્વની છે: શ્રદ્ધા, એટલે આખા દિલથી વિશ્વાસ, અને સબૂરી, એટલે શાંતિથી રાહ જોવી. કાચબીની જેમ સારા ગુરુ પ્રેમથી આપણી સંભાળ રાખે છે. મહેમાનો, તરસ્યા અને મજૂરો સાથે દયાથી વર્તવું એ પણ શ્રદ્ધાનો જ ભાગ છે.",
+    "ne": "बाबाले सिकाउनुभयो कि दुई कुरा सबैभन्दा महत्त्वपूर्ण छन्: श्रद्धा, अर्थात् पूरा मनले भरोसा, र सबुरी, अर्थात् शान्त भएर पर्खनु। कछुवीजस्तै असल गुरुले मायाले हाम्रो हेरचाह गर्नुहुन्छ। पाहुना, तिर्खाएका र कामदारप्रति दयालु हुनु पनि श्रद्धाकै भाग हो।"
+   },
+   "wonder": {
+    "en": "When did waiting patiently help something good to happen for you?",
+    "mr": "धीराने वाट पाहिल्यामुळे तुझ्यासाठी काहीतरी चांगलं कधी घडलं होतं?",
+    "gu": "ધીરજથી રાહ જોવાથી તારા માટે ક્યારે કંઈક સારું બન્યું હતું?",
+    "ne": "धैर्यसाथ पर्खँदा तिम्रो लागि कहिले केही राम्रो भएको थियो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 18: The Girl Who Sang While She Worked",
+    "mr": "अध्याय १८: काम करताना गाणारी मुलगी",
+    "gu": "અધ્યાય ૧૮: કામ કરતાં ગાતી છોકરી",
+    "ne": "अध्याय १८: काम गर्दा गाउने केटी"
+   },
+   "pages": [
+    {
+     "img": "c18-p1.jpg",
+     "alt": "By lamplight, the singer-saint in a white dhoti sits at a low desk surrounded by pages and closed books, scratching his head, puzzled, his pen paused.",
+     "text": {
+      "en": "Das Ganu wanted to explain an old holy text called the Isha Upanishad in simple Marathi, so that everyone could understand it. But one part puzzled him deeply. However hard he tried, he could not understand its true meaning.",
+      "mr": "दासगणूंना ईशावास्य उपनिषद नावाचा एक प्राचीन पवित्र ग्रंथ सोप्या मराठीत समजावून सांगायचा होता, म्हणजे सगळ्यांना तो कळेल. पण त्याचा एक भाग त्यांना फार अवघड वाटत होता. कितीही प्रयत्न केला, तरी त्याचा खरा अर्थ त्यांना कळत नव्हता.",
+      "gu": "દાસગણુને ઈશાવાસ્ય ઉપનિષદ નામનો એક પ્રાચીન પવિત્ર ગ્રંથ સાદી મરાઠીમાં સમજાવવો હતો, જેથી સૌ તેને સમજી શકે. પણ તેનો એક ભાગ તેમને ખૂબ અઘરો લાગતો હતો. ગમે તેટલો પ્રયત્ન કર્યો, છતાં તેનો સાચો અર્થ તેમને સમજાતો નહોતો.",
+      "ne": "दासगणु ईशावास्य उपनिषद् नामको एउटा प्राचीन पवित्र ग्रन्थ सरल मराठीमा बुझाउन चाहन्थे, ताकि सबैले बुझून्। तर त्यसको एउटा भागले उनलाई निकै अलमल्यायो। जति प्रयास गरे पनि उनले त्यसको साँचो अर्थ बुझ्न सकेनन्।"
+     }
+    },
+    {
+     "img": "c18-p2.jpg",
+     "alt": "The singer-saint sits with three learned scholars in shawls and turbans around a table of closed books; the scholars shrug and shake their heads, and he looks disappointed.",
+     "text": {
+      "en": "He asked many learned scholars for help. They talked and talked, quoted many books, and shook their heads. Nobody could explain it in a way that touched his heart. So Das Ganu went to Shirdi to ask Baba.",
+      "mr": "त्यांनी अनेक विद्वान पंडितांना मदत मागितली. त्यांनी खूप चर्चा केली, अनेक ग्रंथांचे दाखले दिले, आणि माना हलवल्या. कुणालाच ते त्यांच्या मनाला भिडेल असं समजावता आलं नाही. म्हणून दासगणू बाबांना विचारायला शिर्डीला गेले.",
+      "gu": "તેમણે ઘણા વિદ્વાન પંડિતોની મદદ માગી. તેમણે ખૂબ ચર્ચા કરી, ઘણા ગ્રંથોના દાખલા આપ્યા, અને માથાં ધુણાવ્યાં. કોઈ તેમના દિલને સ્પર્શે તેવી રીતે સમજાવી શક્યું નહીં. એટલે દાસગણુ બાબાને પૂછવા શિરડી ગયા.",
+      "ne": "उनले धेरै विद्वान् पण्डितहरूसँग मदत मागे। उनीहरूले धेरै छलफल गरे, धेरै ग्रन्थका उदाहरण दिए, र टाउको हल्लाए। कसैले पनि उनको मन छुने गरी बुझाउन सकेनन्। त्यसैले दासगणु बाबालाई सोध्न शिरडी गए।"
+     }
+    },
+    {
+     "img": "c18-p3.jpg",
+     "alt": "In the mosque, Sai Baba smiles and points far away toward the door as he speaks to the singer-saint, while a couple of devotees in the background chuckle, amused and doubtful.",
+     "text": {
+      "en": "Baba smiled and said: Do not worry. When you go to Bombay, the maid at Kaka Dixit's house in Vile Parle will explain it to you. Some people nearby laughed. How could a poor maid explain what great scholars could not? But Das Ganu trusted Baba.",
+      "mr": "बाबा हसून म्हणाले: काळजी करू नकोस. तू मुंबईला जाशील, तेव्हा विलेपार्ल्यात काका दीक्षितांच्या घरची मोलकरीण तुला हे समजावून सांगेल. जवळचे काही लोक हसले. मोठमोठ्या पंडितांना जे जमलं नाही, ते एक गरीब मोलकरीण कसं समजावणार? पण दासगणूंनी बाबांवर विश्वास ठेवला.",
+      "gu": "બાબાએ હસીને કહ્યું: ચિંતા ન કર. તું મુંબઈ જઈશ ત્યારે વિલે પાર્લેમાં કાકા દીક્ષિતના ઘરની કામવાળી તને આ સમજાવશે. પાસેના કેટલાક લોકો હસ્યા. મોટા મોટા પંડિતો જે ન કરી શક્યા, તે એક ગરીબ કામવાળી કેવી રીતે સમજાવે? પણ દાસગણુએ બાબા પર વિશ્વાસ રાખ્યો.",
+      "ne": "बाबाले मुस्कुराउँदै भन्नुभयो: चिन्ता नगर। तिमी बम्बई जाँदा भिले पार्लेमा काका दीक्षितको घरकी काम गर्ने केटीले तिमीलाई यो बुझाउनेछे। नजिकका केही मानिस हाँसे। ठूला ठूला पण्डितले नसकेको कुरा एउटी गरिब काम गर्ने केटीले कसरी बुझाउली? तर दासगणुले बाबामाथि भरोसा गरे।"
+     }
+    },
+    {
+     "img": "c18-p4.jpg",
+     "alt": "Early morning in a bungalow guest room with palm trees outside the window, the singer-saint sits up on a cot and cups one ear toward the window with a curious smile.",
+     "text": {
+      "en": "Das Ganu went to stay at Kaka Dixit's house in Vile Parle, near Bombay. Early one morning, he woke up to a sweet, happy song drifting in through the window. Who could be singing so joyfully so early in the day?",
+      "mr": "दासगणू मुंबईजवळच्या विलेपार्ल्यात काका दीक्षितांच्या घरी राहायला गेले. एके दिवशी पहाटे खिडकीतून येणाऱ्या एका गोड, आनंदी गाण्याने त्यांना जाग आली. इतक्या सकाळी एवढ्या आनंदाने कोण गात असेल?",
+      "gu": "દાસગણુ મુંબઈ પાસેના વિલે પાર્લેમાં કાકા દીક્ષિતના ઘરે રહેવા ગયા. એક દિવસ વહેલી સવારે બારીમાંથી આવતા એક મીઠા, આનંદભર્યા ગીતથી તેમની આંખ ખૂલી. આટલી વહેલી સવારે આટલા આનંદથી કોણ ગાતું હશે?",
+      "ne": "दासगणु बम्बईनजिकको भिले पार्लेमा काका दीक्षितको घरमा बस्न गए। एक बिहान झ्यालबाट आउने एउटा मीठो, खुसीको गीतले उनलाई ब्युँझायो। यति बिहानै यति खुसीसाथ को गाउँदै होला?"
+     }
+    },
+    {
+     "img": "c18-p5.jpg",
+     "alt": "In a bungalow courtyard, a poor young woman in a faded, torn, patched sari squats by a water tap scrubbing brass pots, singing happily with a bright smile.",
+     "text": {
+      "en": "He looked outside. It was the young maid, washing the pots and pans by the tap. Her sari was old, faded and torn. She was very poor. Yet she was singing with a shining, happy face, as if she had everything in the world.",
+      "mr": "त्यांनी बाहेर पाहिलं. ती तरुण मोलकरीण होती, नळाजवळ भांडी घासत होती. तिची साडी जुनी, विटलेली आणि फाटलेली होती. ती खूप गरीब होती. तरीही ती तेजस्वी, आनंदी चेहऱ्याने गात होती, जणू तिच्याकडे जगातलं सगळं होतं.",
+      "gu": "તેમણે બહાર જોયું. તે યુવાન કામવાળી હતી, નળ પાસે વાસણ માંજતી હતી. તેની સાડી જૂની, ઝાંખી અને ફાટેલી હતી. તે ખૂબ ગરીબ હતી. છતાં તે ચમકતા, આનંદી ચહેરે ગાતી હતી, જાણે તેની પાસે દુનિયાનું બધું હોય.",
+      "ne": "उनले बाहिर हेरे। त्यो जवान काम गर्ने केटी थिई, धाराछेउ भाँडा माझ्दै थिई। उसको साडी पुरानो, फुस्रो र च्यातिएको थियो। ऊ निकै गरिब थिई। तैपनि ऊ चम्किलो, खुसी अनुहारले गाउँदै थिई, मानौँ उससँग संसारका सबै थोक छन्।"
+     }
+    },
+    {
+     "img": "c18-p6.jpg",
+     "alt": "On the bungalow veranda, the singer-saint speaks kindly to a well-dressed friend in a black cap and long coat, pointing to the young woman washing pots, as the friend holds out a folded new green sari.",
+     "text": {
+      "en": "Das Ganu felt sorry for her. He asked his kind friend, Mr Pradhan, to buy her a new sari. Mr Pradhan gladly did, and gave her a beautiful bright green sari as a gift.",
+      "mr": "दासगणूंना तिची दया आली. त्यांनी आपले दयाळू मित्र प्रधान यांना तिच्यासाठी नवी साडी घ्यायला सांगितलं. प्रधानांनी आनंदाने ते केलं आणि तिला भेट म्हणून एक सुंदर, चमकदार हिरवी साडी दिली.",
+      "gu": "દાસગણુને તેની દયા આવી. તેમણે પોતાના દયાળુ મિત્ર પ્રધાનને તેના માટે નવી સાડી લેવા કહ્યું. પ્રધાને આનંદથી તેમ કર્યું અને તેને ભેટ તરીકે એક સુંદર, ચમકદાર લીલી સાડી આપી.",
+      "ne": "दासगणुलाई उसको दया लाग्यो। उनले आफ्ना दयालु साथी प्रधानलाई उसका लागि नयाँ साडी किनिदिन भने। प्रधानले खुसीसाथ त्यसो गरे र उसलाई उपहारस्वरूप एउटा सुन्दर, चम्किलो हरियो साडी दिए।"
+     }
+    },
+    {
+     "img": "c18-p7.jpg",
+     "alt": "In the bungalow courtyard, the young woman wears a bright new green sari and twirls a little with a shy, happy smile, while the singer-saint watches from the veranda, pleased.",
+     "text": {
+      "en": "The next day she wore the new green sari. She looked so happy as she twirled in the courtyard, and Das Ganu smiled to see her joy.",
+      "mr": "दुसऱ्या दिवशी तिने ती नवी हिरवी साडी नेसली. अंगणात गिरकी घेताना ती खूप आनंदी दिसत होती, आणि तिचा आनंद पाहून दासगणू हसले.",
+      "gu": "બીજા દિવસે તેણે તે નવી લીલી સાડી પહેરી. આંગણામાં ફરતી વખતે તે ખૂબ ખુશ દેખાતી હતી, અને તેનો આનંદ જોઈને દાસગણુ હસ્યા.",
+      "ne": "भोलिपल्ट उसले त्यो नयाँ हरियो साडी लगाई। आँगनमा घुम्दै गर्दा ऊ निकै खुसी देखिन्थी, र उसको खुसी देखेर दासगणु मुस्कुराए।"
+     }
+    },
+    {
+     "img": "c18-p8.jpg",
+     "alt": "The next day in the courtyard, the young woman is back in her old faded sari, singing just as happily while scrubbing pots, and through a window behind her the new green sari lies neatly folded on a shelf.",
+     "text": {
+      "en": "But the day after, she was back in her old torn sari, folding the new one away to keep. And she was singing just as happily as before! The new sari had not made her happier, and the old one had not made her sad. Her joy came from inside.",
+      "mr": "पण त्याच्या दुसऱ्या दिवशी ती पुन्हा आपल्या जुन्या फाटक्या साडीत होती, नवी साडी तिने घडी करून जपून ठेवली होती. आणि ती आधीसारखीच आनंदाने गात होती! नव्या साडीने ती जास्त आनंदी झाली नव्हती, आणि जुन्या साडीने दुःखी झाली नव्हती. तिचा आनंद आतून येत होता.",
+      "gu": "પણ ત્યાર પછીના દિવસે તે ફરી પોતાની જૂની ફાટેલી સાડીમાં હતી, નવી સાડી તેણે વાળીને સાચવી રાખી હતી. અને તે પહેલાંની જેમ જ આનંદથી ગાતી હતી! નવી સાડીથી તે વધુ ખુશ થઈ નહોતી, અને જૂની સાડીથી દુઃખી થઈ નહોતી. તેનો આનંદ અંદરથી આવતો હતો.",
+      "ne": "तर त्यसको भोलिपल्ट ऊ फेरि आफ्नो पुरानो च्यातिएको साडीमा थिई, नयाँ साडी पट्याएर जोगाएर राखेकी थिई। अनि ऊ पहिलेजस्तै खुसीसाथ गाउँदै थिई! नयाँ साडीले उसलाई बढी खुसी बनाएन, र पुरानो साडीले दुःखी बनाएन। उसको खुसी भित्रैबाट आउँथ्यो।"
+     }
+    },
+    {
+     "img": "c18-p9.jpg",
+     "alt": "At his writing desk in soft morning light, the singer-saint smiles with sudden understanding and writes happily, a marigold garland beside him.",
+     "text": {
+      "en": "Suddenly Das Ganu understood the old holy text! It teaches that everything is a gift from God, so we should be content with what we have and not be greedy for more. The poor maid lived this lesson every day. Baba had sent him to the right teacher after all.",
+      "mr": "अचानक दासगणूंना तो प्राचीन पवित्र ग्रंथ समजला! तो शिकवतो की सगळं काही देवाची देणगी आहे, म्हणून आपल्याकडे जे आहे त्यात समाधानी राहावं आणि जास्तीचा लोभ धरू नये. ती गरीब मोलकरीण हा धडा रोज जगत होती. बाबांनी त्यांना योग्य गुरूकडेच पाठवलं होतं.",
+      "gu": "અચાનક દાસગણુને તે પ્રાચીન પવિત્ર ગ્રંથ સમજાઈ ગયો! તે શીખવે છે કે બધું જ ભગવાનની ભેટ છે, એટલે આપણી પાસે જે છે તેમાં સંતોષ રાખવો અને વધુનો લોભ ન કરવો. તે ગરીબ કામવાળી આ પાઠ રોજ જીવતી હતી. બાબાએ તેમને સાચા ગુરુ પાસે જ મોકલ્યા હતા.",
+      "ne": "अचानक दासगणुले त्यो प्राचीन पवित्र ग्रन्थ बुझे! यसले सिकाउँछ कि सबै कुरा भगवान्‌को उपहार हो, त्यसैले हामीसँग जे छ त्यसैमा सन्तुष्ट हुनुपर्छ र थपको लोभ गर्नुहुँदैन। त्यो गरिब काम गर्ने केटीले यो पाठ हरेक दिन बाँचिरहेकी थिई। बाबाले उनलाई सही गुरुकहाँ नै पठाउनुभएको रहेछ।"
+     }
+    },
+    {
+     "img": "c18-p10.jpg",
+     "alt": "Today: in a windy park, a boy with spiky black hair in an orange t-shirt laughs joyfully as he flies a simple homemade paper kite, while another child nearby plays with a fancy drone.",
+     "text": {
+      "en": "Today, Advik's friend showed off a shiny new drone. Advik only had a paper kite that he and his grandpa had made. For a moment he felt a little sad. Then he remembered the girl who sang while she worked. He ran into the wind, his kite soared high, and he laughed with joy.",
+      "mr": "आज अद्विकच्या मित्राने एक चमकदार नवा ड्रोन दाखवला. अद्विककडे फक्त त्याने आणि आजोबांनी मिळून बनवलेला कागदी पतंग होता. क्षणभर त्याला थोडं वाईट वाटलं. मग त्याला काम करताना गाणारी मुलगी आठवली. तो वाऱ्यात धावला, त्याचा पतंग उंच उडाला, आणि तो आनंदाने हसला.",
+      "gu": "આજે અદ્વિકના મિત્રે એક ચમકતું નવું ડ્રોન બતાવ્યું. અદ્વિક પાસે ફક્ત તેણે અને દાદાએ સાથે મળીને બનાવેલો કાગળનો પતંગ હતો. પળવાર તેને થોડું ખરાબ લાગ્યું. પછી તેને કામ કરતાં ગાતી છોકરી યાદ આવી. તે પવનમાં દોડ્યો, તેનો પતંગ ઊંચે ઊડ્યો, અને તે આનંદથી હસ્યો.",
+      "ne": "आज अद्विकको साथीले एउटा चम्किलो नयाँ ड्रोन देखायो। अद्विकसँग उसले र हजुरबुबाले मिलेर बनाएको कागजको चङ्गा मात्र थियो। एकछिन उसलाई अलि नरमाइलो लाग्यो। त्यसपछि उसलाई काम गर्दा गाउने केटी याद आई। ऊ हावामा दौडियो, उसको चङ्गा माथि उड्यो, र ऊ खुसीले हाँस्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Happiness does not come from new things. It comes from a contented heart that sees everything as a gift from God. Baba often taught by sending people to learn from ordinary, humble people.",
+    "mr": "आनंद नवीन वस्तूंमधून मिळत नाही. सगळं देवाची देणगी आहे असं मानणाऱ्या समाधानी मनातून तो येतो. बाबा अनेकदा लोकांना साध्या, नम्र माणसांकडून शिकायला पाठवून शिकवत.",
+    "gu": "આનંદ નવી વસ્તુઓમાંથી મળતો નથી. બધું ભગવાનની ભેટ છે એવું માનનારા સંતોષી હૃદયમાંથી તે આવે છે. બાબા ઘણી વાર લોકોને સાદા, નમ્ર માણસો પાસેથી શીખવા મોકલીને શીખવતા.",
+    "ne": "खुसी नयाँ वस्तुबाट आउँदैन। सबै कुरा भगवान्‌को उपहार हो भन्ने सन्तुष्ट मनबाट आउँछ। बाबाले प्रायः मानिसहरूलाई साधारण, नम्र मानिसबाट सिक्न पठाएर सिकाउनुहुन्थ्यो।"
+   },
+   "wonder": {
+    "en": "What simple thing makes you happy, even without anything new?",
+    "mr": "काहीही नवीन नसताना कोणती साधी गोष्ट तुला आनंद देते?",
+    "gu": "કંઈ નવું ન હોય તો પણ કઈ સાદી વસ્તુ તને આનંદ આપે છે?",
+    "ne": "केही नयाँ नभए पनि कुन सरल कुराले तिमीलाई खुसी बनाउँछ?"
+   }
   }
  ],
  "complete": false
