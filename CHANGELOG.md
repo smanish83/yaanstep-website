@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.116.0** (21 Dec 2026): Diya festival calendar now covers every faith shelf (Eid al-Fitr 10 Mar, Naw-Ruz 21 Mar, Good Friday 26 Mar, Vaisakhi 14 Apr, Mahavir Jayanti 18 Apr, Ridvan 21 Apr, Eid al-Adha 17 May, Parsi New Year 15 Aug, Guru Nanak Jayanti 14 Nov, Hanukkah from the evening of 24 Dec, Christmas 25 Dec 2027), and festivals open the right chapter of their story. Dates checked on 21 Dec 2026 against the India central government 2027 holiday list (as listed on sarkarijobs.com), officeholidays.com, drikpanchang.com, bahai.ca and hebcal.com; Eid dates depend on the moon. Good values now link to 2 to 4 stories from different faiths. The note about later religions is updated.
 - **0.115.1** (21 Dec 2026): Diya home: the story-for-today and continue-reading cards and the search box now use the full width on large screens, instead of stopping short.
 - **0.115.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 15 and 16 (simple hearts, sweet tea and two sisters; the man in a hurry for God)
 - **0.114.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 13 and 14 (Baba heals the sick; Ruttonji's wish and the gift of giving)
