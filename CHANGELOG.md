@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.96.0** (20 Dec 2026): The Life of Jesus: chapters 7 and 8 added (John at the River: Jesus Is Baptised; Forty Days in the Desert). 8 of 30 chapters done.
 - **0.95.0** (20 Dec 2026): The Life of Jesus: chapters 5 and 6 added (A Long Journey to Egypt, and Home to Nazareth; The Boy Jesus in the Temple). 6 of 30 chapters done.
 - **0.94.0** (20 Dec 2026): The Life of Jesus: chapters 3 and 4 added (Shepherds and the Wise Men's Star; Simeon and Anna in the Temple). 4 of 30 chapters done.
 - **0.93.0** (20 Dec 2026): New book begun: The Life of Jesus (chapters 1 and 2 of 30): Mary's Good News, and The Baby in the Manger.

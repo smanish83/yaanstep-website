@@ -741,6 +741,250 @@
     "gu": "તને થતો કોઈ મોટો પ્રશ્ન કયો છે? તું તે કોને પૂછી શકે?",
     "ne": "तिमीलाई लागेको कुनै ठूलो प्रश्न के हो? त्यो तिमी कसलाई सोध्न सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 7: John at the River: Jesus Is Baptised",
+    "mr": "अध्याय ७: नदीकाठचा योहान: येशूचा बाप्तिस्मा",
+    "gu": "અધ્યાય ૭: નદીકિનારે યોહાન: ઈસુનું બાપ્તિસ્મા",
+    "ne": "अध्याय ७: नदीमा यूहन्ना: येशूको बप्तिस्मा"
+   },
+   "pages": [
+    {
+     "img": "c7-p1.jpg",
+     "alt": "In the green Jordan river valley, John the Baptist, a lean man with wild curly hair and a camel-hair tunic, stands on a rock speaking with raised arms to a crowd on the bank.",
+     "text": {
+      "en": "Many years passed, and Jesus grew into a man. Meanwhile, his cousin John, Elizabeth's son, lived simply in the wilderness, wearing rough camel-hair clothes. People came from everywhere to hear him by the Jordan River. Get ready! he told them. Turn back to God and change your ways!",
+      "mr": "अनेक वर्षं गेली, आणि येशू मोठा होऊन पुरुष झाला. दरम्यान त्याचा नातेवाईक योहान, एलिझाबेथचा मुलगा, उंटाच्या केसांचे खरबरीत कपडे घालून रानात साधेपणाने राहत होता. यार्देन नदीकाठी त्याचं ऐकायला सगळीकडून लोक येत. तयार व्हा! तो त्यांना सांगत. देवाकडे परत वळा आणि आपलं वागणं बदला!",
+      "gu": "ઘણાં વર્ષો વીત્યાં, અને ઈસુ મોટો થઈને પુરુષ બન્યો. એ દરમિયાન તેનો પિતરાઈ યોહાન, એલિઝાબેથનો દીકરો, ઊંટના વાળનાં ખરબચડાં કપડાં પહેરીને જંગલમાં સાદાઈથી રહેતો હતો. યર્દન નદીકિનારે તેને સાંભળવા બધેથી લોકો આવતા. તૈયાર થાઓ! તે તેમને કહેતો. ભગવાન તરફ પાછા ફરો અને તમારું વર્તન બદલો!",
+      "ne": "धेरै वर्ष बिते, र येशू हुर्केर पुरुष हुनुभयो। यसैबीच उहाँका नातेदार यूहन्ना, एलिजाबेथका छोरा, ऊँटको रौँका खस्रा लुगा लगाएर उजाडस्थानमा सादगीसाथ बस्थे। यर्दन नदीको किनारमा उनलाई सुन्न जताततैबाट मानिस आउँथे। तयार होओ! उनी भन्थे। परमेश्वरतिर फर्क र आफ्नो चाल बदल!"
+     }
+    },
+    {
+     "img": "c7-p2.jpg",
+     "alt": "John stands waist-deep in the clear green Jordan river, pouring water from his cupped hands over the bowed head of a smiling fisherman, while others wait in the shallow water.",
+     "text": {
+      "en": "Those who wanted a fresh start came into the river. John gently poured water over them. This was called baptism. It was like washing away the past and beginning again, clean and new.",
+      "mr": "ज्यांना नवी सुरुवात करायची होती ते नदीत उतरत. योहान हळुवारपणे त्यांच्यावर पाणी ओतत असे. याला बाप्तिस्मा म्हणत. ते भूतकाळ धुऊन टाकून पुन्हा स्वच्छ आणि नव्याने सुरुवात करण्यासारखं होतं.",
+      "gu": "જેમને નવી શરૂઆત કરવી હતી તેઓ નદીમાં ઊતરતા. યોહાન હળવેથી તેમના પર પાણી રેડતો. આને બાપ્તિસ્મા કહેવાતું. એ ભૂતકાળ ધોઈ નાખીને ફરી ચોખ્ખી અને નવી શરૂઆત કરવા જેવું હતું.",
+      "ne": "नयाँ सुरुवात गर्न चाहनेहरू नदीमा पस्थे। यूहन्नाले बिस्तारै उनीहरूमाथि पानी खन्याउँथे। यसलाई बप्तिस्मा भनिन्थ्यो। यो विगत पखालेर फेरि सफा र नयाँ गरी सुरु गर्नुजस्तै थियो।"
+     }
+    },
+    {
+     "img": "c7-p3.jpg",
+     "alt": "On the river bank, John nods approvingly as a well-dressed man wraps his extra cloak around a shivering poor old man and a woman shares bread from her basket with hungry children.",
+     "text": {
+      "en": "What should we do? the people asked John. He answered: If you have two coats, give one to someone who has none. If you have food, share it. Be honest and fair in your work. Small, kind actions, every day.",
+      "mr": "आम्ही काय करावं? लोकांनी योहानला विचारलं. त्याने उत्तर दिलं: तुमच्याकडे दोन अंगरखे असतील तर ज्याच्याकडे एकही नाही त्याला एक द्या. तुमच्याकडे अन्न असेल तर ते वाटून घ्या. आपल्या कामात प्रामाणिक आणि न्यायी राहा. रोज छोट्या, दयाळू कृती.",
+      "gu": "અમે શું કરીએ? લોકોએ યોહાનને પૂછ્યું. તેણે જવાબ આપ્યો: તમારી પાસે બે અંગરખા હોય તો જેની પાસે એક પણ નથી તેને એક આપો. તમારી પાસે ખોરાક હોય તો તે વહેંચો. તમારા કામમાં પ્રામાણિક અને ન્યાયી રહો. રોજ નાનાં, દયાળુ કાર્યો.",
+      "ne": "हामीले के गर्नुपर्छ? मानिसहरूले यूहन्नालाई सोधे। उनले जवाफ दिए: तिमीसँग दुईवटा कोट छ भने जोसँग एउटा पनि छैन उसलाई एउटा देऊ। तिमीसँग खाना छ भने बाँड। आफ्नो काममा इमानदार र न्यायी होओ। हरेक दिन साना, दयालु काम।"
+     }
+    },
+    {
+     "img": "c7-p4.jpg",
+     "alt": "Jesus, now a grown man in a white robe with a red sash, walks calmly along a dusty path beside the Jordan river toward the crowd gathered at the water's edge.",
+     "text": {
+      "en": "One day, Jesus came from Nazareth to the Jordan River. He was about thirty years old now. He walked quietly along the river path toward the crowd and toward his cousin John.",
+      "mr": "एके दिवशी येशू नासरेथहून यार्देन नदीवर आला. आता तो सुमारे तीस वर्षांचा होता. नदीकाठच्या वाटेने तो शांतपणे गर्दीकडे आणि आपल्या नातेवाईक योहानकडे चालत गेला.",
+      "gu": "એક દિવસ ઈસુ નાઝરેથથી યર્દન નદીએ આવ્યો. હવે તે લગભગ ત્રીસ વર્ષનો હતો. નદીકિનારાના રસ્તે તે શાંતિથી ભીડ તરફ અને પોતાના પિતરાઈ યોહાન તરફ ચાલ્યો.",
+      "ne": "एक दिन येशू नासरतबाट यर्दन नदीमा आउनुभयो। अब उहाँ करिब तीस वर्षका हुनुहुन्थ्यो। नदीछेउको बाटो हुँदै उहाँ चुपचाप भीडतिर र आफ्ना नातेदार यूहन्नातिर हिँड्नुभयो।"
+     }
+    },
+    {
+     "img": "c7-p5.jpg",
+     "alt": "At the river's edge, John stops in surprise as Jesus steps into the shallow water; John places a hand humbly on his chest and bows his head, while Jesus smiles kindly.",
+     "text": {
+      "en": "When John saw Jesus, he was surprised. Please baptise me, Jesus said. But John answered humbly, I should be baptised by you! Why do you come to me? Jesus smiled. Let us do it, he said. It is the right thing to do.",
+      "mr": "येशूला पाहून योहान आश्चर्यचकित झाला. मला बाप्तिस्मा दे, येशू म्हणाला. पण योहानने नम्रपणे उत्तर दिलं, मीच तुझ्याकडून बाप्तिस्मा घ्यायला हवा! तू माझ्याकडे का येतोस? येशू हसला. चल, आपण तसं करूया, तो म्हणाला. तेच योग्य आहे.",
+      "gu": "ઈસુને જોઈને યોહાન નવાઈ પામ્યો. મને બાપ્તિસ્મા આપ, ઈસુએ કહ્યું. પણ યોહાને નમ્રતાથી જવાબ આપ્યો, મારે તારી પાસેથી બાપ્તિસ્મા લેવું જોઈએ! તું મારી પાસે કેમ આવે છે? ઈસુ હસ્યો. ચાલ, આપણે એમ કરીએ, તેણે કહ્યું. એ જ યોગ્ય છે.",
+      "ne": "येशूलाई देखेर यूहन्ना छक्क परे। मलाई बप्तिस्मा देऊ, येशूले भन्नुभयो। तर यूहन्नाले नम्रतासाथ जवाफ दिए, मैले त तपाईंबाट बप्तिस्मा लिनुपर्ने हो! तपाईं मकहाँ किन आउनुहुन्छ? येशू मुस्कुराउनुभयो। आऊ, यसै गरौँ, उहाँले भन्नुभयो। यही ठीक हो।"
+     }
+    },
+    {
+     "img": "c7-p6.jpg",
+     "alt": "Standing waist-deep in the Jordan, John gently pours water over the bowed head of Jesus, whose eyes are closed peacefully, as people on the bank watch quietly.",
+     "text": {
+      "en": "So the two of them stepped into the river. John gently poured the cool water over Jesus's head. Everything was very quiet. Even the birds seemed to stop singing.",
+      "mr": "मग ते दोघं नदीत उतरले. योहानने हळुवारपणे येशूच्या डोक्यावर थंड पाणी ओतलं. सगळीकडे अगदी शांतता होती. पक्ष्यांनीही गाणं थांबवल्यासारखं वाटत होतं.",
+      "gu": "પછી બંને નદીમાં ઊતર્યા. યોહાને હળવેથી ઈસુના માથા પર ઠંડું પાણી રેડ્યું. બધે ખૂબ શાંતિ હતી. પક્ષીઓ પણ ગાવાનું બંધ કરી દીધું હોય એવું લાગતું હતું.",
+      "ne": "त्यसपछि दुवै जना नदीमा पसे। यूहन्नाले बिस्तारै येशूको शिरमा चिसो पानी खन्याए। चारैतिर एकदमै शान्त थियो। चराहरूले पनि गाउन छोडेजस्तो लाग्थ्यो।"
+     }
+    },
+    {
+     "img": "c7-p7.jpg",
+     "alt": "Jesus rises from the river, face lifted and arms slightly open, as the clouds part and golden beams of light pour down and a white dove glides toward him.",
+     "text": {
+      "en": "As Jesus came up out of the water, the sky seemed to open. Golden light poured down, and God's Spirit came down gently on him, like a white dove.",
+      "mr": "येशू पाण्यातून वर आला तेव्हा जणू आकाश उघडलं. सोनेरी प्रकाश खाली ओसंडला, आणि देवाचा आत्मा एका पांढऱ्या कबुतरासारखा हळुवारपणे त्याच्यावर उतरला.",
+      "gu": "ઈસુ પાણીમાંથી બહાર આવ્યો ત્યારે જાણે આકાશ ખૂલી ગયું. સોનેરી પ્રકાશ નીચે વરસ્યો, અને ભગવાનનો આત્મા એક સફેદ કબૂતરની જેમ હળવેથી તેના પર ઊતર્યો.",
+      "ne": "येशू पानीबाट माथि आउनुहुँदा मानौँ आकाश खुल्यो। सुनौलो उज्यालो तल बग्यो, र परमेश्वरको आत्मा सेतो ढुकुरजस्तै कोमलसँग उहाँमाथि उत्रनुभयो।"
+     }
+    },
+    {
+     "img": "c7-p8.jpg",
+     "alt": "From among the crowd on the bank, people of all ages look up in hushed amazement at soft golden light shining on the river where a white dove flutters; John stands in the water with joyful tears.",
+     "text": {
+      "en": "Then a voice came from heaven: This is my Son, whom I love. I am very pleased with him. The people on the riverbank were amazed. John's eyes filled with happy tears.",
+      "mr": "तेव्हा स्वर्गातून एक वाणी आली: हा माझा प्रिय पुत्र आहे. त्याच्यावर मी अतिशय प्रसन्न आहे. नदीकाठचे लोक थक्क झाले. योहानचे डोळे आनंदाश्रूंनी भरून आले.",
+      "gu": "ત્યારે સ્વર્ગમાંથી એક વાણી આવી: આ મારો વહાલો પુત્ર છે. તેનાથી હું ખૂબ પ્રસન્ન છું. નદીકિનારાના લોકો નવાઈ પામ્યા. યોહાનની આંખો આનંદનાં આંસુથી ભરાઈ ગઈ.",
+      "ne": "तब स्वर्गबाट एउटा आवाज आयो: यिनी मेरा प्रिय पुत्र हुन्। यिनीसँग म अत्यन्तै प्रसन्न छु। नदी किनारका मानिसहरू छक्क परे। यूहन्नाका आँखा खुसीका आँसुले भरिए।"
+     }
+    },
+    {
+     "img": "c7-p9.jpg",
+     "alt": "Evening: seen from behind, Jesus walks alone up a stony path away from the green river valley toward bare golden desert hills under an orange sky.",
+     "text": {
+      "en": "After this, Jesus knew the time had come to begin his great work. But first, he wanted to be alone with God, to pray and get ready. So he walked away from the river, toward the quiet desert hills.",
+      "mr": "यानंतर येशूला कळलं की आपलं महान कार्य सुरू करण्याची वेळ आली आहे. पण आधी त्याला प्रार्थना करण्यासाठी आणि तयारीसाठी देवासोबत एकांतात राहायचं होतं. म्हणून तो नदीपासून दूर शांत वाळवंटी टेकड्यांकडे चालत गेला.",
+      "gu": "આ પછી ઈસુ સમજી ગયો કે પોતાનું મહાન કાર્ય શરૂ કરવાનો સમય આવી ગયો છે. પણ પહેલાં તે પ્રાર્થના અને તૈયારી માટે ભગવાન સાથે એકાંતમાં રહેવા માગતો હતો. એટલે તે નદીથી દૂર શાંત રણની ટેકરીઓ તરફ ચાલ્યો.",
+      "ne": "यसपछि येशूलाई आफ्नो महान् काम सुरु गर्ने समय आएको थाहा भयो। तर पहिले उहाँ प्रार्थना र तयारीका लागि परमेश्वरसँग एकान्तमा रहन चाहनुहुन्थ्यो। त्यसैले उहाँ नदीबाट टाढा शान्त मरुभूमिका डाँडातिर हिँड्नुभयो।"
+     }
+    },
+    {
+     "img": "c7-p10.jpg",
+     "alt": "Today on a school football field, a blond boy in a blue team shirt passes the ball to a smaller teammate with dark braids, who scores; he cheers for her with both arms up.",
+     "text": {
+      "en": "Today, Max is the best player on his football team. In the last minute, he could take the shot himself. Instead he passes to Zara, who has never scored. Goal! Max cheers the loudest. Like John, he was happy to help someone else shine.",
+      "mr": "आज मॅक्स त्याच्या फुटबॉल संघातला सगळ्यात चांगला खेळाडू आहे. शेवटच्या मिनिटाला तो स्वतः गोल मारू शकला असता. पण त्याऐवजी तो झाराला चेंडू देतो, जिने कधीच गोल केला नव्हता. गोल! मॅक्स सगळ्यात जोरात जल्लोष करतो. योहानसारखाच, दुसऱ्याला चमकू देण्यात त्याला आनंद झाला.",
+      "gu": "આજે મેક્સ તેની ફૂટબોલ ટીમનો સૌથી સારો ખેલાડી છે. છેલ્લી મિનિટે તે પોતે ગોલ કરી શક્યો હોત. પણ તેના બદલે તે ઝારાને બોલ આપે છે, જેણે ક્યારેય ગોલ નહોતો કર્યો. ગોલ! મેક્સ સૌથી જોરથી તાળીઓ પાડે છે. યોહાનની જેમ, બીજાને ચમકવા દેવામાં તેને આનંદ થયો.",
+      "ne": "आज म्याक्स आफ्नो फुटबल टोलीको सबैभन्दा राम्रो खेलाडी हो। अन्तिम मिनेटमा ऊ आफैँ गोल हान्न सक्थ्यो। तर बरु ऊ जारालाई बल दिन्छ, जसले कहिल्यै गोल गरेकी थिइन। गोल! म्याक्स सबैभन्दा ठूलो स्वरमा खुसी मनाउँछ। यूहन्नाजस्तै, अरूलाई चम्किन दिँदा उसलाई आनन्द लाग्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "John was famous, but he was humble and pointed people to Jesus. Christians remember Jesus's baptism as the start of his work. Being humble means being happy when others shine too.",
+    "mr": "योहान प्रसिद्ध होता, पण तो नम्र होता आणि त्याने लोकांना येशूकडे पाठवलं. ख्रिस्ती लोक येशूचा बाप्तिस्मा त्याच्या कार्याची सुरुवात म्हणून आठवतात. नम्र असणं म्हणजे इतर चमकले तरी आनंदी असणं.",
+    "gu": "યોહાન પ્રખ્યાત હતો, પણ તે નમ્ર હતો અને તેણે લોકોને ઈસુ તરફ વાળ્યા. ખ્રિસ્તીઓ ઈસુના બાપ્તિસ્માને તેના કાર્યની શરૂઆત તરીકે યાદ કરે છે. નમ્ર હોવું એટલે બીજા ચમકે ત્યારે પણ આનંદિત રહેવું.",
+    "ne": "यूहन्ना प्रसिद्ध थिए, तर उनी नम्र थिए र मानिसलाई येशूतिर देखाए। ख्रीष्टियनहरू येशूको बप्तिस्मालाई उहाँको कामको सुरुवातका रूपमा सम्झन्छन्। नम्र हुनु भनेको अरू चम्किँदा पनि खुसी हुनु हो।"
+   },
+   "wonder": {
+    "en": "When could you help someone else do well, even if you do not get the praise?",
+    "mr": "तुला श्रेय मिळालं नाही तरी तू कधी दुसऱ्याला चांगलं करायला मदत करू शकतोस?",
+    "gu": "તને શ્રેય ન મળે તોપણ તું ક્યારે બીજાને સારું કરવામાં મદદ કરી શકે?",
+    "ne": "तिमीले प्रशंसा नपाए पनि कहिले अरूलाई राम्रो गर्न सघाउन सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 8: Forty Days in the Desert",
+    "mr": "अध्याय ८: वाळवंटातले चाळीस दिवस",
+    "gu": "અધ્યાય ૮: રણમાં ચાલીસ દિવસ",
+    "ne": "अध्याय ८: मरुभूमिमा चालीस दिन"
+   },
+   "pages": [
+    {
+     "img": "c8-p1.jpg",
+     "alt": "Sunrise over a vast, empty, rocky desert of golden cliffs: Jesus walks alone into the wilderness with a walking staff, small against the huge landscape.",
+     "text": {
+      "en": "Jesus went far into the desert, where there were no houses, no people and no shops. Only rocks, sand and the wide sky. He wanted to be alone with God.",
+      "mr": "येशू वाळवंटात खूप दूर गेला, जिथे घरं नव्हती, माणसं नव्हती आणि दुकानंही नव्हती. फक्त खडक, वाळू आणि विशाल आकाश. त्याला देवासोबत एकांतात राहायचं होतं.",
+      "gu": "ઈસુ રણમાં ખૂબ દૂર ગયો, જ્યાં ઘર નહોતાં, લોકો નહોતા અને દુકાનો પણ નહોતી. ફક્ત ખડકો, રેતી અને વિશાળ આકાશ. તે ભગવાન સાથે એકાંતમાં રહેવા માગતો હતો.",
+      "ne": "येशू मरुभूमिमा धेरै टाढा जानुभयो, जहाँ घर थिएनन्, मानिस थिएनन् र पसल पनि थिएनन्। केवल चट्टान, बालुवा र फराकिलो आकाश। उहाँ परमेश्वरसँग एकान्तमा रहन चाहनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c8-p2.jpg",
+     "alt": "Jesus kneels on a flat rock in peaceful prayer under an enormous sky that changes from day with the sun to starry night with a crescent moon; a lizard and desert fox rest nearby.",
+     "text": {
+      "en": "For forty days and forty nights, Jesus stayed in the desert. He prayed and he fasted, which means he chose not to eat, so he could think only about God. The sun rose and set, again and again.",
+      "mr": "चाळीस दिवस आणि चाळीस रात्री येशू वाळवंटात राहिला. त्याने प्रार्थना केली आणि उपवास केला, म्हणजे फक्त देवाचाच विचार करता यावा म्हणून त्याने खायचं नाही असं ठरवलं. सूर्य उगवला आणि मावळला, पुन्हा पुन्हा.",
+      "gu": "ચાલીસ દિવસ અને ચાલીસ રાત ઈસુ રણમાં રહ્યો. તેણે પ્રાર્થના કરી અને ઉપવાસ કર્યો, એટલે કે ફક્ત ભગવાનનો જ વિચાર કરી શકે તે માટે તેણે ન ખાવાનું પસંદ કર્યું. સૂરજ ઊગ્યો અને આથમ્યો, ફરી ફરી.",
+      "ne": "चालीस दिन र चालीस रात येशू मरुभूमिमा बस्नुभयो। उहाँले प्रार्थना र उपवास गर्नुभयो, अर्थात् परमेश्वरबारे मात्र सोच्न सकियोस् भनेर उहाँले नखाने निर्णय गर्नुभयो। सूर्य उदायो र अस्तायो, बारम्बार।"
+     }
+    },
+    {
+     "img": "c8-p3.jpg",
+     "alt": "In the hot desert, a thinner, tired Jesus sits on a rock beside round flat stones that look like loaves of bread, a dusty wind blowing and a long shadow on the ground, his face calm.",
+     "text": {
+      "en": "At the end, Jesus was very hungry. Then the tempter, the voice of evil, came to test him. If you are the Son of God, it whispered, tell these stones to become bread. The stones even looked a little like loaves.",
+      "mr": "शेवटी येशूला खूप भूक लागली होती. तेव्हा मोहात पाडणारा, म्हणजे वाईटाचा आवाज, त्याची परीक्षा घ्यायला आला. तू देवाचा पुत्र असशील तर, तो कुजबुजला, या दगडांना भाकरी व्हायला सांग. ते दगडही थोडेसे भाकरीसारखेच दिसत होते.",
+      "gu": "અંતે ઈસુને ખૂબ ભૂખ લાગી હતી. ત્યારે લલચાવનાર, એટલે કે દુષ્ટતાનો અવાજ, તેની કસોટી કરવા આવ્યો. જો તું ભગવાનનો પુત્ર હોય, તો તેણે ધીમેથી કહ્યું, આ પથ્થરોને રોટલી બનવાનું કહે. એ પથ્થરો પણ થોડા રોટલી જેવા જ દેખાતા હતા.",
+      "ne": "अन्त्यमा येशूलाई धेरै भोक लाग्यो। त्यसबेला प्रलोभन दिने, अर्थात् दुष्टताको आवाज, उहाँको परीक्षा लिन आयो। तिमी परमेश्वरका पुत्र हौ भने, त्यसले सुसायो, यी ढुङ्गालाई रोटी बन्न भन। ती ढुङ्गा पनि अलिअलि रोटीजस्तै देखिन्थे।"
+     }
+    },
+    {
+     "img": "c8-p4.jpg",
+     "alt": "In the desert, Jesus stands up firmly beside the round stones, turning away from them, one hand on his heart and his face lifted calmly as the dusty wind settles.",
+     "text": {
+      "en": "But Jesus stood firm. People need more than bread to live, he answered. They need every word that comes from God. He would not use his power just for himself.",
+      "mr": "पण येशू ठाम राहिला. माणसाला जगायला फक्त भाकरी पुरेशी नसते, त्याने उत्तर दिलं. त्याला देवाच्या मुखातून येणारा प्रत्येक शब्द हवा असतो. आपली शक्ती तो फक्त स्वतःसाठी वापरणार नव्हता.",
+      "gu": "પણ ઈસુ અડગ રહ્યો. માણસને જીવવા માટે ફક્ત રોટલી પૂરતી નથી, તેણે જવાબ આપ્યો. તેને ભગવાનના મુખમાંથી આવતો દરેક શબ્દ જોઈએ. તે પોતાની શક્તિ ફક્ત પોતાના માટે વાપરવાનો નહોતો.",
+      "ne": "तर येशू अडिग रहनुभयो। मानिस रोटीले मात्र बाँच्दैन, उहाँले जवाफ दिनुभयो। उसलाई परमेश्वरको मुखबाट आउने हरेक वचन चाहिन्छ। उहाँ आफ्नो शक्ति आफ्नै लागि मात्र प्रयोग गर्नुहुन्नथ्यो।"
+     }
+    },
+    {
+     "img": "c8-p5.jpg",
+     "alt": "On a very high mountain peak, Jesus stands alone looking out over a vast glittering view of distant cities, palaces, rivers and seas, a strong wind blowing his robe.",
+     "text": {
+      "en": "Then the tempter showed Jesus all the kingdoms of the world, with their palaces, gold and power, glittering far below. All this can be yours, it said, if you will only bow down and worship me.",
+      "mr": "मग मोहात पाडणाऱ्याने येशूला जगातली सगळी राज्यं दाखवली, त्यांचे राजवाडे, सोनं आणि सत्ता, खाली दूरवर चमकत होती. हे सगळं तुझं होऊ शकतं, तो म्हणाला, फक्त तू मला नमन करून माझी उपासना कर.",
+      "gu": "પછી લલચાવનારે ઈસુને દુનિયાનાં બધાં રાજ્યો બતાવ્યાં, તેમના મહેલો, સોનું અને સત્તા, નીચે દૂર ચમકતાં હતાં. આ બધું તારું થઈ શકે છે, તેણે કહ્યું, જો તું ફક્ત મને નમીને મારી ઉપાસના કરે.",
+      "ne": "त्यसपछि प्रलोभन दिनेले येशूलाई संसारका सबै राज्य देखायो, तिनका दरबार, सुन र शक्ति, तल टाढा चम्किरहेका थिए। यी सबै तिम्रो हुन सक्छ, त्यसले भन्यो, यदि तिमीले मलाई मात्र दण्डवत् गरेर पूजा गर्यौ भने।"
+     }
+    },
+    {
+     "img": "c8-p6.jpg",
+     "alt": "On the mountain top, Jesus turns his back on the glittering view of riches below and raises an open hand calmly, as dark clouds behind him break apart into blue sky.",
+     "text": {
+      "en": "Jesus turned away. Go away! he said firmly. Worship God and serve only God. Gold and power could not buy his heart. The dark clouds began to break apart.",
+      "mr": "येशू पाठ फिरवून वळला. दूर हो! तो ठामपणे म्हणाला. फक्त देवाचीच उपासना कर आणि फक्त देवाचीच सेवा कर. सोनं आणि सत्ता त्याचं मन विकत घेऊ शकले नाहीत. काळे ढग फाटू लागले.",
+      "gu": "ઈસુએ મોં ફેરવી લીધું. દૂર જા! તેણે મક્કમતાથી કહ્યું. ફક્ત ભગવાનની ઉપાસના કર અને ફક્ત ભગવાનની સેવા કર. સોનું અને સત્તા તેનું હૃદય ખરીદી શક્યાં નહીં. કાળાં વાદળો વિખેરાવા લાગ્યાં.",
+      "ne": "येशू फर्किनुभयो। जाऊ यहाँबाट! उहाँले दृढतासाथ भन्नुभयो। परमेश्वरको मात्र पूजा गर र परमेश्वरको मात्र सेवा गर। सुन र शक्तिले उहाँको मन किन्न सकेनन्। कालो बादल फाट्न थाले।"
+     }
+    },
+    {
+     "img": "c8-p7.jpg",
+     "alt": "A calm desert dawn after a storm: the wind has stopped, small desert flowers have opened, and footprints lead to a rock where a tiny figure in white rests.",
+     "text": {
+      "en": "The tempter tested Jesus one more time, but again Jesus answered with God's words, and the tempter went away. The wind stopped. The desert became calm and still, and tiny flowers opened in the morning light.",
+      "mr": "मोहात पाडणाऱ्याने येशूची आणखी एकदा परीक्षा घेतली, पण पुन्हा येशूने देवाच्या शब्दांनीच उत्तर दिलं, आणि तो निघून गेला. वारा थांबला. वाळवंट शांत आणि स्तब्ध झालं, आणि सकाळच्या प्रकाशात छोटी फुलं उमलली.",
+      "gu": "લલચાવનારે ઈસુની ફરી એક વાર કસોટી કરી, પણ ફરી ઈસુએ ભગવાનના શબ્દોથી જ જવાબ આપ્યો, અને તે ચાલ્યો ગયો. પવન થંભી ગયો. રણ શાંત અને સ્થિર થઈ ગયું, અને સવારના પ્રકાશમાં નાનાં ફૂલો ખીલ્યાં.",
+      "ne": "प्रलोभन दिनेले येशूको अर्को एक पटक परीक्षा लियो, तर फेरि येशूले परमेश्वरकै वचनले जवाफ दिनुभयो, र त्यो गयो। हावा रोकियो। मरुभूमि शान्त र स्थिर भयो, र बिहानको उज्यालोमा साना फूलहरू फुले।"
+     }
+    },
+    {
+     "img": "c8-p8.jpg",
+     "alt": "In the quiet desert at dawn, Jesus rests against a rock as two gentle angels of soft white-gold light kneel beside him offering a cup of water and a round loaf of bread.",
+     "text": {
+      "en": "Then angels came and took care of Jesus. They brought him water and bread. Jesus rested and felt strong again, ready for the work ahead.",
+      "mr": "मग देवदूत आले आणि त्यांनी येशूची काळजी घेतली. त्यांनी त्याला पाणी आणि भाकरी आणली. येशूने विश्रांती घेतली आणि पुढच्या कार्यासाठी तयार होऊन त्याला पुन्हा बळ आलं.",
+      "gu": "પછી દેવદૂતો આવ્યા અને તેમણે ઈસુની સંભાળ લીધી. તેઓ તેના માટે પાણી અને રોટલી લાવ્યા. ઈસુએ આરામ કર્યો અને આગળના કાર્ય માટે તૈયાર થઈને ફરી બળવાન અનુભવ્યું.",
+      "ne": "त्यसपछि स्वर्गदूतहरू आए र येशूको हेरचाह गरे। उनीहरूले उहाँका लागि पानी र रोटी ल्याए। येशूले आराम गर्नुभयो र अघिको कामका लागि फेरि बलियो महसुस गर्नुभयो।"
+     }
+    },
+    {
+     "img": "c8-p9.jpg",
+     "alt": "Jesus walks out of the desert down a path into green Galilee hills with wildflowers and olive trees, a sparkling blue lake with fishing boats below, the morning sun behind him.",
+     "text": {
+      "en": "Jesus walked out of the desert and back to the green hills of Galilee, near a big blue lake. He was strong and full of God's Spirit. His great work of teaching and healing was about to begin.",
+      "mr": "येशू वाळवंटातून बाहेर पडून गालीलच्या हिरव्यागार टेकड्यांकडे, एका मोठ्या निळ्या सरोवराजवळ परत आला. तो बलवान आणि देवाच्या आत्म्याने भरलेला होता. शिकवण्याचं आणि बरं करण्याचं त्याचं महान कार्य आता सुरू होणार होतं.",
+      "gu": "ઈસુ રણમાંથી બહાર નીકળીને ગાલીલની લીલીછમ ટેકરીઓ તરફ, એક મોટા વાદળી સરોવર પાસે પાછો આવ્યો. તે બળવાન અને ભગવાનના આત્માથી ભરપૂર હતો. શીખવવાનું અને સાજા કરવાનું તેનું મહાન કાર્ય હવે શરૂ થવાનું હતું.",
+      "ne": "येशू मरुभूमिबाट निस्केर ठूलो नीलो तालनजिक गालीलका हरिया डाँडातिर फर्कनुभयो। उहाँ बलियो र परमेश्वरको आत्माले भरिपूर्ण हुनुहुन्थ्यो। सिकाउने र निको पार्ने उहाँको महान् काम अब सुरु हुन लागेको थियो।"
+     }
+    },
+    {
+     "img": "c8-p10.jpg",
+     "alt": "Today in a city park, a girl with short curly red hair in a green jacket runs after an elderly man with a walking stick and flat cap to hand back the wallet he left on a bench.",
+     "text": {
+      "en": "Today, Ruby finds a wallet on a park bench, full of money. Nobody is watching. For a second she thinks about all the sweets she could buy. Then she runs after the old man walking away. Excuse me, you dropped this! His face lights up. Ruby feels lighter too.",
+      "mr": "आज रूबीला उद्यानातल्या बाकावर पैशांनी भरलेलं एक पाकीट सापडतं. कोणीच पाहत नाहीये. क्षणभर तिच्या मनात येतं की यातून किती खाऊ घेता येईल. मग ती दूर जाणाऱ्या आजोबांच्या मागे धावते. माफ करा, हे तुमचं पडलं! त्यांचा चेहरा उजळतो. रूबीलाही हलकं वाटतं.",
+      "gu": "આજે રૂબીને બગીચાની બેન્ચ પર પૈસાથી ભરેલું એક પાકીટ મળે છે. કોઈ જોતું નથી. એક ક્ષણ તેને થાય છે કે આમાંથી કેટલી મીઠાઈ આવે. પછી તે દૂર જતા દાદા પાછળ દોડે છે. માફ કરજો, તમારું આ પડી ગયું! તેમનો ચહેરો ચમકી ઊઠે છે. રૂબીને પણ હળવું લાગે છે.",
+      "ne": "आज रुबीले पार्कको बेन्चमा पैसाले भरिएको एउटा पर्स भेट्छे। कसैले हेरिरहेको छैन। एकछिन उसलाई यसले कति मिठाई किन्न सकिन्छ होला भन्ने लाग्छ। त्यसपछि ऊ टाढा जाँदै गरेका हजुरबुबाको पछि दौडन्छे। माफ गर्नुहोस्, तपाईंको यो खस्यो! उहाँको अनुहार उज्यालो हुन्छ। रुबीलाई पनि हलुका लाग्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Even when Jesus was hungry and tired, he said no to doing the wrong thing. Everyone feels tempted sometimes. Saying no to what is wrong, even when it is hard, makes us stronger inside.",
+    "mr": "भूक लागलेली असताना आणि थकलेला असतानाही येशूने चुकीचं काम करायला नकार दिला. प्रत्येकालाच कधी ना कधी मोह होतो. कठीण असलं तरी चुकीच्या गोष्टीला नाही म्हणणं आपल्याला आतून अधिक मजबूत बनवतं.",
+    "gu": "ભૂખ્યો અને થાકેલો હોવા છતાં ઈસુએ ખોટું કામ કરવાની ના પાડી. દરેકને ક્યારેક લાલચ થાય છે. અઘરું હોય ત્યારે પણ ખોટી વાતને ના કહેવી એ આપણને અંદરથી વધુ મજબૂત બનાવે છે.",
+    "ne": "भोकाएको र थाकेको बेला पनि येशूले गलत काम गर्न अस्वीकार गर्नुभयो। सबैलाई कहिलेकाहीँ प्रलोभन हुन्छ। गाह्रो भए पनि गलत कुरालाई नाइँ भन्नाले हामी भित्रैदेखि बलियो हुन्छौँ।"
+   },
+   "wonder": {
+    "en": "When was it hard for you to do the right thing? What helped you?",
+    "mr": "योग्य गोष्ट करणं तुला कधी कठीण गेलं? तेव्हा तुला कशाने मदत झाली?",
+    "gu": "સાચું કામ કરવું તને ક્યારે અઘરું લાગ્યું? ત્યારે તને શાનાથી મદદ મળી?",
+    "ne": "सही काम गर्न तिमीलाई कहिले गाह्रो लाग्यो? त्यसबेला तिमीलाई केले सघायो?"
+   }
   }
  ],
  "complete": false
