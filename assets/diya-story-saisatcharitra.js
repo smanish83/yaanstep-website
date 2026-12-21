@@ -4739,6 +4739,250 @@
     "gu": "કોઈ ખાસ વ્યક્તિએ તને શીખવેલી, હજી યાદ હોય એવી કોઈ સારી વાત કઈ છે?",
     "ne": "कुनै विशेष व्यक्तिले तिमीलाई सिकाएको, अझै सम्झनामा रहेको कुनै राम्रो कुरा के हो?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 41: The Broken Brick",
+    "mr": "अध्याय ४१: फुटलेली वीट",
+    "gu": "અધ્યાય ૪૧: તૂટેલી ઈંટ",
+    "ne": "अध्याय ४१: फुटेको इँटा"
+   },
+   "pages": [
+    {
+     "img": "c41-p1.jpg",
+     "alt": "In the old mosque, Sai Baba sits listening peacefully while a young man in a red turban reads from a holy book on a wooden stand.",
+     "text": {
+      "en": "In his last weeks, Baba asked a devotee named Vaze to read the Ramvijay, a holy book about Lord Rama, aloud to him. In many Hindu homes, holy books are read to a person near the end of life. Baba listened quietly, day after day, and then let the reader rest.",
+      "mr": "शेवटच्या काही आठवड्यांत बाबांनी वझे नावाच्या भक्ताला रामविजय हा श्रीरामाचा पवित्र ग्रंथ मोठ्याने वाचायला सांगितलं. अनेक हिंदू घरांत आयुष्याच्या शेवटी पवित्र ग्रंथ वाचून दाखवतात. बाबा दिवसेंदिवस शांतपणे ऐकत राहिले, आणि मग त्यांनी वाचणाऱ्याला विश्रांती घ्यायला सांगितलं.",
+      "gu": "છેલ્લાં થોડાં અઠવાડિયાંમાં બાબાએ વઝે નામના ભક્તને રામવિજય, શ્રીરામનો પવિત્ર ગ્રંથ, મોટેથી વાંચવા કહ્યું. ઘણાં હિંદુ ઘરોમાં જીવનના અંત સમયે પવિત્ર ગ્રંથ વાંચી સંભળાવાય છે. બાબા દિવસો સુધી શાંતિથી સાંભળતા રહ્યા, અને પછી વાંચનારને આરામ કરવા કહ્યું.",
+      "ne": "अन्तिम केही हप्तामा बाबाले वझे नाम गरेका भक्तलाई श्रीरामको पवित्र ग्रन्थ रामविजय ठूलो स्वरमा पढ्न भन्नुभयो। धेरै हिन्दू घरमा जीवनको अन्त्यतिर पवित्र ग्रन्थ पढेर सुनाइन्छ। बाबा दिनदिनै शान्त भएर सुन्नुभयो, अनि पढ्नेलाई आराम गर्न भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c41-p2.jpg",
+     "alt": "Sai Baba sits on his mat with his arm resting on an old red clay brick beside him, the dhuni fire glowing behind.",
+     "text": {
+      "en": "For many years Baba kept an old clay brick beside him in Dwarkamai. He rested his arm on it when he sat, and laid his head on it at night. It was only a plain brick, but Baba treated it like a dear friend.",
+      "mr": "अनेक वर्षं बाबा द्वारकामाईत आपल्याजवळ एक जुनी मातीची वीट ठेवत. बसताना ते तिच्यावर हात टेकवत, आणि रात्री तिच्यावर डोकं ठेवत. ती साधी वीट होती, पण बाबा तिला जिवलग मित्रासारखं जपत.",
+      "gu": "ઘણાં વર્ષો સુધી બાબા દ્વારકામાઈમાં પોતાની પાસે એક જૂની માટીની ઈંટ રાખતા. બેસતી વખતે તેઓ તેના પર હાથ ટેકવતા, અને રાત્રે તેના પર માથું મૂકતા. તે સાદી ઈંટ હતી, પણ બાબા તેને વહાલા મિત્રની જેમ સાચવતા.",
+      "ne": "धेरै वर्षसम्म बाबाले द्वारकामाईमा आफ्नो छेउमा एउटा पुरानो माटोको इँटा राख्नुहुन्थ्यो। बस्दा उहाँ त्यसमा हात अडाउनुहुन्थ्यो, र राति त्यसमा टाउको राख्नुहुन्थ्यो। त्यो साधारण इँटा थियो, तर बाबाले त्यसलाई प्यारो साथीजस्तै सम्हाल्नुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c41-p3.jpg",
+     "alt": "A boy with a broom stands in the mosque with his hands on his cheeks, looking at a clay brick broken into two pieces on the floor.",
+     "text": {
+      "en": "Some time before Baba's passing, a boy was sweeping the mosque floor. He lifted the brick to sweep under it, and it slipped from his hands. It fell and broke into two pieces. The boy felt very sorry.",
+      "mr": "बाबांच्या जाण्याच्या काही काळ आधी एक मुलगा मशिदीत झाडू मारत होता. खालचा भाग झाडण्यासाठी त्याने वीट उचलली, आणि ती त्याच्या हातातून निसटली. ती पडली आणि तिचे दोन तुकडे झाले. मुलाला फार वाईट वाटलं.",
+      "gu": "બાબાના જવાના થોડા સમય પહેલાં એક છોકરો મસ્જિદમાં વાળતો હતો. નીચેનો ભાગ વાળવા તેણે ઈંટ ઉપાડી, અને તે તેના હાથમાંથી સરકી ગઈ. તે પડી અને તેના બે ટુકડા થઈ ગયા. છોકરાને ખૂબ દુઃખ થયું.",
+      "ne": "बाबा जानुभन्दा केही समयअघि एउटा केटो मस्जिदमा कुचो लगाउँदै थियो। मुनि बढार्न उसले इँटा उठायो, र त्यो उसको हातबाट चिप्लियो। त्यो खस्यो र दुई टुक्रा भयो। केटालाई निकै दुःख लाग्यो।"
+     }
+    },
+    {
+     "img": "c41-p4.jpg",
+     "alt": "Sai Baba holds the two pieces of the broken brick gently in his hands, looking quietly sad, while a devotee in a green turban watches with concern.",
+     "text": {
+      "en": "When Baba saw the broken brick, he became quiet and sad. The book tells that he said it was not only the brick that had broken. It had been his companion all his life, and he felt its loss.",
+      "mr": "फुटलेली वीट पाहून बाबा शांत आणि उदास झाले. ग्रंथ सांगतो की ते म्हणाले, फक्त वीट फुटली नाही. ती आयुष्यभर माझी सोबती होती. तिचं जाणं त्यांना जाणवलं.",
+      "gu": "તૂટેલી ઈંટ જોઈને બાબા શાંત અને ઉદાસ થઈ ગયા. ગ્રંથ કહે છે કે તેમણે કહ્યું, ફક્ત ઈંટ નથી તૂટી. તે આખી જિંદગી મારી સાથી હતી. તેનું જવું તેમને સાલ્યું.",
+      "ne": "फुटेको इँटा देखेर बाबा शान्त र उदास हुनुभयो। ग्रन्थ भन्छ, उहाँले भन्नुभयो, इँटा मात्र फुटेको होइन। त्यो जीवनभर मेरो साथी थियो। त्यसको अभाव उहाँलाई खट्कियो।"
+     }
+    },
+    {
+     "img": "c41-p5.jpg",
+     "alt": "Hemadpant sits at a low desk by a window at night, writing in a book by the light of an oil lamp, thinking with a gentle smile.",
+     "text": {
+      "en": "Hemadpant, who wrote this book, thought about this moment. Great saints understand much more than we do, he wrote, yet they still show feelings like everyone else, so that we can understand them. Baba's sadness over a small brick showed how much he cared even for simple things.",
+      "mr": "हा ग्रंथ लिहिणाऱ्या हेमाडपंतांनी या प्रसंगावर विचार केला. मोठे संत आपल्यापेक्षा खूप जास्त जाणतात, असं त्यांनी लिहिलं, तरीही ते सर्वांसारख्या भावना दाखवतात, म्हणजे आपल्याला ते समजतात. एका छोट्या विटेसाठी बाबांना झालेलं दुःख दाखवतं की साध्या गोष्टींवरही त्यांचं किती प्रेम होतं.",
+      "gu": "આ ગ્રંથ લખનાર હેમાડપંતે આ પ્રસંગ પર વિચાર કર્યો. મોટા સંતો આપણા કરતાં ઘણું વધુ જાણે છે, એમ તેમણે લખ્યું, છતાં તેઓ બધાની જેમ લાગણીઓ બતાવે છે, જેથી આપણે તેમને સમજી શકીએ. એક નાની ઈંટ માટે બાબાનું દુઃખ બતાવે છે કે સાદી વસ્તુઓ માટે પણ તેમને કેટલો પ્રેમ હતો.",
+      "ne": "यो ग्रन्थ लेख्ने हेमाडपन्तले यो घडीबारे सोचे। ठूला सन्तहरू हामीभन्दा धेरै बुझ्छन्, उनले लेखे, तैपनि उनीहरू सबैजस्तै भावना देखाउँछन्, ताकि हामी उनीहरूलाई बुझ्न सकौँ। एउटा सानो इँटाका लागि बाबाको दुःखले साधारण कुरामा पनि उहाँको कति माया थियो भन्ने देखाउँछ।"
+     }
+    },
+    {
+     "img": "c41-p6.jpg",
+     "alt": "At dusk, village people hold small lamps and stand with folded hands in front of a large stone building lit with many oil lamps.",
+     "text": {
+      "en": "A few weeks later, on Dasara day in 1918, Baba passed away gently, as you read in the last chapter. The people of Shirdi talked together and agreed that he would rest in Booty's stone building. Today it is the Samadhi Mandir, and people come there from all over the world.",
+      "mr": "काही आठवड्यांनी, १९१८ सालच्या दसऱ्याच्या दिवशी, मागच्या अध्यायात वाचलं तसं, बाबा शांतपणे गेले. शिर्डीच्या लोकांनी एकत्र बोलून ठरवलं की बाबा बुटींच्या दगडी वाड्यात विसावतील. आज तेच समाधी मंदिर आहे, आणि जगभरातून लोक तिथे येतात.",
+      "gu": "થોડાં અઠવાડિયાં પછી, ૧૯૧૮ના દશેરાના દિવસે, ગયા અધ્યાયમાં વાંચ્યું તેમ, બાબા શાંતિથી ગયા. શિરડીના લોકોએ સાથે મળીને વાત કરી અને નક્કી કર્યું કે બાબા બુટીના પથ્થરના વાડામાં વિશ્રામ કરશે. આજે તે જ સમાધિ મંદિર છે, અને દુનિયાભરથી લોકો ત્યાં આવે છે.",
+      "ne": "केही हप्तापछि, सन् १९१८ को दशैँको दिन, अघिल्लो अध्यायमा पढेझैँ, बाबा शान्तसँग जानुभयो। शिर्डीका मानिसहरूले सँगै कुरा गरेर बाबा बुटीको ढुङ्गाको भवनमा विश्राम गर्नुहुनेछ भन्ने तय गरे। आज त्यही समाधि मन्दिर हो, र संसारभरबाट मानिसहरू त्यहाँ आउँछन्।"
+     }
+    },
+    {
+     "img": "c41-p7.jpg",
+     "alt": "At night, a man in an orange turban sleeps on a mat while, in a glowing dream cloud above him, Sai Baba smiles and holds out a small arati lamp.",
+     "text": {
+      "en": "The book tells of a devotee named Laxman Mama. Early one morning soon after, he saw Baba in a dream. Baba smiled and said, Get up and do my morning arati. Devotees believe this was Baba's way of saying he was still with them.",
+      "mr": "ग्रंथ लक्ष्मण मामा नावाच्या भक्ताबद्दल सांगतो. त्यानंतर लवकरच, एका पहाटे त्यांना स्वप्नात बाबा दिसले. बाबा हसून म्हणाले, ऊठ आणि माझी सकाळची आरती कर. भक्त मानतात की बाबा आपल्यासोबतच आहेत हे सांगण्याची ही बाबांची रीत होती.",
+      "gu": "ગ્રંથ લક્ષ્મણ મામા નામના ભક્ત વિશે કહે છે. ત્યાર પછી તરત, એક વહેલી સવારે તેમને સપનામાં બાબા દેખાયા. બાબાએ હસીને કહ્યું, ઊઠ અને મારી સવારની આરતી કર. ભક્તો માને છે કે બાબા હજી તેમની સાથે છે એમ કહેવાની આ બાબાની રીત હતી.",
+      "ne": "ग्रन्थले लक्ष्मण मामा नाम गरेका भक्तबारे बताउँछ। त्यसपछि चाँडै, एक बिहान सबेरै उनले सपनामा बाबालाई देखे। बाबाले मुस्कुराउँदै भन्नुभयो, उठ र मेरो बिहानको आरती गर। बाबा अझै साथमै हुनुहुन्छ भन्ने बताउने यो बाबाको तरिका थियो भन्ने भक्तहरूको विश्वास छ।"
+     }
+    },
+    {
+     "img": "c41-p8.jpg",
+     "alt": "In the lamp-lit shrine, a man in an orange turban waves a brass arati lamp before a flower-covered platform and a painting of Sai Baba, while young villagers pray.",
+     "text": {
+      "en": "Laxman Mama woke up and went at once with his arati lamp. He sang and waved the lamp with love, just as he always had. Since that time, arati has been sung in Shirdi every day, morning and evening.",
+      "mr": "लक्ष्मण मामा उठले आणि लगेच आरतीचं ताट घेऊन गेले. नेहमीप्रमाणे त्यांनी प्रेमाने गात गात आरती ओवाळली. तेव्हापासून शिर्डीत रोज सकाळ-संध्याकाळ आरती होते.",
+      "gu": "લક્ષ્મણ મામા ઊઠ્યા અને તરત આરતીની થાળી લઈને ગયા. હંમેશની જેમ તેમણે પ્રેમથી ગાતાં ગાતાં આરતી ઉતારી. ત્યારથી શિરડીમાં રોજ સવાર-સાંજ આરતી થાય છે.",
+      "ne": "लक्ष्मण मामा उठे र तुरुन्तै आरतीको थाल लिएर गए। सधैँझैँ उनले मायाले गाउँदै आरती गरे। त्यसबेलादेखि शिर्डीमा हरेक दिन बिहान-बेलुका आरती हुन्छ।"
+     }
+    },
+    {
+     "img": "c41-p9.jpg",
+     "alt": "In a sunny courtyard, Sai Baba sits smiling with open arms among a farmer, a mother with a baby, children, a dog, a cow and birds.",
+     "text": {
+      "en": "Baba often said simple words: Love me, trust me, and see me in every living being. He meant that the same light lives in people, animals and birds. Devotees believe that when we are kind to all, we are close to Baba.",
+      "mr": "बाबा नेहमी साधे शब्द बोलत: माझ्यावर प्रेम करा, माझ्यावर विश्वास ठेवा, आणि प्रत्येक जीवात मला पाहा. म्हणजे माणसं, प्राणी आणि पक्षी, सर्वांत एकच प्रकाश आहे. भक्त मानतात की आपण सर्वांशी प्रेमाने वागलो की आपण बाबांच्या जवळ असतो.",
+      "gu": "બાબા ઘણી વાર સાદા શબ્દો કહેતા: મને પ્રેમ કરો, મારા પર વિશ્વાસ રાખો, અને દરેક જીવમાં મને જુઓ. એટલે કે માણસો, પ્રાણીઓ અને પક્ષીઓ, બધામાં એક જ પ્રકાશ છે. ભક્તો માને છે કે આપણે બધા સાથે પ્રેમથી વર્તીએ ત્યારે આપણે બાબાની નજીક હોઈએ છીએ.",
+      "ne": "बाबा प्रायः सरल शब्द भन्नुहुन्थ्यो: मलाई माया गर, ममाथि भरोसा राख, र हरेक जीवमा मलाई देख। अर्थात् मानिस, जनावर र चराचुरुङ्गी, सबैमा एउटै उज्यालो छ। हामी सबैसँग दयालु हुँदा बाबाको नजिक हुन्छौँ भन्ने भक्तहरूको विश्वास छ।"
+     }
+    },
+    {
+     "img": "c41-p10.jpg",
+     "alt": "Today: on a sunny balcony, a girl with two braids and her grandfather plant a little green plant inside her broken yellow mug.",
+     "text": {
+      "en": "Today, Prisha's favourite yellow mug slipped and cracked. She felt sad. It is alright to feel sad about something you loved, Grandpa said gently. Then they filled the broken mug with soil and planted a tiny plant in it. Now it sits on the balcony, growing a new leaf every week.",
+      "mr": "आज प्रिशाचा आवडता पिवळा मग निसटला आणि त्याला तडा गेला. तिला वाईट वाटलं. आवडत्या गोष्टीसाठी वाईट वाटणं ठीक आहे, आजोबा हळुवारपणे म्हणाले. मग त्यांनी फुटक्या मगमध्ये माती भरली आणि एक छोटं रोप लावलं. आता ते बाल्कनीत आहे, आणि दर आठवड्याला त्याला नवं पान येतं.",
+      "gu": "આજે પ્રિશાનો મનગમતો પીળો મગ સરકી ગયો અને તેમાં તિરાડ પડી. તેને દુઃખ થયું. ગમતી વસ્તુ માટે દુઃખ થાય એ ઠીક છે, દાદાએ હળવેથી કહ્યું. પછી તેમણે તૂટેલા મગમાં માટી ભરી અને એક નાનો છોડ રોપ્યો. હવે તે બાલ્કનીમાં છે, અને દર અઠવાડિયે તેને નવું પાન આવે છે.",
+      "ne": "आज प्रिशाको मनपर्ने पहेँलो मग चिप्लियो र चर्कियो। उसलाई दुःख लाग्यो। मन परेको कुराका लागि दुःख लाग्नु ठीक हो, हजुरबुबाले बिस्तारै भन्नुभयो। अनि उनीहरूले फुटेको मगमा माटो भरेर एउटा सानो बिरुवा रोपे। अब त्यो बार्दलीमा छ, र हरेक हप्ता त्यसमा नयाँ पात पलाउँछ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Even small things can be dear to us, and it is alright to feel sad when they break. Baba's simple lessons, to love and to see the same light in everyone, live on.",
+    "mr": "छोट्या गोष्टीही आपल्याला प्रिय असू शकतात, आणि त्या तुटल्या की वाईट वाटणं ठीक आहे. प्रेम करा आणि सर्वांत एकच प्रकाश पाहा, ही बाबांची साधी शिकवण आजही जिवंत आहे.",
+    "gu": "નાની વસ્તુઓ પણ આપણને વહાલી હોઈ શકે, અને તે તૂટે ત્યારે દુઃખ થાય એ ઠીક છે. પ્રેમ કરો અને બધામાં એક જ પ્રકાશ જુઓ, બાબાની આ સાદી શીખ આજે પણ જીવંત છે.",
+    "ne": "साना कुरा पनि हामीलाई प्यारा हुन सक्छन्, र ती फुट्दा दुःख लाग्नु ठीक हो। माया गर र सबैमा एउटै उज्यालो देख, बाबाको यो सरल शिक्षा आज पनि जीवित छ।"
+   },
+   "wonder": {
+    "en": "What is something small that is very special to you?",
+    "mr": "तुझ्यासाठी खूप खास असलेली एखादी छोटी गोष्ट कोणती?",
+    "gu": "તારે માટે ખૂબ ખાસ હોય એવી કોઈ નાની વસ્તુ કઈ છે?",
+    "ne": "तिम्रो लागि धेरै विशेष भएको कुनै सानो कुरा के हो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 42: Faith and the Shining Dream",
+    "mr": "अध्याय ४२: श्रद्धा आणि चमकतं स्वप्न",
+    "gu": "અધ્યાય ૪૨: શ્રદ્ધા અને ઝળહળતું સપનું",
+    "ne": "अध्याय ४२: आस्था र चम्किलो सपना"
+   },
+   "pages": [
+    {
+     "img": "c42-p1.jpg",
+     "alt": "In the Samadhi shrine, young devotees pray before a glowing lamp and a painting of Sai Baba, while a small child offers a flower.",
+     "text": {
+      "en": "After Baba's passing, his devotees went on coming to Shirdi and remembering him. Hemadpant writes that although Baba was no longer seen, devotees felt he was still guiding them. Here is one story they told.",
+      "mr": "बाबा गेल्यानंतरही भक्त शिर्डीला येत राहिले आणि त्यांची आठवण काढत राहिले. हेमाडपंत लिहितात की बाबा दिसत नसले तरी ते अजूनही मार्ग दाखवतात असं भक्तांना वाटे. त्यांनी सांगितलेली ही एक गोष्ट.",
+      "gu": "બાબાના ગયા પછી પણ ભક્તો શિરડી આવતા રહ્યા અને તેમને યાદ કરતા રહ્યા. હેમાડપંત લખે છે કે બાબા દેખાતા ન હતા છતાં ભક્તોને લાગતું કે તેઓ હજી માર્ગ બતાવે છે. તેમણે કહેલી આ એક વાત છે.",
+      "ne": "बाबा जानुभएपछि पनि भक्तहरू शिर्डी आइरहे र उहाँलाई सम्झिरहे। बाबा देखिनुहुन्नथ्यो, तैपनि उहाँ अझै बाटो देखाउनुहुन्छ भन्ने भक्तहरूलाई लाग्थ्यो, हेमाडपन्त लेख्छन्। उनीहरूले सुनाएको एउटा कथा यस्तो छ।"
+     }
+    },
+    {
+     "img": "c42-p2.jpg",
+     "alt": "In a Bombay room with tall windows, Kakasaheb Dixit in a maroon turban reads from a holy book on a stand while Shama sits beside him listening.",
+     "text": {
+      "en": "Baba had asked Kakasaheb Dixit to read two holy books by the saint Eknath every day. Once, Kakasaheb was staying at a friend's house in Bombay, and Shama was with him. Kakasaheb read aloud while Shama listened.",
+      "mr": "बाबांनी काकासाहेब दीक्षितांना संत एकनाथांचे दोन पवित्र ग्रंथ रोज वाचायला सांगितलं होतं. एकदा काकासाहेब मुंबईत एका मित्राच्या घरी होते, आणि शामा त्यांच्यासोबत होते. काकासाहेब मोठ्याने वाचत होते आणि शामा ऐकत होते.",
+      "gu": "બાબાએ કાકાસાહેબ દીક્ષિતને સંત એકનાથના બે પવિત્ર ગ્રંથ રોજ વાંચવા કહ્યું હતું. એક વાર કાકાસાહેબ મુંબઈમાં એક મિત્રના ઘરે હતા, અને શામા તેમની સાથે હતા. કાકાસાહેબ મોટેથી વાંચતા હતા અને શામા સાંભળતા હતા.",
+      "ne": "बाबाले काकासाहेब दीक्षितलाई सन्त एकनाथका दुई पवित्र ग्रन्थ हरेक दिन पढ्न भन्नुभएको थियो। एक पटक काकासाहेब मुम्बईमा एक साथीको घरमा थिए, र शामा उनीसँगै थिए। काकासाहेब ठूलो स्वरमा पढ्दै थिए र शामा सुन्दै थिए।"
+     }
+    },
+    {
+     "img": "c42-p3.jpg",
+     "alt": "Long ago in a palace garden, a kind king on a carved throne listens to nine sages in saffron robes standing in a half circle.",
+     "text": {
+      "en": "That day he read an old story. Nine wise sages visited a king and taught him about devotion, loving God with the whole heart. The devotion they described was so deep and pure that it seemed almost too big for anyone to reach.",
+      "mr": "त्या दिवशी त्यांनी एक जुनी कथा वाचली. नऊ ज्ञानी ऋषी एका राजाकडे आले आणि त्याला भक्ती, म्हणजे मनापासून देवावर प्रेम, शिकवलं. त्यांनी सांगितलेली भक्ती इतकी खोल आणि शुद्ध होती की ती कुणालाही गाठता येणार नाही असं वाटे.",
+      "gu": "તે દિવસે તેમણે એક જૂની કથા વાંચી. નવ જ્ઞાની ઋષિઓ એક રાજા પાસે આવ્યા અને તેને ભક્તિ, એટલે કે મનથી ભગવાનને પ્રેમ, શીખવ્યો. તેમણે વર્ણવેલી ભક્તિ એટલી ઊંડી અને શુદ્ધ હતી કે કોઈ પહોંચી ન શકે એમ લાગતું.",
+      "ne": "त्यो दिन उनले एउटा पुरानो कथा पढे। नौ जना ज्ञानी ऋषि एक राजाकहाँ आए र उनलाई भक्ति, अर्थात् मनैदेखि भगवान्‌लाई माया गर्ने कुरा सिकाए। उनीहरूले बताएको भक्ति यति गहिरो र शुद्ध थियो कि त्यहाँसम्म कोही पुग्नै सक्दैन जस्तो लाग्थ्यो।"
+     }
+    },
+    {
+     "img": "c42-p4.jpg",
+     "alt": "Kakasaheb sits with his head lowered and the book closed on his lap, while Shama leans towards him with a raised hand, speaking kindly but firmly.",
+     "text": {
+      "en": "Kakasaheb closed the book and sighed. How can ordinary people like us ever have devotion like that? he asked. Shama answered firmly. You have Baba with you. Why do you doubt? Trust him, and step by step it will come.",
+      "mr": "काकासाहेबांनी ग्रंथ बंद केला आणि सुस्कारा सोडला. आपल्यासारख्या साध्या माणसांना अशी भक्ती कशी जमणार? ते म्हणाले. शामा ठामपणे म्हणाले, तुमच्यासोबत बाबा आहेत. मग शंका का? त्यांच्यावर विश्वास ठेवा, हळूहळू सगळं जमेल.",
+      "gu": "કાકાસાહેબે ગ્રંથ બંધ કર્યો અને નિસાસો નાખ્યો. આપણા જેવા સાદા માણસોને આવી ભક્તિ કેવી રીતે આવે? તેમણે પૂછ્યું. શામાએ મક્કમતાથી કહ્યું, તમારી સાથે બાબા છે. તો શંકા કેમ? તેમના પર વિશ્વાસ રાખો, ધીમે ધીમે બધું આવશે.",
+      "ne": "काकासाहेबले ग्रन्थ बन्द गरे र सुस्केरा हाले। हामीजस्ता साधारण मानिसमा यस्तो भक्ति कसरी आउँछ र? उनले सोधे। शामाले दृढ भएर भने, तपाईंसँग बाबा हुनुहुन्छ। अनि किन शङ्का? उहाँमाथि भरोसा राख्नुहोस्, बिस्तारै सबै आउँछ।"
+     }
+    },
+    {
+     "img": "c42-p5.jpg",
+     "alt": "In a sunny doorway, a visitor in a yellow turban whispers excitedly into Shama's ear, while Kakasaheb looks on curiously.",
+     "text": {
+      "en": "The very next morning, a visitor named Anandrao Pakhade came to the house. He took Shama aside and whispered that, the night before, he had seen a wonderful dream about Baba, and Shama was in it too.",
+      "mr": "दुसऱ्याच दिवशी सकाळी आनंदराव पाखाडे नावाचे एक पाहुणे घरी आले. त्यांनी शामांना बाजूला घेऊन कानात सांगितलं की आदल्या रात्री त्यांनी बाबांचं एक सुंदर स्वप्न पाहिलं, आणि त्यात शामाही होते.",
+      "gu": "બીજા જ દિવસે સવારે આનંદરાવ પાખાડે નામના એક મહેમાન ઘરે આવ્યા. તેમણે શામાને બાજુએ લઈ જઈ કાનમાં કહ્યું કે આગલી રાત્રે તેમણે બાબાનું એક સુંદર સપનું જોયું, અને તેમાં શામા પણ હતા.",
+      "ne": "भोलिपल्टै बिहान आनन्दराव पाखाडे नाम गरेका एक पाहुना घरमा आए। उनले शामालाई छेउमा लगेर कानमा भने, अघिल्लो रात उनले बाबाको एउटा सुन्दर सपना देखे, र त्यसमा शामा पनि थिए।"
+     }
+    },
+    {
+     "img": "c42-p6.jpg",
+     "alt": "In a glowing dream, Sai Baba sits on a sparkling throne with his feet in calm water, while two men stand in the water with folded hands.",
+     "text": {
+      "en": "In the dream, Anandrao stood in calm, deep water. Baba sat on a shining throne, with his feet resting in the water. Shama told Anandrao to bow at Baba's feet, but Anandrao could not reach them.",
+      "mr": "स्वप्नात आनंदराव शांत, खोल पाण्यात उभे होते. बाबा एका चमकत्या आसनावर बसले होते, आणि त्यांचे पाय पाण्यात होते. शामांनी आनंदरावांना बाबांच्या पायावर डोकं ठेवायला सांगितलं, पण आनंदरावांना पाय पोहोचत नव्हते.",
+      "gu": "સપનામાં આનંદરાવ શાંત, ઊંડા પાણીમાં ઊભા હતા. બાબા એક ઝળહળતા આસન પર બેઠા હતા, અને તેમના પગ પાણીમાં હતા. શામાએ આનંદરાવને બાબાના પગે પડવા કહ્યું, પણ આનંદરાવ પગ સુધી પહોંચી શકતા ન હતા.",
+      "ne": "सपनामा आनन्दराव शान्त, गहिरो पानीमा उभिएका थिए। बाबा एउटा चम्किलो आसनमा बस्नुभएको थियो, र उहाँका खुट्टा पानीमा थिए। शामाले आनन्दरावलाई बाबाको पाउमा ढोग्न भने, तर आनन्दराव पाउसम्म पुग्न सकेनन्।"
+     }
+    },
+    {
+     "img": "c42-p7.jpg",
+     "alt": "In the dream, Sai Baba lifts his feet from the shining water and raises a hand in blessing, while a man in a yellow turban bows and touches his feet.",
+     "text": {
+      "en": "Then Shama asked Baba to lift his feet, and Baba did. Anandrao bowed and touched them. Baba blessed him and said, Do not be afraid. Baba also told him to give Shama a dhoti with a silk border.",
+      "mr": "मग शामांनी बाबांना पाय वर घ्यायला सांगितलं, आणि बाबांनी तसं केलं. आनंदरावांनी वाकून पायांना स्पर्श केला. बाबांनी आशीर्वाद दिला आणि म्हणाले, भिऊ नकोस. बाबांनी त्यांना शामांना रेशमी काठाचं धोतर द्यायलाही सांगितलं.",
+      "gu": "પછી શામાએ બાબાને પગ ઊંચા કરવા કહ્યું, અને બાબાએ તેમ કર્યું. આનંદરાવે નમીને પગને સ્પર્શ કર્યો. બાબાએ આશીર્વાદ આપ્યા અને કહ્યું, ડરીશ નહીં. બાબાએ તેમને શામાને રેશમી કિનારવાળું ધોતિયું આપવા પણ કહ્યું.",
+      "ne": "अनि शामाले बाबालाई खुट्टा उचाल्न अनुरोध गरे, र बाबाले उचाल्नुभयो। आनन्दरावले झुकेर पाउ छोए। बाबाले आशीर्वाद दिँदै भन्नुभयो, नडराऊ। बाबाले उनलाई शामालाई रेशमी किनारा भएको धोती दिन पनि भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c42-p8.jpg",
+     "alt": "Before a garlanded picture of Sai Baba, a smiling toddler picks up one of two folded paper slips, while Kakasaheb and Shama watch beside a folded dhoti with a red border.",
+     "text": {
+      "en": "Kakasaheb and Shama were amazed. The dream had come the very morning after their talk about faith. Shama would take the dhoti only if Baba agreed, so they put two folded slips, one for yes and one for no, before Baba's picture. A small child picked one. It was yes, and Shama gladly accepted the gift.",
+      "mr": "काकासाहेब आणि शामा थक्क झाले. श्रद्धेबद्दल बोलल्यानंतर लगेच दुसऱ्या सकाळी हे स्वप्न आलं होतं. बाबांची परवानगी असेल तरच शामा धोतर घेणार होते, म्हणून त्यांनी बाबांच्या चित्रापुढे होय आणि नाही अशा दोन घडी केलेल्या चिठ्ठ्या ठेवल्या. एका लहान बाळाने एक उचलली. ती होय होती, आणि शामांनी आनंदाने भेट स्वीकारली.",
+      "gu": "કાકાસાહેબ અને શામા નવાઈ પામ્યા. શ્રદ્ધા વિશેની વાત પછી તરત બીજી સવારે આ સપનું આવ્યું હતું. બાબાની હા હોય તો જ શામા ધોતિયું લેવાના હતા, એટલે તેમણે બાબાના ચિત્ર સામે હા અને ના એવી બે વાળેલી ચિઠ્ઠીઓ મૂકી. એક નાના બાળકે એક ઉપાડી. તે હા હતી, અને શામાએ આનંદથી ભેટ સ્વીકારી.",
+      "ne": "काकासाहेब र शामा छक्क परे। आस्थाबारे कुरा गरेपछि भोलिपल्टै बिहान यो सपना आएको थियो। बाबाको स्वीकृति भए मात्र शामा धोती लिने थिए, त्यसैले उनीहरूले बाबाको चित्रअगाडि हो र होइन लेखेका दुई पट्याइएका चिट राखे। एउटा सानो बच्चाले एउटा टिप्यो। त्यो हो थियो, र शामाले खुसीसाथ उपहार स्वीकारे।"
+     }
+    },
+    {
+     "img": "c42-p9.jpg",
+     "alt": "At night in the mosque, Kakasaheb offers Sai Baba a wooden plank on ropes for a bed, Baba smiles and shakes his head, and Mhalsapati dozes against the wall.",
+     "text": {
+      "en": "Hemadpant also tells a funny story from earlier days. Once Kakasaheb offered to hang a wooden plank for Baba to sleep on. Baba said no. How could he sleep up high while his friend Mhalsapati slept on the floor? When Kakasaheb offered a plank for Mhalsapati too, Baba laughed. Mhalsapati was meant to stay awake with him at night, he said, but he always dozed off!",
+      "mr": "हेमाडपंत आधीच्या काळातली एक गंमतीदार गोष्टही सांगतात. एकदा काकासाहेबांनी बाबांना झोपण्यासाठी लाकडी फळी टांगायची तयारी दाखवली. बाबा नको म्हणाले. माझा मित्र म्हाळसापती खाली जमिनीवर झोपला असताना मी वर कसा झोपू? काकासाहेबांनी म्हाळसापतींसाठीही फळी देऊ केली, तेव्हा बाबा हसले. म्हाळसापतींनी रात्री माझ्यासोबत जागं राहायचं असतं, ते म्हणाले, पण त्यांना नेहमी डुलकी लागते!",
+      "gu": "હેમાડપંત પહેલાંના સમયની એક રમૂજી વાત પણ કહે છે. એક વાર કાકાસાહેબે બાબાને સૂવા માટે લાકડાનું પાટિયું લટકાવવાની તૈયારી બતાવી. બાબાએ ના પાડી. મારો મિત્ર મ્હાળસાપતિ નીચે જમીન પર સૂતો હોય ત્યારે હું ઉપર કેવી રીતે સૂઉં? કાકાસાહેબે મ્હાળસાપતિ માટે પણ પાટિયું આપવાનું કહ્યું, ત્યારે બાબા હસ્યા. મ્હાળસાપતિએ રાત્રે મારી સાથે જાગવાનું હોય છે, તેમણે કહ્યું, પણ તેમને હંમેશાં ઝોકું આવી જાય છે!",
+      "ne": "हेमाडपन्त पहिलेको समयको एउटा रमाइलो कथा पनि सुनाउँछन्। एक पटक काकासाहेबले बाबालाई सुत्न काठको फल्याक झुन्ड्याइदिने कुरा गरे। बाबाले नाइँ भन्नुभयो। मेरो साथी म्हाळसापति भुइँमा सुतिरहँदा म माथि कसरी सुतूँ? काकासाहेबले म्हाळसापतिलाई पनि फल्याक दिने कुरा गर्दा बाबा हाँस्नुभयो। म्हाळसापतिले राति मसँग जागा बस्नुपर्छ, उहाँले भन्नुभयो, तर उनलाई सधैँ निद्रा लागिहाल्छ!"
+     }
+    },
+    {
+     "img": "c42-p10.jpg",
+     "alt": "Today: in a sunny art corner, a boy with a crumpled drawing looks at his older sister's tree painting, while she kneels beside him and hands him fresh paper and a crayon.",
+     "text": {
+      "en": "Today, Rudra crumpled his drawing. I will never draw as well as Didi, he said. His big sister smiled and gave him a fresh sheet. Start with just one leaf today, she said. Rudra drew one leaf. The next day he drew a branch, and the day after that, a whole small tree.",
+      "mr": "आज रुद्रने आपलं चित्र चुरगळून टाकलं. मला कधीच ताईइतकं छान चित्र काढता येणार नाही, तो म्हणाला. त्याची मोठी बहीण हसली आणि तिने त्याला नवा कागद दिला. आज फक्त एक पान काढ, ती म्हणाली. रुद्रने एक पान काढलं. दुसऱ्या दिवशी त्याने एक फांदी काढली, आणि त्यानंतरच्या दिवशी एक छोटंसं पूर्ण झाड.",
+      "gu": "આજે રુદ્રએ પોતાનું ચિત્ર ચોળી નાખ્યું. હું ક્યારેય દીદી જેટલું સરસ ચિત્ર નહીં દોરી શકું, તેણે કહ્યું. તેની મોટી બહેને હસીને તેને નવો કાગળ આપ્યો. આજે ફક્ત એક પાંદડું દોર, તેણે કહ્યું. રુદ્રએ એક પાંદડું દોર્યું. બીજા દિવસે તેણે એક ડાળી દોરી, અને ત્યાર પછીના દિવસે આખું નાનું ઝાડ.",
+      "ne": "आज रुद्रले आफ्नो चित्र मुच्यायो। म कहिल्यै दिदीजत्तिको राम्रो चित्र बनाउन सक्दिनँ, उसले भन्यो। उसकी ठूली दिदीले मुस्कुराउँदै नयाँ कागज दिइन्। आज एउटा पात मात्र बनाऊ, उनले भनिन्। रुद्रले एउटा पात बनायो। भोलिपल्ट उसले एउटा हाँगो बनायो, र त्यसको भोलिपल्ट एउटा पूरै सानो रूख।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "When something feels too big for us, trust and small steps help. Kakasaheb worried that deep devotion was out of reach, and Shama reminded him to trust Baba and keep going.",
+    "mr": "एखादी गोष्ट आपल्याला खूप मोठी वाटते, तेव्हा विश्वास आणि छोटी पावलं मदत करतात. खोल भक्ती आपल्याला जमणार नाही अशी काकासाहेबांना काळजी होती, आणि शामांनी त्यांना बाबांवर विश्वास ठेवून पुढे चालत राहण्याची आठवण करून दिली.",
+    "gu": "કોઈ વસ્તુ આપણને બહુ મોટી લાગે, ત્યારે વિશ્વાસ અને નાનાં પગલાં મદદ કરે છે. ઊંડી ભક્તિ પોતાની પહોંચ બહાર છે એવી કાકાસાહેબને ચિંતા હતી, અને શામાએ તેમને બાબા પર વિશ્વાસ રાખી આગળ વધતા રહેવાનું યાદ અપાવ્યું.",
+    "ne": "कुनै कुरा हाम्रा लागि धेरै ठूलो लाग्दा, भरोसा र साना पाइलाले मद्दत गर्छन्। गहिरो भक्ति आफ्नो पहुँचबाहिर छ भनेर काकासाहेब चिन्तित थिए, र शामाले उनलाई बाबामाथि भरोसा राखेर अघि बढिरहन सम्झाए।"
+   },
+   "wonder": {
+    "en": "What feels hard for you now that you could learn one small step at a time?",
+    "mr": "आता तुला अवघड वाटणारी अशी कोणती गोष्ट आहे, जी तू एकेक छोटं पाऊल टाकत शिकू शकशील?",
+    "gu": "અત્યારે તને અઘરી લાગતી એવી કઈ વસ્તુ છે, જે તું એક એક નાનું પગલું ભરીને શીખી શકે?",
+    "ne": "अहिले तिमीलाई गाह्रो लाग्ने कुन कुरा तिमी एक-एक सानो पाइला चालेर सिक्न सक्छौ?"
+   }
   }
  ],
  "complete": false
