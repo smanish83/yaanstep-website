@@ -2837,6 +2837,250 @@
     "gu": "તારા ઘરમાં એવી કઈ સારી ટેવ કે પરંપરા છે જે તને ચાલુ રાખવી ગમશે?",
     "ne": "तिम्रो परिवारमा कुन असल बानी वा परम्परा छ, जुन तिमी जीवित राख्न चाहन्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 25: Gifts from Baba's Hands",
+    "mr": "अध्याय २५: बाबांच्या हातची भेट",
+    "gu": "અધ્યાય ૨૫: બાબાના હાથની ભેટ",
+    "ne": "अध्याय २५: बाबाको हातको उपहार"
+   },
+   "pages": [
+    {
+     "img": "c25-p1.jpg",
+     "alt": "In the mosque, Sai Baba leafs through a thick book and holds it out to Shama, who looks surprised, while a visitor in a dark cap and coat stands with folded hands.",
+     "text": {
+      "en": "Devotees sometimes brought holy books to Baba. Once, a devotee named Kaka Mahajani brought a big book. Baba turned its pages and then said to Shama: Keep this one. Shama said: But Baba, it is Kaka's! Baba smiled: It is safer with you. Later Baba blessed another copy for Kaka too.",
+      "mr": "भक्त कधी कधी बाबांकडे धर्मग्रंथ आणत. एकदा काका महाजनी नावाच्या भक्ताने एक मोठा ग्रंथ आणला. बाबांनी त्याची पानं उलटली आणि शामांना म्हणाले: हा तू ठेव. शामा म्हणाले: पण बाबा, हा तर काकांचा आहे! बाबा हसले: तो तुझ्याकडे जास्त सुरक्षित आहे. नंतर बाबांनी काकांसाठीही दुसऱ्या प्रतीवर आशीर्वाद दिला.",
+      "gu": "ભક્તો ક્યારેક બાબા પાસે ધર્મગ્રંથ લાવતા. એક વાર કાકા મહાજની નામના ભક્ત એક મોટો ગ્રંથ લાવ્યા. બાબાએ તેનાં પાનાં ફેરવ્યાં અને શામાને કહ્યું: આ તું રાખ. શામાએ કહ્યું: પણ બાબા, આ તો કાકાનો છે! બાબા હસ્યા: તે તારી પાસે વધુ સલામત છે. પછી બાબાએ કાકા માટે બીજી પ્રત પર પણ આશીર્વાદ આપ્યા.",
+      "ne": "भक्तहरू कहिलेकाहीँ बाबाकहाँ धर्मग्रन्थ ल्याउँथे। एक पटक काका महाजनी नामका भक्तले एउटा ठूलो ग्रन्थ ल्याए। बाबाले त्यसका पाना पल्टाउनुभयो र शामालाई भन्नुभयो: यो तिमी राख। शामाले भने: तर बाबा, यो त काकाको हो! बाबा मुस्कुराउनुभयो: यो तिमीसँग बढी सुरक्षित छ। पछि बाबाले काकाका लागि अर्को प्रतिमा पनि आशीर्वाद दिनुभयो।"
+     }
+    },
+    {
+     "img": "c25-p2.jpg",
+     "alt": "In a corner of the mosque courtyard, a thin devotee in a saffron robe and turban sits reading aloud from a small prayer book, holding it close.",
+     "text": {
+      "en": "A visitor in saffron clothes stayed at the mosque. Every day he read a small prayer book called the Vishnu Sahasranama, which has a thousand names of God. He loved that book very much and never let it out of his hands.",
+      "mr": "भगवे कपडे घातलेला एक पाहुणा मशिदीत राहत असे. तो रोज विष्णुसहस्रनाम नावाची, देवाची हजार नावं असलेली छोटी पोथी वाचत असे. त्याला ती पोथी खूप प्रिय होती, आणि तो ती कधीच हातातून सोडत नसे.",
+      "gu": "ભગવાં કપડાં પહેરેલો એક મહેમાન મસ્જિદમાં રહેતો. તે રોજ વિષ્ણુસહસ્રનામ નામની, ભગવાનનાં હજાર નામવાળી નાની પોથી વાંચતો. તેને તે પોથી ખૂબ વહાલી હતી, અને તે ક્યારેય તેને હાથમાંથી છોડતો નહીં.",
+      "ne": "भगवा लुगा लगाएका एक पाहुना मस्जिदमा बस्थे। उनी हरेक दिन विष्णुसहस्रनाम भन्ने, भगवान्‌का हजार नाम भएको सानो पुस्तक पढ्थे। उनलाई त्यो पुस्तक निकै प्यारो थियो, र उनी त्यसलाई कहिल्यै हातबाट छाड्दैनथे।"
+     }
+    },
+    {
+     "img": "c25-p3.jpg",
+     "alt": "Sai Baba presses the small prayer book into Shama's hands with a playful smile while Shama holds up his palms hesitantly, and the man in saffron hurries away through the doorway.",
+     "text": {
+      "en": "One day Baba said he had a tummy ache and sent the visitor to the market for medicine. While he was gone, Baba picked up the little book and gave it to Shama. Read one name every day, Baba said. This book has helped me. Shama worried: Its owner will be cross!",
+      "mr": "एके दिवशी बाबा म्हणाले की त्यांचं पोट दुखतंय, आणि त्यांनी त्या पाहुण्याला बाजारात औषध आणायला पाठवलं. तो गेल्यावर बाबांनी ती छोटी पोथी उचलली आणि शामांना दिली. रोज एक नाव वाच, बाबा म्हणाले. या पोथीने मला मदत केली आहे. शामा काळजीत पडले: याचा मालक रागावेल!",
+      "gu": "એક દિવસ બાબાએ કહ્યું કે તેમનું પેટ દુખે છે, અને તેમણે તે મહેમાનને બજારમાં દવા લેવા મોકલ્યો. તે ગયો ત્યારે બાબાએ તે નાની પોથી ઉપાડી અને શામાને આપી. રોજ એક નામ વાંચજે, બાબાએ કહ્યું. આ પોથીએ મને મદદ કરી છે. શામા ચિંતામાં પડ્યા: તેનો માલિક ગુસ્સે થશે!",
+      "ne": "एक दिन बाबाले आफ्नो पेट दुखेको भन्नुभयो, र ती पाहुनालाई बजारमा औषधि लिन पठाउनुभयो। उनी गएपछि बाबाले त्यो सानो पुस्तक उठाउनुभयो र शामालाई दिनुभयो। हरेक दिन एउटा नाम पढ, बाबाले भन्नुभयो। यो पुस्तकले मलाई मदत गरेको छ। शामा चिन्तित भए: यसको मालिक रिसाउनेछन्!"
+     }
+    },
+    {
+     "img": "c25-p4.jpg",
+     "alt": "In the mosque, the man in saffron stands upset and red-faced, waving his arms at a worried Shama, while Sai Baba sits calmly with one gentle hand raised.",
+     "text": {
+      "en": "Shama was right! When the visitor came back and saw his book with Shama, he got very angry and shouted at him. Everyone stopped to watch. Baba stayed calm.",
+      "mr": "शामांचं म्हणणं खरं ठरलं! पाहुणा परत आला आणि आपली पोथी शामांकडे पाहून खूप रागावला आणि त्यांच्यावर ओरडू लागला. सगळे थांबून पाहू लागले. बाबा मात्र शांत होते.",
+      "gu": "શામાની વાત સાચી પડી! મહેમાન પાછો આવ્યો અને પોતાની પોથી શામા પાસે જોઈને ખૂબ ગુસ્સે થયો અને તેમના પર બૂમો પાડવા લાગ્યો. બધા થોભીને જોવા લાગ્યા. બાબા તો શાંત જ હતા.",
+      "ne": "शामाको कुरा सही निस्कियो! पाहुना फर्केर आफ्नो पुस्तक शामासँग देखेपछि निकै रिसाए र उनीमाथि कराउन थाले। सबै रोकिएर हेर्न थाले। बाबा भने शान्त रहनुभयो।"
+     }
+    },
+    {
+     "img": "c25-p5.jpg",
+     "alt": "Peace returns: the man in saffron sits calmly with folded hands and a sheepish smile while Shama offers him a small stack of new books and Sai Baba smiles between them.",
+     "text": {
+      "en": "Baba said gently: You read holy books every day, but you get angry over a book? Books can be bought again, but a friend cannot. The visitor felt ashamed and calmed down. Shama happily offered to get him new books, and they made peace.",
+      "mr": "बाबा हळुवारपणे म्हणाले: तू रोज धर्मग्रंथ वाचतोस, आणि एका पुस्तकासाठी रागावतोस? पुस्तक पुन्हा विकत घेता येतं, पण मित्र नाही. पाहुण्याला लाज वाटली आणि तो शांत झाला. शामांनी आनंदाने त्याला नवी पुस्तकं आणून देण्याचं कबूल केलं, आणि दोघांची दिलजमाई झाली.",
+      "gu": "બાબાએ હળવેથી કહ્યું: તું રોજ ધર્મગ્રંથ વાંચે છે, અને એક પુસ્તક માટે ગુસ્સે થાય છે? પુસ્તક ફરી ખરીદી શકાય, પણ મિત્ર નહીં. મહેમાનને શરમ આવી અને તે શાંત થયો. શામાએ આનંદથી તેને નવાં પુસ્તકો લાવી આપવાનું કહ્યું, અને બંનેએ સમાધાન કર્યું.",
+      "ne": "बाबाले बिस्तारै भन्नुभयो: तिमी हरेक दिन धर्मग्रन्थ पढ्छौ, अनि एउटा किताबका लागि रिसाउँछौ? किताब फेरि किन्न सकिन्छ, तर साथी किन्न सकिँदैन। पाहुनालाई लाज लाग्यो र उनी शान्त भए। शामाले खुसीसाथ उनलाई नयाँ किताब ल्याइदिने कुरा गरे, र दुवैले मिलाप गरे।"
+     }
+    },
+    {
+     "img": "c25-p6.jpg",
+     "alt": "In a simple room, a man in a maroon turban sits in meditation with eyes closed, and above him in a soft golden glow appears a vision of Lord Vitthal standing on a brick with hands on his waist.",
+     "text": {
+      "en": "One morning, Kakasaheb Dixit sat quietly in meditation after his bath. In his mind he saw Lord Vitthal of Pandharpur, standing on a brick with his hands on his waist. Later Baba asked him with a smile: Did Vitthal come to see you? Hold on to him tightly!",
+      "mr": "एका सकाळी अंघोळीनंतर काकासाहेब दीक्षित शांतपणे ध्यानाला बसले होते. मनात त्यांना पंढरपूरचा विठ्ठल विटेवर कमरेवर हात ठेवून उभा असलेला दिसला. नंतर बाबांनी हसून त्यांना विचारलं: विठ्ठल तुला भेटायला आला होता का? त्याला घट्ट धरून ठेव!",
+      "gu": "એક સવારે સ્નાન પછી કાકાસાહેબ દીક્ષિત શાંતિથી ધ્યાનમાં બેઠા હતા. મનમાં તેમને પંઢરપુરના વિઠ્ઠલ ઈંટ પર કમરે હાથ મૂકીને ઊભેલા દેખાયા. પછી બાબાએ હસીને તેમને પૂછ્યું: વિઠ્ઠલ તને મળવા આવ્યા હતા? તેમને મજબૂત પકડી રાખજે!",
+      "ne": "एक बिहान नुहाएपछि काकासाहेब दीक्षित शान्त भएर ध्यानमा बसेका थिए। मनमा उनले पण्ढरपुरका विठ्ठललाई इँटामाथि कम्मरमा हात राखेर उभिएको देखे। पछि बाबाले मुस्कुराउँदै सोध्नुभयो: विठ्ठल तिमीलाई भेट्न आएका थिए? उहाँलाई कसेर समातिराख!"
+     }
+    },
+    {
+     "img": "c25-p7.jpg",
+     "alt": "In a Shirdi lane, a cheerful hawker in a red turban spreads out framed pictures of Lord Vitthal on a cloth, and the man in a maroon turban bends to pick one up with joy.",
+     "text": {
+      "en": "That very noon, a man came to Shirdi selling pictures of Vitthal. Dixit looked at them and gasped. The picture looked just like the Vitthal he had seen in his meditation! He happily bought one and kept it in his prayer corner.",
+      "mr": "त्याच दुपारी एक माणूस विठ्ठलाची चित्रं विकत शिर्डीत आला. दीक्षितांनी ती पाहिली आणि ते थक्क झाले. ध्यानात दिसलेल्या विठ्ठलासारखंच ते चित्र होतं! त्यांनी आनंदाने एक विकत घेतलं आणि आपल्या देवघरात ठेवलं.",
+      "gu": "તે જ બપોરે એક માણસ વિઠ્ઠલનાં ચિત્રો વેચતો શિરડી આવ્યો. દીક્ષિતે તે જોયાં અને ચકિત થઈ ગયા. ધ્યાનમાં દેખાયેલા વિઠ્ઠલ જેવું જ તે ચિત્ર હતું! તેમણે આનંદથી એક ખરીદ્યું અને પોતાના પૂજાના ખૂણામાં રાખ્યું.",
+      "ne": "त्यही दिउँसो एक जना मानिस विठ्ठलका चित्र बेच्दै शिरडी आए। दीक्षितले ती हेरे र छक्क परे। ध्यानमा देखेका विठ्ठलजस्तै ठ्याक्कै त्यो चित्र थियो! उनले खुसीसाथ एउटा किने र आफ्नो पूजा गर्ने कुनामा राखे।"
+     }
+    },
+    {
+     "img": "c25-p8.jpg",
+     "alt": "In the mosque, Sai Baba places a silver coin on top of a thick closed book and hands it back to a devotee in a black cap and coat, who receives it with both hands, amazed.",
+     "text": {
+      "en": "Another devotee, Bapusaheb Jog, received a big book about the Bhagavad Gita in the post. He brought it to the mosque, and Baba turned its pages. Then Baba put a rupee coin on it, gave it back and said: Read all of it. It will help you.",
+      "mr": "बापूसाहेब जोग नावाच्या दुसऱ्या भक्ताला टपालाने भगवद्गीतेवरचा एक मोठा ग्रंथ आला. त्यांनी तो मशिदीत आणला, आणि बाबांनी त्याची पानं उलटली. मग बाबांनी त्यावर एक रुपयाचं नाणं ठेवलं, तो परत दिला आणि म्हणाले: हा पूर्ण वाच. तुला याचा फायदा होईल.",
+      "gu": "બાપુસાહેબ જોગ નામના બીજા ભક્તને ટપાલમાં ભગવદ્ગીતા વિશેનો એક મોટો ગ્રંથ આવ્યો. તેઓ તે મસ્જિદમાં લાવ્યા, અને બાબાએ તેનાં પાનાં ફેરવ્યાં. પછી બાબાએ તેના પર એક રૂપિયાનો સિક્કો મૂક્યો, તે પાછો આપ્યો અને કહ્યું: આ આખો વાંચજે. તને તેનો લાભ થશે.",
+      "ne": "बापुसाहेब जोग नामका अर्का भक्तलाई हुलाकबाट भगवद्गीताबारे एउटा ठूलो पुस्तक आयो। उनले त्यो मस्जिदमा ल्याए, र बाबाले त्यसका पाना पल्टाउनुभयो। अनि बाबाले त्यसमाथि एक रुपियाँको सिक्का राख्नुभयो, फिर्ता दिनुभयो र भन्नुभयो: यो पूरै पढ। तिमीलाई फाइदा हुन्छ।"
+     }
+    },
+    {
+     "img": "c25-p9.jpg",
+     "alt": "At noon in the mosque, a dignified lady in a purple nine-yard sari sets down a plate of food, and Sai Baba eats eagerly with a big smile while devotees laugh in surprise.",
+     "text": {
+      "en": "Mrs Khaparde, the wife of a famous lawyer, stayed in Shirdi for months. Every day she brought Baba lunch with great love. One day Baba jumped up and ate her food at once! He said she had been close to him for a very long time. Then he asked her to keep saying: Raja Ram, Raja Ram.",
+      "mr": "एका प्रसिद्ध वकिलांच्या पत्नी, सौ. खापर्डे, अनेक महिने शिर्डीत राहिल्या. त्या रोज मोठ्या प्रेमाने बाबांसाठी जेवण आणत. एके दिवशी बाबा उठले आणि लगेच त्यांचं जेवण खाऊ लागले! ते म्हणाले की ती फार फार पूर्वीपासून आपल्या जवळची आहे. मग त्यांनी तिला सांगितलं: राजाराम, राजाराम असा जप करत राहा.",
+      "gu": "એક પ્રસિદ્ધ વકીલનાં પત્ની, શ્રીમતી ખાપર્ડે, ઘણા મહિના શિરડીમાં રહ્યાં. તેઓ રોજ ખૂબ પ્રેમથી બાબા માટે ભોજન લાવતાં. એક દિવસ બાબા ઊભા થયા અને તરત તેમનું ભોજન જમવા લાગ્યા! તેમણે કહ્યું કે તે ઘણા લાંબા સમયથી તેમની નજીક છે. પછી તેમણે તેમને કહ્યું: રાજારામ, રાજારામ એવો જાપ કરતાં રહો.",
+      "ne": "एक प्रसिद्ध वकिलकी पत्नी, श्रीमती खापर्डे, धेरै महिना शिरडीमा बसिन्। उनी हरेक दिन निकै मायाले बाबाका लागि खाना ल्याउँथिन्। एक दिन बाबा उठ्नुभयो र तुरुन्तै उनको खाना खान थाल्नुभयो! उहाँले भन्नुभयो, उनी धेरै धेरै पहिलेदेखि आफ्नो नजिक छिन्। अनि उहाँले उनलाई भन्नुभयो: राजाराम, राजाराम भन्दै जप गरिरहू।"
+     }
+    },
+    {
+     "img": "c25-p10.jpg",
+     "alt": "Today: at night by a reading lamp, a girl with long wavy black hair in teal pyjamas reads one page of a small picture book, with a star chart on the bedside table.",
+     "text": {
+      "en": "Today, Kavya remembered how Baba told Shama to read just one name every day. Her grandmother had given her a book of stories, and it looked too thick. So Kavya decided to read just one page every night, and add a star to her chart. Little by little, the book is getting finished!",
+      "mr": "आज काव्याला आठवलं की बाबांनी शामांना रोज फक्त एक नाव वाचायला सांगितलं होतं. तिच्या आजीने तिला गोष्टींचं एक पुस्तक दिलं होतं, ते खूप जाड वाटत होतं. म्हणून काव्याने रोज रात्री फक्त एक पान वाचायचं आणि तक्त्यावर एक चांदणी लावायची ठरवलं. हळूहळू पुस्तक संपत आलंय!",
+      "gu": "આજે કાવ્યાને યાદ આવ્યું કે બાબાએ શામાને રોજ ફક્ત એક નામ વાંચવા કહ્યું હતું. તેનાં દાદીએ તેને વાર્તાઓનું એક પુસ્તક આપ્યું હતું, જે ખૂબ જાડું લાગતું હતું. એટલે કાવ્યાએ રોજ રાતે ફક્ત એક પાનું વાંચવાનું અને ચાર્ટ પર એક તારો લગાવવાનું નક્કી કર્યું. ધીમે ધીમે પુસ્તક પૂરું થવા આવ્યું છે!",
+      "ne": "आज काव्यालाई याद आयो, बाबाले शामालाई हरेक दिन एउटा नाम मात्र पढ्न भन्नुभएको थियो। उसकी हजुरआमाले उसलाई कथाको एउटा किताब दिनुभएको थियो, जुन निकै मोटो देखिन्थ्यो। त्यसैले काव्याले हरेक रात एक पाना मात्र पढ्ने र तालिकामा एउटा तारा टाँस्ने निधो गरी। बिस्तारै किताब सकिन लागेको छ!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba gave holy books as gifts and asked people to read them a little at a time. He taught that people matter more than things: a book can be bought again, but a friend cannot. He also showed great love for those who served him with a loving heart.",
+    "mr": "बाबांनी धर्मग्रंथ भेट म्हणून दिले आणि ते थोडं थोडं वाचायला सांगितलं. त्यांनी शिकवलं की वस्तूंपेक्षा माणसं महत्त्वाची: पुस्तक पुन्हा विकत घेता येतं, पण मित्र नाही. प्रेमळ मनाने सेवा करणाऱ्यांवर त्यांनी खूप प्रेम केलं.",
+    "gu": "બાબાએ ધર્મગ્રંથ ભેટ તરીકે આપ્યા અને તેને થોડું થોડું વાંચવા કહ્યું. તેમણે શીખવ્યું કે વસ્તુઓ કરતાં માણસો વધુ મહત્ત્વના છે: પુસ્તક ફરી ખરીદી શકાય, પણ મિત્ર નહીં. પ્રેમાળ હૃદયથી સેવા કરનારાઓ પર તેમણે ખૂબ પ્રેમ રાખ્યો.",
+    "ne": "बाबाले धर्मग्रन्थ उपहारमा दिनुभयो र तिनलाई थोरै थोरै पढ्न भन्नुभयो। उहाँले सिकाउनुभयो, वस्तुभन्दा मानिस महत्त्वपूर्ण हुन्छन्: किताब फेरि किन्न सकिन्छ, तर साथी किन्न सकिँदैन। मायालु मनले सेवा गर्नेहरूलाई उहाँले निकै माया गर्नुभयो।"
+   },
+   "wonder": {
+    "en": "What big thing could you do a little bit every day, like reading one page?",
+    "mr": "रोज एक पान वाचण्यासारखी कोणती मोठी गोष्ट तू रोज थोडी थोडी करू शकतोस?",
+    "gu": "રોજ એક પાનું વાંચવા જેવી કઈ મોટી વસ્તુ તું રોજ થોડી થોડી કરી શકે?",
+    "ne": "हरेक दिन एक पाना पढेजस्तै, कुन ठूलो काम तिमी हरेक दिन थोरै थोरै गर्न सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 26: Sparrows on a Golden Thread",
+    "mr": "अध्याय २६: सोनेरी धाग्याच्या चिमण्या",
+    "gu": "અધ્યાય ૨૬: સોનેરી દોરાની ચકલીઓ",
+    "ne": "अध्याय २६: सुनौलो धागोका भँगेरा"
+   },
+   "pages": [
+    {
+     "img": "c26-p1.jpg",
+     "alt": "At sunset, a little sparrow flies toward the Shirdi mosque with a glowing golden thread trailing from its foot, and Sai Baba stands at the door holding the other end lightly.",
+     "text": {
+      "en": "Baba once said: My devotees may live very far away, but I pull them to me like a sparrow with a thread tied to its foot. This chapter tells how three people were drawn to Shirdi in this way.",
+      "mr": "बाबा एकदा म्हणाले: माझे भक्त कितीही दूर राहत असले, तरी पायाला धागा बांधलेल्या चिमणीसारखं मी त्यांना माझ्याकडे ओढून आणतो. अशा प्रकारे तीन जण शिर्डीला कसे ओढले गेले, त्याची ही गोष्ट.",
+      "gu": "બાબાએ એક વાર કહ્યું: મારા ભક્તો ભલે ખૂબ દૂર રહેતા હોય, પણ પગે દોરો બાંધેલી ચકલીની જેમ હું તેમને મારી પાસે ખેંચી લાવું છું. આ રીતે ત્રણ જણ શિરડી કેવી રીતે ખેંચાયા, તેની આ વાર્તા છે.",
+      "ne": "बाबाले एक पटक भन्नुभयो: मेरा भक्त जति टाढा बसे पनि, खुट्टामा धागो बाँधिएको भँगेरालाई झैँ म उनीहरूलाई आफूतिर तान्छु। यसरी तीन जना शिरडीतिर कसरी तानिए, त्यसको कथा यो हो।"
+     }
+    },
+    {
+     "img": "c26-p2.jpg",
+     "alt": "Night in a small Bombay room: a young clerk with a black moustache sleeps on a mat, and above him in a dream cloud appears Sai Baba smiling, with a few devotees around him.",
+     "text": {
+      "en": "In Bombay lived a clerk named Lala Lakhmichand. One night, just before Christmas in 1910, he dreamed of a kind old man with a beard, surrounded by devotees. He did not know who it was.",
+      "mr": "मुंबईत लाला लखमीचंद नावाचे एक कारकून राहत. १९१० मध्ये नाताळाच्या थोडं आधी एका रात्री त्यांना स्वप्नात भक्तांनी वेढलेले, दाढी असलेले एक प्रेमळ वृद्ध गृहस्थ दिसले. ते कोण होते, हे त्यांना कळलं नाही.",
+      "gu": "મુંબઈમાં લાલા લખમીચંદ નામના એક કારકુન રહેતા. ૧૯૧૦માં નાતાલની થોડી પહેલાં એક રાતે તેમને સપનામાં ભક્તોથી ઘેરાયેલા, દાઢીવાળા એક પ્રેમાળ વૃદ્ધ દેખાયા. તેઓ કોણ હતા, તે તેમને ખબર ન પડી.",
+      "ne": "मुम्बईमा लाला लखमीचन्द नामका एक कारिन्दा बस्थे। सन् १९१० मा क्रिसमसभन्दा अलि अघि एक रात उनले सपनामा भक्तहरूले घेरिएका, दाह्री भएका एक दयालु वृद्ध देखे। उहाँ को हुनुहुन्थ्यो, उनलाई थाहा भएन।"
+     }
+    },
+    {
+     "img": "c26-p3.jpg",
+     "alt": "In a crowded hall at night, Das Ganu sings a kirtan beside a framed painting of Sai Baba, and the young clerk in the audience stares at the painting, amazed.",
+     "text": {
+      "en": "A few days later he went to hear Das Ganu sing at a friend's home. Next to the singer was a picture of Sai Baba. Lakhmichand stared. It was the very same face he had seen in his dream!",
+      "mr": "काही दिवसांनी ते एका मित्राच्या घरी दास गणूंचं कीर्तन ऐकायला गेले. गायकाशेजारी साईबाबांचं चित्र ठेवलं होतं. लखमीचंद एकटक पाहत राहिले. स्वप्नात दिसलेला तोच चेहरा होता!",
+      "gu": "થોડા દિવસ પછી તેઓ એક મિત્રના ઘરે દાસ ગણુનું કીર્તન સાંભળવા ગયા. ગાયકની બાજુમાં સાંઈબાબાનું ચિત્ર મૂકેલું હતું. લખમીચંદ એકીટશે જોતા રહ્યા. સપનામાં દેખાયેલો એ જ ચહેરો હતો!",
+      "ne": "केही दिनपछि उनी एक साथीको घरमा दास गणुको कीर्तन सुन्न गए। गायकको छेउमा साईंबाबाको चित्र राखिएको थियो। लखमीचन्द एकटक हेरिरहे। सपनामा देखेको ठ्याक्कै त्यही अनुहार थियो!"
+     }
+    },
+    {
+     "img": "c26-p4.jpg",
+     "alt": "Inside an old train compartment, the young clerk sings a devotional song and claps while fellow passengers, one in a white skullcap and one in a red fez cap, chat warmly with him.",
+     "text": {
+      "en": "That same night a friend invited him to Shirdi. He had no money, so he borrowed fifteen rupees from a cousin and set off. On the train he sang bhajans and talked happily about Sai Baba with his Muslim fellow passengers.",
+      "mr": "त्याच रात्री एका मित्राने त्यांना शिर्डीला बोलावलं. त्यांच्याकडे पैसे नव्हते, म्हणून त्यांनी एका भावाकडून पंधरा रुपये उसने घेतले आणि निघाले. आगगाडीत त्यांनी भजनं गायली आणि सोबतच्या मुस्लिम प्रवाशांशी साईबाबांबद्दल आनंदाने गप्पा मारल्या.",
+      "gu": "તે જ રાતે એક મિત્રએ તેમને શિરડી બોલાવ્યા. તેમની પાસે પૈસા નહોતા, એટલે તેમણે એક પિતરાઈ પાસેથી પંદર રૂપિયા ઉછીના લીધા અને નીકળ્યા. ટ્રેનમાં તેમણે ભજન ગાયાં અને સાથેના મુસ્લિમ મુસાફરો સાથે સાંઈબાબા વિશે આનંદથી વાતો કરી.",
+      "ne": "त्यही रात एक साथीले उनलाई शिरडी बोलाए। उनीसँग पैसा थिएन, त्यसैले उनले एक भाइसँग पन्ध्र रुपियाँ सापट लिए र हिँडे। रेलमा उनले भजन गाए र सँगैका मुसलमान यात्रुहरूसँग साईंबाबाबारे खुसीसाथ कुरा गरे।"
+     }
+    },
+    {
+     "img": "c26-p5.jpg",
+     "alt": "On a dusty road near Shirdi, an old village woman in a green sari with a basket of guavas hands some to the young clerk sitting in a horse-drawn tonga.",
+     "text": {
+      "en": "He had wanted to buy guavas for Baba but forgot. Near Shirdi, an old woman with a basket of guavas ran after his cart. He bought some, and she said: Please give the rest to Baba from me too.",
+      "mr": "त्यांना बाबांसाठी पेरू घ्यायचे होते, पण ते विसरले. शिर्डीजवळ पेरूची टोपली घेतलेली एक म्हातारी त्यांच्या टांग्यामागे धावत आली. त्यांनी काही पेरू घेतले, आणि ती म्हणाली: उरलेले माझ्याकडूनही बाबांना द्या.",
+      "gu": "તેમને બાબા માટે જામફળ લેવાં હતાં, પણ ભૂલી ગયા. શિરડી પાસે જામફળની ટોપલી લઈને એક વૃદ્ધા તેમના ટાંગા પાછળ દોડી આવી. તેમણે થોડાં જામફળ લીધાં, અને તેણે કહ્યું: બાકીનાં મારા તરફથી પણ બાબાને આપજો.",
+      "ne": "उनलाई बाबाका लागि अम्बा किन्नु थियो, तर बिर्से। शिरडीनजिक अम्बाको टोकरी बोकेकी एक वृद्धा उनको टाँगाको पछि दौडिँदै आइन्। उनले केही अम्बा किने, र वृद्धाले भनिन्: बाँकी मेरो तर्फबाट पनि बाबालाई दिनुहोस्।"
+     }
+    },
+    {
+     "img": "c26-p6.jpg",
+     "alt": "In the mosque, Sai Baba wags a finger gently with a teasing smile at the young clerk, who kneels with folded hands and wide, astonished eyes beside a basket of guavas.",
+     "text": {
+      "en": "At the mosque Baba teased him: You asked other people about me on the train, instead of coming to see for yourself. You wondered if your dream was true. And why borrow money to come here? Lakhmichand was amazed. Baba knew everything about his journey!",
+      "mr": "मशिदीत बाबांनी त्यांची गंमत केली: स्वतः पाहायला येण्याऐवजी तू गाडीत इतरांना माझ्याबद्दल विचारत होतास. तुझं स्वप्न खरं आहे का, अशी शंका घेत होतास. आणि इथे यायला पैसे उसने कशाला घेतलेस? लखमीचंद थक्क झाले. बाबांना त्यांच्या प्रवासाची सगळी माहिती होती!",
+      "gu": "મસ્જિદમાં બાબાએ તેમની મજાક કરી: જાતે જોવા આવવાને બદલે તું ટ્રેનમાં બીજાને મારા વિશે પૂછતો હતો. તારું સપનું સાચું છે કે નહીં, એવી શંકા કરતો હતો. અને અહીં આવવા પૈસા ઉછીના કેમ લીધા? લખમીચંદ ચકિત થઈ ગયા. બાબાને તેમની મુસાફરીની બધી ખબર હતી!",
+      "ne": "मस्जिदमा बाबाले उनलाई जिस्काउनुभयो: आफैँ हेर्न आउनुको सट्टा तिमी रेलमा अरूलाई मबारे सोध्दै थियौ। तिम्रो सपना साँचो हो कि होइन भनेर शङ्का गर्दै थियौ। अनि यहाँ आउन किन पैसा सापट लियौ? लखमीचन्द छक्क परे। बाबालाई उनको यात्राको सबै थाहा थियो!"
+     }
+    },
+    {
+     "img": "c26-p7.jpg",
+     "alt": "At noon in the mosque, two big brass pots of golden sweet pudding are carried in, and Sai Baba gestures to the young clerk to eat while he smiles shyly.",
+     "text": {
+      "en": "Lakhmichand secretly wished to eat sanza, a sweet wheat pudding. He told no one. A few days later, Baba asked for sanza to be brought, and two big pots of it arrived! Baba told him: Eat it. Lakhmichand smiled. Baba had heard his wish without a word.",
+      "mr": "लखमीचंदांना मनातून सांजा, म्हणजे गव्हाचा गोड शिरा, खावासा वाटत होता. त्यांनी कुणालाच सांगितलं नव्हतं. काही दिवसांनी बाबांनी सांजा आणायला सांगितलं, आणि दोन मोठी भांडी भरून सांजा आला! बाबा त्यांना म्हणाले: खा. लखमीचंद हसले. एक शब्दही न बोलता बाबांनी त्यांची इच्छा ओळखली होती.",
+      "gu": "લખમીચંદને મનમાં સાંજો, એટલે ઘઉંનો મીઠો શીરો, ખાવાની ઇચ્છા હતી. તેમણે કોઈને કહ્યું નહોતું. થોડા દિવસ પછી બાબાએ સાંજો મંગાવ્યો, અને બે મોટાં વાસણ ભરીને સાંજો આવ્યો! બાબાએ તેમને કહ્યું: ખાઓ. લખમીચંદ હસ્યા. એક શબ્દ બોલ્યા વગર બાબાએ તેમની ઇચ્છા જાણી લીધી હતી.",
+      "ne": "लखमीचन्दलाई मनमनै साँजा, अर्थात् गहुँको मीठो हलुवा खान मन थियो। उनले कसैलाई भनेका थिएनन्। केही दिनपछि बाबाले साँजा ल्याउन लगाउनुभयो, र दुई ठूला भाँडा भरी साँजा आयो! बाबाले उनलाई भन्नुभयो: खाऊ। लखमीचन्द मुस्कुराए। एक शब्द नबोली बाबाले उनको इच्छा बुझिसक्नुभएको थियो।"
+     }
+    },
+    {
+     "img": "c26-p8.jpg",
+     "alt": "At noon a young woman in a yellow sari slips past a curtain with a bowl of khichadi, and Sai Baba eats from it with great joy while she smiles with happy tears.",
+     "text": {
+      "en": "A lady from Burhanpur dreamed that Baba came to her door asking for khichadi, rice cooked with lentils. She came to Shirdi to feed him. For fourteen days she could not get close. On the fifteenth day she gently slipped past the curtain with her bowl, and Baba ate it happily, spoon by spoon.",
+      "mr": "बुऱ्हाणपूरच्या एका बाईंना स्वप्न पडलं की बाबा त्यांच्या दारात खिचडी मागत आहेत. त्यांना खाऊ घालायला त्या शिर्डीला आल्या. चौदा दिवस त्यांना जवळ जाता आलं नाही. पंधराव्या दिवशी त्या आपली वाटी घेऊन हळूच पडद्याआड गेल्या, आणि बाबांनी घास घास आनंदाने खिचडी खाल्ली.",
+      "gu": "બુરહાનપુરનાં એક બહેનને સપનું આવ્યું કે બાબા તેમના બારણે ખીચડી માગે છે. તેમને જમાડવા તેઓ શિરડી આવ્યાં. ચૌદ દિવસ તેઓ નજીક જઈ ન શક્યાં. પંદરમા દિવસે તેઓ પોતાની વાટકી લઈ ધીમેથી પડદા પાછળ ગયાં, અને બાબાએ કોળિયે કોળિયે આનંદથી ખીચડી ખાધી.",
+      "ne": "बुरहानपुरकी एक महिलाले सपना देखिन्, बाबा उनको ढोकामा खिचडी माग्दै हुनुहुन्छ। बाबालाई खुवाउन उनी शिरडी आइन्। चौध दिनसम्म उनी नजिक पुग्न सकिनन्। पन्ध्रौँ दिन उनी आफ्नो कचौरा लिएर बिस्तारै पर्दापछाडि गइन्, र बाबाले गाँस गाँस गरी खुसीसाथ खिचडी खानुभयो।"
+     }
+    },
+    {
+     "img": "c26-p9.jpg",
+     "alt": "In the mosque, a simple devoted cook happily pours a big brass pot of river water over Sai Baba, and only Baba's head is wet while his robe stays dry, as devotees gasp in wonder.",
+     "text": {
+      "en": "Megha was a simple cook who loved Lord Shiva, and he came to see Baba as Shiva himself. One day he walked very far to bring holy river water to bathe Baba. Baba said: Only pour it on my head. But Megha, full of love, poured out the whole pot! Yet only Baba's head was wet, and his body stayed dry.",
+      "mr": "मेघा हा भगवान शंकरावर प्रेम करणारा एक साधा स्वयंपाकी होता, आणि तो बाबांनाच शंकर मानू लागला. एके दिवशी तो बाबांना स्नान घालण्यासाठी खूप लांब चालत जाऊन पवित्र नदीचं पाणी घेऊन आला. बाबा म्हणाले: फक्त डोक्यावर घाल. पण प्रेमाने भारावलेल्या मेघाने संपूर्ण घडा ओतला! तरीही फक्त बाबांचं डोकं ओलं झालं, आणि शरीर कोरडंच राहिलं.",
+      "gu": "મેઘા ભગવાન શિવને પ્રેમ કરતો એક સાદો રસોઈયો હતો, અને તે બાબાને જ શિવ માનવા લાગ્યો. એક દિવસ તે બાબાને સ્નાન કરાવવા ખૂબ દૂર ચાલીને પવિત્ર નદીનું પાણી લાવ્યો. બાબાએ કહ્યું: ફક્ત માથા પર રેડજે. પણ પ્રેમથી ભરાયેલા મેઘાએ આખો ઘડો રેડી દીધો! છતાં ફક્ત બાબાનું માથું ભીનું થયું, અને શરીર કોરું જ રહ્યું.",
+      "ne": "मेघा भगवान् शिवलाई माया गर्ने एक सादा भान्से थिए, र उनी बाबालाई नै शिव मान्न थाले। एक दिन उनी बाबालाई नुहाइदिन धेरै टाढा हिँडेर पवित्र नदीको पानी ल्याए। बाबाले भन्नुभयो: टाउकोमा मात्र खन्याऊ। तर मायाले भरिएका मेघाले पूरै घैँटो खन्याए! तैपनि बाबाको टाउको मात्र भिज्यो, र शरीर सुक्खै रह्यो।"
+     }
+    },
+    {
+     "img": "c26-p10.jpg",
+     "alt": "Today: at a kitchen table, a boy with spiky black hair in an orange t-shirt colours a big handmade thank-you card with flowers and a sun, shaking his head with a smile as his older brother offers him a coin.",
+     "text": {
+      "en": "Today, Laksh wanted to give his teacher a present, but he had no money. His big brother offered to lend him some. Laksh remembered that Baba did not want people to borrow money to bring him gifts. So he said no thank you, and made a bright card full of flowers instead. His teacher loved it!",
+      "mr": "आज लक्षला आपल्या बाईंना भेट द्यायची होती, पण त्याच्याकडे पैसे नव्हते. त्याच्या मोठ्या भावाने उसने पैसे द्यायची तयारी दाखवली. लक्षला आठवलं की भेट आणण्यासाठी लोकांनी पैसे उसने घेतलेले बाबांना आवडत नसे. म्हणून तो नको म्हणाला, आणि त्याऐवजी फुलांनी भरलेलं एक रंगीत कार्ड बनवलं. बाईंना ते खूप आवडलं!",
+      "gu": "આજે લક્ષને પોતાનાં શિક્ષિકાને ભેટ આપવી હતી, પણ તેની પાસે પૈસા નહોતા. તેના મોટા ભાઈએ ઉછીના પૈસા આપવાની તૈયારી બતાવી. લક્ષને યાદ આવ્યું કે ભેટ લાવવા લોકો પૈસા ઉછીના લે તે બાબાને ગમતું નહીં. એટલે તેણે ના પાડી, અને તેના બદલે ફૂલોથી ભરેલું એક રંગીન કાર્ડ બનાવ્યું. શિક્ષિકાને તે ખૂબ ગમ્યું!",
+      "ne": "आज लक्षलाई आफ्नी शिक्षिकालाई उपहार दिनु थियो, तर उससँग पैसा थिएन। उसको दाजुले सापट दिन्छु भने। लक्षलाई याद आयो, उपहार ल्याउन मानिसले पैसा सापट लिएको बाबालाई मन पर्दैनथ्यो। त्यसैले उसले होइन भन्यो, र बरु फूलैफूलले भरिएको एउटा रङ्गीन कार्ड बनायो। शिक्षिकालाई त्यो निकै मन पर्‍यो!"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba drew people to him from far away, like sparrows on a thread. He knew their dreams and quiet wishes, and he loved simple gifts given with a full heart. He did not want anyone to borrow money to visit or to give to him: love is the real gift.",
+    "mr": "धाग्याला बांधलेल्या चिमण्यांसारखं बाबांनी दूरदूरच्या लोकांना आपल्याकडे ओढून आणलं. त्यांना लोकांची स्वप्नं आणि मनातल्या इच्छा कळत, आणि मनापासून दिलेल्या साध्या भेटी त्यांना आवडत. भेटायला येण्यासाठी किंवा त्यांना काही देण्यासाठी कुणी पैसे उसने घ्यावेत, असं त्यांना वाटत नसे: प्रेम हीच खरी भेट.",
+    "gu": "દોરે બાંધેલી ચકલીઓની જેમ બાબાએ દૂર દૂરના લોકોને પોતાની પાસે ખેંચ્યા. તેમને લોકોનાં સપનાં અને મનની ઇચ્છાઓ ખબર પડતી, અને દિલથી આપેલી સાદી ભેટો તેમને ગમતી. મળવા આવવા કે તેમને કંઈ આપવા કોઈ પૈસા ઉછીના લે, એવું તેઓ ઇચ્છતા નહીં: પ્રેમ એ જ સાચી ભેટ.",
+    "ne": "धागोमा बाँधिएका भँगेराझैँ बाबाले टाढा टाढाका मानिसलाई आफूतिर तान्नुभयो। उहाँलाई मानिसका सपना र मनका इच्छा थाहा हुन्थे, र मनैदेखि दिइएका सादा उपहार मन पर्थे। भेट्न आउन वा उहाँलाई केही दिन कसैले पैसा सापट लिओस् भन्ने उहाँ चाहनुहुन्नथ्यो: माया नै साँचो उपहार हो।"
+   },
+   "wonder": {
+    "en": "What gift could you make with your own hands for someone you love?",
+    "mr": "तुला आवडणाऱ्या कुणासाठी तू स्वतःच्या हातांनी कोणती भेट बनवू शकतोस?",
+    "gu": "તને ગમતી કોઈ વ્યક્તિ માટે તું પોતાના હાથે કઈ ભેટ બનાવી શકે?",
+    "ne": "तिमीले माया गर्ने कसैका लागि तिमी आफ्नै हातले कुन उपहार बनाउन सक्छौ?"
+   }
   }
  ],
  "complete": false
