@@ -447,6 +447,250 @@
     "gu": "શાંતિથી બેસીને મન સ્થિર કરવા માટે તારી મનગમતી જગ્યા કઈ છે?",
     "ne": "शान्त भएर बस्ने तिम्रो मनपर्ने ठाउँ कुन हो?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: How Baba Came to Shirdi",
+    "mr": "अध्याय ५: बाबा शिर्डीला कसे आले",
+    "gu": "અધ્યાય ૫: બાબા શિરડી કેવી રીતે આવ્યા",
+    "ne": "अध्याय ५: बाबा शिरडी कसरी आउनुभयो"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "A tired village headman carrying a horse saddle walks past a big tree, under which a young fakir in white with a short dark beard sits and raises a hand to call him.",
+     "text": {
+      "en": "In the village of Dhoop lived Chand Patil. He had lost his mare and searched for two whole months. Walking home sadly with only the saddle on his shoulder, he passed a young fakir sitting under a mango tree. The fakir called out: Come, rest a little.",
+      "mr": "धूप गावात चांद पाटील राहत होते. त्यांची घोडी हरवली होती आणि दोन महिने ते तिला शोधत होते. फक्त खोगीर खांद्यावर घेऊन दुःखी मनाने घरी परतताना ते आंब्याच्या झाडाखाली बसलेल्या एका तरुण फकिराजवळून गेले. फकिराने हाक मारली: ये, जरा विश्रांती घे.",
+      "gu": "ધૂપ ગામમાં ચાંદ પાટીલ રહેતા હતા. તેમની ઘોડી ખોવાઈ ગઈ હતી અને બે મહિના સુધી તેઓ તેને શોધતા રહ્યા. ફક્ત જીન ખભે લઈને દુઃખી મને ઘરે પાછા ફરતાં તેઓ આંબાના ઝાડ નીચે બેઠેલા એક યુવાન ફકીર પાસેથી પસાર થયા. ફકીરે બોલાવ્યા: આવ, થોડો આરામ કર.",
+      "ne": "धूप गाउँमा चाँद पाटील बस्थे। उनको घोडी हराएको थियो र दुई महिनासम्म उनले खोजिरहे। काँधमा काठी मात्र बोकेर दुःखी मनले घर फर्किँदै गर्दा उनी आँपको रूखमुनि बसेका एक युवा फकिरको छेउबाट गए। फकिरले बोलाए: आऊ, अलिकति आराम गर।"
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "By a sparkling stream, the headman joyfully hugs his brown mare while the young fakir in white stands smiling on the bank.",
+     "text": {
+      "en": "The fakir smiled and said: Your mare is near. Go and look by the stream. Chand Patil ran to the stream, and there was his mare, quietly eating grass! He hugged her neck, full of joy and wonder.",
+      "mr": "फकीर हसून म्हणाला: तुझी घोडी जवळच आहे. ओढ्याजवळ जाऊन पाहा. चांद पाटील ओढ्याकडे धावले, आणि तिथे त्यांची घोडी शांतपणे गवत खात होती! आनंदाने आणि आश्चर्याने त्यांनी तिच्या मानेला मिठी मारली.",
+      "gu": "ફકીરે હસીને કહ્યું: તારી ઘોડી પાસે જ છે. ઝરણા પાસે જઈને જો. ચાંદ પાટીલ ઝરણા તરફ દોડ્યા, અને ત્યાં તેમની ઘોડી શાંતિથી ઘાસ ખાતી હતી! આનંદ અને નવાઈથી તેમણે તેની ગરદનને ભેટી પડ્યા.",
+      "ne": "फकिरले मुस्कुराउँदै भने: तिम्रो घोडी नजिकै छ। खोलाछेउ गएर हेर। चाँद पाटील खोलातिर दौडे, अनि त्यहाँ उनकी घोडी शान्तसँग घाँस खाँदै थिई! खुसी र अचम्मले उनले उसको घाँटीमा अँगालो हाले।"
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "Under the mango tree, the young fakir pushes iron tongs into the ground where a small ember glows, and taps a stick where clear water bubbles up, as the headman stares in wonder.",
+     "text": {
+      "en": "Back under the tree, the fakir needed a little fire and some water. There was none nearby. He pushed his iron tongs into the ground, and a glowing ember came out. He tapped the earth with a short stick, and water bubbled up. Chand Patil knew this was no ordinary fakir.",
+      "mr": "झाडाखाली परत आल्यावर फकिराला थोडा विस्तव आणि पाणी हवं होतं. जवळ काहीच नव्हतं. त्याने लोखंडी चिमटा जमिनीत खुपसला, आणि एक लाल निखारा बाहेर आला. त्याने छोट्या काठीने जमिनीवर ठोकलं, आणि पाणी उफाळून आलं. हा साधासुधा फकीर नाही, हे चांद पाटलांना कळलं.",
+      "gu": "ઝાડ નીચે પાછા આવીને ફકીરને થોડો અગ્નિ અને પાણી જોઈતું હતું. પાસે કશું જ નહોતું. તેમણે લોખંડનો ચીપિયો જમીનમાં ખોસ્યો, અને એક લાલ અંગારો બહાર આવ્યો. તેમણે નાની લાકડીથી જમીન પર ઠપકાર્યું, અને પાણી ઊભરાઈ આવ્યું. ચાંદ પાટીલ સમજી ગયા કે આ કોઈ સામાન્ય ફકીર નથી.",
+      "ne": "रूखमुनि फर्केपछि फकिरलाई अलिकति आगो र पानी चाहियो। नजिकै केही थिएन। उनले फलामको चिम्टा जमिनमा गाडे, अनि एउटा रातो अङ्गार निस्कियो। उनले सानो लट्ठीले जमिनमा ठोके, अनि पानी उम्लिएर आयो। चाँद पाटीलले बुझे, यी साधारण फकिर होइनन्।"
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "A cheerful wedding party travels in decorated bullock carts with drummers ahead, while the young fakir walks beside them and the headman rides his mare.",
+     "text": {
+      "en": "Chand Patil invited the fakir home. Soon after, a relative's wedding party set off for Shirdi, where the bride lived. The young fakir went along with them, walking beside the decorated bullock carts as the drums played.",
+      "mr": "चांद पाटलांनी फकिराला घरी बोलावलं. लवकरच एका नातेवाइकाचं वऱ्हाड शिर्डीला निघालं, कारण नवरी तिथली होती. वाजत गाजत चाललेल्या सजवलेल्या बैलगाड्यांसोबत तो तरुण फकीरही चालत गेला.",
+      "gu": "ચાંદ પાટીલે ફકીરને ઘરે બોલાવ્યા. થોડા સમયમાં એક સગાની જાન શિરડી જવા નીકળી, કારણ કે કન્યા ત્યાંની હતી. ઢોલ વાગતા હતા અને શણગારેલાં ગાડાં સાથે તે યુવાન ફકીર પણ ચાલતા ગયા.",
+      "ne": "चाँद पाटीलले फकिरलाई घर बोलाए। केही समयपछि एक नातेदारको जन्ती शिरडीतिर लाग्यो, किनभने बेहुली त्यहीँकी थिइन्। बाजा बज्दै गर्दा सजाइएका गोरुगाडासँगै ती युवा फकिर पनि हिँडे।"
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "In front of a small stone village temple, a kind priest in a white dhoti welcomes the young fakir with open arms as the wedding party arrives behind him.",
+     "text": {
+      "en": "The carts stopped near the temple of Khandoba. The kind priest Mhalsapati saw the young fakir and welcomed him with joy: Ya Sai! which means Welcome, Sai! Others began to call him Sai too, and from then on he was known as Sai Baba.",
+      "mr": "गाड्या खंडोबाच्या मंदिराजवळ थांबल्या. दयाळू पुजारी म्हाळसापती यांनी त्या तरुण फकिराला पाहिलं आणि आनंदाने स्वागत केलं: या साई! म्हणजे साई, या! मग इतर लोकही त्यांना साई म्हणू लागले, आणि तेव्हापासून ते साईबाबा म्हणून ओळखले जाऊ लागले.",
+      "gu": "ગાડાં ખંડોબાના મંદિર પાસે ઊભાં રહ્યાં. દયાળુ પૂજારી મ્હાળસાપતિએ તે યુવાન ફકીરને જોયા અને આનંદથી સ્વાગત કર્યું: યા સાઈ! એટલે કે આવો, સાઈ! પછી બીજા લોકો પણ તેમને સાઈ કહેવા લાગ્યા, અને ત્યારથી તેઓ સાંઈબાબા તરીકે ઓળખાયા.",
+      "ne": "गाडाहरू खण्डोबाको मन्दिरनजिक रोकिए। दयालु पुजारी म्हाळसापतिले ती युवा फकिरलाई देखेर खुसीले स्वागत गरे: या साई! जसको अर्थ हो, आउनुहोस्, साई! अरूले पनि उनलाई साई भन्न थाले, अनि त्यसपछि उनी साईंबाबा भनेर चिनिन थाले।"
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "The young fakir carries two clay pots of water and pours one over a bright garden of marigolds and jasmine, while a smiling potter stands by the well with a stack of new pots.",
+     "text": {
+      "en": "The wedding party went home, but Sai Baba stayed in Shirdi. Every day he carried water from the well in clay pots and watered a little garden of marigolds and jasmine. A kind potter, Vaman Tatya, gave him new pots each day. He cared for this garden for three years.",
+      "mr": "वऱ्हाड परत गेलं, पण साईबाबा शिर्डीतच राहिले. रोज ते मातीच्या घड्यांतून विहिरीचं पाणी आणत आणि झेंडू व मोगऱ्याच्या छोट्या बागेला घालत. वामन तात्या नावाचा दयाळू कुंभार त्यांना रोज नवीन घडे देत असे. तीन वर्षं त्यांनी ही बाग जपली.",
+      "gu": "જાન પાછી ગઈ, પણ સાંઈબાબા શિરડીમાં જ રહ્યા. રોજ તેઓ માટીના ઘડામાં કૂવામાંથી પાણી લાવતા અને ગલગોટા અને મોગરાના નાના બગીચાને પાતા. વામન તાત્યા નામના દયાળુ કુંભાર તેમને રોજ નવા ઘડા આપતા. ત્રણ વર્ષ સુધી તેમણે આ બગીચાની સંભાળ રાખી.",
+      "ne": "जन्ती फर्कियो, तर साईंबाबा शिरडीमै बस्नुभयो। हरेक दिन उहाँ माटोका घैँटामा इनारबाट पानी ल्याएर सयपत्री र चमेलीको सानो बगैँचामा हाल्नुहुन्थ्यो। वामन तात्या नामका दयालु कुमालेले उहाँलाई हरेक दिन नयाँ घैँटा दिन्थे। तीन वर्षसम्म उहाँले यो बगैँचाको हेरचाह गर्नुभयो।"
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "Villagers cheer around a soft earth pit as the young fakir and a strong local wrestler grapple in a fair, friendly match.",
+     "text": {
+      "en": "In those days young Baba was strong and liked to wrestle. One day he had a wrestling match with a strong man named Mohdin Tamboli, and Baba lost. Baba did not grow angry. Instead the match made him think about what really matters in life.",
+      "mr": "त्या काळी तरुण बाबा बलवान होते आणि त्यांना कुस्ती आवडत असे. एके दिवशी मोहिद्दीन तांबोळी नावाच्या बलवान माणसाशी त्यांची कुस्ती झाली, आणि बाबा हरले. बाबा रागावले नाहीत. उलट, आयुष्यात खरं महत्त्वाचं काय आहे याचा त्यांनी विचार केला.",
+      "gu": "તે દિવસોમાં યુવાન બાબા બળવાન હતા અને તેમને કુસ્તી ગમતી. એક દિવસ મોહિદ્દીન તાંબોળી નામના બળવાન માણસ સાથે તેમની કુસ્તી થઈ, અને બાબા હારી ગયા. બાબા ગુસ્સે ન થયા. ઊલટું, જીવનમાં ખરેખર શું મહત્ત્વનું છે તે વિશે તેમણે વિચાર કર્યો.",
+      "ne": "ती दिनमा युवा बाबा बलिया हुनुहुन्थ्यो र उहाँलाई कुस्ती मन पर्थ्यो। एक दिन मोहिद्दीन ताम्बोली नामका बलिया मानिससँग उहाँको कुस्ती भयो, र बाबा हार्नुभयो। बाबा रिसाउनुभएन। बरु, जीवनमा साँच्चै के महत्त्वपूर्ण छ भनेर उहाँले सोच्नुभयो।"
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "Inside an old, cracked village mosque, the young fakir sits peacefully on a rough sackcloth beside a small fire pit, a clay pot and a tin bowl.",
+     "text": {
+      "en": "After that, Baba chose a very simple life. He wore a plain long robe called a kafni and sat on an old sack in a broken-down mosque, the Dwarkamai. He said: Being poor and simple is better than being a king, because God is close to the simple heart.",
+      "mr": "त्यानंतर बाबांनी अगदी साधं जीवन स्वीकारलं. ते कफनी नावाचा साधा लांब झगा घालत आणि द्वारकामाई या पडक्या मशिदीत जुन्या गोणपाटावर बसत. ते म्हणत: राजा होण्यापेक्षा गरीब आणि साधं असणं चांगलं, कारण देव साध्या मनाच्या जवळ असतो.",
+      "gu": "ત્યાર પછી બાબાએ ખૂબ સાદું જીવન અપનાવ્યું. તેઓ કફની નામનો સાદો લાંબો ઝભ્ભો પહેરતા અને દ્વારકામાઈ નામની જૂની પડી ગયેલી મસ્જિદમાં જૂના કોથળા પર બેસતા. તેઓ કહેતા: રાજા બનવા કરતાં ગરીબ અને સાદા રહેવું સારું, કારણ કે ભગવાન સાદા મનની નજીક હોય છે.",
+      "ne": "त्यसपछि बाबाले एकदमै सादा जीवन रोज्नुभयो। उहाँ कफनी भनिने सादा लामो जामा लगाउनुहुन्थ्यो र द्वारकामाई भनिने भत्केको पुरानो मस्जिदमा पुरानो बोरामा बस्नुहुन्थ्यो। उहाँ भन्नुहुन्थ्यो: राजा हुनुभन्दा गरिब र सादा हुनु राम्रो, किनभने भगवान् सादा मनको नजिक हुनुहुन्छ।"
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "At night in the old mosque, the young fakir pours water from a clay pot into a row of little clay lamps that all burn brightly, while two shopkeepers peek in through the doorway, amazed.",
+     "text": {
+      "en": "Baba loved to keep little lamps burning in the mosque, and the shopkeepers used to give him oil. One evening they said they had none, though they did. Baba quietly poured water into the lamps, and they burned brightly all night! The shopkeepers felt ashamed. Baba kindly told them always to speak the truth.",
+      "mr": "बाबांना मशिदीत छोटे दिवे लावायला आवडत असे, आणि दुकानदार त्यांना तेल देत. एका संध्याकाळी त्यांनी तेल नाही असं सांगितलं, पण तेल होतं. बाबांनी शांतपणे दिव्यांत पाणी ओतलं, आणि ते रात्रभर तेजाने जळले! दुकानदारांना लाज वाटली. बाबांनी त्यांना प्रेमाने नेहमी खरं बोलायला सांगितलं.",
+      "gu": "બાબાને મસ્જિદમાં નાના દીવા પ્રગટાવવા ગમતા, અને દુકાનદારો તેમને તેલ આપતા. એક સાંજે તેમણે કહ્યું કે તેલ નથી, જ્યારે તેલ હતું. બાબાએ શાંતિથી દીવામાં પાણી રેડ્યું, અને તે આખી રાત ઝગમગતા બળ્યા! દુકાનદારોને શરમ આવી. બાબાએ પ્રેમથી તેમને હંમેશાં સાચું બોલવાનું કહ્યું.",
+      "ne": "बाबालाई मस्जिदमा साना दियो बाल्न मन पर्थ्यो, र पसलेहरूले उहाँलाई तेल दिन्थे। एक साँझ उनीहरूले तेल छैन भने, तर तेल थियो। बाबाले चुपचाप दियोमा पानी हाल्नुभयो, अनि ती रातभरि चम्किला भएर बले! पसलेहरूलाई लाज लाग्यो। बाबाले मायालु भएर उनीहरूलाई सधैँ साँचो बोल्न भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today: in a bright kitchen, a boy in a striped t-shirt holds a tin of cookies and hands one to his smiling little sister in a yellow dress while their mother smiles.",
+     "text": {
+      "en": "Today, Rohan's little sister Pihu asked for a cookie. Rohan almost said the tin was empty, so he could keep the last ones. Then he remembered the shopkeepers and the lamps. He opened the tin and told the truth: There are four. Two for you, two for me! Telling the truth felt good.",
+      "mr": "आज रोहनची छोटी बहीण पिहू हिने बिस्किट मागितलं. शेवटची बिस्किटं आपल्याकडे ठेवण्यासाठी रोहन जवळजवळ म्हणाला की डबा रिकामा आहे. मग त्याला दुकानदार आणि दिव्यांची गोष्ट आठवली. त्याने डबा उघडला आणि खरं सांगितलं: चार आहेत. दोन तुला, दोन मला! खरं बोलून त्याला छान वाटलं.",
+      "gu": "આજે રોહનની નાની બહેન પીહુએ બિસ્કિટ માગ્યું. છેલ્લાં બિસ્કિટ પોતાની પાસે રાખવા રોહન લગભગ બોલી ગયો કે ડબ્બો ખાલી છે. પછી તેને દુકાનદારો અને દીવાની વાર્તા યાદ આવી. તેણે ડબ્બો ખોલ્યો અને સાચું કહ્યું: ચાર છે. બે તારાં, બે મારાં! સાચું બોલીને તેને સારું લાગ્યું.",
+      "ne": "आज रोहनकी सानी बहिनी पिहूले बिस्कुट मागी। अन्तिम बिस्कुटहरू आफूसँग राख्न रोहनले झन्डै डब्बा खाली छ भनेको थियो। त्यसपछि उसलाई पसले र दियोको कथा याद आयो। उसले डब्बा खोल्यो र साँचो भन्यो: चारवटा छन्। दुई तिम्रा, दुई मेरा! साँचो बोलेर उसलाई राम्रो लाग्यो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Sai Baba got his name from a warm welcome. He chose a simple life, cared for a garden with patience, and taught people to be truthful.",
+    "mr": "साईबाबांना त्यांचं नाव एका प्रेमळ स्वागतातून मिळालं. त्यांनी साधं जीवन निवडलं, संयमाने बाग जपली आणि लोकांना खरं बोलायला शिकवलं.",
+    "gu": "સાંઈબાબાને તેમનું નામ એક પ્રેમાળ સ્વાગતમાંથી મળ્યું. તેમણે સાદું જીવન પસંદ કર્યું, ધીરજથી બગીચો સાચવ્યો અને લોકોને સાચું બોલતાં શીખવ્યું.",
+    "ne": "साईंबाबाले आफ्नो नाम एउटा मायालु स्वागतबाट पाउनुभयो। उहाँले सादा जीवन रोज्नुभयो, धैर्यका साथ बगैँचा हेर्नुभयो र मानिसहरूलाई साँचो बोल्न सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "When was a time that telling the truth made you feel good?",
+    "mr": "खरं बोलल्यामुळे तुला छान वाटलं, असं कधी झालं होतं?",
+    "gu": "સાચું બોલવાથી તને સારું લાગ્યું હોય એવું ક્યારે બન્યું હતું?",
+    "ne": "साँचो बोल्दा तिमीलाई राम्रो लागेको कुनै बेला सम्झन सक्छौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 6: The Ram Navami Festival",
+    "mr": "अध्याय ६: रामनवमीचा उत्सव",
+    "gu": "અધ્યાય ૬: રામનવમીનો ઉત્સવ",
+    "ne": "अध्याय ६: रामनवमीको उत्सव"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "In the Dwarkamai, Sai Baba raises his hand in blessing as a happy official in a black cap and long coat kneels holding his newborn baby son.",
+     "text": {
+      "en": "In 1897, an officer named Gopalrao Gund had been sad because he had no child. With Baba's blessing, a baby son was born to him. Full of thanks, he said: Let us hold a big fair in Shirdi every year to celebrate!",
+      "mr": "१८९७ मध्ये गोपाळराव गुंड नावाचे एक अधिकारी मूल नसल्यामुळे दुःखी होते. बाबांच्या आशीर्वादाने त्यांना मुलगा झाला. कृतज्ञतेने भरून ते म्हणाले: आनंद साजरा करण्यासाठी आपण दर वर्षी शिर्डीत मोठी जत्रा भरवू या!",
+      "gu": "૧૮૯૭માં ગોપાળરાવ ગુંડ નામના એક અધિકારી સંતાન ન હોવાથી દુઃખી હતા. બાબાના આશીર્વાદથી તેમને દીકરો થયો. આભારથી ભરાઈને તેમણે કહ્યું: ઉજવણી માટે ચાલો દર વર્ષે શિરડીમાં મોટો મેળો ભરીએ!",
+      "ne": "सन् १८९७ मा गोपाळराव गुंड नामका एक अधिकारी सन्तान नभएकाले दुःखी थिए। बाबाको आशीर्वादले उनको छोरा जन्मियो। कृतज्ञताले भरिएर उनले भने: खुसी मनाउन हरेक वर्ष शिरडीमा ठूलो मेला लगाऔँ!"
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "At an old stone village well, Sai Baba drops a handful of flowers into the water as villagers taste it from a cup and smile in surprise.",
+     "text": {
+      "en": "But a big fair needs water, and Shirdi's well water tasted salty. Baba walked to the well and dropped some flowers into it. When the villagers tasted the water again, it was sweet! Now there was water for everyone.",
+      "mr": "पण मोठ्या जत्रेला पाणी लागतं, आणि शिर्डीच्या विहिरीचं पाणी खारट होतं. बाबा विहिरीजवळ गेले आणि त्यांनी त्यात काही फुलं टाकली. गावकऱ्यांनी पुन्हा पाणी चाखलं, तेव्हा ते गोड झालं होतं! आता सगळ्यांसाठी पाणी होतं.",
+      "gu": "પણ મોટા મેળા માટે પાણી જોઈએ, અને શિરડીના કૂવાનું પાણી ખારું હતું. બાબા કૂવા પાસે ગયા અને તેમાં થોડાં ફૂલ નાખ્યાં. ગામલોકોએ ફરી પાણી ચાખ્યું, ત્યારે તે મીઠું થઈ ગયું હતું! હવે બધા માટે પાણી હતું.",
+      "ne": "तर ठूलो मेलाका लागि पानी चाहिन्छ, र शिरडीको इनारको पानी नुनिलो थियो। बाबा इनारमा जानुभयो र त्यसमा केही फूल खसाल्नुभयो। गाउँलेहरूले फेरि पानी चाखे, त्यो त मीठो भइसकेको थियो! अब सबैका लागि पानी थियो।"
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "A joyful procession with drums and dancing children carries a tall saffron flag and a flower-embroidered flag through the village lanes toward the mosque.",
+     "text": {
+      "en": "On the fair day, two devotees, Damu Anna and Nanasaheb Nimonkar, brought beautiful flags. One was saffron and one was embroidered with flowers. With drums and dancing, the villagers carried them through Shirdi and tied them on the corners of the Dwarkamai.",
+      "mr": "जत्रेच्या दिवशी दामू अण्णा आणि नानासाहेब निमोणकर या दोन भक्तांनी सुंदर ध्वज आणले. एक भगवा होता आणि एकावर फुलांची नक्षी होती. ढोल वाजवत आणि नाचत गावकऱ्यांनी ते शिर्डीतून मिरवत नेले आणि द्वारकामाईच्या कोपऱ्यांवर बांधले.",
+      "gu": "મેળાના દિવસે દામુ અણ્ણા અને નાનાસાહેબ નિમોણકર નામના બે ભક્તો સુંદર ધજાઓ લાવ્યા. એક કેસરી હતી અને એક પર ફૂલોનું ભરતકામ હતું. ઢોલ વગાડતા અને નાચતા ગામલોકો તેમને શિરડીમાં ફેરવીને દ્વારકામાઈના ખૂણાઓ પર બાંધી આવ્યા.",
+      "ne": "मेलाको दिन दामु अण्णा र नानासाहेब निमोणकर नामका दुई भक्तले सुन्दर झन्डा ल्याए। एउटा केसरी थियो र एउटामा फूलको बुट्टा थियो। ढोल बजाउँदै र नाच्दै गाउँलेहरूले तिनलाई शिरडीभरि घुमाए र द्वारकामाईका कुनाहरूमा बाँधे।"
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "Two processions walk side by side in peace through a village lane, one with a saffron flag and drums, the other with men in white caps carrying brass dishes of yellow sandalwood paste, as two boys share a garland.",
+     "text": {
+      "en": "A Muslim devotee, Amir Shakkar, started a second procession, carrying dishes of fragrant sandalwood paste to honour holy men. The flag procession and the sandal procession walked side by side through Shirdi, with music and smiles, and there was never a quarrel.",
+      "mr": "अमीर शक्कर नावाच्या एका मुस्लीम भक्ताने दुसरी मिरवणूक सुरू केली, ज्यात संतांच्या सन्मानासाठी सुगंधी चंदनाच्या लेपाची ताटं नेली जात. ध्वजांची मिरवणूक आणि चंदनाची मिरवणूक संगीत आणि हसऱ्या चेहऱ्यांनी शिर्डीतून शेजारी शेजारी चालत, आणि कधीच भांडण झालं नाही.",
+      "gu": "અમીર શક્કર નામના એક મુસ્લિમ ભક્તે બીજું સરઘસ શરૂ કર્યું, જેમાં સંતોના માન માટે સુગંધી ચંદનના લેપની થાળીઓ લઈ જવાતી. ધજાનું સરઘસ અને ચંદનનું સરઘસ સંગીત અને હસતા ચહેરા સાથે શિરડીમાં બાજુબાજુમાં ચાલતાં, અને ક્યારેય ઝઘડો ન થયો.",
+      "ne": "अमीर शक्कर नामका एक मुस्लिम भक्तले दोस्रो जुलुस सुरु गरे, जसमा सन्तहरूको सम्मानमा सुगन्धित चन्दनको लेपका थालहरू लगिन्थे। झन्डाको जुलुस र चन्दनको जुलुस संगीत र मुस्कानका साथ शिरडीमा छेउछेउ हिँड्थे, र कहिल्यै झगडा भएन।"
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "Outside the mosque, a kind older woman in a white sari serves hot food from big pots onto leaf plates for a long row of villagers and children, beside a freshly whitewashed wall.",
+     "text": {
+      "en": "A devoted lady, Radha Krishna Mai, looked after the cooking. She made big pots of food so that every poor and hungry person at the fair could eat. At night, while others slept, she even whitewashed the walls of the Dwarkamai so it would shine for the festival.",
+      "mr": "राधाकृष्णमाई नावाच्या एका भक्त बाईंनी स्वयंपाकाची जबाबदारी घेतली. जत्रेतल्या प्रत्येक गरीब आणि भुकेल्या माणसाला जेवता यावं म्हणून त्या मोठमोठी भांडी भरून अन्न शिजवत. रात्री सगळे झोपले असताना त्या द्वारकामाईच्या भिंती चुन्याने रंगवत, म्हणजे उत्सवात ती उजळून दिसावी.",
+      "gu": "રાધાકૃષ્ણમાઈ નામનાં એક ભક્ત બહેને રસોઈની જવાબદારી લીધી. મેળામાં દરેક ગરીબ અને ભૂખ્યો માણસ જમી શકે તે માટે તેઓ મોટાં મોટાં વાસણ ભરીને ભોજન બનાવતાં. રાતે બધા સૂતા હોય ત્યારે તેઓ દ્વારકામાઈની દીવાલોને ચૂનો પણ લગાવતાં, જેથી ઉત્સવમાં તે ચમકી ઊઠે.",
+      "ne": "राधाकृष्णमाई नामकी एक भक्त महिलाले खाना पकाउने जिम्मा लिइन्। मेलामा आउने हरेक गरिब र भोकाएका मानिसले खान पाऊन् भनेर उनी ठूला ठूला भाँडामा खाना पकाउँथिन्। राति सबै सुतेका बेला उनी द्वारकामाईका भित्ताहरूमा चुना पनि लगाउँथिन्, ताकि उत्सवमा त्यो चम्कियोस्।"
+     }
+    },
+    {
+     "img": "c6-p6.jpg",
+     "alt": "Inside the flower-decorated mosque, an empty wooden cradle hung with marigolds sits before smiling Sai Baba while a singer with cymbals sings and devotees clap.",
+     "text": {
+      "en": "In 1912, devotees asked Baba if the fair could also celebrate Ram Navami, the birthday of Lord Rama. Baba happily agreed. A little cradle decorated with flowers was placed in front of him, and the singer Krishnarao Bhishma sang the story of Rama's birth.",
+      "mr": "१९१२ मध्ये भक्तांनी बाबांना विचारलं की जत्रेत प्रभू रामांचा जन्मदिवस, रामनवमीही साजरी करता येईल का. बाबांनी आनंदाने होकार दिला. फुलांनी सजवलेला एक छोटा पाळणा त्यांच्यासमोर ठेवला गेला, आणि कीर्तनकार कृष्णराव भीष्म यांनी रामजन्माची कथा गायली.",
+      "gu": "૧૯૧૨માં ભક્તોએ બાબાને પૂછ્યું કે મેળામાં પ્રભુ રામનો જન્મદિવસ, રામનવમી પણ ઊજવી શકાય? બાબાએ આનંદથી હા પાડી. ફૂલોથી શણગારેલું એક નાનું પારણું તેમની સામે મુકાયું, અને કીર્તનકાર કૃષ્ણરાવ ભીષ્મે રામજન્મની કથા ગાઈ.",
+      "ne": "सन् १९१२ मा भक्तहरूले बाबालाई सोधे, के मेलामा भगवान् रामको जन्मदिन, रामनवमी पनि मनाउन सकिन्छ? बाबाले खुसीसाथ स्वीकार गर्नुभयो। फूलले सजाइएको एउटा सानो पालना उहाँको अगाडि राखियो, र कीर्तन गाउने कृष्णराव भीष्मले रामजन्मको कथा गाए।"
+     }
+    },
+    {
+     "img": "c6-p7.jpg",
+     "alt": "In the mosque, a soft cloud of pink and red festive powder fills the air around the cradle as Sai Baba raises a hand and devotees pause in surprise.",
+     "text": {
+      "en": "At the joyful moment of Rama's birth, people threw red festive powder into the air. Some of it flew into Baba's eyes, and he spoke sharply for a moment. The devotees were not upset. They felt his strong words chased troubles away, like a blessing, and the singing went on happily.",
+      "mr": "रामजन्माच्या आनंदाच्या क्षणी लोकांनी हवेत गुलाल उधळला. त्यातला थोडा बाबांच्या डोळ्यांत गेला, आणि क्षणभर ते रागाने बोलले. भक्त नाराज झाले नाहीत. त्यांना वाटलं की बाबांच्या कडक शब्दांनी संकटं पळून गेली, जणू आशीर्वादच, आणि भजन आनंदाने सुरू राहिलं.",
+      "gu": "રામજન્મની આનંદની પળે લોકોએ હવામાં ગુલાલ ઉડાડ્યો. તેમાંથી થોડો બાબાની આંખોમાં ગયો, અને પળવાર તેઓ કડક અવાજે બોલ્યા. ભક્તો નારાજ ન થયા. તેમને લાગ્યું કે બાબાના કડક શબ્દોએ સંકટો ભગાડી દીધાં, જાણે આશીર્વાદ, અને ભજન આનંદથી ચાલતું રહ્યું.",
+      "ne": "रामजन्मको खुसीको क्षणमा मानिसहरूले हावामा अबिर उडाए। त्यसमध्ये केही बाबाको आँखामा पस्यो, र एकछिन उहाँ कडा स्वरमा बोल्नुभयो। भक्तहरू दुःखी भएनन्। उनीहरूलाई लाग्यो, बाबाका कडा शब्दले दुःखहरू भगाए, आशीर्वादजस्तै, र भजन खुसीसाथ चलिरह्यो।"
+     }
+    },
+    {
+     "img": "c6-p8.jpg",
+     "alt": "A wide view of a huge, happy village fair with stalls of toys and sweets, a wrestling ring, a decorated elephant, a palanquin, a swing and crowds of every kind.",
+     "text": {
+      "en": "Year after year the festival grew. There were stalls of toys and sweets, wrestling matches, an elephant and a palanquin, and free food for all. Some years, about 75,000 people came! People of every faith celebrated together in peace.",
+      "mr": "वर्षानुवर्षे उत्सव वाढत गेला. खेळणी आणि मिठाईची दुकानं, कुस्त्या, हत्ती आणि पालखी होती, आणि सगळ्यांसाठी मोफत जेवण होतं. काही वर्षी सुमारे ७५,००० लोक आले! प्रत्येक धर्माचे लोक शांततेत एकत्र उत्सव साजरा करत.",
+      "gu": "વર્ષોવર્ષ ઉત્સવ મોટો થતો ગયો. રમકડાં અને મીઠાઈની દુકાનો, કુસ્તીઓ, હાથી અને પાલખી હતાં, અને બધા માટે મફત ભોજન હતું. કેટલાંક વર્ષ લગભગ ૭૫,૦૦૦ લોકો આવ્યા! દરેક ધર્મના લોકો શાંતિથી સાથે મળીને ઉત્સવ ઊજવતા.",
+      "ne": "वर्षौँ वर्ष उत्सव ठूलो हुँदै गयो। खेलौना र मिठाईका पसल, कुस्ती, हात्ती र पालकी थिए, र सबैका लागि निःशुल्क खाना थियो। कुनै वर्ष करिब ७५,००० मानिस आए! हरेक धर्मका मानिसहरूले शान्तिपूर्वक सँगै उत्सव मनाए।"
+     }
+    },
+    {
+     "img": "c6-p9.jpg",
+     "alt": "At night under hanging lanterns, devotees work together laying smooth new stone slabs on the mosque floor while a man in spectacles, a turban and a shawl directs them.",
+     "text": {
+      "en": "The old Dwarkamai needed repair. Gopalrao Gund collected stones, Nanasaheb Chandorkar helped with the building, and Kakasaheb Dixit took care of the new stone floor. Working together under lanterns, the devotees laid the whole floor in just one night!",
+      "mr": "जुन्या द्वारकामाईची दुरुस्ती करायची होती. गोपाळराव गुंड यांनी दगड गोळा केले, नानासाहेब चांदोरकरांनी बांधकामात मदत केली, आणि काकासाहेब दीक्षितांनी नवीन दगडी फरशीची जबाबदारी घेतली. कंदिलांच्या उजेडात एकत्र काम करून भक्तांनी अवघ्या एका रात्रीत संपूर्ण फरशी बसवली!",
+      "gu": "જૂના દ્વારકામાઈને સમારકામની જરૂર હતી. ગોપાળરાવ ગુંડે પથ્થર ભેગા કર્યા, નાનાસાહેબ ચાંદોરકરે બાંધકામમાં મદદ કરી, અને કાકાસાહેબ દીક્ષિતે નવી પથ્થરની ફરસની જવાબદારી લીધી. ફાનસના પ્રકાશમાં સાથે મળીને કામ કરીને ભક્તોએ ફક્ત એક જ રાતમાં આખી ફરસ બેસાડી દીધી!",
+      "ne": "पुरानो द्वारकामाईको मर्मत गर्नुपर्ने थियो। गोपाळराव गुंडले ढुङ्गा जम्मा गरे, नानासाहेब चांदोरकरले निर्माणमा सघाए, र काकासाहेब दीक्षितले नयाँ ढुङ्गाको भुइँको जिम्मा लिए। लालटिनको उज्यालोमा सँगै काम गरेर भक्तहरूले एकै रातमा पूरै भुइँ बिछ्याए!"
+     }
+    },
+    {
+     "img": "c6-p10.jpg",
+     "alt": "Today: at a school festival under colourful bunting, two girls, one in a headscarf and one with a long braid, laugh as they hang a marigold garland on a stall and share a plate of sweets.",
+     "text": {
+      "en": "Today, Zoya and Riya ran a stall together at their school festival. Zoya brought sweets from Eid, and Riya brought marigolds from Diwali. They hung the garland together and shared the sweets with everyone, just like the two processions in Shirdi.",
+      "mr": "आज झोया आणि रिया यांनी शाळेच्या उत्सवात मिळून एक स्टॉल लावला. झोयाने ईदची मिठाई आणली, आणि रियाने दिवाळीतली झेंडूची फुलं आणली. त्यांनी मिळून तोरण लावलं आणि सगळ्यांना मिठाई वाटली, अगदी शिर्डीतल्या दोन मिरवणुकांसारखं.",
+      "gu": "આજે ઝોયા અને રિયાએ શાળાના ઉત્સવમાં સાથે મળીને એક સ્ટોલ લગાવ્યો. ઝોયા ઈદની મીઠાઈ લાવી, અને રિયા દિવાળીનાં ગલગોટાનાં ફૂલ લાવી. તેમણે સાથે મળીને તોરણ બાંધ્યું અને બધાને મીઠાઈ વહેંચી, બરાબર શિરડીનાં બે સરઘસની જેમ.",
+      "ne": "आज जोया र रियाले विद्यालयको उत्सवमा सँगै एउटा स्टल चलाए। जोयाले इदको मिठाई ल्याई, र रियाले दिवालीका सयपत्री फूल ल्याई। उनीहरूले सँगै माला झुन्ड्याए र सबैलाई मिठाई बाँडे, ठ्याक्कै शिरडीका दुई जुलुसजस्तै।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Ram Navami in Shirdi brought people of different faiths together in joy and peace. Many devotees helped in their own way: cooking, carrying flags, singing and building.",
+    "mr": "शिर्डीतल्या रामनवमीने वेगवेगळ्या धर्मांच्या लोकांना आनंदात आणि शांततेत एकत्र आणलं. अनेक भक्तांनी आपापल्या परीने मदत केली: स्वयंपाक, ध्वज नेणं, गाणं आणि बांधकाम.",
+    "gu": "શિરડીની રામનવમીએ જુદા જુદા ધર્મના લોકોને આનંદ અને શાંતિમાં એક કર્યા. ઘણા ભક્તોએ પોતપોતાની રીતે મદદ કરી: રસોઈ, ધજા લઈ જવી, ગાવું અને બાંધકામ.",
+    "ne": "शिरडीको रामनवमीले फरक फरक धर्मका मानिसहरूलाई खुसी र शान्तिमा एकै ठाउँ ल्यायो। धेरै भक्तहरूले आ-आफ्नै तरिकाले सघाए: खाना पकाएर, झन्डा बोकेर, गाएर र निर्माण गरेर।"
+   },
+   "wonder": {
+    "en": "What festival would you love to share with a friend from a different family or faith?",
+    "mr": "वेगळ्या कुटुंबातल्या किंवा धर्मातल्या मित्रासोबत तुला कोणता सण साजरा करायला आवडेल?",
+    "gu": "જુદા કુટુંબ કે ધર્મના મિત્ર સાથે તને કયો તહેવાર ઊજવવો ગમશે?",
+    "ne": "फरक परिवार वा धर्मको साथीसँग तिमीलाई कुन चाड मनाउन मन पर्छ?"
+   }
   }
  ],
  "complete": false
