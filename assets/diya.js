@@ -192,6 +192,31 @@
       if(g.open.length){ var grid=el('div','gridx'); g.open.forEach(function(x){ grid.appendChild(book(x)); }); sh.appendChild(grid); }
       soon(g.list.filter(function(x){return !isOpen(x);}),sh); }
     return all; }
+  var plView='f', wReg='all', wRel='all';
+  function renderPlaces(){ var pu=window.YD_PLACESUI[lang]||window.YD_PLACESUI.en, pl=$('places');
+    $('pltitle').textContent=pu.title; $('plintro').textContent=pu.intro; $('plmore').textContent=pu.more; $('plnote').textContent=pu.note; $('wintro').textContent=pu.wintro; $('wnote').textContent=pu.mapnote;
+    $('plseg-f').textContent=pu.segf; $('plseg-w').textContent=pu.segw; $('pldclose').textContent=pu.close; $('pldclose').setAttribute('aria-label',pu.close);
+    $('plseg-f').setAttribute('aria-selected',plView==='f'?'true':'false'); $('plseg-w').setAttribute('aria-selected',plView==='w'?'true':'false');
+    $('pl-faiths').hidden=plView!=='f'; $('pl-world').hidden=plView!=='w';
+    pl.textContent='';
+    window.YD_PLACES.filter(relOK).forEach(function(q){ var b=el('button','pltile r-'+q.r); b.type='button'; var im=document.createElement('img'); im.src='assets/diya/places/'+q.r+'.jpg'; im.alt=''; im.loading='lazy'; im.width=800; im.height=800; b.appendChild(im); b.appendChild(el('span',null,tr(q.n)));
+      b.onclick=function(){ placeInfo(q,b); }; pl.appendChild(b); });
+    var cr=$('plcred'); cr.textContent=''; cr.appendChild(el('h3',null,pu.pcred)); cr.appendChild(el('p','soft',pu.pcredi)); var ul=el('ul');
+    window.YD_PLACES.forEach(function(q){ if(!q.photo) return; var ph=q.photo, li=el('li'); li.appendChild(document.createTextNode(tr(ph.place)+' \u2014 '+ph.au+', ')); var la=document.createElement('a'); la.href=ph.lu; la.target='_blank'; la.rel='noopener noreferrer'; la.textContent=ph.lic; li.appendChild(la); li.appendChild(document.createTextNode(' \u00b7 ')); var sa=document.createElement('a'); sa.href=ph.page; sa.target='_blank'; sa.rel='noopener noreferrer'; sa.textContent='Wikimedia Commons'; li.appendChild(sa); ul.appendChild(li); }); cr.appendChild(ul);
+    var W=(window.YD_WORLD||[]).filter(relOK), rg=$('wregion'), fr=$('wfaith'), wl=$('world');
+    rg.textContent=''; [['all',pu.all],['india',pu.india],['nepal',pu.nepal],['world',pu.world]].forEach(function(r){ if(r[0]!=='all'&&!W.some(function(x){return x.g===r[0];})) return; var c=el('button','chip',r[1]); c.type='button'; c.setAttribute('aria-pressed',wReg===r[0]?'true':'false'); c.onclick=function(){ wReg=r[0]; renderPlaces(); $('wregion').querySelector('[aria-pressed=true]').focus(); }; rg.appendChild(c); });
+    var W1=W.filter(function(x){ return wReg==='all'||x.g===wReg; }); var fs=[]; W1.forEach(function(x){ if(fs.indexOf(x.r)<0) fs.push(x.r); }); if(wRel!=='all'&&fs.indexOf(wRel)<0) wRel='all';
+    fr.textContent=''; fr.hidden=fs.length<2; ['all'].concat(fs).forEach(function(r){ var c=el('button','chip'+(r==='all'?'':' r-'+r),r==='all'?pu.all:tr(REL[r])); c.type='button'; c.setAttribute('aria-pressed',wRel===r?'true':'false'); c.onclick=function(){ wRel=r; renderPlaces(); $('wfaith').querySelector('[aria-pressed=true]').focus(); }; fr.appendChild(c); });
+    wl.textContent='';
+    W1.filter(function(x){ return wRel==='all'||x.r===wRel; }).forEach(function(q){ var li=el('li'), d=el('details','wrow r-'+q.r), s=el('summary'), t=el('span','wt'); t.appendChild(el('span','wn',tr(q.n))); t.appendChild(el('span','ww',tr(q.w))); s.appendChild(t); d.appendChild(s);
+      var b=el('div','wb'); b.appendChild(el('p',null,tr(q.d))); var a=document.createElement('a'); a.className='wmap'; a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q.q); a.target='_blank'; a.rel='noopener noreferrer'; a.textContent=pu.map+' \u2197'; b.appendChild(a); d.appendChild(b); li.appendChild(d); wl.appendChild(li); });
+  }
+  function placeInfo(q,from){ var pu=window.YD_PLACESUI[lang]||window.YD_PLACESUI.en, g=$('pldlg'), bx=$('pldbody'); g.className='fdlg r-'+q.r; $('pldtitle').textContent=tr(q.n); bx.textContent='';
+    var im=document.createElement('img'); im.className='pldimg'; im.src='assets/diya/places/'+q.r+'.jpg'; im.alt=tr(q.alt); im.width=800; im.height=993; bx.appendChild(im);
+    if(q.photo){ var ph=q.photo, fg=el('figure','plph'); fg.appendChild(el('h3',null,pu.photo+': '+tr(ph.place))); var pi=document.createElement('img'); pi.className='pldimg'; pi.src='assets/diya/places/'+ph.src; pi.alt=pu.photo+': '+tr(ph.place); pi.loading='lazy'; fg.appendChild(pi);
+      var cap=el('figcaption','plcap'); cap.appendChild(document.createTextNode(pu.by+' '+ph.au+', ')); var la=document.createElement('a'); la.href=ph.lu; la.target='_blank'; la.rel='noopener noreferrer'; la.textContent=ph.lic; cap.appendChild(la); cap.appendChild(document.createTextNode(' \u00b7 ')); var sa=document.createElement('a'); sa.href=ph.page; sa.target='_blank'; sa.rel='noopener noreferrer'; sa.textContent='Wikimedia Commons'; cap.appendChild(sa); fg.appendChild(cap); bx.appendChild(fg); }
+    [['out',pu.out],['inside',pu.inside],['do',pu['do']],['respect',pu.respect]].forEach(function(k){ var sc=el('section'); sc.appendChild(el('h3',null,k[1])); sc.appendChild(el('p',null,tr(q[k[0]]))); bx.appendChild(sc); });
+    g._from=from; openDlg('pldlg'); bx.scrollTop=0; $('pldclose').focus(); }
   function festInfo(f,from){ var t=window.YD_FESTUI[lang]||window.YD_FESTUI.en, g=$('festdlg'), bx=$('festbody'), h=$('festhead');
     g.className='fdlg r-'+f.r; $('festtitle').textContent=tr(f.n); $('festtag').textContent=tr(REL[f.r])+' \u00b7 '+fmt(f.d)+(f.d2?' / '+fmt(f.d2):'');
     bx.textContent=''; [['why',t.why],['how',t.how],['say',t.say],['songs',t.songs]].forEach(function(q){ var sec=el('section'); sec.appendChild(el('h3',null,q[1])); sec.appendChild(el('p',null,tr(f.info[q[0]]))); bx.appendChild(sec); });
@@ -216,12 +241,7 @@
       if(f.story&&STS[f.story]){ var b=el('button','btn',u.openstory); b.type='button'; b.onclick=function(){openStory(f.story,f.ch||0,0);}; row.appendChild(b); }
       if(row.childNodes.length) d.appendChild(row);
       fs.appendChild(d); });
-    var pu=window.YD_PLACESUI[lang]||window.YD_PLACESUI.en, pl=$('places'); $('pltitle').textContent=pu.title; $('plintro').textContent=pu.intro; $('plnote').textContent=pu.note; pl.textContent='';
-    window.YD_PLACES.filter(relOK).forEach(function(q){ var c=el('article','plcard r-'+q.r), im=document.createElement('img'); im.src='assets/diya/places/'+q.r+'.jpg'; im.alt=tr(q.alt); im.loading='lazy'; im.width=800; im.height=993; c.appendChild(im);
-      c.appendChild(el('h3',null,tr(q.n))); var b=el('div','plb'); [['out',pu.out],['inside',pu.inside],['do',pu['do']],['respect',pu.respect]].forEach(function(k){ b.appendChild(el('h4',null,k[1])); b.appendChild(el('p',null,tr(q[k[0]]))); }); c.appendChild(b); pl.appendChild(c); });
-    $('wtitle').textContent=pu.wtitle; $('wintro').textContent=pu.wintro; $('wnote').textContent=pu.mapnote; var wl=$('world'); wl.textContent='';
-    (window.YD_WORLD||[]).filter(relOK).forEach(function(q){ var c=el('article','plcard wcard r-'+q.r); c.appendChild(el('h3',null,tr(q.n))); var b=el('div','plb'); b.appendChild(el('p','wwhere',tr(q.w))); b.appendChild(el('p',null,tr(q.d)));
-      var a=document.createElement('a'); a.className='wmap'; a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q.q); a.target='_blank'; a.rel='noopener noreferrer'; a.textContent=pu.map+' \u2197'; b.appendChild(a); c.appendChild(b); wl.appendChild(c); });
+    renderPlaces();
     $('valtitle').textContent=u.values; $('valintro').textContent=u.valuesIntro; var vl=$('vals'); vl.textContent='';
     window.YD_VALUES.forEach(function(v){ var li=el('li',null,tr(v.n));
       var lk=v.links||(v.story?[{s:v.story,c:v.ch||0}]:[]), box=el('span','vlinks');
@@ -272,6 +292,11 @@
   $('opens').onclick=function(){ $('dlmsg').textContent=''; fillSettings(); openDlg('settings'); };
   $('setdone').onclick=function(){ stop(); closeDlg('settings'); };
   $('festclose').onclick=function(){ closeDlg('festdlg'); };
+  $('pldclose').onclick=function(){ closeDlg('pldlg'); };
+  $('pldlg').addEventListener('click',function(e){ if(e.target===this) closeDlg('pldlg'); });
+  $('pldlg').addEventListener('close',function(){ var b=this._from; this._from=null; if(b&&document.body.contains(b)) b.focus(); });
+  $('plseg-f').onclick=function(){ plView='f'; renderPlaces(); $('plseg-f').focus(); };
+  $('plseg-w').onclick=function(){ plView='w'; renderPlaces(); $('plseg-w').focus(); };
   $('festdlg').addEventListener('click',function(e){ if(e.target===this) closeDlg('festdlg'); });
   $('festdlg').addEventListener('close',function(){ var b=this._from; this._from=null; if(b&&document.body.contains(b)) b.focus(); });
   [['tab-stories','stories'],['tab-calendar','calendar'],['tab-values','values'],['tab-places','places']].forEach(function(t){ $(t[0]).onclick=function(){ tab=t[1]; home(); window.scrollTo(0,0); }; });

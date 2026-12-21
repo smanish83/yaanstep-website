@@ -169,7 +169,34 @@ svg.i.f{fill:currentColor;stroke:none}
 .plcard h3{margin:0;padding:12px 14px;font:700 1.15rem/1.25 var(--disp);background:var(--fc,#1F7A6D);color:var(--ft,#fff)}
 .plcard .plb{padding:4px 14px 12px}.plcard h4{font:700 .98rem/1.3 var(--disp);color:var(--fh,#1F7A6D);margin:10px 0 2px}.plcard p{margin:0;line-height:1.5}
 .plnote{margin:6px 16px 20px}
-.wcard .wwhere{margin:10px 0 4px;font-weight:700;color:var(--fh,#1F7A6D)}.wcard .wmap{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:8px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--fh,#1F7A6D);color:var(--fh,#1F7A6D);font-weight:700;text-decoration:none}.wcard .wmap:focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
+.plph{margin:6px 0 4px;padding:10px 0;border-bottom:1px solid var(--line)}.plph h3{font:700 1.05rem/1.3 var(--disp);color:var(--fh,#1F7A6D);margin:0}.plcap{font-size:.85rem;color:var(--muted);line-height:1.4}.plcap a,.plcred a{color:inherit;text-decoration:underline}
+.plcred{margin:0 16px 24px;font-size:.85rem;color:var(--muted)}.plcred h3{font:700 1rem/1.3 var(--disp);color:var(--ink,#1b1b1b);margin:0 0 4px}.plcred ul{margin:6px 0 0;padding-left:18px}.plcred li{margin:2px 0}
+#plintro,#plmore,#wintro{padding:0 16px 6px;margin:0}
+.plseg{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:8px 16px 10px;padding:4px;background:var(--card);border:1.5px solid var(--line);border-radius:999px}
+.plseg button{min-height:44px;border:0;border-radius:999px;background:transparent;font:700 .98rem/1.2 var(--disp);color:var(--muted);cursor:pointer}
+.plseg button[aria-selected="true"]{background:#1F7A6D;color:#fff}
+.plseg button:focus-visible,.pltile:focus-visible,.chip:focus-visible,.wrow summary:focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
+.pltiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:6px 16px 10px}
+@media (min-width:700px){.pltiles{grid-template-columns:repeat(3,1fr)}}@media (min-width:1100px){.pltiles{grid-template-columns:repeat(5,1fr)}}
+.pltile{display:flex;flex-direction:column;padding:0;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);cursor:pointer;text-align:left}
+.pltile img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 30%;background:#eee}
+.pltile span{display:block;padding:9px 10px;font:700 .95rem/1.25 var(--disp);background:var(--fc,#1F7A6D);color:var(--ft,#fff);min-height:44px}
+.pldimg{display:block;width:100%;height:auto;border-radius:12px;margin:10px 0 4px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 16px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:700;color:var(--ink,#1b1b1b);cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--fc,#1F7A6D);border-color:var(--fc,#1F7A6D);color:var(--ft,#fff)}
+.wlist{list-style:none;margin:6px 16px 8px;padding:0;display:grid;gap:8px}
+@media (min-width:900px){.wlist{grid-template-columns:1fr 1fr;align-items:start}}
+.wrow{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--fc,#1F7A6D);border-radius:14px}
+.wrow summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px}
+.wrow summary::-webkit-details-marker{display:none}
+.wrow .wt{flex:1;min-width:0}.wrow .wn{display:block;font:700 1rem/1.25 var(--disp)}.wrow .ww{display:block;font-size:.88rem;color:var(--muted)}
+.wrow summary::after{content:"";flex:none;width:10px;height:10px;border-right:2.5px solid var(--muted);border-bottom:2.5px solid var(--muted);transform:rotate(45deg);margin:0 4px 4px}
+.wrow[open] summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.wrow .wb{padding:0 14px 12px}.wrow .wb p{margin:0 0 4px;line-height:1.5}
+.wmap{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:6px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--fh,#1F7A6D);color:var(--fh,#1F7A6D);font-weight:700;text-decoration:none}
+.wmap:focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
+
 @media (max-width:380px){.tabbar .pill{width:46px}.tabbar button{font-size:.72rem}}
 /* festival info pop-up */
 .fbtns{display:flex;flex-wrap:wrap;gap:0 8px}
@@ -224,7 +251,11 @@ dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;bo
 </section>
 <section id="v-calendar" hidden><h2 class="pt" id="caltitle"></h2><p id="calnote" class="soft"></p><div id="fests"></div></section>
 <section id="v-values" hidden><h2 class="pt" id="valtitle"></h2><p id="valintro" class="soft"></p><ol class="vlist" id="vals"></ol></section>
-<section id="v-places" hidden><h2 class="pt" id="pltitle"></h2><p id="plintro" class="soft"></p><div class="plgrid" id="places"></div><p id="plnote" class="soft plnote"></p><h2 class="pt" id="wtitle"></h2><p id="wintro" class="soft"></p><div class="plgrid" id="world"></div><p id="wnote" class="soft plnote"></p></section>
+<section id="v-places" hidden><h2 class="pt" id="pltitle"></h2>
+<div class="plseg" role="tablist"><button type="button" role="tab" id="plseg-f" aria-controls="pl-faiths"></button><button type="button" role="tab" id="plseg-w" aria-controls="pl-world"></button></div>
+<div id="pl-faiths" role="tabpanel" aria-labelledby="plseg-f"><p id="plintro" class="soft"></p><p id="plmore" class="soft"></p><div class="pltiles" id="places"></div><p id="plnote" class="soft plnote"></p><div id="plcred" class="plcred"></div></div>
+<div id="pl-world" role="tabpanel" aria-labelledby="plseg-w" hidden><p id="wintro" class="soft"></p><div class="chips" id="wregion"></div><div class="chips" id="wfaith"></div><ul class="wlist" id="world"></ul><p id="wnote" class="soft plnote"></p></div>
+</section>
 </main>
 <p class="note ainote" hidden><strong>Early preview.</strong> Story, translations and pictures were made by AI agents; the pictures are AI-generated. The story has not yet been checked against its source texts, and the Gujarati and Nepali text has not been checked by a reader of each language. Please read it with your child.</p>
 <p class="ys-version" id="ver"></p>
@@ -264,6 +295,7 @@ dialog select{font:inherit;min-height:48px;max-width:100%;padding:.4rem .6rem;bo
 </div>
 
 <dialog id="chsdlg" aria-labelledby="chlabel"><h2 id="chlabel">Chapters</h2><p id="chstory" class="soft" style="margin:0"></p><ol id="chs"></ol><p id="morech" class="soft"></p><div class="row" style="justify-content:space-between"><button type="button" class="btn" id="first">Start again</button><button type="button" class="btn primary" id="chsdone">Done</button></div></dialog>
+<dialog id="pldlg" class="fdlg" aria-labelledby="pldtitle"><div class="fhead"><div><h2 id="pldtitle"></h2></div><button type="button" class="btn fx" id="pldclose"></button></div><div id="pldbody" class="fbody"></div></dialog>
 <dialog id="festdlg" class="fdlg" aria-labelledby="festtitle"><div id="festhead" class="fhead"><div><h2 id="festtitle"></h2><p id="festtag"></p></div><button type="button" class="btn fx" id="festclose" aria-label="Close">Close</button></div><div id="festbody" class="fbody"></div></dialog>
 <dialog id="settings" aria-labelledby="settitle"><h2 id="settitle">Settings</h2><p id="setlang">Story language</p><div class="langs" id="setlangs"></div><p id="setlangnote" class="soft" hidden></p><p id="setvoice">Reading voice</p><div class="row" id="setvoicerow"><select id="setvoices"></select><button id="setvoicetry" type="button" class="btn">Listen</button></div><details id="setvoicehelp" class="vhelp" hidden><summary id="setvoicehelps">Make the voice sound better</summary><ol id="setvoicehelpl"></ol><p id="setvoicehelpn" class="soft"></p></details><p id="setrel">Show</p><div class="langs" id="setrels"></div><p id="setdl">Downloads</p><div class="row"><button id="dl" type="button" class="btn">Download</button><button id="dlrm" type="button" class="btn">Remove</button></div><p id="dlmsg" class="soft"></p><div class="row" style="justify-content:flex-end"><button id="setdone" type="button" class="btn primary">Done</button></div></dialog>
 <script src="assets/diya-stories.js?v=0.129.0"></script>
