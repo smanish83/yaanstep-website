@@ -75,7 +75,7 @@ window.YD_SHELVES = [
  { name: ['Parsi stories','पारशी गोष्टी','પારસી વાર્તાઓ','पारसी कथाहरू'], stories: [
    { k:'Parsi Zoroastrian Sanjan Gujarat milk sugar Jadi Rana welcome', r:'parsi', id:'milksugar', cover:'assets/diya/milksugar/c1-p7.jpg', n:["The Bowl of Milk and Sugar", "दूध आणि साखरेचा कटोरा", "દૂધ અને સાકરનો વાટકો", "दूध र चिनीको कचौरा"] } ] },
  { name: ["Baha'i stories",'बहाई गोष्टी','બહાઈ વાર્તાઓ','बहाई कथाहरू'], stories: [
-   { k:"Baha'i Bahai unity one garden many flowers Lotus Temple Delhi", r:'bahai', n:["One Garden, Many Flowers", "एक बाग, अनेक फुलं", "એક બાગ, અનેક ફૂલો", "एउटै बगैँचा, धेरै फूल"] } ] }
+   { k:"Baha'i Bahai unity one garden many flowers Lotus Temple Delhi", r:'bahai', id:'onegarden', cover:'assets/diya/onegarden/c1-p1.jpg', n:["One Garden, Many Flowers", "एक बाग, अनेक फुलं", "એક બાગ, અનેક ફૂલો", "एउटै बगैँचा, धेरै फूल"] } ] }
 ];
 window.YD_FESTIVALS = [
  { d:'2026-12-23', r:'hindu', story:'datta', n:['Datta Jayanti','दत्त जयंती','દત્ત જયંતી','दत्त जयन्ती'], b:['Families remember the birth of Datta.','या दिवशी दत्तांच्या जन्माची आठवण केली जाते.','આ દિવસે દત્તના જન્મને યાદ કરવામાં આવે છે.','यस दिन दत्तको जन्मको सम्झना गरिन्छ।'] },
