@@ -1617,6 +1617,250 @@
     "gu": "બીજાને ખુશ કરવા તું કઈ એક વસ્તુ વહેંચી કે આપી શકે?",
     "ne": "अरूलाई खुसी पार्न तिमी कुन एउटा कुरा बाँड्न वा दिन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 15: Simple Hearts, Sweet Tea and Two Sisters",
+    "mr": "अध्याय १५: साधी मनं, गोड चहा आणि दोन बहिणी",
+    "gu": "અધ્યાય ૧૫: સાદાં હૃદય, મીઠી ચા અને બે બહેનો",
+    "ne": "अध्याय १५: सादा मन, गुलियो चिया र दुई दिदीबहिनी"
+   },
+   "pages": [
+    {
+     "img": "c15-p1.jpg",
+     "alt": "In the mosque, the singer-saint dressed in grand finery, with a decorated headdress, an embroidered coat and a silk shawl, bows to Sai Baba, who raises an eyebrow with a teasing smile.",
+     "text": {
+      "en": "Baba asked Das Ganu to sing the stories of God at the Ram Navami festival. Das Ganu always dressed up grandly to sing: a fancy headdress, a long embroidered coat and a silk shawl. One day he came to bow to Baba in all this finery.",
+      "mr": "बाबांनी दासगणूंना रामनवमीच्या उत्सवात देवाच्या कथा गायला सांगितलं. गायला जाताना दासगणू नेहमी थाटात सजत: सुंदर फेटा, लांब नक्षीदार अंगरखा आणि रेशमी उपरणं. एके दिवशी ते याच थाटात बाबांना नमस्कार करायला आले.",
+      "gu": "બાબાએ દાસગણુને રામનવમીના ઉત્સવમાં ભગવાનની કથાઓ ગાવા કહ્યું. ગાવા જતી વખતે દાસગણુ હંમેશાં ઠાઠથી સજતા: સુંદર ફેંટો, લાંબો ભરતકામવાળો અંગરખો અને રેશમી ખેસ. એક દિવસ તેઓ આ જ ઠાઠમાં બાબાને પ્રણામ કરવા આવ્યા.",
+      "ne": "बाबाले दासगणुलाई रामनवमीको उत्सवमा भगवान्‌का कथा गाउन भन्नुभयो। गाउन जाँदा दासगणु सधैँ ठाँटले सजिन्थे: राम्रो पगरी, लामो बुट्टेदार अङ्गरखा र रेशमी पछ्यौरा। एक दिन उनी यही ठाँटमा बाबालाई नमस्कार गर्न आए।"
+     }
+    },
+    {
+     "img": "c15-p2.jpg",
+     "alt": "In the mosque, the singer-saint lays his grand headdress, coat and shawl neatly at Sai Baba's feet with a humble smile, now wearing only a simple white dhoti and a cloth over one shoulder, as Baba nods.",
+     "text": {
+      "en": "Baba smiled and asked: Why all this dressing up? Take it off. Das Ganu took off his fancy clothes and laid them at Baba's feet. From then on he sang wearing only a simple dhoti, with a garland and little cymbals, just like the old sage Narada.",
+      "mr": "बाबा हसून म्हणाले: एवढी सजावट कशाला? हे सगळं काढून टाक. दासगणूंनी आपले सुंदर कपडे काढले आणि बाबांच्या पायाशी ठेवले. तेव्हापासून ते फक्त साधं धोतर नेसून, गळ्यात हार आणि हातात छोटे टाळ घेऊन गात, अगदी प्राचीन ऋषी नारदांसारखे.",
+      "gu": "બાબાએ હસીને પૂછ્યું: આટલો શણગાર શા માટે? આ બધું ઉતારી નાખ. દાસગણુએ પોતાનાં સુંદર કપડાં ઉતાર્યાં અને બાબાના ચરણોમાં મૂક્યાં. ત્યારથી તેઓ ફક્ત સાદું ધોતિયું પહેરીને, ગળામાં હાર અને હાથમાં નાની મંજીરા લઈને ગાતા, બરાબર પ્રાચીન ઋષિ નારદની જેમ.",
+      "ne": "बाबाले मुस्कुराउँदै सोध्नुभयो: यति धेरै सिँगार किन? यो सब फुकाल। दासगणुले आफ्ना राम्रा लुगा फुकाले र बाबाको चरणमा राखे। त्यसपछि उनी सादा धोती मात्र लगाएर, गलामा माला र हातमा साना झ्याली लिएर गाउन थाले, ठ्याक्कै प्राचीन ऋषि नारदजस्तै।"
+     }
+    },
+    {
+     "img": "c15-p3.jpg",
+     "alt": "On a temple courtyard stage lit by lamps, the singer-saint in a simple white dhoti sings joyfully with small cymbals and a marigold garland while a large crowd claps with delight.",
+     "text": {
+      "en": "Das Ganu's simple, joyful singing touched many hearts. Wherever he sang about Baba, crowds gathered to listen, and more and more people came to love Baba, even in faraway towns by the sea.",
+      "mr": "दासगणूंच्या साध्या, आनंदी गाण्याने अनेकांची मनं जिंकली. ते जिथे जिथे बाबांबद्दल गात, तिथे लोकांची गर्दी जमत असे, आणि समुद्रकिनारच्या दूरच्या गावांतही अधिकाधिक लोक बाबांवर प्रेम करू लागले.",
+      "gu": "દાસગણુના સાદા, આનંદભર્યા ગાયને ઘણાં હૃદય જીતી લીધાં. તેઓ જ્યાં જ્યાં બાબા વિશે ગાતા, ત્યાં લોકોની ભીડ જામતી, અને દરિયાકિનારાનાં દૂરનાં ગામોમાં પણ વધુ ને વધુ લોકો બાબાને પ્રેમ કરવા લાગ્યા.",
+      "ne": "दासगणुको सादा, आनन्दमय गायनले धेरैको मन जित्यो। उनी जहाँ जहाँ बाबाबारे गाउँथे, त्यहाँ मानिसहरूको भीड जम्थ्यो, र समुद्रकिनारका टाढाका सहरहरूमा पनि झन् धेरै मानिसहरू बाबालाई माया गर्न थाले।"
+     }
+    },
+    {
+     "img": "c15-p4.jpg",
+     "alt": "In the crowd at an evening temple kirtan, a poor young clerk in a worn black cap sits with folded hands and closed eyes, quietly making a promise, with a packet of sugar crystals glowing in a dream bubble above him.",
+     "text": {
+      "en": "In the town of Thane, a poor young clerk named Cholkar heard Das Ganu sing. He was studying hard for an exam to get a steady job. With folded hands he made a silent promise: Baba, if I pass, I will come to Shirdi and offer you sugar candy.",
+      "mr": "ठाणे गावात चोळकर नावाच्या एका गरीब तरुण कारकुनाने दासगणूंचं कीर्तन ऐकलं. कायमस्वरूपी नोकरी मिळवण्यासाठी तो एका परीक्षेचा मन लावून अभ्यास करत होता. हात जोडून त्याने मनातल्या मनात नवस केला: बाबा, मी पास झालो तर शिर्डीला येऊन तुम्हाला खडीसाखर अर्पण करीन.",
+      "gu": "થાણે ગામમાં ચોળકર નામના એક ગરીબ યુવાન કારકુને દાસગણુનું કીર્તન સાંભળ્યું. કાયમી નોકરી મેળવવા તે એક પરીક્ષાનો મન દઈને અભ્યાસ કરતો હતો. હાથ જોડીને તેણે મનમાં બાધા રાખી: બાબા, હું પાસ થઈશ તો શિરડી આવીને તમને સાકર ધરાવીશ.",
+      "ne": "ठाणे सहरमा चोळकर नामका एक गरिब युवा कारिन्दाले दासगणुको कीर्तन सुने। स्थायी जागिर पाउन उनी एउटा परीक्षाको मन लगाएर तयारी गर्दै थिए। हात जोडेर उनले मनमनै भाकल गरे: बाबा, म पास भएँ भने शिरडी आएर तपाईंलाई मिश्री चढाउनेछु।"
+     }
+    },
+    {
+     "img": "c15-p5.jpg",
+     "alt": "In a tiny rented room, the young clerk sits at a small table with a cup of plain tea and pushes the sugar bowl away with a determined smile, saving coins in a little tin.",
+     "text": {
+      "en": "Cholkar passed the exam! But he was still poor, and the trip to Shirdi would cost money. So he made a plan: he stopped putting sugar in his tea and saved every coin. Day after day he drank his tea without sugar.",
+      "mr": "चोळकर परीक्षेत पास झाले! पण ते अजूनही गरीब होते, आणि शिर्डीच्या प्रवासाला पैसे लागणार होते. म्हणून त्यांनी एक युक्ती केली: त्यांनी चहात साखर घालणं बंद केलं आणि प्रत्येक नाणं साठवलं. दिवसामागून दिवस ते बिनसाखरेचा चहा पीत राहिले.",
+      "gu": "ચોળકર પરીક્ષામાં પાસ થયા! પણ તેઓ હજુ ગરીબ હતા, અને શિરડીની યાત્રામાં પૈસા ખર્ચાવાના હતા. એટલે તેમણે એક યુક્તિ કરી: તેમણે ચામાં ખાંડ નાખવાનું બંધ કર્યું અને દરેક સિક્કો બચાવ્યો. દિવસો સુધી તેઓ ખાંડ વગરની ચા પીતા રહ્યા.",
+      "ne": "चोळकर परीक्षामा पास भए! तर उनी अझै गरिब थिए, र शिरडीको यात्रामा पैसा लाग्थ्यो। त्यसैले उनले एउटा उपाय गरे: चियामा चिनी हाल्न छोडे र हरेक सिक्का जोगाए। दिनदिनै उनी चिनीबिनाको चिया पिइरहे।"
+     }
+    },
+    {
+     "img": "c15-p6.jpg",
+     "alt": "In the mosque, the young clerk in a black cap kneels and offers Sai Baba a coconut and a small packet of sugar crystals, while his host in a large white turban with a grey moustache sits beside him with folded hands.",
+     "text": {
+      "en": "At last Cholkar came to Shirdi. He bowed to Baba and offered a coconut and the sugar candy he had promised. He stayed at the home of a devotee named Bapusaheb Jog. He had told no one about his secret promise or his sugarless tea.",
+      "mr": "शेवटी चोळकर शिर्डीला आले. त्यांनी बाबांना नमस्कार केला आणि नारळ आणि कबूल केलेली खडीसाखर अर्पण केली. ते बापूसाहेब जोग नावाच्या भक्ताच्या घरी उतरले. आपला गुप्त नवस किंवा बिनसाखरेचा चहा, याबद्दल त्यांनी कुणालाच सांगितलं नव्हतं.",
+      "gu": "છેવટે ચોળકર શિરડી આવ્યા. તેમણે બાબાને પ્રણામ કર્યા અને નાળિયેર અને બાધા રાખેલી સાકર ધરાવી. તેઓ બાપુસાહેબ જોગ નામના ભક્તના ઘરે ઊતર્યા. પોતાની ગુપ્ત બાધા કે ખાંડ વગરની ચા વિશે તેમણે કોઈને કહ્યું નહોતું.",
+      "ne": "अन्त्यमा चोळकर शिरडी आए। उनले बाबालाई नमस्कार गरे र नरिवल र भाकल गरेको मिश्री चढाए। उनी बापुसाहेब जोग नामका भक्तको घरमा बसे। आफ्नो गोप्य भाकल वा चिनीबिनाको चियाबारे उनले कसैलाई भनेका थिएनन्।"
+     }
+    },
+    {
+     "img": "c15-p7.jpg",
+     "alt": "In the mosque, Sai Baba points to the young clerk with a twinkle in his eye while the host in a white turban holds a cup of tea and a sugar bowl with a heaped spoon, and the young clerk wipes away tears of joy.",
+     "text": {
+      "en": "Then Baba turned to Jog with a twinkle and said: Give your guest a cup of tea, and make it full of sugar! Cholkar's eyes filled with tears. Baba knew all about his promise and his sugarless tea. Baba was living in his heart all along.",
+      "mr": "मग बाबा डोळे मिचकावत जोगांना म्हणाले: तुझ्या पाहुण्याला चहा दे, आणि त्यात भरपूर साखर घाल! चोळकरांचे डोळे भरून आले. त्यांचा नवस आणि बिनसाखरेचा चहा, सगळं बाबांना माहीत होतं. बाबा तर सतत त्यांच्या मनातच होते.",
+      "gu": "પછી બાબાએ આંખ મીંચકારીને જોગને કહ્યું: તારા મહેમાનને ચા આપ, અને તેમાં પુષ્કળ ખાંડ નાખજે! ચોળકરની આંખો ભરાઈ આવી. તેમની બાધા અને ખાંડ વગરની ચા, બધું બાબા જાણતા હતા. બાબા તો સતત તેમના હૃદયમાં જ હતા.",
+      "ne": "त्यसपछि बाबाले आँखा झिम्क्याउँदै जोगलाई भन्नुभयो: तिम्रो पाहुनालाई चिया देऊ, र त्यसमा प्रशस्त चिनी हाल! चोळकरका आँखा भरिए। उनको भाकल र चिनीबिनाको चिया, सबै बाबालाई थाहा थियो। बाबा त सधैँ उनको मनमै हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c15-p8.jpg",
+     "alt": "In the mosque, a small brown lizard chirps on the whitewashed wall as a curious young man in a red turban points at it and looks to Sai Baba, who smiles and gestures toward the road outside.",
+     "text": {
+      "en": "One day, as a devotee sat with Baba, a lizard on the wall began to chirp. The devotee asked: Baba, does that mean something good or bad? Baba laughed and said: She is happy, because her sister is coming to visit her from Aurangabad!",
+      "mr": "एके दिवशी एक भक्त बाबांजवळ बसला असताना भिंतीवरची पाल चुकचुकू लागली. भक्ताने विचारलं: बाबा, याचा अर्थ चांगला की वाईट? बाबा हसून म्हणाले: ती आनंदात आहे, कारण तिची बहीण औरंगाबादहून तिला भेटायला येत आहे!",
+      "gu": "એક દિવસ એક ભક્ત બાબા પાસે બેઠો હતો ત્યારે દીવાલ પરની ગરોળી બોલવા લાગી. ભક્તે પૂછ્યું: બાબા, તેનો અર્થ સારો કે ખરાબ? બાબાએ હસીને કહ્યું: તે ખુશ છે, કારણ કે તેની બહેન ઔરંગાબાદથી તેને મળવા આવી રહી છે!",
+      "ne": "एक दिन एक भक्त बाबासँग बसिरहँदा भित्ताको माउसुली चिरबिराउन थाल्यो। भक्तले सोधे: बाबा, यसको अर्थ राम्रो कि नराम्रो? बाबाले हाँस्दै भन्नुभयो: ऊ खुसी छे, किनभने उसकी बहिनी औरङ्गाबादबाट उसलाई भेट्न आउँदै छे!"
+     }
+    },
+    {
+     "img": "c15-p9.jpg",
+     "alt": "Outside the mosque, a traveller in a green turban opens a bag of grain to feed his horse as a small lizard scurries out and up the wall to another lizard, and the two touch noses while the young man in the red turban watches amazed.",
+     "text": {
+      "en": "Soon a traveller rode up from Aurangabad and opened a bag of grain to feed his horse. Out jumped a little lizard! It ran straight up the wall to the other lizard, and the two sisters greeted each other happily. Baba even knew the joys of tiny creatures.",
+      "mr": "थोड्याच वेळात औरंगाबादहून एक प्रवासी घोड्यावरून आला आणि घोड्याला खायला घालण्यासाठी त्याने धान्याची पिशवी उघडली. त्यातून एक छोटी पाल उडी मारून बाहेर आली! ती थेट भिंतीवर चढून दुसऱ्या पालीकडे गेली, आणि दोघी बहिणींनी आनंदाने एकमेकींना भेटल्या. बाबांना छोट्या जीवांचे आनंदही माहीत होते.",
+      "gu": "થોડી વારમાં ઔરંગાબાદથી એક મુસાફર ઘોડા પર આવ્યો અને ઘોડાને ખવડાવવા અનાજનો થેલો ખોલ્યો. તેમાંથી એક નાની ગરોળી કૂદીને બહાર આવી! તે સીધી દીવાલ પર ચડીને બીજી ગરોળી પાસે ગઈ, અને બંને બહેનો આનંદથી એકબીજીને મળી. બાબા નાનાં જીવોના આનંદ પણ જાણતા હતા.",
+      "ne": "केही बेरमै औरङ्गाबादबाट एक यात्री घोडा चढेर आए र घोडालाई खुवाउन अन्नको झोला खोले। त्यसबाट एउटा सानो माउसुली उफ्रेर निस्कियो! ऊ सिधै भित्तामा चढेर अर्को माउसुलीकहाँ पुगी, र दुवै दिदीबहिनीले खुसीसाथ एकअर्कालाई भेटे। बाबालाई साना जीवहरूका खुसी पनि थाहा थियो।"
+     }
+    },
+    {
+     "img": "c15-p10.jpg",
+     "alt": "Today: on a sunny balcony, a girl with a long braid and a red frock carefully waters a small potted tulsi plant while her grandmother, packing a suitcase inside, turns and smiles proudly.",
+     "text": {
+      "en": "Today, Saanvi's grandmother went away for a week and asked Saanvi to water her tulsi plant. No one would check, but Saanvi remembered Cholkar keeping his quiet promise. Every single morning she watered the plant. When Grandma came back, the tulsi was green and strong.",
+      "mr": "आज सान्वीची आजी आठवडाभरासाठी बाहेरगावी गेली आणि तिने सान्वीला आपल्या तुळशीला पाणी घालायला सांगितलं. कुणी तपासणार नव्हतं, पण आपला शांत नवस पाळणारे चोळकर सान्वीला आठवले. रोज सकाळी तिने तुळशीला पाणी घातलं. आजी परत आली, तेव्हा तुळस हिरवीगार आणि टवटवीत होती.",
+      "gu": "આજે સાન્વીનાં દાદી અઠવાડિયા માટે બહારગામ ગયાં અને તેમણે સાન્વીને પોતાની તુલસીને પાણી પાવા કહ્યું. કોઈ તપાસવાનું નહોતું, પણ પોતાની શાંત બાધા પાળનારા ચોળકર સાન્વીને યાદ આવ્યા. રોજ સવારે તેણે તુલસીને પાણી પાયું. દાદી પાછાં આવ્યાં ત્યારે તુલસી લીલીછમ અને મજબૂત હતી.",
+      "ne": "आज सान्वीकी हजुरआमा एक हप्ताका लागि बाहिर जानुभयो र सान्वीलाई आफ्नो तुलसीमा पानी हाल्न भन्नुभयो। कसैले जाँच्ने थिएन, तर आफ्नो चुपचाप भाकल पूरा गर्ने चोळकर सान्वीलाई याद आए। हरेक बिहान उसले तुलसीमा पानी हाली। हजुरआमा फर्किँदा तुलसी हरियो र बलियो थियो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba loved simple, humble hearts more than fine clothes. He knew Cholkar's secret promise and even the happiness of two little lizards, because God lives in every heart. Keeping a promise, even a quiet one, matters.",
+    "mr": "बाबांना सुंदर कपड्यांपेक्षा साधी, नम्र मनं जास्त आवडत. चोळकरांचा गुप्त नवस आणि दोन छोट्या पालींचा आनंदही त्यांना माहीत होता, कारण देव प्रत्येक मनात राहतो. दिलेलं वचन पाळणं महत्त्वाचं असतं, अगदी शांतपणे दिलेलंसुद्धा.",
+    "gu": "બાબાને સુંદર કપડાં કરતાં સાદાં, નમ્ર હૃદય વધુ ગમતાં. ચોળકરની ગુપ્ત બાધા અને બે નાની ગરોળીઓનો આનંદ પણ તેઓ જાણતા હતા, કારણ કે ભગવાન દરેક હૃદયમાં વસે છે. આપેલું વચન પાળવું મહત્ત્વનું છે, ભલે તે શાંતિથી આપ્યું હોય.",
+    "ne": "बाबालाई राम्रा लुगाभन्दा सादा, नम्र मन बढी मन पर्थ्यो। चोळकरको गोप्य भाकल र दुई साना माउसुलीको खुसी पनि उहाँलाई थाहा थियो, किनभने भगवान् हरेक मनमा बस्नुहुन्छ। दिएको वचन पूरा गर्नु महत्त्वपूर्ण हुन्छ, चुपचाप दिएको भए पनि।"
+   },
+   "wonder": {
+    "en": "What is a promise you made, and how did you keep it?",
+    "mr": "तू कोणतं वचन दिलं होतंस, आणि ते कसं पाळलंस?",
+    "gu": "તેં કયું વચન આપ્યું હતું, અને તે કેવી રીતે પાળ્યું?",
+    "ne": "तिमीले कुन वचन दिएका थियौ, र त्यो कसरी पूरा गर्‍यौ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 16: The Man in a Hurry for God",
+    "mr": "अध्याय १६: देवासाठी घाई करणारा माणूस",
+    "gu": "અધ્યાય ૧૬: ભગવાન માટે ઉતાવળ કરનારો માણસ",
+    "ne": "अध्याय १६: भगवान्‌का लागि हतार गर्ने मानिस"
+   },
+   "pages": [
+    {
+     "img": "c16-p1.jpg",
+     "alt": "In the courtyard of a grand mansion, a wealthy, plump gentleman in a maroon gold-bordered turban and a silk coat stands proudly as servants carry trays, yet he looks restless and unhappy.",
+     "text": {
+      "en": "There was once a very rich man with land, big houses and many servants. Still he did not feel happy. He heard that Baba could teach people to know God, which wise people call Brahma-jnana. He thought: I will go and get it quickly!",
+      "mr": "एकदा एक खूप श्रीमंत माणूस होता. त्याच्याकडे जमीन, मोठी घरं आणि अनेक नोकर होते. तरीही तो सुखी नव्हता. बाबा लोकांना देवाची ओळख करून देतात, ज्याला ज्ञानी लोक ब्रह्मज्ञान म्हणतात, असं त्याने ऐकलं. त्याला वाटलं: मी जाऊन ते पटकन मिळवतो!",
+      "gu": "એક વાર એક ખૂબ શ્રીમંત માણસ હતો. તેની પાસે જમીન, મોટાં ઘર અને ઘણા નોકર હતા. છતાં તે સુખી નહોતો. બાબા લોકોને ભગવાનની ઓળખ કરાવે છે, જેને જ્ઞાનીઓ બ્રહ્મજ્ઞાન કહે છે, એવું તેણે સાંભળ્યું. તેણે વિચાર્યું: હું જઈને તે ઝટપટ મેળવી લઉં!",
+      "ne": "एक पटक एउटा निकै धनी मानिस थियो। उससँग जग्गा, ठूला घर र धेरै नोकर थिए। तैपनि ऊ सुखी थिएन। बाबाले मानिसहरूलाई भगवान्‌को चिनारी गराउनुहुन्छ, जसलाई ज्ञानीहरू ब्रह्मज्ञान भन्छन्, भनेर उसले सुन्यो। उसले सोच्यो: म गएर त्यो छिटै लिन्छु!"
+     }
+    },
+    {
+     "img": "c16-p2.jpg",
+     "alt": "Outside his mansion gate, the wealthy gentleman waves away a poor beggar holding out a bowl, while his old friend in a simple white turban shakes his head and raises a warning finger.",
+     "text": {
+      "en": "His old friend warned him: Knowing God is not like buying something at the market. It is very hard for a greedy person, and you will not even give a coin to a beggar! But the rich man did not listen and hired a cart to Shirdi.",
+      "mr": "त्याच्या जुन्या मित्राने त्याला सावध केलं: देवाला जाणणं म्हणजे बाजारात काही विकत घेण्यासारखं नाही. लोभी माणसासाठी ते फार कठीण आहे, आणि तू तर भिकाऱ्याला एक नाणंही देत नाहीस! पण श्रीमंत माणसाने ऐकलं नाही आणि शिर्डीसाठी गाडी केली.",
+      "gu": "તેના જૂના મિત્રે તેને ચેતવ્યો: ભગવાનને જાણવા એ બજારમાંથી કંઈક ખરીદવા જેવું નથી. લોભી માણસ માટે તે ખૂબ અઘરું છે, અને તું તો ભિખારીને એક સિક્કો પણ નથી આપતો! પણ શ્રીમંત માણસે સાંભળ્યું નહીં અને શિરડી માટે ગાડી ભાડે કરી.",
+      "ne": "उसको पुरानो साथीले सावधान गरायो: भगवान्‌लाई जान्नु बजारमा केही किनेजस्तो होइन। लोभी मानिसका लागि यो निकै कठिन छ, र तिमी त मागेर खानेलाई एउटा सिक्का पनि दिँदैनौ! तर धनी मानिसले सुनेन र शिरडी जान गाडी भाडामा लियो।"
+     }
+    },
+    {
+     "img": "c16-p3.jpg",
+     "alt": "In the mosque, the dusty, travel-worn wealthy gentleman bows at Sai Baba's feet and then looks up impatiently with hands spread, while a horse cart waits outside and Baba looks at him calmly.",
+     "text": {
+      "en": "At the Dwarkamai he bowed at Baba's feet and said: Baba, I have come a long way. Please show me God quickly, I am in a hurry! Baba smiled. He said that very few people ask him for this treasure. Most only ask for money and success.",
+      "mr": "द्वारकामाईत त्याने बाबांच्या पायाशी डोकं ठेवलं आणि म्हणाला: बाबा, मी खूप लांबून आलो आहे. मला लवकर देव दाखवा, मला घाई आहे! बाबा हसले. ते म्हणाले की हा खजिना फार थोडे लोक मागतात. बहुतेक लोक फक्त पैसा आणि यश मागतात.",
+      "gu": "દ્વારકામાઈમાં તેણે બાબાના ચરણોમાં માથું નમાવ્યું અને કહ્યું: બાબા, હું ખૂબ દૂરથી આવ્યો છું. મને જલદી ભગવાન બતાવો, મારે ઉતાવળ છે! બાબા હસ્યા. તેમણે કહ્યું કે આ ખજાનો બહુ ઓછા લોકો માગે છે. મોટા ભાગના લોકો ફક્ત પૈસા અને સફળતા માગે છે.",
+      "ne": "द्वारकामाईमा उसले बाबाको चरणमा शिर झुकायो र भन्यो: बाबा, म धेरै टाढाबाट आएँ। मलाई छिटो भगवान् देखाइदिनुहोस्, मलाई हतार छ! बाबा मुस्कुराउनुभयो। उहाँले भन्नुभयो, यो खजाना थोरै मानिसले मात्र माग्छन्। धेरैजसो त पैसा र सफलता मात्र माग्छन्।"
+     }
+    },
+    {
+     "img": "c16-p4.jpg",
+     "alt": "A village boy in shorts and a cap stands with empty, shrugging hands in front of a house whose wooden door is shut with a big iron padlock, while a small shop behind him is closed too.",
+     "text": {
+      "en": "Baba kept the man talking about other things. Then he called a boy and said: Go to Nandu's house and borrow five rupees for me. The boy ran off, but Nandu's house was locked. Baba sent him to the grocer, but the grocer was away too.",
+      "mr": "बाबांनी त्या माणसाशी इतर गोष्टींवर गप्पा चालू ठेवल्या. मग त्यांनी एका मुलाला बोलावलं आणि म्हणाले: नंदूच्या घरी जा आणि माझ्यासाठी पाच रुपये उसने आण. मुलगा धावत गेला, पण नंदूच्या घराला कुलूप होतं. बाबांनी त्याला वाण्याकडे पाठवलं, पण तोही बाहेर गेला होता.",
+      "gu": "બાબાએ તે માણસ સાથે બીજી વાતો ચાલુ રાખી. પછી તેમણે એક છોકરાને બોલાવ્યો અને કહ્યું: નંદુના ઘરે જા અને મારા માટે પાંચ રૂપિયા ઉછીના લઈ આવ. છોકરો દોડતો ગયો, પણ નંદુના ઘરે તાળું હતું. બાબાએ તેને કરિયાણાવાળા પાસે મોકલ્યો, પણ તે પણ બહાર ગયો હતો.",
+      "ne": "बाबाले त्यो मानिससँग अरू कुरा गरिरहनुभयो। त्यसपछि उहाँले एउटा केटालाई बोलाएर भन्नुभयो: नन्दुको घर गएर मेरा लागि पाँच रुपियाँ सापट ल्याऊ। केटो दौडेर गयो, तर नन्दुको घरमा ताल्चा लागेको थियो। बाबाले उसलाई किराना पसलेकहाँ पठाउनुभयो, तर ऊ पनि बाहिर गएको थियो।"
+     }
+    },
+    {
+     "img": "c16-p5.jpg",
+     "alt": "In the mosque, the village boy returns empty-handed to Sai Baba again, while the wealthy gentleman beside Baba fidgets impatiently with one hand pressed over a bulging coat pocket, looking away.",
+     "text": {
+      "en": "Again and again the boy came back with nothing. All the while, the rich man had a thick bundle of money in his pocket. He could easily have lent five rupees, but he just sat there, fidgeting and waiting for Baba to show him God.",
+      "mr": "पुन्हा पुन्हा मुलगा रिकाम्या हाताने परत आला. एवढा वेळ त्या श्रीमंत माणसाच्या खिशात पैशांचं जाड बंडल होतं. तो सहज पाच रुपये उसने देऊ शकला असता, पण तो फक्त चुळबुळत बसून बाबा कधी देव दाखवतात याची वाट पाहत राहिला.",
+      "gu": "વારંવાર છોકરો ખાલી હાથે પાછો આવ્યો. આ આખો સમય તે શ્રીમંત માણસના ખિસ્સામાં પૈસાનું જાડું બંડલ હતું. તે સહેલાઈથી પાંચ રૂપિયા ઉછીના આપી શક્યો હોત, પણ તે ફક્ત અધીરો થઈને બેસી રહ્યો અને બાબા ક્યારે ભગવાન બતાવે તેની રાહ જોતો રહ્યો.",
+      "ne": "पटक पटक केटो खाली हात फर्कियो। यो सबै बेला त्यो धनी मानिसको खल्तीमा पैसाको बाक्लो मुठा थियो। ऊ सजिलै पाँच रुपियाँ सापट दिन सक्थ्यो, तर ऊ छटपटाउँदै बसिरह्यो र बाबाले कहिले भगवान् देखाउनुहुन्छ भनेर पर्खिरह्यो।"
+     }
+    },
+    {
+     "img": "c16-p6.jpg",
+     "alt": "In the mosque, Sai Baba speaks seriously but kindly to the impatient wealthy gentleman, one hand on his heart, while behind him a glowing dream image shows a person carefully walking a thin ridge toward a bright light.",
+     "text": {
+      "en": "At last the man said: Baba, please show me God now! Baba said gently: To know God, you must give up your pride, your greed and the wishes of your senses. It is like walking along a path as thin as the edge of a knife. It needs a pure, giving heart.",
+      "mr": "शेवटी तो माणूस म्हणाला: बाबा, आता तरी मला देव दाखवा! बाबा प्रेमाने म्हणाले: देवाला जाणण्यासाठी तुला अहंकार, लोभ आणि इंद्रियांच्या इच्छा सोडाव्या लागतील. हे सुरीच्या धारेइतक्या अरुंद वाटेवरून चालण्यासारखं आहे. त्यासाठी शुद्ध, देणारं मन लागतं.",
+      "gu": "છેવટે તે માણસે કહ્યું: બાબા, હવે તો મને ભગવાન બતાવો! બાબાએ પ્રેમથી કહ્યું: ભગવાનને જાણવા તારે અભિમાન, લોભ અને ઇન્દ્રિયોની ઇચ્છાઓ છોડવી પડશે. આ છરીની ધાર જેટલા સાંકડા રસ્તે ચાલવા જેવું છે. તેના માટે શુદ્ધ, આપનારું હૃદય જોઈએ.",
+      "ne": "अन्त्यमा त्यो मानिसले भन्यो: बाबा, अब त मलाई भगवान् देखाइदिनुहोस्! बाबाले मायालु भएर भन्नुभयो: भगवान्‌लाई जान्न तिमीले घमण्ड, लोभ र इन्द्रियका इच्छा छोड्नुपर्छ। यो चक्कुको धारजत्तिकै साँघुरो बाटोमा हिँडेजस्तै हो। यसका लागि शुद्ध, दिने मन चाहिन्छ।"
+     }
+    },
+    {
+     "img": "c16-p7.jpg",
+     "alt": "A softly glowing picture of an old wooden chariot pulled by lively horses along a mountain road, with a calm charioteer holding the reins firmly and a peaceful traveller inside, under a golden sunrise.",
+     "text": {
+      "en": "Baba explained with a picture: Your body is like a chariot, and your senses are like horses. Your mind is the reins, and your wisdom is the driver. If the driver holds the reins firmly, the horses go the right way and the traveller reaches home safely.",
+      "mr": "बाबांनी एका चित्राने समजावलं: तुझं शरीर रथासारखं आहे, आणि तुझी इंद्रियं घोड्यांसारखी. मन म्हणजे लगाम, आणि बुद्धी म्हणजे सारथी. सारथ्याने लगाम घट्ट धरला, तर घोडे योग्य वाटेने जातात आणि प्रवासी सुखरूप घरी पोहोचतो.",
+      "gu": "બાબાએ એક ચિત્રથી સમજાવ્યું: તારું શરીર રથ જેવું છે, અને તારી ઇન્દ્રિયો ઘોડા જેવી. મન લગામ છે, અને બુદ્ધિ સારથિ. સારથિ લગામ મજબૂત પકડે, તો ઘોડા સાચા રસ્તે ચાલે અને મુસાફર સલામત ઘરે પહોંચે.",
+      "ne": "बाबाले एउटा चित्रबाट बुझाउनुभयो: तिम्रो शरीर रथजस्तै हो, र इन्द्रियहरू घोडाजस्तै। मन लगाम हो, र बुद्धि सारथी। सारथीले लगाम कसेर समात्यो भने घोडा सही बाटो जान्छन् र यात्री सुरक्षित घर पुग्छ।"
+     }
+    },
+    {
+     "img": "c16-p8.jpg",
+     "alt": "In the mosque, Sai Baba points straight at the gentleman's coat pocket with a knowing smile while the red-faced gentleman pulls out a thick wad of banknotes and counts them as devotees lean in, surprised.",
+     "text": {
+      "en": "Then Baba pointed to the man's pocket and said: You have two hundred and fifty rupees in there. The man went red. He pulled out the notes and counted them, and it was exactly two hundred and fifty rupees! Baba had known all along.",
+      "mr": "मग बाबांनी त्या माणसाच्या खिशाकडे बोट दाखवलं आणि म्हणाले: तुझ्या खिशात अडीचशे रुपये आहेत. तो माणूस लाल झाला. त्याने नोटा काढून मोजल्या, आणि ते बरोबर अडीचशे रुपये होते! बाबांना हे आधीपासूनच माहीत होतं.",
+      "gu": "પછી બાબાએ તે માણસના ખિસ્સા તરફ આંગળી ચીંધી અને કહ્યું: તારા ખિસ્સામાં અઢીસો રૂપિયા છે. તે માણસ શરમથી લાલ થઈ ગયો. તેણે નોટો કાઢીને ગણી, અને તે બરાબર અઢીસો રૂપિયા હતા! બાબાને આ પહેલેથી ખબર હતી.",
+      "ne": "त्यसपछि बाबाले त्यो मानिसको खल्तीतिर औँला देखाउँदै भन्नुभयो: तिम्रो खल्तीमा दुई सय पचास रुपियाँ छ। त्यो मानिस लाजले रातो भयो। उसले नोट निकालेर गन्यो, र ठ्याक्कै दुई सय पचास रुपियाँ थियो! बाबालाई पहिल्यैदेखि थाहा थियो।"
+     }
+    },
+    {
+     "img": "c16-p9.jpg",
+     "alt": "In the mosque, the humbled wealthy gentleman bows low at Sai Baba's feet with his money put away, as Baba blesses him with a raised hand and the devotees around them look peaceful and content.",
+     "text": {
+      "en": "The man fell at Baba's feet, ashamed. Baba said kindly: Put your money away, and let go of your greed. Greed blocks the way to God. My treasure house is full, but I can only give to those who are ready. Everyone there learned from this, and they all went home content.",
+      "mr": "तो माणूस लाजून बाबांच्या पाया पडला. बाबा प्रेमाने म्हणाले: तुझे पैसे ठेवून दे, आणि आपला लोभ सोडून दे. लोभ देवाकडे जाणारी वाट अडवतो. माझं भांडार भरलेलं आहे, पण जे तयार असतात त्यांनाच मी देऊ शकतो. तिथे असलेले सगळे यातून शिकले, आणि सगळे समाधानाने घरी गेले.",
+      "gu": "તે માણસ શરમાઈને બાબાના ચરણોમાં પડ્યો. બાબાએ પ્રેમથી કહ્યું: તારા પૈસા મૂકી દે, અને તારો લોભ છોડી દે. લોભ ભગવાન તરફનો રસ્તો રોકે છે. મારો ભંડાર ભરેલો છે, પણ જે તૈયાર હોય તેમને જ હું આપી શકું. ત્યાં હાજર સૌ આમાંથી શીખ્યા, અને બધા સંતોષથી ઘરે ગયા.",
+      "ne": "त्यो मानिस लाजले बाबाको चरणमा पर्‍यो। बाबाले मायालु भएर भन्नुभयो: तिम्रो पैसा राखिदेऊ, र आफ्नो लोभ छोडिदेऊ। लोभले भगवान्‌तिरको बाटो छेक्छ। मेरो भण्डार भरिएको छ, तर जो तयार छन्, उनीहरूलाई मात्र म दिन सक्छु। त्यहाँ भएका सबैले यसबाट सिके, र सबै सन्तुष्ट भएर घर गए।"
+     }
+    },
+    {
+     "img": "c16-p10.jpg",
+     "alt": "Today: in a cosy living room, a boy with curly hair and glasses practises guitar with a patient, determined smile while his music teacher sits beside him nodding encouragingly, and a chart of coloured ticks hangs on the wall.",
+     "text": {
+      "en": "Today, Yash wanted to play guitar like a star by tomorrow. His teacher smiled: Good things take time, one small practice a day. Yash remembered the man in a hurry for God. He practised a little every day and ticked his chart. Slowly, his songs began to sound beautiful.",
+      "mr": "आज यशला उद्यापर्यंत एखाद्या स्टारसारखं गिटार वाजवायचं होतं. त्याच्या शिक्षिका हसल्या: चांगल्या गोष्टींना वेळ लागतो, रोज थोडा सराव. देवासाठी घाई करणारा माणूस यशला आठवला. त्याने रोज थोडा सराव केला आणि आपल्या तक्त्यावर खूण केली. हळूहळू त्याची गाणी सुंदर वाजू लागली.",
+      "gu": "આજે યશને કાલ સુધીમાં કોઈ સ્ટારની જેમ ગિટાર વગાડવું હતું. તેનાં શિક્ષિકા હસ્યાં: સારી વસ્તુઓમાં સમય લાગે છે, રોજ થોડો અભ્યાસ. ભગવાન માટે ઉતાવળ કરનારો માણસ યશને યાદ આવ્યો. તેણે રોજ થોડો અભ્યાસ કર્યો અને પોતાના ચાર્ટ પર નિશાની કરી. ધીમે ધીમે તેનાં ગીતો સુંદર વાગવા લાગ્યાં.",
+      "ne": "आज यशलाई भोलिसम्ममै कुनै स्टारजस्तो गितार बजाउन मन थियो। उसकी शिक्षिका मुस्कुराइन्: राम्रा कुरामा समय लाग्छ, हरेक दिन अलिकति अभ्यास। भगवान्‌का लागि हतार गर्ने मानिस यशलाई याद आयो। उसले हरेक दिन अलिकति अभ्यास गर्‍यो र आफ्नो तालिकामा चिनो लगायो। बिस्तारै उसका गीत सुन्दर बज्न थाले।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Knowing God cannot be rushed or bought. It needs a humble, giving heart, free from pride and greed. Our wisdom must guide our senses, like a good driver guiding horses. Good things grow slowly with patience.",
+    "mr": "देवाला जाणणं घाईने किंवा पैशाने मिळत नाही. त्यासाठी अहंकार आणि लोभ नसलेलं नम्र, देणारं मन लागतं. चांगला सारथी घोड्यांना जसं चालवतो, तशी आपली बुद्धी आपल्या इंद्रियांना मार्ग दाखवायला हवी. चांगल्या गोष्टी धीराने हळूहळू वाढतात.",
+    "gu": "ભગવાનને જાણવા ઉતાવળથી કે પૈસાથી મળતું નથી. તેના માટે અભિમાન અને લોભ વગરનું નમ્ર, આપનારું હૃદય જોઈએ. સારો સારથિ ઘોડાને ચલાવે તેમ આપણી બુદ્ધિએ આપણી ઇન્દ્રિયોને માર્ગ બતાવવો જોઈએ. સારી વસ્તુઓ ધીરજથી ધીમે ધીમે વધે છે.",
+    "ne": "भगवान्‌लाई जान्नु हतार वा पैसाले पाइँदैन। यसका लागि घमण्ड र लोभरहित नम्र, दिने मन चाहिन्छ। असल सारथीले घोडा चलाएझैँ हाम्रो बुद्धिले हाम्रा इन्द्रियलाई बाटो देखाउनुपर्छ। राम्रा कुरा धैर्यले बिस्तारै बढ्छन्।"
+   },
+   "wonder": {
+    "en": "What is something good you are learning slowly, one small step at a time?",
+    "mr": "तू अशी कोणती चांगली गोष्ट हळूहळू, एकेक छोटं पाऊल टाकत शिकत आहेस?",
+    "gu": "તું એવી કઈ સારી વસ્તુ ધીમે ધીમે, એક એક નાનું પગલું ભરીને શીખી રહ્યો છે?",
+    "ne": "तिमी कुन राम्रो कुरा बिस्तारै, एक एक सानो पाइला चालेर सिक्दै छौ?"
+   }
   }
  ],
  "complete": false

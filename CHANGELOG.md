@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.115.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 15 and 16 (simple hearts, sweet tea and two sisters; the man in a hurry for God)
 - **0.114.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 13 and 14 (Baba heals the sick; Ruttonji's wish and the gift of giving)
 - **0.113.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 11 and 12 (the patient pilgrim and the storm; Baba knows what is best)
 - **0.112.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 9 and 10 (Baba is in every creature; the plank bed and the humble saint)
