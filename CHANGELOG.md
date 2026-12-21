@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.128.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 33 and 34 (came to test, stayed to love; stories that were theirs)
 - **0.127.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 31 and 32 (the gift of udi; trust and care)
 - **0.126.0** (21 Dec 2026): Places tab: new "Famous places around the world" list of 33 well-known temples, churches, mosques, gurdwaras, Jain temples, Buddhist sites, synagogues, fire temples and Baha'i houses of worship, each with a short description in all four languages and a link to see it on Google Maps. The faith filter in Settings also works on this list.
 - **0.125.0** (21 Dec 2026): Shri Sai Satcharitra: chapters 29 and 30 (peace near Baba; the kind trader's bread)

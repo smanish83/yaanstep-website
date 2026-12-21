@@ -3813,6 +3813,250 @@
     "gu": "તને સારું ન લાગતું હોય, ત્યારે હિંમત અને ધીરજ રાખવામાં તને શું મદદ કરે છે?",
     "ne": "तिमीलाई सन्चो नहुँदा, साहस र धैर्य राख्न तिमीलाई केले मदत गर्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 33: Came to Test, Stayed to Love",
+    "mr": "अध्याय ३३: परीक्षा घ्यायला आले, प्रेमात पडले",
+    "gu": "અધ્યાય ૩૩: કસોટી કરવા આવ્યા, પ્રેમમાં પડ્યા",
+    "ne": "अध्याय ३३: जाँच्न आए, माया गर्न थाले"
+   },
+   "pages": [
+    {
+     "img": "c33-p1.jpg",
+     "alt": "Two men walk along a dusty road toward Shirdi: one in an orange turban smiling, the other in a blue turban with his arms folded and a doubtful face.",
+     "text": {
+      "en": "Kaka Mahajani was going to Shirdi, and his friend came along. The friend prayed to God without any picture or statue, and he said: I will come, but I will not bow, and I will not give any money. Kaka smiled and said: That is fine. Just come.",
+      "mr": "काका महाजनी शिर्डीला जात होते, आणि त्यांचा एक मित्रही सोबत आला. तो मित्र कोणत्याही चित्राशिवाय किंवा मूर्तीशिवाय देवाची प्रार्थना करत असे, आणि तो म्हणाला: मी येईन, पण नमस्कार करणार नाही, आणि पैसेही देणार नाही. काका हसून म्हणाले: चालेल. फक्त चल.",
+      "gu": "કાકા મહાજની શિરડી જતા હતા, અને તેમના એક મિત્ર પણ સાથે આવ્યા. તે મિત્ર કોઈ ચિત્ર કે મૂર્તિ વગર ભગવાનની પ્રાર્થના કરતા, અને તેમણે કહ્યું: હું આવીશ, પણ નમસ્કાર નહીં કરું, અને પૈસા પણ નહીં આપું. કાકાએ હસીને કહ્યું: ચાલશે. બસ ચાલ.",
+      "ne": "काका महाजनी शिरडी जाँदै थिए, र उनका एक साथी पनि सँगै आए। ती साथी कुनै चित्र वा मूर्तिबिना भगवान्‌को प्रार्थना गर्थे, र उनले भने: म आउँछु, तर ढोग्दिनँ, र पैसा पनि दिन्नँ। काका मुस्कुराए: ठीक छ। आऊ मात्र।"
+     }
+    },
+    {
+     "img": "c33-p2.jpg",
+     "alt": "In the mosque, the young man in the blue turban bows deeply at Sai Baba's feet with tears of surprise, while Baba smiles warmly and the man in the orange turban watches happily.",
+     "text": {
+      "en": "When they reached the mosque, Baba greeted the friend in a voice that sounded just like his father's, who had passed away. The friend's heart melted. Before he knew it, he had bowed at Baba's feet!",
+      "mr": "ते मशिदीत पोहोचले, तेव्हा बाबांनी त्या मित्राचं स्वागत अशा आवाजात केलं, जो अगदी त्याच्या दिवंगत वडिलांच्या आवाजासारखा होता. मित्राचं मन विरघळलं. त्याला कळायच्या आतच त्याने बाबांच्या पायांवर डोकं ठेवलं!",
+      "gu": "તેઓ મસ્જિદે પહોંચ્યા, ત્યારે બાબાએ તે મિત્રનું સ્વાગત એવા અવાજમાં કર્યું, જે બરાબર તેમના સ્વર્ગસ્થ પિતાના અવાજ જેવો હતો. મિત્રનું હૃદય પીગળી ગયું. તેમને ખબર પડે તે પહેલાં જ તેમણે બાબાના ચરણે માથું નમાવ્યું!",
+      "ne": "उनीहरू मस्जिद पुग्दा बाबाले ती साथीलाई ठ्याक्कै उनका स्वर्गीय बुबाको जस्तो आवाजमा स्वागत गर्नुभयो। साथीको मन पग्लियो। थाहा नपाउँदै उनले बाबाको चरणमा शिर झुकाए!"
+     }
+    },
+    {
+     "img": "c33-p3.jpg",
+     "alt": "In the mosque, the young man in the blue turban happily offers coins to Sai Baba, who accepts with a gentle smile, while the man in the orange turban looks on.",
+     "text": {
+      "en": "Baba asked Kaka for a small offering two times, but he never asked the friend. At last the friend asked: Why not me? Baba smiled: You did not want to give, so I did not ask. But if you wish to now, you may. The friend gladly gave. Baba said: Let the wall between us fall down.",
+      "mr": "बाबांनी काकांकडे दोनदा थोडी दक्षिणा मागितली, पण मित्राकडे कधीच मागितली नाही. शेवटी मित्राने विचारलं: माझ्याकडे का नाही? बाबा हसले: तुला द्यायचं नव्हतं, म्हणून मी मागितलं नाही. पण आता इच्छा असेल तर दे. मित्राने आनंदाने दिली. बाबा म्हणाले: आपल्यामधली भिंत पडू दे.",
+      "gu": "બાબાએ કાકા પાસે બે વાર થોડી દક્ષિણા માગી, પણ મિત્ર પાસે ક્યારેય ન માગી. છેવટે મિત્રે પૂછ્યું: મારી પાસે કેમ નહીં? બાબા હસ્યા: તારે આપવું નહોતું, એટલે મેં માગ્યું નહીં. પણ હવે ઇચ્છા હોય તો આપ. મિત્રે આનંદથી આપી. બાબાએ કહ્યું: આપણી વચ્ચેની દીવાલ પડી જવા દે.",
+      "ne": "बाबाले काकासँग दुई पटक थोरै दक्षिणा माग्नुभयो, तर साथीसँग कहिल्यै मागिनन्। अन्त्यमा साथीले सोधे: मसँग किन होइन? बाबा मुस्कुराउनुभयो: तिमीलाई दिन मन थिएन, त्यसैले मागिनँ। तर अब मन छ भने देऊ। साथीले खुसीसाथ दिए। बाबाले भन्नुभयो: हामीबीचको पर्खाल ढल्न देऊ।"
+     }
+    },
+    {
+     "img": "c33-p4.jpg",
+     "alt": "At an open window, the young man in the blue turban opens his cupped hands as a little sparrow flies out happily into the sky.",
+     "text": {
+      "en": "Baba told him to go home soon. When the friend reached his house in Bombay, he found a frightened little sparrow trapped inside. He gently caught it and set it free at the window. He felt Baba had sent him home just in time to help it.",
+      "mr": "बाबांनी त्याला लवकर घरी जायला सांगितलं. मित्र मुंबईच्या घरी पोहोचला, तेव्हा त्याला घरात अडकलेली एक घाबरलेली छोटी चिमणी दिसली. त्याने तिला अलगद पकडलं आणि खिडकीतून मोकळं सोडलं. तिला मदत करायला बाबांनी आपल्याला अगदी वेळेवर घरी पाठवलं, असं त्याला वाटलं.",
+      "gu": "બાબાએ તેમને જલદી ઘરે જવા કહ્યું. મિત્ર મુંબઈના ઘરે પહોંચ્યા, ત્યારે તેમણે ઘરમાં ફસાયેલી એક ગભરાયેલી નાની ચકલી જોઈ. તેમણે તેને હળવેથી પકડી અને બારીમાંથી છોડી મૂકી. તેને મદદ કરવા બાબાએ પોતાને બરાબર સમયસર ઘરે મોકલ્યા, એવું તેમને લાગ્યું.",
+      "ne": "बाबाले उनलाई चाँडै घर जान भन्नुभयो। साथी मुम्बईको घर पुग्दा घरभित्र फसेको एउटा डराएको सानो भँगेरा देखे। उनले त्यसलाई बिस्तारै समाते र झ्यालबाट उडाइदिए। त्यसलाई मदत गर्न बाबाले आफूलाई ठीक समयमा घर पठाउनुभयो जस्तो उनलाई लाग्यो।"
+     }
+    },
+    {
+     "img": "c33-p5.jpg",
+     "alt": "In the mosque, a plump lawyer in a dark brown turban and black coat frowns at raisins and slips the seeds into his pocket, beside the man in the orange turban holding a bag of raisins.",
+     "text": {
+      "en": "Another time, Kaka's boss, a Bombay lawyer named Thakkar, came to Shirdi during the Holi holidays, just to test Baba. Kaka brought a bag of raisins as an offering. Thakkar did not like raisins with seeds, so he quietly hid the seeds in his pocket.",
+      "mr": "आणखी एकदा काकांचे मालक, ठक्कर नावाचे मुंबईचे वकील, होळीच्या सुट्टीत फक्त बाबांची परीक्षा घ्यायला शिर्डीला आले. काकांनी नैवेद्यासाठी मनुक्यांची पिशवी आणली. ठक्करांना बिया असलेले मनुके आवडत नसत, म्हणून त्यांनी गुपचूप बिया खिशात लपवल्या.",
+      "gu": "બીજી એક વાર કાકાના માલિક, ઠક્કર નામના મુંબઈના વકીલ, હોળીની રજાઓમાં ફક્ત બાબાની કસોટી કરવા શિરડી આવ્યા. કાકા પ્રસાદ માટે કિસમિસની થેલી લાવ્યા. ઠક્કરને બીવાળી કિસમિસ ગમતી નહીં, એટલે તેમણે ચૂપચાપ બી ખિસ્સામાં સંતાડ્યાં.",
+      "ne": "अर्को पटक काकाका मालिक, ठक्कर नामका मुम्बईका वकिल, होलीको बिदामा बाबालाई जाँच्न मात्र शिरडी आए। काकाले चढाउन किसमिसको थैली ल्याएका थिए। ठक्करलाई बिउ भएको किसमिस मन पर्दैनथ्यो, त्यसैले उनले चुपचाप बिउहरू खल्तीमा लुकाए।"
+     }
+    },
+    {
+     "img": "c33-p6.jpg",
+     "alt": "Sai Baba playfully gives raisins first to the man in the orange turban, while the lawyer in the brown turban stares in amazement at the raisins in his own palm.",
+     "text": {
+      "en": "Then Baba handed Thakkar some more raisins, and these had no seeds at all! Thakkar was amazed. In his mind he silently wished: Let Kaka get the raisins first. At that very moment, Baba began handing out the raisins, starting with Kaka!",
+      "mr": "मग बाबांनी ठक्करांना आणखी मनुके दिले, आणि त्यांना एकही बी नव्हती! ठक्कर थक्क झाले. त्यांनी मनातल्या मनात इच्छा केली: काकांना आधी मनुके मिळू देत. त्याच क्षणी बाबांनी काकांपासून सुरुवात करून मनुके वाटायला घेतले!",
+      "gu": "પછી બાબાએ ઠક્કરને વધુ કિસમિસ આપી, અને તેમાં એક પણ બી નહોતું! ઠક્કર દંગ રહી ગયા. તેમણે મનમાં ને મનમાં ઇચ્છા કરી: કાકાને પહેલાં કિસમિસ મળે. તે જ ક્ષણે બાબાએ કાકાથી શરૂ કરીને કિસમિસ વહેંચવાનું શરૂ કર્યું!",
+      "ne": "त्यसपछि बाबाले ठक्करलाई अझ किसमिस दिनुभयो, र तिनमा एउटा पनि बिउ थिएन! ठक्कर छक्क परे। उनले मनमनै इच्छा गरे: काकालाई पहिले किसमिस मिलोस्। त्यही बेला बाबाले काकाबाटै सुरु गरेर किसमिस बाँड्न थाल्नुभयो!"
+     }
+    },
+    {
+     "img": "c33-p7.jpg",
+     "alt": "The lawyer in the brown turban sits with a hand on his chest, looking humbled, and offers coins to Sai Baba, who smiles kindly.",
+     "text": {
+      "en": "Baba then told a little story about a man whose mind was always restless, who carried heavy worries he did not need. Thakkar knew at once that Baba was talking about him. He had come to test Baba, but now his heart was full of respect, and he happily made an offering himself.",
+      "mr": "मग बाबांनी एका माणसाची छोटी गोष्ट सांगितली, ज्याचं मन नेहमी अस्थिर असे आणि जो विनाकारण चिंतांचं ओझं वाहत असे. बाबा आपल्याबद्दलच बोलत आहेत, हे ठक्करांनी लगेच ओळखलं. ते परीक्षा घ्यायला आले होते, पण आता त्यांचं मन आदराने भरलं होतं, आणि त्यांनी स्वतःहून आनंदाने दक्षिणा दिली.",
+      "gu": "પછી બાબાએ એક માણસની નાની વાર્તા કહી, જેનું મન હંમેશાં અસ્થિર રહેતું અને જે નકામી ચિંતાઓનો બોજ ઉપાડતો. બાબા પોતાના વિશે જ વાત કરે છે, તે ઠક્કર તરત સમજી ગયા. તેઓ કસોટી કરવા આવ્યા હતા, પણ હવે તેમનું મન આદરથી ભરાઈ ગયું હતું, અને તેમણે જાતે જ આનંદથી દક્ષિણા આપી.",
+      "ne": "त्यसपछि बाबाले एउटा मानिसको सानो कथा सुनाउनुभयो, जसको मन सधैँ चञ्चल हुन्थ्यो र जसले बेकारका चिन्ताको भारी बोक्थ्यो। बाबाले आफ्नैबारे भनिरहनुभएको छ भनेर ठक्करले तुरुन्तै बुझे। उनी जाँच्न आएका थिए, तर अब उनको मन आदरले भरिएको थियो, र उनले आफैँ खुसीसाथ दक्षिणा दिए।"
+     }
+    },
+    {
+     "img": "c33-p8.jpg",
+     "alt": "Early morning in a village lane, a humble farmer in a yellow turban sweeps the road with a long broom, a cart of grain and vegetables waiting behind him.",
+     "text": {
+      "en": "Balaji Patil Newaskar loved Baba in a simple way. Every day he swept the lanes where Baba walked. Every year he brought his whole harvest to Baba, and took home only what Baba gave back to him. His son kept doing the same after him.",
+      "mr": "बाळाजी पाटील नेवासकरांचं बाबांवर साधं प्रेम होतं. ते रोज बाबा चालायचे ते रस्ते झाडत. दरवर्षी ते आपलं सगळं पीक बाबांकडे आणत, आणि बाबा परत देत तेवढंच घरी नेत. त्यांच्यानंतर त्यांच्या मुलानेही तसंच केलं.",
+      "gu": "બાળાજી પાટીલ નેવાસકરનો બાબા પર સાદો પ્રેમ હતો. તેઓ રોજ બાબા ચાલતા તે રસ્તા વાળતા. દર વર્ષે તેઓ પોતાનો આખો પાક બાબા પાસે લાવતા, અને બાબા પાછું આપે તેટલું જ ઘરે લઈ જતા. તેમના પછી તેમના દીકરાએ પણ એમ જ કર્યું.",
+      "ne": "बालाजी पाटील नेवासकरको बाबाप्रति सरल माया थियो। उनी हरेक दिन बाबा हिँड्ने बाटो बढार्थे। हरेक वर्ष उनी आफ्नो सबै बाली बाबाकहाँ ल्याउँथे, र बाबाले फिर्ता दिनुभएजति मात्र घर लैजान्थे। उनीपछि उनको छोराले पनि त्यसै गर्यो।"
+     }
+    },
+    {
+     "img": "c33-p9.jpg",
+     "alt": "In a village courtyard, a young woman in a green sari lifts a cloth from a full pot of food with relief, while an older woman nods and many guests eat happily.",
+     "text": {
+      "en": "Years later, on the day the family remembered Balaji, three times as many guests came as expected. The young lady of the house was worried there would not be enough food. Her mother-in-law covered the pots with a cloth with a little udi in it. Everyone ate their fill, and there was still food left over!",
+      "mr": "अनेक वर्षांनी, कुटुंब बाळाजींच्या स्मरणाचा दिवस पाळत होतं, तेव्हा अपेक्षेपेक्षा तिप्पट पाहुणे आले. अन्न पुरणार नाही अशी घरच्या सुनेला काळजी वाटली. तिच्या सासूने थोडी उदी ठेवलेल्या कापडाने भांडी झाकली. सगळे पोटभर जेवले, आणि तरीही अन्न उरलं!",
+      "gu": "ઘણાં વર્ષો પછી, પરિવાર બાળાજીની સ્મૃતિનો દિવસ ઊજવતો હતો, ત્યારે ધાર્યા કરતાં ત્રણ ગણા મહેમાન આવ્યા. ખાવાનું પૂરું નહીં પડે, એવી ઘરની વહુને ચિંતા થઈ. તેમનાં સાસુએ થોડી ઉદી મૂકેલા કપડાથી વાસણો ઢાંક્યાં. બધાએ પેટ ભરીને ખાધું, અને તોય ખાવાનું વધ્યું!",
+      "ne": "धेरै वर्षपछि, परिवारले बालाजीलाई सम्झने दिन, सोचेभन्दा तेब्बर पाहुना आए। खाना नपुग्ला भनेर घरकी बुहारीलाई चिन्ता लाग्यो। उनकी सासूले अलिकति उदी राखेको कपडाले भाँडाहरू छोपिन्। सबैले अघाउन्जेल खाए, र तैपनि खाना बाँकी रह्यो!"
+     }
+    },
+    {
+     "img": "c33-p10.jpg",
+     "alt": "Today: on a sunny playground, a girl with a high ponytail in a yellow t-shirt laughs as she joins a shy new classmate with glasses in a game of hopscotch.",
+     "text": {
+      "en": "Today, a new girl joined Tisha's class. At first Tisha said to herself: I don't think I will like her. Then she remembered how Thakkar came to Shirdi only to test, and left full of love. So Tisha decided to give her a real chance. They played hopscotch at break, and by the end of the day they were laughing together.",
+      "mr": "आज तिशाच्या वर्गात एक नवी मुलगी आली. आधी तिशाने मनात म्हटलं: मला ती आवडेल असं वाटत नाही. मग तिला आठवलं की ठक्कर फक्त परीक्षा घ्यायला शिर्डीला आले होते, आणि प्रेमाने भरून परत गेले. म्हणून तिशाने तिला खरी संधी द्यायचं ठरवलं. सुट्टीत त्या लंगडी खेळल्या, आणि दिवस संपेपर्यंत दोघी एकत्र खळखळून हसत होत्या.",
+      "gu": "આજે તિશાના વર્ગમાં એક નવી છોકરી આવી. પહેલાં તિશાએ મનમાં કહ્યું: મને નથી લાગતું કે તે મને ગમશે. પછી તેને યાદ આવ્યું કે ઠક્કર ફક્ત કસોટી કરવા શિરડી આવ્યા હતા, અને પ્રેમથી ભરાઈને પાછા ગયા. એટલે તિશાએ તેને સાચી તક આપવાનું નક્કી કર્યું. રિસેસમાં તેઓ લંગડી રમ્યાં, અને દિવસના અંત સુધીમાં બંને સાથે ખડખડાટ હસતાં હતાં.",
+      "ne": "आज तिशाको कक्षामा एउटी नयाँ केटी आई। सुरुमा तिशाले मनमनै भनी: मलाई ऊ मन पर्ला जस्तो लाग्दैन। अनि उसलाई याद आयो, ठक्कर जाँच्न मात्र शिरडी आएका थिए, र मायाले भरिएर फर्किए। त्यसैले तिशाले उसलाई साँचो मौका दिने निर्णय गरी। विश्रामको बेला उनीहरूले चिप्ले खेल खेले, र दिनको अन्त्यसम्म दुवै सँगै खितखित हाँसिरहेका थिए।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Some people came to Shirdi to test Baba or to find fault, but Baba met them with kindness, not anger. When we open our hearts instead of judging too quickly, walls between people can fall down.",
+    "mr": "काही लोक बाबांची परीक्षा घ्यायला किंवा चुका शोधायला शिर्डीला आले, पण बाबांनी त्यांचं रागाने नव्हे, तर प्रेमाने स्वागत केलं. घाईने निष्कर्ष काढण्याऐवजी आपण मन मोकळं केलं, तर माणसांमधल्या भिंती पडू शकतात.",
+    "gu": "કેટલાક લોકો બાબાની કસોટી કરવા કે ભૂલો શોધવા શિરડી આવ્યા, પણ બાબાએ તેમનું ગુસ્સાથી નહીં, પ્રેમથી સ્વાગત કર્યું. ઉતાવળે નિર્ણય કરવાને બદલે આપણે મન ખુલ્લું રાખીએ, તો માણસો વચ્ચેની દીવાલો પડી શકે છે.",
+    "ne": "कोही मानिस बाबालाई जाँच्न वा दोष खोज्न शिरडी आए, तर बाबाले उनीहरूलाई रिसले होइन, मायाले स्वागत गर्नुभयो। हतारमा निर्णय गर्नुको सट्टा हामीले मन खोल्यौँ भने मानिसबीचका पर्खालहरू ढल्न सक्छन्।"
+   },
+   "wonder": {
+    "en": "Have you ever changed your mind about someone after getting to know them?",
+    "mr": "एखाद्या व्यक्तीला ओळखल्यावर तिच्याबद्दलचं तुझं मत कधी बदललं आहे का?",
+    "gu": "કોઈને ઓળખ્યા પછી તેમના વિશેનો તારો મત ક્યારેય બદલાયો છે?",
+    "ne": "कसैलाई चिनेपछि उसको बारेमा तिम्रो विचार कहिल्यै बदलिएको छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 34: Stories That Were Theirs",
+    "mr": "अध्याय ३४: त्यांच्याच गोष्टी",
+    "gu": "અધ્યાય ૩૪: તેમની જ વાર્તાઓ",
+    "ne": "अध्याय ३४: उनीहरूकै कथा"
+   },
+   "pages": [
+    {
+     "img": "c34-p1.jpg",
+     "alt": "In the mosque, two gentlemen in white suits and dark caps kneel before Sai Baba; Baba accepts coins from one and gently pushes back the other's hand, while Shama watches, puzzled.",
+     "text": {
+      "en": "One day two gentlemen came from Goa. Baba happily took fifteen rupees from the first one, but he gently refused the thirty-five rupees the second one offered. Shama was puzzled and asked: Baba, why take from one and not the other?",
+      "mr": "एके दिवशी गोव्याहून दोन गृहस्थ आले. बाबांनी पहिल्याकडून आनंदाने पंधरा रुपये घेतले, पण दुसऱ्याने दिलेले पस्तीस रुपये प्रेमाने नाकारले. शामा गोंधळले आणि विचारलं: बाबा, एकाकडून घेतलं आणि दुसऱ्याकडून का नाही?",
+      "gu": "એક દિવસ ગોવાથી બે સજ્જન આવ્યા. બાબાએ પહેલા પાસેથી આનંદથી પંદર રૂપિયા લીધા, પણ બીજાએ આપેલા પાંત્રીસ રૂપિયા પ્રેમથી નકાર્યા. શામા મૂંઝાયા અને પૂછ્યું: બાબા, એક પાસેથી લીધું અને બીજા પાસેથી કેમ નહીં?",
+      "ne": "एक दिन गोवाबाट दुई सज्जन आए। बाबाले पहिलोबाट खुसीसाथ पन्ध्र रुपियाँ लिनुभयो, तर दोस्रोले दिएको पैँतीस रुपियाँ मायाले फिर्ता गर्नुभयो। शामा अलमलमा परे र सोधे: बाबा, एकबाट लिनुभयो, अर्कोबाट किन लिनुभएन?"
+     }
+    },
+    {
+     "img": "c34-p2.jpg",
+     "alt": "A young man in a white shirt stands proudly holding his first pay as coins, while a thought cloud shows him earlier praying at a small shrine.",
+     "text": {
+      "en": "Baba answered with a story, told as if it had happened to him. A poor young man once prayed: God, if I get a job, I will give you my first month's pay. He got a job paying fifteen rupees, and over the years his pay grew to seven hundred. But he forgot his promise!",
+      "mr": "बाबांनी एका गोष्टीतून उत्तर दिलं, जणू ती त्यांच्याच बाबतीत घडली होती. एका गरीब तरुणाने एकदा प्रार्थना केली: देवा, नोकरी लागली तर पहिल्या महिन्याचा पगार तुला देईन. त्याला पंधरा रुपयांची नोकरी मिळाली, आणि वर्षानुवर्षं पगार वाढत सातशेपर्यंत गेला. पण तो आपलं वचन विसरला!",
+      "gu": "બાબાએ એક વાર્તાથી જવાબ આપ્યો, જાણે તે તેમની સાથે જ બની હોય. એક ગરીબ યુવાને એક વાર પ્રાર્થના કરી: ભગવાન, નોકરી મળે તો પહેલા મહિનાનો પગાર તને આપીશ. તેને પંદર રૂપિયાની નોકરી મળી, અને વર્ષો જતાં પગાર વધીને સાતસો થયો. પણ તે પોતાનું વચન ભૂલી ગયો!",
+      "ne": "बाबाले एउटा कथाबाट जवाफ दिनुभयो, मानौँ त्यो उहाँकै जीवनमा भएको थियो। एक गरिब युवकले एक पटक प्रार्थना गरे: भगवान्, जागिर पाएँ भने पहिलो महिनाको तलब तपाईंलाई चढाउँछु। उनले पन्ध्र रुपियाँको जागिर पाए, र वर्षौँमा तलब बढेर सात सय पुग्यो। तर उनले आफ्नो वाचा बिर्से!"
+     }
+    },
+    {
+     "img": "c34-p3.jpg",
+     "alt": "One of the gentlemen in a white suit puts his hands to his cheeks in astonishment, while Sai Baba smiles knowingly, holding a few coins.",
+     "text": {
+      "en": "The first gentleman gasped. That is my story! he said. He had promised his first month's pay to Lord Datta, and then forgotten all about it. By taking his fifteen rupees, Baba had helped him keep his promise at last.",
+      "mr": "पहिल्या गृहस्थांनी आश्चर्याने श्वास रोखला. ही तर माझी गोष्ट आहे! ते म्हणाले. त्यांनी आपला पहिल्या महिन्याचा पगार भगवान दत्तांना देण्याचं वचन दिलं होतं, आणि नंतर ते पूर्ण विसरून गेले होते. त्यांचे पंधरा रुपये घेऊन बाबांनी अखेर त्यांना वचन पाळायला मदत केली.",
+      "gu": "પહેલા સજ્જનનો શ્વાસ અટકી ગયો. આ તો મારી વાર્તા છે! તેમણે કહ્યું. તેમણે પોતાનો પહેલા મહિનાનો પગાર ભગવાન દત્તને આપવાનું વચન આપ્યું હતું, અને પછી તે સાવ ભૂલી ગયા હતા. તેમના પંદર રૂપિયા લઈને બાબાએ છેવટે તેમને વચન પાળવામાં મદદ કરી.",
+      "ne": "पहिलो सज्जन छक्क परे। यो त मेरो कथा हो! उनले भने। उनले आफ्नो पहिलो महिनाको तलब भगवान् दत्तलाई चढाउने वाचा गरेका थिए, र पछि पूरै बिर्सेका थिए। उनको पन्ध्र रुपियाँ लिएर बाबाले अन्ततः उनलाई वाचा पूरा गर्न मदत गर्नुभयो।"
+     }
+    },
+    {
+     "img": "c34-p4.jpg",
+     "alt": "In a seaside house, a gentleman in a white shirt stands beside an open cupboard and a gap in the wall, holding an empty wooden box, looking shocked and sad.",
+     "text": {
+      "en": "Then Baba told a second story. A man lived in a house by the sea. One night, while he slept, a thief quietly took out a stone from the wall and stole all his savings. In the morning he found the box empty, and he was so sad that he cried for two weeks.",
+      "mr": "मग बाबांनी दुसरी गोष्ट सांगितली. एक माणूस समुद्राकाठच्या घरात राहत होता. एका रात्री तो झोपला असताना एका चोराने गुपचूप भिंतीतला एक दगड काढला आणि त्याची सगळी बचत चोरली. सकाळी त्याला पेटी रिकामी दिसली, आणि तो इतका दुःखी झाला की दोन आठवडे रडत राहिला.",
+      "gu": "પછી બાબાએ બીજી વાર્તા કહી. એક માણસ દરિયાકિનારાના ઘરમાં રહેતો હતો. એક રાતે તે ઊંઘતો હતો ત્યારે એક ચોરે ચૂપચાપ દીવાલમાંથી એક પથ્થર કાઢ્યો અને તેની બધી બચત ચોરી લીધી. સવારે તેને પેટી ખાલી દેખાઈ, અને તે એટલો દુઃખી થયો કે બે અઠવાડિયાં રડતો રહ્યો.",
+      "ne": "अनि बाबाले दोस्रो कथा सुनाउनुभयो। एक जना मानिस समुद्रछेउको घरमा बस्थे। एक रात उनी सुतिरहँदा एउटा चोरले चुपचाप भित्ताबाट एउटा ढुङ्गा निकाल्यो र उनको सबै बचत चोर्यो। बिहान उनले बाकस खाली भेटे, र उनी यति दुःखी भए कि दुई हप्तासम्म रोइरहे।"
+     }
+    },
+    {
+     "img": "c34-p5.jpg",
+     "alt": "On a palm-lined road, a kind fakir in green points into the distance as the sad gentleman listens with folded hands and growing hope.",
+     "text": {
+      "en": "Then a kind fakir passing by said: Go to Sai Baba of Shirdi and trust him. The man made a promise: I will not eat rice until I see Baba. Hope came back into his heart.",
+      "mr": "मग वाटेने जाणारे एक दयाळू फकीर म्हणाले: शिर्डीच्या साईबाबांकडे जा आणि त्यांच्यावर विश्वास ठेव. त्या माणसाने वचन दिलं: बाबांचं दर्शन होईपर्यंत मी भात खाणार नाही. त्याच्या मनात पुन्हा आशा जागी झाली.",
+      "gu": "પછી રસ્તે જતા એક દયાળુ ફકીરે કહ્યું: શિરડીના સાંઈબાબા પાસે જા અને તેમના પર વિશ્વાસ રાખ. તે માણસે વચન આપ્યું: બાબાનાં દર્શન ન થાય ત્યાં સુધી હું ભાત નહીં ખાઉં. તેના મનમાં ફરી આશા જાગી.",
+      "ne": "अनि बाटोमा हिँड्दै गरेका एक दयालु फकिरले भने: शिरडीका साईंबाबाकहाँ जाऊ र उहाँमा भरोसा राख। ती मानिसले वाचा गरे: बाबाको दर्शन नपाउन्जेल म भात खान्नँ। उनको मनमा फेरि आशा पलायो।"
+     }
+    },
+    {
+     "img": "c34-p6.jpg",
+     "alt": "In the seaside house, a cook in a white apron bows sorrowfully and returns a cloth bundle, while the gentleman places a forgiving hand on his shoulder.",
+     "text": {
+      "en": "Soon after, the cook who had worked in the house for many years came back with the bundle of money. He bowed his head and said: I am sorry. I took it. The man forgave him, and his heart felt light again.",
+      "mr": "लवकरच, घरात अनेक वर्षं काम करणारा स्वयंपाकी पैशांचं गाठोडं घेऊन परत आला. त्याने मान खाली घालून म्हटलं: मला माफ करा. मीच घेतले होते. त्या माणसाने त्याला माफ केलं, आणि त्याचं मन पुन्हा हलकं झालं.",
+      "gu": "થોડા સમયમાં, ઘરમાં ઘણાં વર્ષોથી કામ કરતો રસોઇયો પૈસાનું પોટલું લઈને પાછો આવ્યો. તેણે માથું નમાવીને કહ્યું: મને માફ કરો. મેં જ લીધા હતા. તે માણસે તેને માફ કર્યો, અને તેનું મન ફરી હળવું થઈ ગયું.",
+      "ne": "चाँडै, घरमा धेरै वर्षदेखि काम गर्ने भान्से पैसाको पोको लिएर फर्कियो। उसले शिर झुकाएर भन्यो: मलाई माफ गर्नुहोस्। मैले नै लिएको थिएँ। ती मानिसले उसलाई माफ गरे, र उनको मन फेरि हलुका भयो।"
+     }
+    },
+    {
+     "img": "c34-p7.jpg",
+     "alt": "At a busy old harbour, a porter in a red turban helps the gentleman in a white shirt and dark cap carry his bag onto a crowded steamship.",
+     "text": {
+      "en": "The man set off for Shirdi. The steamer was very crowded, but a kind porter helped him get on board, and then he took a train. When Baba finished his stories, Shama laughed: Baba, none of this ever happened to you! But the two gentlemen had tears in their eyes. They said: These are our stories!",
+      "mr": "तो माणूस शिर्डीला निघाला. आगबोटीत खूप गर्दी होती, पण एका दयाळू हमालाने त्याला आत चढायला मदत केली, आणि मग त्याने रेल्वे पकडली. बाबांच्या गोष्टी संपल्या, तेव्हा शामा हसले: बाबा, यातलं काहीच तुमच्या बाबतीत घडलं नाही! पण त्या दोन गृहस्थांच्या डोळ्यांत पाणी होतं. ते म्हणाले: या तर आमच्याच गोष्टी आहेत!",
+      "gu": "તે માણસ શિરડી જવા નીકળ્યો. આગબોટમાં ખૂબ ભીડ હતી, પણ એક દયાળુ મજૂરે તેને ચડવામાં મદદ કરી, અને પછી તેણે ટ્રેન પકડી. બાબાની વાર્તાઓ પૂરી થઈ, ત્યારે શામા હસ્યા: બાબા, આમાંનું કંઈ તમારી સાથે બન્યું જ નથી! પણ તે બે સજ્જનોની આંખોમાં આંસુ હતાં. તેમણે કહ્યું: આ તો અમારી જ વાર્તાઓ છે!",
+      "ne": "ती मानिस शिरडीतिर लागे। पानीजहाजमा निकै भीड थियो, तर एक दयालु भरियाले उनलाई चढ्न मदत गरे, र त्यसपछि उनी रेल चढे। बाबाका कथा सकिँदा शामा हाँसे: बाबा, यीमध्ये केही पनि तपाईंलाई भएको होइन! तर ती दुई सज्जनका आँखामा आँसु थिए। उनीहरूले भने: यी त हाम्रै कथा हुन्!"
+     }
+    },
+    {
+     "img": "c34-p8.jpg",
+     "alt": "In the mosque, a rich merchant in a silk coat holds out coins to a humble devotee in an orange turban, and Sai Baba gently raises his palm to say no.",
+     "text": {
+      "en": "Baba never begged for money, and he did not want his devotees to beg either. Once a rich merchant tried to give money to Mhalsapati, a poor but very dear devotee of Baba. Baba kindly said no. He wanted Mhalsapati to live simply and with dignity.",
+      "mr": "बाबांनी कधीच पैशांसाठी याचना केली नाही, आणि आपल्या भक्तांनीही करू नये असं त्यांना वाटे. एकदा एका श्रीमंत व्यापाऱ्याने बाबांचे गरीब पण अतिशय लाडके भक्त म्हाळसापती यांना पैसे द्यायचा प्रयत्न केला. बाबांनी प्रेमाने नकार दिला. म्हाळसापतींनी साधेपणाने आणि सन्मानाने जगावं, असं त्यांना वाटत होतं.",
+      "gu": "બાબાએ ક્યારેય પૈસા માટે માગણી કરી નહીં, અને પોતાના ભક્તો પણ ન કરે એવું તેઓ ઇચ્છતા. એક વાર એક શ્રીમંત વેપારીએ બાબાના ગરીબ પણ અત્યંત પ્રિય ભક્ત મ્હાળસાપતિને પૈસા આપવાનો પ્રયત્ન કર્યો. બાબાએ પ્રેમથી ના પાડી. મ્હાળસાપતિ સાદાઈથી અને સન્માનથી જીવે, એવું તેઓ ઇચ્છતા હતા.",
+      "ne": "बाबाले कहिल्यै पैसा मागेर हिँड्नुभएन, र आफ्ना भक्तले पनि मागेर हिँडून् भन्ने चाहनुहुन्नथ्यो। एक पटक एक धनी व्यापारीले बाबाका गरिब तर अत्यन्त प्यारा भक्त म्हाळसापतिलाई पैसा दिन खोजे। बाबाले मायाले नाइँ भन्नुभयो। म्हाळसापति सादगी र सम्मानका साथ बाँचून् भन्ने उहाँ चाहनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c34-p9.jpg",
+     "alt": "In the mosque, Sai Baba laughs heartily while Shama playfully holds up a dry coconut, and a hopeful woman in a purple sari sits with folded hands.",
+     "text": {
+      "en": "A lady from Sholapur had wished for a child for many, many years. Shama begged Baba to bless her. Baba laughed and teased him, but at last he said: She will have a child within a year. Shama joked: If not, I will break this coconut on your head! Within a year, a baby boy was born, and the happy family thanked Baba.",
+      "mr": "सोलापूरच्या एका बाईंना अनेक, अनेक वर्षांपासून मूल हवं होतं. शामांनी बाबांना तिला आशीर्वाद देण्याची विनंती केली. बाबा हसले आणि त्यांची चेष्टा केली, पण शेवटी म्हणाले: वर्षभरात तिला मूल होईल. शामा गंमतीने म्हणाले: नाही झालं तर हा नारळ तुमच्या डोक्यावर फोडीन! वर्षभरात एक मुलगा जन्मला, आणि आनंदी कुटुंबाने बाबांचे आभार मानले.",
+      "gu": "સોલાપુરનાં એક બહેનને ઘણાં, ઘણાં વર્ષોથી બાળક જોઈતું હતું. શામાએ બાબાને તેમને આશીર્વાદ આપવા વિનંતી કરી. બાબા હસ્યા અને તેમની મજાક કરી, પણ છેવટે કહ્યું: વર્ષમાં તેને બાળક થશે. શામાએ મજાકમાં કહ્યું: નહીં થાય તો આ નાળિયેર તમારા માથા પર ફોડીશ! વર્ષમાં એક દીકરો જન્મ્યો, અને ખુશ પરિવારે બાબાનો આભાર માન્યો.",
+      "ne": "सोलापुरकी एक महिलाले धेरै, धेरै वर्षदेखि सन्तान चाहेकी थिइन्। शामाले बाबालाई उनलाई आशीर्वाद दिन बिन्ती गरे। बाबा हाँस्नुभयो र उनलाई जिस्क्याउनुभयो, तर अन्त्यमा भन्नुभयो: एक वर्षभित्र उनको बच्चा हुनेछ। शामाले ठट्टा गरे: भएन भने यो नरिवल तपाईंको टाउकोमा फुटाउँछु! एक वर्षभित्र एउटा छोरा जन्मियो, र खुसी परिवारले बाबालाई धन्यवाद दियो।"
+     }
+    },
+    {
+     "img": "c34-p10.jpg",
+     "alt": "Today: at an animal shelter, a boy in a red hoodie drops coins from his piggy bank into a donation jar while a puppy wags its tail and his mother smiles.",
+     "text": {
+      "en": "Today, Arnav remembered something. On his birthday he had promised: I will give some of my gift money to the animal shelter. Weeks had gone by, and he had forgotten! Like the gentleman from Goa, he decided to keep his promise right away. At the shelter, a fluffy puppy wagged its tail as if to say thank you.",
+      "mr": "आज अर्णवला काहीतरी आठवलं. वाढदिवशी त्याने वचन दिलं होतं: भेट म्हणून मिळालेल्या पैशांपैकी काही पैसे मी प्राण्यांच्या निवाऱ्याला देईन. आठवडे उलटले होते, आणि तो विसरून गेला होता! गोव्याच्या त्या गृहस्थांसारखंच त्याने लगेच वचन पाळायचं ठरवलं. निवाऱ्यात एका गुबगुबीत पिल्लाने जणू धन्यवाद म्हणत शेपटी हलवली.",
+      "gu": "આજે અર્ણવને કંઈક યાદ આવ્યું. જન્મદિવસે તેણે વચન આપ્યું હતું: ભેટમાં મળેલા પૈસામાંથી થોડા હું પ્રાણીઓના આશ્રયને આપીશ. અઠવાડિયાં વીતી ગયાં હતાં, અને તે ભૂલી ગયો હતો! ગોવાના તે સજ્જનની જેમ તેણે તરત જ વચન પાળવાનું નક્કી કર્યું. આશ્રયમાં એક રૂંવાટીવાળા ગલૂડિયાએ જાણે આભાર કહેતું હોય તેમ પૂંછડી હલાવી.",
+      "ne": "आज अर्णवलाई केही याद आयो। जन्मदिनमा उसले वाचा गरेको थियो: उपहारमा पाएको पैसामध्ये केही म जनावर आश्रयलाई दिनेछु। धेरै हप्ता बितिसकेका थिए, र ऊ बिर्सिसकेको थियो! गोवाका ती सज्जनझैँ उसले तुरुन्तै वाचा पूरा गर्ने निर्णय गर्यो। आश्रयमा एउटा भुत्लादार कुकुरको छाउराले धन्यवाद भनेझैँ पुच्छर हल्लायो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba knew people's hearts and gently reminded them of the promises they had forgotten. He never begged, and he wanted everyone to live with honesty and dignity. Keeping our word, even late, brings peace.",
+    "mr": "बाबांना लोकांची मनं कळत, आणि ते विसरलेल्या वचनांची प्रेमाने आठवण करून देत. त्यांनी कधीच याचना केली नाही, आणि सर्वांनी प्रामाणिकपणे व सन्मानाने जगावं असं त्यांना वाटे. उशिरा का होईना, दिलेला शब्द पाळल्याने मनाला शांती मिळते.",
+    "gu": "બાબા લોકોનાં મન જાણતા, અને ભૂલાયેલાં વચનોની પ્રેમથી યાદ અપાવતા. તેમણે ક્યારેય માગણી કરી નહીં, અને સૌ પ્રામાણિકતા અને સન્માનથી જીવે એવું તેઓ ઇચ્છતા. મોડું થાય તોય, આપેલો શબ્દ પાળવાથી મનને શાંતિ મળે છે.",
+    "ne": "बाबा मानिसको मन बुझ्नुहुन्थ्यो, र बिर्सिएका वाचाहरू मायाले सम्झाउनुहुन्थ्यो। उहाँले कहिल्यै मागेर हिँड्नुभएन, र सबैले इमानदारी र सम्मानका साथ बाँचून् भन्ने चाहनुहुन्थ्यो। ढिलै भए पनि, दिएको वचन पालना गर्दा मनलाई शान्ति मिल्छ।"
+   },
+   "wonder": {
+    "en": "Is there a small promise you can keep today?",
+    "mr": "आज तू पाळू शकशील असं एखादं छोटं वचन आहे का?",
+    "gu": "આજે તું પાળી શકે એવું કોઈ નાનું વચન છે?",
+    "ne": "आज तिमीले पूरा गर्न सक्ने कुनै सानो वाचा छ?"
+   }
   }
  ],
  "complete": false
