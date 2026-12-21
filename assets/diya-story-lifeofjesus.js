@@ -3181,6 +3181,250 @@
     "gu": "આ અઠવાડિયે તું ઘરે કોઈને નાની રીતે કેવી રીતે મદદ કરી શકે?",
     "ne": "यो हप्ता तिमी घरमा कसैलाई कुन सानो तरिकाले सघाउन सक्छौ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 27: A Quiet Night in the Garden",
+    "mr": "अध्याय २७: बागेतली एक शांत रात्र",
+    "gu": "અધ્યાય ૨૭: બગીચામાં એક શાંત રાત",
+    "ne": "अध्याय २७: बगैँचामा एउटा शान्त रात"
+   },
+   "pages": [
+    {
+     "img": "c27-p1.jpg",
+     "alt": "Under a big full moon, Jesus walks with his disciples along a path out of Jerusalem toward a garden of old olive trees.",
+     "text": {
+      "en": "After the supper, Jesus and his disciples walked out of the city in the moonlight. They crossed a quiet valley to a garden of old olive trees called Gethsemane. Jesus often went there to pray.",
+      "mr": "भोजनानंतर येशू आणि त्याचे शिष्य चांदण्यात शहराबाहेर चालत गेले. ते एक शांत दरी ओलांडून गेथशेमाने नावाच्या जुन्या जैतुनाच्या झाडांच्या बागेत आले. येशू अनेकदा तिथे प्रार्थना करायला जात असे.",
+      "gu": "ભોજન પછી ઈસુ અને તેમના શિષ્યો ચાંદનીમાં નગરની બહાર ચાલતા ગયા. તેઓ એક શાંત ખીણ ઓળંગીને ગેથસેમાને નામના જૂનાં જૈતૂનનાં ઝાડના બગીચામાં આવ્યા. ઈસુ ઘણી વાર ત્યાં પ્રાર્થના કરવા જતા.",
+      "ne": "भोजपछि येशू र उहाँका चेलाहरू जुनेलीमा सहरबाहिर हिँडेर गए। उनीहरू एउटा शान्त बेँसी पार गरेर गेतसमनी भनिने पुराना जैतुनका रूखहरूको बगैँचामा आइपुगे। येशू प्रायः त्यहाँ प्रार्थना गर्न जानुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c27-p2.jpg",
+     "alt": "In the moonlit olive garden, Jesus quietly asks Peter and two other disciples to sit and keep watch under a big old olive tree.",
+     "text": {
+      "en": "Stay here and keep watch with me, Jesus asked Peter, James and John. His heart was heavy, because he knew a very hard time was coming soon.",
+      "mr": "इथे थांबा आणि माझ्यासोबत जागे राहा, येशूने पेत्र, याकोब आणि योहानला सांगितलं. त्याचं मन जड झालं होतं, कारण लवकरच खूप कठीण काळ येणार आहे हे त्याला माहीत होतं.",
+      "gu": "અહીં રહો અને મારી સાથે જાગતા રહો, ઈસુએ પીતર, યાકૂબ અને યોહાનને કહ્યું. તેમનું હૃદય ભારે હતું, કારણ કે ખૂબ મુશ્કેલ સમય જલદી આવવાનો છે એ તેઓ જાણતા હતા.",
+      "ne": "यहीँ बस र मसँग जागा रहो, येशूले पत्रुस, याकूब र यूहन्नालाई भन्नुभयो। उहाँको मन भारी थियो, किनभने निकै कठिन समय चाँडै आउँदैछ भन्ने उहाँलाई थाहा थियो।"
+     }
+    },
+    {
+     "img": "c27-p3.jpg",
+     "alt": "Alone in the olive garden at night, Jesus kneels by a smooth rock with folded hands, praying with a sad but peaceful face in the moonlight.",
+     "text": {
+      "en": "Jesus went a little further on and knelt by a rock to pray. Father, he prayed, if it is possible, please take this hard thing away from me. But let what you want happen, not what I want.",
+      "mr": "येशू थोडं पुढे गेला आणि एका खडकापाशी गुडघे टेकून प्रार्थना करू लागला. पित्या, त्याने प्रार्थना केली, शक्य असेल तर ही कठीण गोष्ट माझ्यापासून दूर कर. पण माझ्या नाही, तर तुझ्या इच्छेप्रमाणे होऊ दे.",
+      "gu": "ઈસુ થોડે આગળ ગયા અને એક ખડક પાસે ઘૂંટણિયે પડીને પ્રાર્થના કરવા લાગ્યા. પિતા, તેમણે પ્રાર્થના કરી, શક્ય હોય તો આ મુશ્કેલ બાબત મારાથી દૂર કરો. પણ મારી નહીં, તમારી ઇચ્છા પ્રમાણે થવા દો.",
+      "ne": "येशू अलिक अगाडि जानुभयो र एउटा ढुङ्गानेर घुँडा टेकेर प्रार्थना गर्न थाल्नुभयो। पिता, उहाँले प्रार्थना गर्नुभयो, सम्भव भए यो कठिन कुरा मबाट हटाइदिनुहोस्। तर मेरो होइन, तपाईंको इच्छाअनुसार होस्।"
+     }
+    },
+    {
+     "img": "c27-p4.jpg",
+     "alt": "Under the olive tree in the moonlight, the three disciples have fallen fast asleep on their cloaks while an owl watches from a branch.",
+     "text": {
+      "en": "But the disciples were so tired after the long day that their eyes grew heavy. One by one, they fell fast asleep on their cloaks under the olive tree.",
+      "mr": "पण दिवसभराच्या धावपळीने शिष्य इतके थकले होते की त्यांचे डोळे जड झाले. एकेक करून ते जैतुनाच्या झाडाखाली आपल्या अंगरख्यांवर गाढ झोपी गेले.",
+      "gu": "પણ આખા દિવસની દોડધામથી શિષ્યો એટલા થાકી ગયા હતા કે તેમની આંખો ભારે થઈ ગઈ. એક પછી એક તેઓ જૈતૂનના ઝાડ નીચે પોતાના ઝભ્ભા પર ગાઢ ઊંઘી ગયા.",
+      "ne": "तर दिनभरिको दौडधुपले चेलाहरू यति थाकेका थिए कि उनीहरूका आँखा भारी भए। एक-एक गर्दै उनीहरू जैतुनको रूखमुनि आफ्ना लबेदामाथि गहिरो निद्रामा परे।"
+     }
+    },
+    {
+     "img": "c27-p5.jpg",
+     "alt": "Under the olive tree at night, Jesus kneels and gently places a hand on a sleepy disciple's shoulder to wake him, his face kind.",
+     "text": {
+      "en": "Jesus came back and found them sleeping. He gently woke them. Could you not stay awake with me for just one hour? he asked kindly. Stay awake and pray.",
+      "mr": "येशू परत आला तेव्हा ते झोपलेले त्याला दिसले. त्याने हळुवारपणे त्यांना उठवलं. तुम्ही माझ्यासोबत एक तासभरही जागे राहू शकला नाहीत का? त्याने प्रेमाने विचारलं. जागे राहा आणि प्रार्थना करा.",
+      "gu": "ઈસુ પાછા આવ્યા ત્યારે તેમણે તેમને ઊંઘતા જોયા. તેમણે હળવેથી તેમને જગાડ્યા. તમે મારી સાથે એક કલાક પણ જાગી ન શક્યા? તેમણે પ્રેમથી પૂછ્યું. જાગતા રહો અને પ્રાર્થના કરો.",
+      "ne": "येशू फर्कनुहुँदा उनीहरू सुतिरहेका थिए। उहाँले बिस्तारै उनीहरूलाई उठाउनुभयो। के तिमीहरू मसँग एक घण्टा पनि जागा रहन सकेनौ? उहाँले मायाले सोध्नुभयो। जागा रहो र प्रार्थना गर।"
+     }
+    },
+    {
+     "img": "c27-p6.jpg",
+     "alt": "Jesus kneels again by the rock in prayer as a soft, warm golden glow of light surrounds him from above, his face now calm and strong.",
+     "text": {
+      "en": "Jesus went to pray once more. As he prayed, a feeling of peace and strength filled him, like a warm light shining in the dark night. Now he was ready for whatever was coming.",
+      "mr": "येशू पुन्हा प्रार्थना करायला गेला. तो प्रार्थना करत असताना त्याच्या मनात शांती आणि बळ भरून आलं, जणू अंधाऱ्या रात्री एखादा उबदार प्रकाश उजळावा. आता जे काही येणार होतं त्यासाठी तो तयार होता.",
+      "gu": "ઈસુ ફરી પ્રાર્થના કરવા ગયા. તેઓ પ્રાર્થના કરતા હતા ત્યારે તેમના મનમાં શાંતિ અને બળ ભરાઈ ગયું, જાણે અંધારી રાતમાં કોઈ હૂંફાળો પ્રકાશ ઝળહળ્યો હોય. હવે જે કંઈ આવવાનું હતું તેના માટે તેઓ તૈયાર હતા.",
+      "ne": "येशू फेरि प्रार्थना गर्न जानुभयो। प्रार्थना गर्दा उहाँको मन शान्ति र बलले भरियो, मानौँ अँध्यारो रातमा न्यानो उज्यालो बल्यो। अब जे आउँदैथियो, त्यसका लागि उहाँ तयार हुनुहुन्थ्यो।"
+     }
+    },
+    {
+     "img": "c27-p7.jpg",
+     "alt": "Seen from behind, Jesus stands calmly in the olive garden looking out between the trees, where a tiny line of torch lights flickers far away down the hill.",
+     "text": {
+      "en": "Far away through the trees, Jesus saw a line of torches coming up the hill. He knew what was happening. He did not run away or hide. He stood still and waited calmly.",
+      "mr": "दूर झाडांमधून येशूला टेकडी चढून येणाऱ्या मशालींची रांग दिसली. काय घडत आहे हे त्याला माहीत होतं. तो पळून गेला नाही आणि लपलाही नाही. तो शांतपणे उभा राहून वाट पाहू लागला.",
+      "gu": "દૂર ઝાડ વચ્ચેથી ઈસુએ ટેકરી ચઢીને આવતી મશાલોની હાર જોઈ. શું થઈ રહ્યું છે એ તેઓ જાણતા હતા. તેઓ ન તો ભાગ્યા કે ન છુપાયા. તેઓ શાંતિથી ઊભા રહીને રાહ જોવા લાગ્યા.",
+      "ne": "टाढा रूखहरूबीचबाट येशूले डाँडा उक्लँदै आइरहेका मसालहरूको लस्कर देख्नुभयो। के हुँदैछ, उहाँलाई थाहा थियो। उहाँ न भाग्नुभयो, न लुक्नुभयो। उहाँ शान्तसँग उभिएर पर्खनुभयो।"
+     }
+    },
+    {
+     "img": "c27-p8.jpg",
+     "alt": "Under the olive tree, the three disciples stand close together, worried, holding each other's arms and peering at faint torch lights far away.",
+     "text": {
+      "en": "The disciples woke up and saw the lights. Men sent by the city's leaders had come to take Jesus away, and one of his own friends had shown them the way. Jesus went with them quietly. He asked only that his friends be allowed to go free.",
+      "mr": "शिष्य जागे झाले आणि त्यांनी ते दिवे पाहिले. शहरातल्या प्रमुखांनी पाठवलेली माणसं येशूला घेऊन जायला आली होती, आणि त्याच्याच एका मित्राने त्यांना वाट दाखवली होती. येशू शांतपणे त्यांच्यासोबत गेला. त्याने फक्त एवढंच मागितलं की त्याच्या मित्रांना जाऊ द्यावं.",
+      "gu": "શિષ્યો જાગ્યા અને તેમણે એ દીવા જોયા. નગરના આગેવાનોએ મોકલેલા માણસો ઈસુને લઈ જવા આવ્યા હતા, અને તેમના જ એક મિત્રે તેમને રસ્તો બતાવ્યો હતો. ઈસુ શાંતિથી તેમની સાથે ગયા. તેમણે બસ એટલું જ માગ્યું કે તેમના મિત્રોને જવા દેવામાં આવે.",
+      "ne": "चेलाहरू ब्युँझिए र उनीहरूले ती बत्तीहरू देखे। सहरका अगुवाहरूले पठाएका मानिसहरू येशूलाई लैजान आएका थिए, र उहाँकै एक जना साथीले उनीहरूलाई बाटो देखाएका थिए। येशू चुपचाप उनीहरूसँग जानुभयो। उहाँले केवल आफ्ना साथीहरूलाई जान दिइयोस् भनेर मात्र भन्नुभयो।"
+     }
+    },
+    {
+     "img": "c27-p9.jpg",
+     "alt": "The empty olive garden late at night: the moon shines through the branches onto the smooth rock and a single blue cloak left on the grass.",
+     "text": {
+      "en": "The disciples were frightened, and they ran away into the night. The olive garden was empty and still. Only the moon shone down on the quiet rock and a cloak left behind on the grass.",
+      "mr": "शिष्य घाबरले, आणि ते रात्रीच्या अंधारात पळून गेले. जैतुनाची बाग रिकामी आणि शांत झाली. फक्त चंद्र त्या शांत खडकावर आणि गवतावर मागे राहिलेल्या एका अंगरख्यावर प्रकाश टाकत होता.",
+      "gu": "શિષ્યો ડરી ગયા, અને તેઓ રાતના અંધારામાં ભાગી ગયા. જૈતૂનનો બગીચો ખાલી અને શાંત થઈ ગયો. બસ ચંદ્ર એ શાંત ખડક પર અને ઘાસ પર પાછળ રહી ગયેલા એક ઝભ્ભા પર પ્રકાશ પાથરતો હતો.",
+      "ne": "चेलाहरू डराए, र उनीहरू रातको अँध्यारोमा भागे। जैतुनको बगैँचा रित्तो र शान्त भयो। जून मात्र त्यो शान्त ढुङ्गामाथि र घाँसमा छुटेको एउटा लबेदामाथि चम्किरहेको थियो।"
+     }
+    },
+    {
+     "img": "c27-p10.jpg",
+     "alt": "Today in a cosy bedroom lit by a star night-light, a boy with dark curly hair sits up in bed holding his mum's hand as they pray quietly together.",
+     "text": {
+      "en": "Today, Elias cannot sleep. Tomorrow is his first day at a new school, and his tummy feels full of butterflies. Mum sits on his bed, holds his hand, and they say a quiet prayer together. Slowly, Elias feels calm and ready.",
+      "mr": "आज एलियासला झोप येत नाही. उद्या नव्या शाळेतला त्याचा पहिला दिवस आहे, आणि त्याच्या पोटात गोळा आला आहे. आई त्याच्या बिछान्यावर बसते, त्याचा हात धरते, आणि ते दोघं मिळून एक शांत प्रार्थना करतात. हळूहळू एलियासला शांत आणि तयार वाटू लागतं.",
+      "gu": "આજે એલિયાસને ઊંઘ નથી આવતી. કાલે નવી શાળામાં તેનો પહેલો દિવસ છે, અને તેના પેટમાં ફાળ પડે છે. મમ્મી તેના પલંગ પર બેસે છે, તેનો હાથ પકડે છે, અને બંને સાથે મળીને એક શાંત પ્રાર્થના કરે છે. ધીમે ધીમે એલિયાસને શાંત અને તૈયાર લાગે છે.",
+      "ne": "आज एलियासलाई निद्रा लागिरहेको छैन। भोलि नयाँ विद्यालयमा उसको पहिलो दिन हो, र उसको मनमा चिसो पसिरहेको छ। आमा उसको ओछ्यानमा बस्नुहुन्छ, उसको हात समात्नुहुन्छ, र दुवैजना मिलेर चुपचाप प्रार्थना गर्छन्। बिस्तारै एलियासलाई शान्त र तयार महसुस हुन्छ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Even when Jesus felt sad and afraid, he prayed and trusted God. Christians believe that we can talk to God about anything, especially when we are worried, and that God gives us peace and strength.",
+    "mr": "येशूला दुःख आणि भीती वाटत असतानाही त्याने प्रार्थना केली आणि देवावर विश्वास ठेवला. ख्रिस्ती लोक मानतात की आपण देवाशी कोणत्याही गोष्टीबद्दल बोलू शकतो, विशेषतः आपल्याला काळजी वाटते तेव्हा, आणि देव आपल्याला शांती आणि बळ देतो.",
+    "gu": "ઈસુને દુઃખ અને ડર લાગતો હતો ત્યારે પણ તેમણે પ્રાર્થના કરી અને ભગવાન પર વિશ્વાસ રાખ્યો. ખ્રિસ્તીઓ માને છે કે આપણે ભગવાન સાથે કોઈ પણ વાત કરી શકીએ, ખાસ કરીને આપણને ચિંતા થાય ત્યારે, અને ભગવાન આપણને શાંતિ અને બળ આપે છે.",
+    "ne": "येशूलाई दुःख र डर लाग्दा पनि उहाँले प्रार्थना गर्नुभयो र परमेश्वरमा भरोसा राख्नुभयो। ख्रीष्टियनहरू मान्छन् कि हामी परमेश्वरसँग जुनसुकै कुरा गर्न सक्छौँ, विशेष गरी चिन्ता लाग्दा, र परमेश्वरले हामीलाई शान्ति र बल दिनुहुन्छ।"
+   },
+   "wonder": {
+    "en": "When you feel worried, who can you talk to? What helps you feel calm?",
+    "mr": "तुला काळजी वाटते तेव्हा तू कोणाशी बोलू शकतोस? तुला शांत वाटायला कशाने मदत होते?",
+    "gu": "તને ચિંતા થાય ત્યારે તું કોની સાથે વાત કરી શકે? તને શાંત થવામાં શું મદદ કરે છે?",
+    "ne": "तिमीलाई चिन्ता लाग्दा तिमी कोसँग कुरा गर्न सक्छौ? तिमीलाई शान्त हुन केले सघाउँछ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 28: Good Friday",
+    "mr": "अध्याय २८: गुड फ्रायडे",
+    "gu": "અધ્યાય ૨૮: ગુડ ફ્રાઇડે",
+    "ne": "अध्याय २८: गुड फ्राइडे"
+   },
+   "pages": [
+    {
+     "img": "c28-p1.jpg",
+     "alt": "Early morning in a narrow stone street, Mary the mother of Jesus in a white veil and blue dress walks with worried eyes beside the young disciple John.",
+     "text": {
+      "en": "That night, Jesus was taken before the rulers of the city. Some powerful people were afraid of him and did not understand his message of love. Early the next morning, his mother Mary and his young friend John hurried through the streets, full of worry.",
+      "mr": "त्या रात्री येशूला शहराच्या अधिकाऱ्यांपुढे नेण्यात आलं. काही सत्ताधारी लोकांना त्याची भीती वाटत होती, आणि त्याचा प्रेमाचा संदेश त्यांना समजला नव्हता. दुसऱ्या दिवशी पहाटे त्याची आई मरीया आणि त्याचा तरुण मित्र योहान काळजीने भरलेल्या मनाने घाईघाईने रस्त्यांवरून जात होते.",
+      "gu": "તે રાત્રે ઈસુને નગરના અધિકારીઓ સામે લઈ જવાયા. કેટલાક સત્તાવાળા લોકોને તેમનો ડર હતો, અને તેમનો પ્રેમનો સંદેશ તેમને સમજાયો નહોતો. બીજે દિવસે વહેલી સવારે તેમની માતા મરિયમ અને તેમનો યુવાન મિત્ર યોહાન ચિંતાભર્યા મને ઉતાવળે રસ્તાઓ પરથી જતાં હતાં.",
+      "ne": "त्यो रात येशूलाई सहरका शासकहरूसामु लगियो। केही शक्तिशाली मानिसहरू उहाँसँग डराउँथे र उहाँको प्रेमको सन्देश बुझ्दैनथे। भोलिपल्ट बिहानै उहाँकी आमा मरियम र उहाँका जवान साथी यूहन्ना चिन्ताले भरिएर हतारहतार सडकहरू हुँदै जाँदै थिए।"
+     }
+    },
+    {
+     "img": "c28-p2.jpg",
+     "alt": "Mary, John and two other women stand close together holding hands, with sad, tender faces, comforting each other.",
+     "text": {
+      "en": "Mary, John and some of the women who loved Jesus stayed close together all day. They held each other's hands. They felt very sad, but they did not leave Jesus.",
+      "mr": "मरीया, योहान आणि येशूवर प्रेम करणाऱ्या काही स्त्रिया दिवसभर एकमेकांच्या जवळ राहिल्या. त्यांनी एकमेकांचे हात धरले होते. त्यांना खूप दुःख होत होतं, पण त्यांनी येशूची साथ सोडली नाही.",
+      "gu": "મરિયમ, યોહાન અને ઈસુને પ્રેમ કરતી કેટલીક સ્ત્રીઓ આખો દિવસ એકબીજાની નજીક રહ્યાં. તેમણે એકબીજાના હાથ પકડ્યા હતા. તેમને ખૂબ દુઃખ થતું હતું, પણ તેમણે ઈસુનો સાથ ન છોડ્યો.",
+      "ne": "मरियम, यूहन्ना र येशूलाई माया गर्ने केही महिलाहरू दिनभरि एकअर्काको नजिक रहे। उनीहरूले एकअर्काको हात समातेका थिए। उनीहरूलाई धेरै दुःख लागिरहेको थियो, तर उनीहरूले येशूको साथ छाडेनन्।"
+     }
+    },
+    {
+     "img": "c28-p3.jpg",
+     "alt": "A wide, quiet landscape at dusk: a bare, empty grassy hill outside the walls of an ancient town under a soft lilac sky, with tiny figures of friends on the path.",
+     "text": {
+      "en": "The rulers decided that Jesus must die. That day, on a hill outside the city, Jesus was put to death on a cross. Even then, he prayed for the people who hurt him. Father, forgive them, he said, for they do not know what they are doing.",
+      "mr": "अधिकाऱ्यांनी ठरवलं की येशूला मरण दिलं जावं. त्या दिवशी शहराबाहेरच्या एका टेकडीवर येशूला वधस्तंभावर मरण देण्यात आलं. तेव्हाही त्याने त्याला दुखावणाऱ्या लोकांसाठी प्रार्थना केली. पित्या, त्यांना क्षमा कर, तो म्हणाला, कारण ते काय करत आहेत हे त्यांना कळत नाही.",
+      "gu": "અધિકારીઓએ નક્કી કર્યું કે ઈસુને મૃત્યુદંડ આપવો. તે દિવસે નગરની બહાર એક ટેકરી પર ઈસુને વધસ્તંભ પર મૃત્યુ આપવામાં આવ્યું. ત્યારે પણ તેમણે પોતાને દુઃખ આપનારા લોકો માટે પ્રાર્થના કરી. પિતા, તેમને માફ કરો, તેમણે કહ્યું, કારણ કે તેઓ શું કરે છે એ તેઓ જાણતા નથી.",
+      "ne": "शासकहरूले येशूलाई मृत्युदण्ड दिने निर्णय गरे। त्यस दिन सहरबाहिरको एउटा डाँडामा येशूलाई क्रूसमा मृत्यु दिइयो। त्यतिबेला पनि उहाँले आफूलाई दुःख दिनेहरूका लागि प्रार्थना गर्नुभयो। पिता, उनीहरूलाई क्षमा गर्नुहोस्, उहाँले भन्नुभयो, किनभने उनीहरू के गर्दैछन्, उनीहरूलाई थाहा छैन।"
+     }
+    },
+    {
+     "img": "c28-p4.jpg",
+     "alt": "The flat-roofed houses of ancient Jerusalem in the middle of the day under a strangely dark, heavy grey-blue sky, people looking up quietly from rooftops.",
+     "text": {
+      "en": "In the middle of the day, the sky grew dark over the whole city, as if all the world was sad. Then Jesus said, It is finished, and he died.",
+      "mr": "भर दुपारी संपूर्ण शहरावर आकाश अंधारून आलं, जणू सगळं जगच दुःखी झालं होतं. मग येशू म्हणाला, पूर्ण झालं, आणि त्याने प्राण सोडला.",
+      "gu": "ભર બપોરે આખા નગર પર આકાશ અંધારું થઈ ગયું, જાણે આખી દુનિયા દુઃખી હોય. પછી ઈસુએ કહ્યું, પૂર્ણ થયું, અને તેમણે પ્રાણ છોડ્યા.",
+      "ne": "मध्यदिनमा सारा सहरमाथि आकाश अँध्यारो भयो, मानौँ सारा संसार दुःखी थियो। त्यसपछि येशूले भन्नुभयो, पूरा भयो, र उहाँले प्राण त्याग्नुभयो।"
+     }
+    },
+    {
+     "img": "c28-p5.jpg",
+     "alt": "Close and tender: young John puts a gentle arm around Mary's shoulders as she rests her head against him with her eyes closed.",
+     "text": {
+      "en": "Before he died, Jesus had asked his friend John to take care of his mother, as if she were John's own mother. From that day on, John looked after Mary with love.",
+      "mr": "मरण्यापूर्वी येशूने आपल्या मित्र योहानला आपल्या आईची काळजी घ्यायला सांगितलं होतं, जणू ती योहानचीच आई आहे. त्या दिवसापासून योहानने मरीयेची प्रेमाने काळजी घेतली.",
+      "gu": "મૃત્યુ પહેલાં ઈસુએ પોતાના મિત્ર યોહાનને પોતાની માતાની સંભાળ રાખવા કહ્યું હતું, જાણે તે યોહાનની જ માતા હોય. તે દિવસથી યોહાને મરિયમની પ્રેમથી સંભાળ રાખી.",
+      "ne": "मृत्युअघि येशूले आफ्ना साथी यूहन्नालाई आफ्नी आमाको हेरचाह गर्न भन्नुभएको थियो, मानौँ उहाँ यूहन्नाकै आमा हुनुहुन्छ। त्यस दिनदेखि यूहन्नाले मरियमको मायालु हेरचाह गरे।"
+     }
+    },
+    {
+     "img": "c28-p6.jpg",
+     "alt": "In a small room lit by one oil lamp, Peter sits with his face in his hands while grey-haired Andrew comforts him and other disciples sit quietly.",
+     "text": {
+      "en": "That evening, the disciples hid together in a small room, sad and afraid. Peter cried, because he had been too frightened to say that he was Jesus's friend. Andrew put a gentle hand on his back.",
+      "mr": "त्या संध्याकाळी शिष्य दुःखी आणि घाबरलेले होऊन एका छोट्या खोलीत एकत्र लपून बसले. पेत्र रडत होता, कारण आपण येशूचे मित्र आहोत हे सांगायला तो खूप घाबरला होता. अंद्रियाने हळुवारपणे त्याच्या पाठीवर हात ठेवला.",
+      "gu": "તે સાંજે શિષ્યો દુઃખી અને ભયભીત થઈને એક નાના ઓરડામાં સાથે છુપાઈને બેઠા. પીતર રડતો હતો, કારણ કે પોતે ઈસુનો મિત્ર છે એવું કહેતાં તે ખૂબ ડરી ગયો હતો. આન્દ્રિયાએ હળવેથી તેની પીઠ પર હાથ મૂક્યો.",
+      "ne": "त्यो साँझ चेलाहरू दुःखी र डराएका भएर एउटा सानो कोठामा सँगै लुकेर बसे। पत्रुस रोइरहेका थिए, किनभने आफू येशूको साथी हुँ भन्न उनी निकै डराएका थिए। अन्द्रियासले बिस्तारै उनको ढाडमा हात राखे।"
+     }
+    },
+    {
+     "img": "c28-p7.jpg",
+     "alt": "At a wooden table by lamplight, two women carefully fill small clay jars with sweet spices and wrap bunches of white flowers in cloth.",
+     "text": {
+      "en": "Some of the women who loved Jesus prepared sweet-smelling spices and flowers, as people did in those days to care for someone they loved who had died. They worked quietly, their hearts full of love.",
+      "mr": "येशूवर प्रेम करणाऱ्या काही स्त्रियांनी सुगंधी मसाले आणि फुलं तयार केली, जसं त्या काळी लोक मृत्यू पावलेल्या आपल्या प्रिय व्यक्तीची काळजी घेण्यासाठी करत. त्या प्रेमाने भरलेल्या मनाने शांतपणे काम करत होत्या.",
+      "gu": "ઈસુને પ્રેમ કરતી કેટલીક સ્ત્રીઓએ સુગંધી મસાલા અને ફૂલો તૈયાર કર્યાં, જેમ એ જમાનામાં લોકો મૃત્યુ પામેલી પોતાની પ્રિય વ્યક્તિની સંભાળ માટે કરતા. તેઓ પ્રેમથી ભરેલા હૃદયે શાંતિથી કામ કરતી હતી.",
+      "ne": "येशूलाई माया गर्ने केही महिलाहरूले सुगन्धित मसला र फूलहरू तयार पारे, जसरी त्यो बेला मानिसहरू बितेका आफ्ना प्रियजनको हेरचाहका लागि गर्थे। उनीहरू मायाले भरिएको मनले चुपचाप काम गरिरहेका थिए।"
+     }
+    },
+    {
+     "img": "c28-p8.jpg",
+     "alt": "At sunset in a flower garden, a rock tomb is closed by a large round stone, and Mary and two women walk slowly away along the path holding hands.",
+     "text": {
+      "en": "A kind man named Joseph of Arimathea laid Jesus's body in his own new tomb, cut into the rock in a quiet garden, and a big round stone was rolled across the door. The women watched. Then they walked slowly home together, holding hands.",
+      "mr": "अरिमथाईच्या योसेफ नावाच्या एका दयाळू माणसाने येशूचं शरीर एका शांत बागेत खडकात खोदलेल्या आपल्या नव्या कबरीत ठेवलं, आणि दारावर एक मोठा गोल दगड लोटून ठेवला. स्त्रियांनी हे पाहिलं. मग त्या एकमेकींचे हात धरून हळूहळू घरी परतल्या.",
+      "gu": "અરિમથાઈના યૂસફ નામના એક દયાળુ માણસે ઈસુનું શરીર એક શાંત બગીચામાં ખડકમાં કોતરેલી પોતાની નવી કબરમાં મૂક્યું, અને દરવાજે એક મોટો ગોળ પથ્થર ગબડાવી દીધો. સ્ત્રીઓએ એ જોયું. પછી તેઓ એકબીજીના હાથ પકડીને ધીમે ધીમે ઘરે પાછી ફરી.",
+      "ne": "अरिमाथियाका योसेफ नाम गरेका एक दयालु मानिसले येशूको शरीर एउटा शान्त बगैँचामा चट्टानमा खोपिएको आफ्नै नयाँ चिहानमा राखे, र ढोकामा एउटा ठूलो गोलो ढुङ्गा गुडाइयो। महिलाहरूले यो हेरे। त्यसपछि उनीहरू एकअर्काको हात समातेर बिस्तारै घर फर्के।"
+     }
+    },
+    {
+     "img": "c28-p9.jpg",
+     "alt": "A quiet garden at nightfall: above the olive tree and the closed rock tomb, the very first bright star twinkles warmly in a calm deep-blue sky.",
+     "text": {
+      "en": "Christians call this day Good Friday. It was the saddest day for Jesus's friends. But Christians believe it was not the end of the story. Jesus had promised that he would rise again, and something wonderful was coming.",
+      "mr": "ख्रिस्ती लोक या दिवसाला गुड फ्रायडे म्हणतात. येशूच्या मित्रांसाठी तो सगळ्यात दुःखाचा दिवस होता. पण ख्रिस्ती लोक मानतात की कथेचा तो शेवट नव्हता. येशूने पुन्हा उठण्याचं वचन दिलं होतं, आणि काहीतरी अद्भुत घडणार होतं.",
+      "gu": "ખ્રિસ્તીઓ આ દિવસને ગુડ ફ્રાઇડે કહે છે. ઈસુના મિત્રો માટે એ સૌથી દુઃખનો દિવસ હતો. પણ ખ્રિસ્તીઓ માને છે કે વાર્તાનો એ અંત નહોતો. ઈસુએ ફરી સજીવન થવાનું વચન આપ્યું હતું, અને કંઈક અદ્ભુત થવાનું હતું.",
+      "ne": "ख्रीष्टियनहरू यो दिनलाई गुड फ्राइडे भन्छन्। येशूका साथीहरूका लागि त्यो सबैभन्दा दुःखको दिन थियो। तर ख्रीष्टियनहरू मान्छन् कि कथाको अन्त्य त्यो थिएन। येशूले फेरि जीवित भएर उठ्ने प्रतिज्ञा गर्नुभएको थियो, र केही अद्भुत कुरा हुन लागेको थियो।"
+     }
+    },
+    {
+     "img": "c28-p10.jpg",
+     "alt": "Today on the grass by a football field, a sad boy in a blue kit hugs his knees as a girl in a yellow kit sits beside him with a hand on his shoulder, offering orange slices.",
+     "text": {
+      "en": "Today, Marcus's team lost the big match, and he sits alone on the grass feeling sad. Ines does not tell him it does not matter. She just sits down beside him and shares her orange slices. When someone is sad, staying close is a kind thing to do.",
+      "mr": "आज मार्कसचा संघ मोठा सामना हरला, आणि तो उदास होऊन गवतावर एकटा बसला आहे. इनेस त्याला काही फरक पडत नाही असं सांगत नाही. ती फक्त त्याच्या शेजारी बसते आणि आपल्या संत्र्याच्या फोडी त्याच्यासोबत वाटून घेते. कोणी उदास असताना त्याच्या जवळ राहणं ही एक दयाळू गोष्ट आहे.",
+      "gu": "આજે માર્કસની ટીમ મોટી મેચ હારી ગઈ, અને તે ઉદાસ થઈને ઘાસ પર એકલો બેઠો છે. ઇનેસ તેને એમ નથી કહેતી કે કંઈ ફરક નથી પડતો. તે બસ તેની બાજુમાં બેસે છે અને પોતાની નારંગીની ચીરીઓ તેની સાથે વહેંચે છે. કોઈ ઉદાસ હોય ત્યારે તેની પાસે રહેવું એ દયાળુ કામ છે.",
+      "ne": "आज मार्कसको टोली ठूलो खेल हार्यो, र ऊ उदास भएर घाँसमा एक्लै बसेको छ। इनेसले उसलाई केही फरक पर्दैन भनेर भन्दिन। ऊ बस उसको छेउमा बस्छे र आफ्ना सुन्तलाका केस्राहरू उससँग बाँड्छे। कोही उदास हुँदा उसको नजिक रहनु दयालु काम हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Christians believe that Jesus gave his life out of love for everyone, and that he forgave even the people who hurt him. They remember Good Friday quietly, and they believe that sadness is never the end of the story.",
+    "mr": "ख्रिस्ती लोक मानतात की येशूने सगळ्यांवरच्या प्रेमापोटी आपले प्राण दिले, आणि ज्यांनी त्याला दुखावलं त्यांनाही त्याने क्षमा केली. ते गुड फ्रायडे शांतपणे पाळतात, आणि ते मानतात की दुःख हा कथेचा शेवट कधीच नसतो.",
+    "gu": "ખ્રિસ્તીઓ માને છે કે ઈસુએ બધા માટેના પ્રેમને લીધે પોતાના પ્રાણ આપ્યા, અને જેમણે તેમને દુઃખ આપ્યું તેમને પણ માફ કર્યા. તેઓ ગુડ ફ્રાઇડે શાંતિથી પાળે છે, અને માને છે કે દુઃખ ક્યારેય વાર્તાનો અંત હોતું નથી.",
+    "ne": "ख्रीष्टियनहरू मान्छन् कि येशूले सबैप्रतिको प्रेमका कारण आफ्नो प्राण दिनुभयो, र उहाँलाई दुःख दिनेहरूलाई पनि क्षमा गर्नुभयो। उनीहरू गुड फ्राइडे चुपचाप मनाउँछन्, र मान्छन् कि दुःख कहिल्यै कथाको अन्त्य होइन।"
+   },
+   "wonder": {
+    "en": "When someone you know is sad, how could you stay close to them?",
+    "mr": "तुझ्या ओळखीचं कोणी उदास असतं तेव्हा तू त्यांच्या जवळ कसा राहू शकतोस?",
+    "gu": "તારી ઓળખની કોઈ વ્યક્તિ ઉદાસ હોય ત્યારે તું તેની પાસે કેવી રીતે રહી શકે?",
+    "ne": "तिमीले चिनेको कोही उदास हुँदा तिमी उसको नजिक कसरी रहन सक्छौ?"
+   }
   }
  ],
  "complete": false
