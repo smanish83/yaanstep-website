@@ -3,80 +3,1256 @@
 window.YD_ORDER = ['en','mr','gu','ne'];
 window.YD_RELIGIONS = { hindu: ['Hindu','हिंदू','હિંદુ','हिन्दू'], buddhist: ['Buddhist','बौद्ध','બૌદ્ધ','बौद्ध'], christian: ['Christian','ख्रिस्ती','ખ્રિસ્તી','इसाई'], muslim: ['Muslim','मुस्लिम','મુસ્લિમ','मुस्लिम'], sikh: ['Sikh','शीख','શીખ','सिख'], jain: ['Jain','जैन','જૈન','जैन'], jewish: ['Jewish','ज्यू','યહૂદી','यहुदी'], parsi: ['Parsi (Zoroastrian)','पारशी','પારસી','पारसी'], bahai: ["Baha'i",'बहाई','બહાઈ','बहाई'] };
 window.YD_SHELVES = [
- { name: ['The great epics','महाकाव्ये','મહાકાવ્યો','महाकाव्यहरू'], stories: [
-   { k:'Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana Lakshmana Bharata Dasharatha Kaikeyi Guha Ravana bridge squirrel promise sandals golden deer', r:'hindu', id:'rama', cover:'assets/diya/rama/c2-p7.jpg', n:['The Journey of Rama (Ramayan)','रामायण','રામાયણ','रामायण'] },
-   { k:'Hastinapur Pandava Pandavas Kurukshetra Mahabharata Yudhishthira Bhima Arjuna Nakula Sahadeva Kunti Draupadi Drona Krishna Duryodhana bird eye sharing brothers forest pot crane', r:'hindu', id:'pandavas', cover:'assets/diya/pandavas/c1-p1.jpg', n:['The Five Brothers (Mahabharat)','महाभारत','મહાભારત','महाभारत'] },
-   { k:'Krishna Arjuna Kurukshetra Gita Bhagavad Mahabharata chariot Sanjaya Vyasa calm mind duty kindness', r:'hindu', id:'gita', cover:'assets/diya/gita/c1-p2.jpg', n:["Krishna's Advice to Arjuna (Bhagavad Gita)",'भगवद्गीता','ભગવદ્ ગીતા','भगवद्गीता'] },
-   { k:'Bhagavad Gita all 18 chapters Krishna Arjuna Kurukshetra Sanjaya atma karma yoga steady mind', r:'hindu', id:'gita18', cover:'assets/diya/gita18/c2-p1.jpg', n:["The Bhagavad Gita in 18 Chapters","१८ अध्यायांत भगवद्गीता","૧૮ અધ્યાયમાં ભગવદ્ ગીતા","१८ अध्यायमा भगवद्गीता"] },
-   { k:"Ramayana Bala Kand childhood Rama birth Vishwamitra Sita swayamvar bow Janaka", r:'hindu', n:["Ramayan: Bala Kand (Rama's Childhood)", "रामायण: बालकांड", "રામાયણ: બાલકાંડ", "रामायण: बालकाण्ड"] },
-   { k:"Ramayana Ayodhya Kand Dasharatha Kaikeyi exile Bharata sandals Guha", r:'hindu', n:["Ramayan: Ayodhya Kand (Leaving Ayodhya)", "रामायण: अयोध्याकांड", "રામાયણ: અયોધ્યાકાંડ", "रामायण: अयोध्याकाण्ड"] },
-   { k:"Ramayana Aranya Kand forest Panchavati golden deer Jatayu Shabari", r:'hindu', n:["Ramayan: Aranya Kand (The Forest)", "रामायण: अरण्यकांड", "રામાયણ: અરણ્યકાંડ", "रामायण: अरण्यकाण्ड"] },
-   { k:"Ramayana Kishkindha Kand Hanuman Sugriva friendship monkeys search", r:'hindu', n:["Ramayan: Kishkindha Kand (New Friends)", "रामायण: किष्किंधाकांड", "રામાયણ: કિષ્કિંધાકાંડ", "रामायण: किष्किन्धाकाण्ड"] },
-   { k:"Ramayana Sundar Kand Sundara Hanuman leap ocean Lanka Sita ring Ashoka grove", r:'hindu', n:["Ramayan: Sundar Kand (Hanuman's Leap)", "रामायण: सुंदरकांड", "રામાયણ: સુંદરકાંડ", "रामायण: सुन्दरकाण्ड"] },
-   { k:"Ramayana Yuddha Kand Lanka Kand bridge squirrel Vibhishana Sanjeevani return", r:'hindu', n:["Ramayan: Yuddha Kand (The Bridge to Lanka)", "रामायण: युद्धकांड", "રામાયણ: યુદ્ધકાંડ", "रामायण: युद्धकाण्ड"] },
-   { k:"Ramayana Uttar Kand Uttara homecoming Ayodhya Diwali crowning Rama Rajya Lava Kusha", r:'hindu', n:["Ramayan: Uttar Kand (Home Again)", "रामायण: उत्तरकांड", "રામાયણ: ઉત્તરકાંડ", "रामायण: उत्तरकाण्ड"] } ] },
- { name: ['Gods and goddesses','देव आणि देवी','દેવ અને દેવી','देवी-देवता'], stories: [
-   { k:'Ganpati Ganesh Chaturthi Kailash Shiva Parvati Maharashtra', r:'hindu', id:'ganesha', cover:'assets/diya/ganesha/c2-p5.jpg', n:['Ganesha','गणपती','ગણેશ','गणेश'] },
-   { k:'Gokul Vrindavan Mathura Janmashtami butter', r:'hindu', id:'krishna', cover:'assets/diya/krishna/c2-p3.jpg', n:['Little Krishna','बाळकृष्ण','બાળકૃષ્ણ','बालकृष्ण'] },
-   { k:'Maruti Bajrangbali Anjaneya Hanuman Jayanti', r:'hindu', id:'hanuman', cover:'assets/diya/hanuman/c2-p3.jpg', n:["Hanuman's Childhood",'बाल हनुमान','બાળ હનુમાન','बाल हनुमान'] },
-   { k:'Holi Narasimha Vishnu', r:'hindu', id:'prahlad', cover:'assets/diya/prahlad/c1-p4.jpg', n:['Prahlad, the Fearless Child','भक्त प्रल्हाद','ભક્ત પ્રહલાદ','भक्त प्रह्लाद'] },
-   { k:'pole star Vishnu', r:'hindu', id:'dhruva', cover:'assets/diya/dhruva/c4-p2.jpg', n:['Dhruva, the Steady Star','ध्रुव बाळ','ધ્રુવ','ध्रुव'] },
-   { k:'Navratri Dussehra Dashain Nepal Bengal Gujarat garba', r:'hindu', id:'durga', cover:'assets/diya/durga/c2-p5.jpg', n:['Durga and the Nine Nights','दुर्गा आणि नवरात्र','દુર્ગા અને નવરાત્રી','दुर्गा र दशैँ'] },
-   { k:'Vishnu Dashavatara Matsya Kurma Rama Krishna', r:'hindu', id:'avatars', cover:'assets/diya/avatars/c1-p5.jpg', n:['The Ten Avatars of Vishnu','विष्णूचे दशावतार','વિષ્ણુના દશાવતાર','विष्णुका दश अवतार'] },
-   { k:'Dattatreya Datta Jayanti Maharashtra', r:'hindu', id:'datta', n:['Datta and His Twenty-Four Teachers','दत्त आणि त्यांचे चोवीस गुरू','દત્ત અને તેમના ચોવીસ ગુરુ','दत्त र उनका चौबीस गुरु'], cover:'assets/diya/datta/c1-p5.jpg' },
-   { k:'Jejuri Pune Maharashtra Malhar Martand Bhairav Mani Malla turmeric bhandara Champa Shashthi', r:'hindu', id:'khandoba', cover:'assets/diya/khandoba/c4-p5.jpg', n:['Khandoba of Jejuri','जेजुरीचा खंडोबा','જેજુરીના ખંડોબા','जेजुरीका खण्डोबा'] },
-   { k:'Tirupati Tirumala Venkateswara Andhra Pradesh', r:'hindu', id:'balaji', cover:'assets/diya/balaji/c6-p2.jpg', n:['Balaji of the Seven Hills','तिरुपती बालाजी','તિરુપતિ બાલાજી','तिरुपति बालाजी'] },
-   { k:'Tuljapur Dharashiv Maharashtra Navratri Taleju Nepal', r:'hindu', id:'bhavani', cover:'assets/diya/bhavani/c2-p3.jpg', n:['Tulja Bhavani, the Mother Who Protects','तुळजाभवानी','તુળજા ભવાની','तुलजा भवानी'] },
-   { k:'Janakpur Nepal Mithila Ramayan Janaki Janaka Rama bow Vivah Panchami Ayodhya', r:'hindu', id:'sita', cover:'assets/diya/sita/c2-p5.jpg', n:['Sita of Janakpur','जनकपूरची सीता','જનકપુરની સીતા','जनकपुरकी सीता'] } ] },
- { name: ['Saints and teachers','संत आणि गुरू','સંતો અને ગુરુ','सन्त र गुरु'], stories: [
-   { k:'Pandharpur Vitthal Vithoba Wari Maharashtra', r:'hindu', id:'pundalik', cover:'assets/diya/pundalik/c2-p4.jpg', n:['Pundalik and the Brick','भक्त पुंडलिक','ભક્ત પુંડલિક','भक्त पुण्डलिक'] },
-   { k:'Alandi Paithan Nevasa Maharashtra Mauli Wari Jnaneshwar', r:'hindu', id:'dnyaneshwar', cover:'assets/diya/dnyaneshwar/c3-p3.jpg', n:['Dnyaneshwar','संत ज्ञानेश्वर','સંત જ્ઞાનેશ્વર','सन्त ज्ञानेश्वर'] },
-   { k:'Pandharpur Punjab Vitthal Maharashtra Gora Kumbhar potter unbaked pot Muktabai Dnyaneshwar Visoba Khechar Janabai Jani grinding stone mill', r:'hindu', id:'namdev', cover:'assets/diya/namdev/c2-p4.jpg', n:['Namdev','संत नामदेव','સંત નામદેવ','सन्त नामदेव'] },
-   { k:'Junagadh Gujarat Dwarka Krishna', r:'hindu', id:'narsinh', cover:'assets/diya/narsinh/c2-p3.jpg', n:['Narsinh Mehta','नरसी मेहता','નરસિંહ મહેતા','नरसिंह मेहता'] },
-   { k:'Rajasthan Mewar Krishna Meera Merta Chittor Vrindavan Dwarka songs bhajan', r:'hindu', id:'mirabai', cover:'assets/diya/mirabai/c2-p3.jpg', n:['Mirabai','संत मीराबाई','મીરાંબાઈ','मीराबाई'] },
-   { k:'Dehu Pune Maharashtra Wari Vitthal', r:'hindu', id:'tukaram', cover:'assets/diya/tukaram/c2-p4.jpg', n:['Tukaram','संत तुकाराम','સંત તુકારામ','सन्त तुकाराम'] },
-   { k:'Gujarat Chhapaiya Ayodhya Muktinath Loj Gadhada Sahajanand Nilkanth Ghanshyam Vachanamrut Gadhada Dada Khachar neem temples Ahmedabad Bhuj Vadtal Dholera Junagadh', r:'hindu', id:'swaminarayan', cover:'assets/diya/swaminarayan/c4-p2.jpg', n:['Swaminarayan: Ghanshyam and Nilkanth','स्वामिनारायण','સ્વામિનારાયણ','स्वामिनारायण'] },
-   { k:'Virpur Gujarat Virbai sadavrat khichdi Jalaram Jayanti', r:'hindu', id:'jalaram', cover:'assets/diya/jalaram/c2-p3.jpg', n:['Jalaram Bapa','जलाराम बापा','જલારામ બાપા','जलाराम बापा'] },
-   { k:'Shirdi Maharashtra Sai neem lamps shraddha saburi faith patience Chand Patil mare horse mango tree Das Ganu red sari maid girl happiness', r:'hindu', id:'saibaba', cover:'assets/diya/saibaba/c2-p4.jpg', n:['Sai Baba of Shirdi','शिर्डीचे साईबाबा','શિરડીના સાંઈબાબા','शिरडीका साईबाबा'] },
-   { k:'Shri Sai Satcharitra Hemadpant Shirdi Sai Baba Dwarkamai Chavadi Udi neem shraddha saburi book chapters', r:'hindu', id:'saisatcharitra', cover:'assets/diya/saisatcharitra/c1-p1.jpg', n:["Shri Sai Satcharitra","श्री साईसच्चरित","શ્રી સાંઈ સચ્ચરિત્ર","श्री साईं सच्चरित्र"] },
-   { id:'neemkaroli', cover:'assets/diya/neemkaroli/c2-p5.jpg', k:'Neem Karoli Baba Neeb Karori Kainchi Dham Nainital Uttarakhand Hanuman Maharaj-ji train blanket feed everyone', r:'hindu', n:['Neem Karoli Baba','नीम करोली बाबा','નીમ કરોલી બાબા','नीम करोली बाबा'] },
-   { k:'Lumbini Nepal Buddha Siddhartha Maya Kapilavastu swan Ashoka peace', r:'buddhist', id:'buddha', cover:'assets/diya/buddha/c2-p3.jpg', n:['The Buddha Is Born at Lumbini','लुंबिनीत बुद्धांचा जन्म','લુમ્બિનીમાં બુદ્ધનો જન્મ','लुम्बिनीमा बुद्धको जन्म'] } ] },
- { name: ['Temples and holy places','मंदिरे आणि तीर्थक्षेत्रे','મંદિરો અને તીર્થસ્થાનો','मन्दिर र तीर्थस्थल'], stories: [
-   { id:'trimbakeshwar', cover:'assets/diya/trimbakeshwar/c5-p1.jpg', k:'Trimbakeshwar Trimbak Nashik Maharashtra Godavari Gautama Ahalya Brahmagiri Kushavarta Shiva jyotirlinga Kumbh river', r:'hindu', n:['Trimbakeshwar, Where the Godavari Begins','त्र्यंबकेश्वर','ત્ર્યંબકેશ્વર','त्र्यम्बकेश्वर'] },
-   { id:'kamakhya', cover:'assets/diya/kamakhya/c4-p2.jpg', k:'Kamakhya Guwahati Assam Nilachal Brahmaputra Sati Shiva Daksha Naraka mother goddess blue hill', r:'hindu', n:['Kamakhya, Mother on the Blue Hill','कामाख्या','કામાખ્યા','कामाख्या'] },
-   { id:'kasardevi', cover:'assets/diya/kasardevi/c1-p3.jpg', k:'Kasar Devi Almora Uttarakhand Kumaon Katyayani goddess Vivekananda cave quiet meditation Himalaya pine', r:'hindu', n:['Kasar Devi, the Quiet Hill','कसार देवी','કસાર દેવી','कसार देवी'] },
-   { id:'pashupatinath', cover:'assets/diya/pashupatinath/c3-p2.jpg', k:'Pashupatinath Pashupati Kathmandu Nepal Shiva Parvati Bagmati deer cow Nandi pagoda Shivaratri animals', r:'hindu', n:['Pashupatinath, Lord of All Living Things','पशुपतिनाथ','પશુપતિનાથ','पशुपतिनाथ'] },
-   { id:'muktinath', cover:'assets/diya/muktinath/c3-p1.jpg', k:'Muktinath Mustang Nepal Vishnu Kali Gandaki shaligram fossil 108 water spouts Jwala Mai flame Buddhist Chumig Gyatsa Himalaya', r:'hindu', n:['Muktinath, the Temple in the Mountains','मुक्तिनाथ','મુક્તિનાથ','मुक्तिनाथ'] },
-   { k:'Jyotirlinga Shiva Somnath Mallikarjuna Mahakaleshwar Omkareshwar Kedarnath Bhimashankar Kashi Vishwanath Trimbakeshwar Vaidyanath Nageshwar Rameshwaram Grishneshwar twelve moon Chandra Srisailam jasmine Kartikeya', r:'hindu', id:'jyotirlinga', cover:'assets/diya/jyotirlinga/c1-p1.jpg', n:["The Twelve Jyotirlingas", "बारा ज्योतिर्लिंगे", "બાર જ્યોતિર્લિંગ", "बाह्र ज्योतिर्लिङ्ग"] } ] },
- { name: ['Stories of Jesus','येशूच्या गोष्टी','ઈસુની વાર્તાઓ','येशूका कथाहरू'], stories: [
-   { k:'Christmas Jesus Mary Joseph Bethlehem Nazareth Bible nativity star shepherds wise men', r:'christian', id:'christmas', cover:'assets/diya/christmas/c2-p5.jpg', n:['The First Christmas','पहिला नाताळ','પહેલી નાતાલ','पहिलो क्रिसमस'] },
-   { k:'Good Samaritan Jesus parable neighbour Jericho Jerusalem donkey inn kindness stranger Bible Luke', r:'christian', id:'samaritan', cover:'assets/diya/samaritan/c3-p2.jpg', n:['The Good Samaritan','दयाळू शोमरोनी','ભલો સમરૂની','दयालु सामरी'] },
-   { k:'Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke', r:'christian', id:'lostsheep', cover:'assets/diya/lostsheep/c2-p5.jpg', n:['The Lost Sheep','हरवलेलं मेंढरू','ખોવાયેલું ઘેટું','हराएको भेडा'] },
-   { k:'Jesus loaves fishes five thousand boy sharing Bible Andrew Philip Galilee miracle baskets', r:'christian', id:'fiveloaves', cover:'assets/diya/fiveloaves/c1-p10.jpg', n:["The Boy with Five Loaves", "पाच भाकरींचा मुलगा", "પાંચ રોટલીવાળો છોકરો", "पाँच रोटी बोकेको केटो"] },
-   { k:'Jesus parable prodigal son father forgiveness Bible Luke', r:'christian', id:'lostson', cover:'assets/diya/lostson/c2-p3.jpg', n:["The Son Who Came Home", "घरी परतलेला मुलगा", "ઘરે પાછો આવેલો દીકરો", "घर फर्केको छोरो"] } ] },
- { name: ['Stories from Islam','इस्लाममधल्या गोष्टी','ઇસ્લામની વાર્તાઓ','इस्लामका कथाहरू'], stories: [
-   { k:'Islam Muslim Prophet Muhammad hadith thirsty dog well shoe camel garden Madinah Medina kindness animals mercy donkey', r:'muslim', id:'kindanimals', cover:'assets/diya/kindanimals/c1-p9.jpg', n:['Kindness to Animals','प्राण्यांवर दया','પ્રાણીઓ પર દયા','जनावरप्रति दया'] },
-   { k:'Islam Muslim Ramadan Ramzan Eid al-Fitr fasting roza sehri suhoor iftar dates moon mosque Eidi sheer khurma sharing neighbours', r:'muslim', id:'ramadan', cover:'assets/diya/ramadan/c1-p1.jpg', n:['Ramadan and Eid','रमजान आणि ईद','રમઝાન અને ઈદ','रमजान र ईद'] },
-   { k:'Islam Muslim Hajj Haj Makkah Mecca Kaaba Zamzam Hajar Safa Marwa Mina Arafat pilgrimage pilgrim white clothes equal journey', r:'muslim', id:'hajj', cover:'assets/diya/hajj/c2-p1.jpg', n:['The Journey to Makkah (Hajj)','मक्केची यात्रा (हज)','મક્કાની યાત્રા (હજ)','मक्काको यात्रा (हज)'] },
-   { k:'Islam Muslim honesty trade market truthful merchant', r:'muslim', id:'honestmarket', cover:'assets/diya/honestmarket/c1-p10.jpg', n:["Honest in the Market", "बाजारातला प्रामाणिकपणा", "બજારમાં ઈમાનદારી", "बजारमा इमानदारी"] },
-   { k:'Islam Muslim neighbour neighbours kindness sharing', r:'muslim', id:'neighbours', cover:'assets/diya/neighbours/c2-p6.jpg', n:["Good Neighbours", "चांगले शेजारी", "સારા પડોશી", "असल छिमेकी"] } ] },
- { name: ['Buddhist stories','बौद्ध गोष्टी','બૌદ્ધ વાર્તાઓ','बौद्ध कथाहरू'], stories: [
-   { k:'Buddha Siddhartha palace four sights Bodh Gaya enlightenment Channa Kanthaka Yasodhara Rahula', r:'buddhist', id:'siddhartha', cover:'assets/diya/siddhartha/c2-p5.jpg', n:["Siddhartha Leaves the Palace", "सिद्धार्थ राजवाडा सोडतो", "સિદ્ધાર્થ મહેલ છોડે છે", "सिद्धार्थले दरबार छोड्छन्"] },
-   { k:'Jataka tale Buddha banyan deer king kindness animals', r:'buddhist', id:'banyandeer', cover:'assets/diya/banyandeer/c1-p8.jpg', n:["The Banyan Deer (a Jataka tale)", "वटमृग (जातक कथा)", "વટમૃગ (જાતક કથા)", "न्यग्रोध मृग (जातक कथा)"] } ] },
- { name: ['Stories of the Sikh Gurus','शीख गुरूंच्या गोष्टी','શીખ ગુરુઓની વાર્તાઓ','सिख गुरुहरूका कथा'], stories: [
-   { k:'Sikh Guru Nanak Sacha Sauda true bargain feeding hungry Punjab langar seva Nanaki', r:'sikh', id:'truebargain', cover:'assets/diya/truebargain/c1-p9.jpg', n:["Guru Nanak and the True Bargain", "गुरू नानक आणि खरा सौदा", "ગુરુ નાનક અને સાચો સોદો", "गुरु नानक र साँचो सौदा"] },
-   { k:'Sikh langar free kitchen Golden Temple Amritsar seva equality Guru Amar Das Akbar Goindval pangat sangat', r:'sikh', id:'langar', cover:'assets/diya/langar/c1-p8.jpg', n:["The Langar: One Kitchen for Everyone", "लंगर: सगळ्यांसाठी एकच स्वयंपाकघर", "લંગર: સૌ માટે એક રસોડું", "लङ्गर: सबैका लागि एउटै भान्सा"] },
-   { k:'Sikh Bhai Kanhaiya water wounded everyone seva Guru Gobind Singh', r:'sikh', id:'kanhaiya', cover:'assets/diya/kanhaiya/c1-p7.jpg', n:["Bhai Kanhaiya, Who Gave Water to All", "सगळ्यांना पाणी देणारे भाई कन्हैया", "સૌને પાણી પાનાર ભાઈ કન્હૈયા", "सबैलाई पानी दिने भाइ कन्हैया"] } ] },
- { name: ['Jain stories','जैन गोष्टी','જૈન વાર્તાઓ','जैन कथाहरू'], stories: [
-   { k:'Jain Mahavira ahimsa non-violence kindness Vardhaman Mahavir Jayanti', r:'jain', id:'mahavira', cover:'assets/diya/mahavira/c1-p9.jpg', n:["Mahavira and the Path of Kindness", "महावीर आणि दयेचा मार्ग", "મહાવીર અને દયાનો માર્ગ", "महावीर र दयाको बाटो"] },
-   { k:'Jain Meghkumar elephant rabbit forest fire compassion', r:'jain', id:'elephantrabbit', cover:'assets/diya/elephantrabbit/c2-p5.jpg', n:["The Elephant Who Sheltered a Rabbit", "सशाला आसरा देणारा हत्ती", "સસલાને આશરો આપનાર હાથી", "खरायोलाई ओत दिने हात्ती"] } ] },
- { name: ['Jewish stories','ज्यू गोष्टी','યહૂદી વાર્તાઓ','यहुदी कथाहरू'], stories: [
-   { k:'Jewish Judaism Hanukkah festival of lights menorah oil eight days', r:'jewish', id:'hanukkah', cover:'assets/diya/hanukkah/c2-p9.jpg', n:["Hanukkah, the Festival of Lights", "हनुक्का, दिव्यांचा सण", "હનુક્કા, દીવાઓનો તહેવાર", "हनुक्का, बत्तीहरूको चाड"] },
-   { k:'Jewish Judaism Ruth Naomi loyalty kindness harvest', r:'jewish', id:'ruth', cover:'assets/diya/ruth/c1-p8.jpg', n:["Ruth and Naomi", "रूथ आणि नाओमी", "રૂથ અને નાઓમી", "रूथ र नाओमी"] } ] },
- { name: ['Parsi stories','पारशी गोष्टी','પારસી વાર્તાઓ','पारसी कथाहरू'], stories: [
-   { k:'Parsi Zoroastrian Sanjan Gujarat milk sugar Jadi Rana welcome', r:'parsi', id:'milksugar', cover:'assets/diya/milksugar/c1-p7.jpg', n:["The Bowl of Milk and Sugar", "दूध आणि साखरेचा कटोरा", "દૂધ અને સાકરનો વાટકો", "दूध र चिनीको कचौरा"] } ] },
- { name: ["Baha'i stories",'बहाई गोष्टी','બહાઈ વાર્તાઓ','बहाई कथाहरू'], stories: [
-   { k:"Baha'i Bahai unity one garden many flowers Lotus Temple Delhi", r:'bahai', id:'onegarden', cover:'assets/diya/onegarden/c1-p1.jpg', n:["One Garden, Many Flowers", "एक बाग, अनेक फुलं", "એક બાગ, અનેક ફૂલો", "एउटै बगैँचा, धेरै फूल"] } ] }
+ {
+  "name": [
+   "The great epics",
+   "महाकाव्ये",
+   "મહાકાવ્યો",
+   "महाकाव्यहरू"
+  ],
+  "stories": [
+   {
+    "k": "Ayodhya Lanka Rama Sita Hanuman Diwali Ramayana Lakshmana Bharata Dasharatha Kaikeyi Guha Ravana bridge squirrel promise sandals golden deer",
+    "r": "hindu",
+    "id": "rama",
+    "cover": "assets/diya/rama/c2-p7.jpg",
+    "n": [
+     "The Journey of Rama (Ramayan)",
+     "रामायण",
+     "રામાયણ",
+     "रामायण"
+    ]
+   },
+   {
+    "k": "Hastinapur Pandava Pandavas Kurukshetra Mahabharata Yudhishthira Bhima Arjuna Nakula Sahadeva Kunti Draupadi Drona Krishna Duryodhana bird eye sharing brothers forest pot crane",
+    "r": "hindu",
+    "id": "pandavas",
+    "cover": "assets/diya/pandavas/c1-p1.jpg",
+    "n": [
+     "The Five Brothers (Mahabharat)",
+     "महाभारत",
+     "મહાભારત",
+     "महाभारत"
+    ]
+   },
+   {
+    "k": "Krishna Arjuna Kurukshetra Gita Bhagavad Mahabharata chariot Sanjaya Vyasa calm mind duty kindness",
+    "r": "hindu",
+    "id": "gita",
+    "cover": "assets/diya/gita/c1-p2.jpg",
+    "n": [
+     "Krishna's Advice to Arjuna (Bhagavad Gita)",
+     "भगवद्गीता",
+     "ભગવદ્ ગીતા",
+     "भगवद्गीता"
+    ]
+   },
+   {
+    "k": "Bhagavad Gita all 18 chapters Krishna Arjuna Kurukshetra Sanjaya atma karma yoga steady mind",
+    "r": "hindu",
+    "id": "gita18",
+    "cover": "assets/diya/gita18/c2-p1.jpg",
+    "n": [
+     "The Bhagavad Gita in 18 Chapters",
+     "१८ अध्यायांत भगवद्गीता",
+     "૧૮ અધ્યાયમાં ભગવદ્ ગીતા",
+     "१८ अध्यायमा भगवद्गीता"
+    ]
+   },
+   {
+    "k": "Ramayana Bala Kand childhood Rama birth Vishwamitra Sita swayamvar bow Janaka",
+    "r": "hindu",
+    "n": [
+     "Ramayan: Bala Kand (Rama's Childhood)",
+     "रामायण: बालकांड",
+     "રામાયણ: બાલકાંડ",
+     "रामायण: बालकाण्ड"
+    ]
+   },
+   {
+    "k": "Ramayana Ayodhya Kand Dasharatha Kaikeyi exile Bharata sandals Guha",
+    "r": "hindu",
+    "n": [
+     "Ramayan: Ayodhya Kand (Leaving Ayodhya)",
+     "रामायण: अयोध्याकांड",
+     "રામાયણ: અયોધ્યાકાંડ",
+     "रामायण: अयोध्याकाण्ड"
+    ]
+   },
+   {
+    "k": "Ramayana Aranya Kand forest Panchavati golden deer Jatayu Shabari",
+    "r": "hindu",
+    "n": [
+     "Ramayan: Aranya Kand (The Forest)",
+     "रामायण: अरण्यकांड",
+     "રામાયણ: અરણ્યકાંડ",
+     "रामायण: अरण्यकाण्ड"
+    ]
+   },
+   {
+    "k": "Ramayana Kishkindha Kand Hanuman Sugriva friendship monkeys search",
+    "r": "hindu",
+    "n": [
+     "Ramayan: Kishkindha Kand (New Friends)",
+     "रामायण: किष्किंधाकांड",
+     "રામાયણ: કિષ્કિંધાકાંડ",
+     "रामायण: किष्किन्धाकाण्ड"
+    ]
+   },
+   {
+    "k": "Ramayana Sundar Kand Sundara Hanuman leap ocean Lanka Sita ring Ashoka grove",
+    "r": "hindu",
+    "n": [
+     "Ramayan: Sundar Kand (Hanuman's Leap)",
+     "रामायण: सुंदरकांड",
+     "રામાયણ: સુંદરકાંડ",
+     "रामायण: सुन्दरकाण्ड"
+    ]
+   },
+   {
+    "k": "Ramayana Yuddha Kand Lanka Kand bridge squirrel Vibhishana Sanjeevani return",
+    "r": "hindu",
+    "n": [
+     "Ramayan: Yuddha Kand (The Bridge to Lanka)",
+     "रामायण: युद्धकांड",
+     "રામાયણ: યુદ્ધકાંડ",
+     "रामायण: युद्धकाण्ड"
+    ]
+   },
+   {
+    "k": "Ramayana Uttar Kand Uttara homecoming Ayodhya Diwali crowning Rama Rajya Lava Kusha",
+    "r": "hindu",
+    "n": [
+     "Ramayan: Uttar Kand (Home Again)",
+     "रामायण: उत्तरकांड",
+     "રામાયણ: ઉત્તરકાંડ",
+     "रामायण: उत्तरकाण्ड"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Gods and goddesses",
+   "देव आणि देवी",
+   "દેવ અને દેવી",
+   "देवी-देवता"
+  ],
+  "stories": [
+   {
+    "k": "Ganpati Ganesh Chaturthi Kailash Shiva Parvati Maharashtra",
+    "r": "hindu",
+    "id": "ganesha",
+    "cover": "assets/diya/ganesha/c2-p5.jpg",
+    "n": [
+     "Ganesha",
+     "गणपती",
+     "ગણેશ",
+     "गणेश"
+    ]
+   },
+   {
+    "k": "Gokul Vrindavan Mathura Janmashtami butter",
+    "r": "hindu",
+    "id": "krishna",
+    "cover": "assets/diya/krishna/c2-p3.jpg",
+    "n": [
+     "Little Krishna",
+     "बाळकृष्ण",
+     "બાળકૃષ્ણ",
+     "बालकृष्ण"
+    ]
+   },
+   {
+    "k": "Maruti Bajrangbali Anjaneya Hanuman Jayanti",
+    "r": "hindu",
+    "id": "hanuman",
+    "cover": "assets/diya/hanuman/c2-p3.jpg",
+    "n": [
+     "Hanuman's Childhood",
+     "बाल हनुमान",
+     "બાળ હનુમાન",
+     "बाल हनुमान"
+    ]
+   },
+   {
+    "k": "Holi Narasimha Vishnu",
+    "r": "hindu",
+    "id": "prahlad",
+    "cover": "assets/diya/prahlad/c1-p4.jpg",
+    "n": [
+     "Prahlad, the Fearless Child",
+     "भक्त प्रल्हाद",
+     "ભક્ત પ્રહલાદ",
+     "भक्त प्रह्लाद"
+    ]
+   },
+   {
+    "k": "pole star Vishnu",
+    "r": "hindu",
+    "id": "dhruva",
+    "cover": "assets/diya/dhruva/c4-p2.jpg",
+    "n": [
+     "Dhruva, the Steady Star",
+     "ध्रुव बाळ",
+     "ધ્રુવ",
+     "ध्रुव"
+    ]
+   },
+   {
+    "k": "Navratri Dussehra Dashain Nepal Bengal Gujarat garba",
+    "r": "hindu",
+    "id": "durga",
+    "cover": "assets/diya/durga/c2-p5.jpg",
+    "n": [
+     "Durga and the Nine Nights",
+     "दुर्गा आणि नवरात्र",
+     "દુર્ગા અને નવરાત્રી",
+     "दुर्गा र दशैँ"
+    ]
+   },
+   {
+    "k": "Vishnu Dashavatara Matsya Kurma Rama Krishna",
+    "r": "hindu",
+    "id": "avatars",
+    "cover": "assets/diya/avatars/c1-p5.jpg",
+    "n": [
+     "The Ten Avatars of Vishnu",
+     "विष्णूचे दशावतार",
+     "વિષ્ણુના દશાવતાર",
+     "विष्णुका दश अवतार"
+    ]
+   },
+   {
+    "k": "Dattatreya Datta Jayanti Maharashtra",
+    "r": "hindu",
+    "id": "datta",
+    "n": [
+     "Datta and His Twenty-Four Teachers",
+     "दत्त आणि त्यांचे चोवीस गुरू",
+     "દત્ત અને તેમના ચોવીસ ગુરુ",
+     "दत्त र उनका चौबीस गुरु"
+    ],
+    "cover": "assets/diya/datta/c1-p5.jpg"
+   },
+   {
+    "k": "Jejuri Pune Maharashtra Malhar Martand Bhairav Mani Malla turmeric bhandara Champa Shashthi",
+    "r": "hindu",
+    "id": "khandoba",
+    "cover": "assets/diya/khandoba/c4-p5.jpg",
+    "n": [
+     "Khandoba of Jejuri",
+     "जेजुरीचा खंडोबा",
+     "જેજુરીના ખંડોબા",
+     "जेजुरीका खण्डोबा"
+    ]
+   },
+   {
+    "k": "Tirupati Tirumala Venkateswara Andhra Pradesh",
+    "r": "hindu",
+    "id": "balaji",
+    "cover": "assets/diya/balaji/c6-p2.jpg",
+    "n": [
+     "Balaji of the Seven Hills",
+     "तिरुपती बालाजी",
+     "તિરુપતિ બાલાજી",
+     "तिरुपति बालाजी"
+    ]
+   },
+   {
+    "k": "Tuljapur Dharashiv Maharashtra Navratri Taleju Nepal",
+    "r": "hindu",
+    "id": "bhavani",
+    "cover": "assets/diya/bhavani/c2-p3.jpg",
+    "n": [
+     "Tulja Bhavani, the Mother Who Protects",
+     "तुळजाभवानी",
+     "તુળજા ભવાની",
+     "तुलजा भवानी"
+    ]
+   },
+   {
+    "k": "Janakpur Nepal Mithila Ramayan Janaki Janaka Rama bow Vivah Panchami Ayodhya",
+    "r": "hindu",
+    "id": "sita",
+    "cover": "assets/diya/sita/c2-p5.jpg",
+    "n": [
+     "Sita of Janakpur",
+     "जनकपूरची सीता",
+     "જનકપુરની સીતા",
+     "जनकपुरकी सीता"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Saints and teachers",
+   "संत आणि गुरू",
+   "સંતો અને ગુરુ",
+   "सन्त र गुरु"
+  ],
+  "stories": [
+   {
+    "k": "Pandharpur Vitthal Vithoba Wari Maharashtra",
+    "r": "hindu",
+    "id": "pundalik",
+    "cover": "assets/diya/pundalik/c2-p4.jpg",
+    "n": [
+     "Pundalik and the Brick",
+     "भक्त पुंडलिक",
+     "ભક્ત પુંડલિક",
+     "भक्त पुण्डलिक"
+    ]
+   },
+   {
+    "k": "Alandi Paithan Nevasa Maharashtra Mauli Wari Jnaneshwar",
+    "r": "hindu",
+    "id": "dnyaneshwar",
+    "cover": "assets/diya/dnyaneshwar/c3-p3.jpg",
+    "n": [
+     "Dnyaneshwar",
+     "संत ज्ञानेश्वर",
+     "સંત જ્ઞાનેશ્વર",
+     "सन्त ज्ञानेश्वर"
+    ]
+   },
+   {
+    "k": "Pandharpur Punjab Vitthal Maharashtra Gora Kumbhar potter unbaked pot Muktabai Dnyaneshwar Visoba Khechar Janabai Jani grinding stone mill",
+    "r": "hindu",
+    "id": "namdev",
+    "cover": "assets/diya/namdev/c2-p4.jpg",
+    "n": [
+     "Namdev",
+     "संत नामदेव",
+     "સંત નામદેવ",
+     "सन्त नामदेव"
+    ]
+   },
+   {
+    "k": "Junagadh Gujarat Dwarka Krishna",
+    "r": "hindu",
+    "id": "narsinh",
+    "cover": "assets/diya/narsinh/c2-p3.jpg",
+    "n": [
+     "Narsinh Mehta",
+     "नरसी मेहता",
+     "નરસિંહ મહેતા",
+     "नरसिंह मेहता"
+    ]
+   },
+   {
+    "k": "Rajasthan Mewar Krishna Meera Merta Chittor Vrindavan Dwarka songs bhajan",
+    "r": "hindu",
+    "id": "mirabai",
+    "cover": "assets/diya/mirabai/c2-p3.jpg",
+    "n": [
+     "Mirabai",
+     "संत मीराबाई",
+     "મીરાંબાઈ",
+     "मीराबाई"
+    ]
+   },
+   {
+    "k": "Dehu Pune Maharashtra Wari Vitthal",
+    "r": "hindu",
+    "id": "tukaram",
+    "cover": "assets/diya/tukaram/c2-p4.jpg",
+    "n": [
+     "Tukaram",
+     "संत तुकाराम",
+     "સંત તુકારામ",
+     "सन्त तुकाराम"
+    ]
+   },
+   {
+    "k": "Gujarat Chhapaiya Ayodhya Muktinath Loj Gadhada Sahajanand Nilkanth Ghanshyam Vachanamrut Gadhada Dada Khachar neem temples Ahmedabad Bhuj Vadtal Dholera Junagadh",
+    "r": "hindu",
+    "id": "swaminarayan",
+    "cover": "assets/diya/swaminarayan/c4-p2.jpg",
+    "n": [
+     "Swaminarayan: Ghanshyam and Nilkanth",
+     "स्वामिनारायण",
+     "સ્વામિનારાયણ",
+     "स्वामिनारायण"
+    ]
+   },
+   {
+    "k": "Virpur Gujarat Virbai sadavrat khichdi Jalaram Jayanti",
+    "r": "hindu",
+    "id": "jalaram",
+    "cover": "assets/diya/jalaram/c2-p3.jpg",
+    "n": [
+     "Jalaram Bapa",
+     "जलाराम बापा",
+     "જલારામ બાપા",
+     "जलाराम बापा"
+    ]
+   },
+   {
+    "k": "Shirdi Maharashtra Sai neem lamps shraddha saburi faith patience Chand Patil mare horse mango tree Das Ganu red sari maid girl happiness",
+    "r": "hindu",
+    "id": "saibaba",
+    "cover": "assets/diya/saibaba/c2-p4.jpg",
+    "n": [
+     "Sai Baba of Shirdi",
+     "शिर्डीचे साईबाबा",
+     "શિરડીના સાંઈબાબા",
+     "शिरडीका साईबाबा"
+    ]
+   },
+   {
+    "k": "Shri Sai Satcharitra Hemadpant Shirdi Sai Baba Dwarkamai Chavadi Udi neem shraddha saburi book chapters",
+    "r": "hindu",
+    "id": "saisatcharitra",
+    "cover": "assets/diya/saisatcharitra/c1-p1.jpg",
+    "n": [
+     "Shri Sai Satcharitra",
+     "श्री साईसच्चरित",
+     "શ્રી સાંઈ સચ્ચરિત્ર",
+     "श्री साईं सच्चरित्र"
+    ]
+   },
+   {
+    "id": "neemkaroli",
+    "cover": "assets/diya/neemkaroli/c2-p5.jpg",
+    "k": "Neem Karoli Baba Neeb Karori Kainchi Dham Nainital Uttarakhand Hanuman Maharaj-ji train blanket feed everyone",
+    "r": "hindu",
+    "n": [
+     "Neem Karoli Baba",
+     "नीम करोली बाबा",
+     "નીમ કરોલી બાબા",
+     "नीम करोली बाबा"
+    ]
+   },
+   {
+    "k": "Lumbini Nepal Buddha Siddhartha Maya Kapilavastu swan Ashoka peace",
+    "r": "buddhist",
+    "id": "buddha",
+    "cover": "assets/diya/buddha/c2-p3.jpg",
+    "n": [
+     "The Buddha Is Born at Lumbini",
+     "लुंबिनीत बुद्धांचा जन्म",
+     "લુમ્બિનીમાં બુદ્ધનો જન્મ",
+     "लुम्बिनीमा बुद्धको जन्म"
+    ]
+   },
+   {
+    "k": "Nrusimha Saraswati Narasimha Saraswati Ganagapur Narsobawadi Datta Guru Charitra",
+    "r": "hindu",
+    "n": [
+     "Shri Nrusimha Saraswati",
+     "श्री नृसिंह सरस्वती",
+     "શ્રી નૃસિંહ સરસ્વતી",
+     "श्री नृसिंह सरस्वती"
+    ]
+   },
+   {
+    "k": "Adi Shankaracharya Shankara Kaladi Advaita",
+    "r": "hindu",
+    "n": [
+     "Adi Shankaracharya",
+     "आदि शंकराचार्य",
+     "આદિ શંકરાચાર્ય",
+     "आदि शङ्कराचार्य"
+    ]
+   },
+   {
+    "k": "Agastya rishi sage south",
+    "r": "hindu",
+    "n": [
+     "Sage Agastya",
+     "अगस्त्य ऋषी",
+     "અગસ્ત્ય ઋષિ",
+     "अगस्त्य ऋषि"
+    ]
+   },
+   {
+    "k": "Akkalkot Swami Samarth Datta",
+    "r": "hindu",
+    "n": [
+     "Swami Samarth of Akkalkot",
+     "अक्कलकोट स्वामी समर्थ",
+     "અક્કલકોટના સ્વામી સમર્થ",
+     "अक्कलकोटका स्वामी समर्थ"
+    ]
+   },
+   {
+    "k": "Anandamayi Ma Anandamoyi",
+    "r": "hindu",
+    "n": [
+     "Anandamayi Ma",
+     "आनंदमयी मा",
+     "આનંદમયી મા",
+     "आनन्दमयी माँ"
+    ]
+   },
+   {
+    "k": "Anukulchandra Sri Sri Thakur Satsang Deoghar",
+    "r": "hindu",
+    "n": [
+     "Sri Sri Thakur Anukulchandra",
+     "श्री श्री ठाकूर अनुकूलचंद्र",
+     "શ્રી શ્રી ઠાકુર અનુકૂલચંદ્ર",
+     "श्री श्री ठाकुर अनुकूलचन्द्र"
+    ]
+   },
+   {
+    "k": "Atri rishi Anasuya Datta",
+    "r": "hindu",
+    "n": [
+     "Sage Atri and Anasuya",
+     "अत्री ऋषी आणि अनसूया",
+     "અત્રિ ઋષિ અને અનસૂયા",
+     "अत्रि ऋषि र अनसूया"
+    ]
+   },
+   {
+    "k": "Bamakhyapa Bama Khepa Tarapith",
+    "r": "hindu",
+    "n": [
+     "Bamakhyapa of Tarapith",
+     "तारापीठचे बामाखेपा",
+     "તારાપીઠના બામાખેપા",
+     "तारापीठका बामाखेपा"
+    ]
+   },
+   {
+    "k": "Basavanna Basava Lingayat vachana Kudalasangama",
+    "r": "hindu",
+    "n": [
+     "Basavanna",
+     "बसवण्णा",
+     "બસવણ્ણા",
+     "बसवण्ण"
+    ]
+   },
+   {
+    "k": "Bhrigu rishi sage",
+    "r": "hindu",
+    "n": [
+     "Sage Bhrigu",
+     "भृगू ऋषी",
+     "ભૃગુ ઋષિ",
+     "भृगु ऋषि"
+    ]
+   },
+   {
+    "k": "Chaitanya Mahaprabhu Nimai kirtan Puri Krishna",
+    "r": "hindu",
+    "n": [
+     "Chaitanya Mahaprabhu",
+     "चैतन्य महाप्रभू",
+     "ચૈતન્ય મહાપ્રભુ",
+     "चैतन्य महाप्रभु"
+    ]
+   },
+   {
+    "k": "Dayananda Saraswati Arya Samaj",
+    "r": "hindu",
+    "n": [
+     "Swami Dayananda Saraswati",
+     "स्वामी दयानंद सरस्वती",
+     "સ્વામી દયાનંદ સરસ્વતી",
+     "स्वामी दयानन्द सरस्वती"
+    ]
+   },
+   {
+    "k": "Deoraha Baba Devraha",
+    "r": "hindu",
+    "n": [
+     "Deoraha Baba",
+     "देवरहा बाबा",
+     "દેવરહા બાબા",
+     "देवरहा बाबा"
+    ]
+   },
+   {
+    "k": "Eknath Paithan Bhagwat bharud",
+    "r": "hindu",
+    "n": [
+     "Sant Eknath",
+     "संत एकनाथ",
+     "સંત એકનાથ",
+     "सन्त एकनाथ"
+    ]
+   },
+   {
+    "k": "Gajanan Maharaj Shegaon",
+    "r": "hindu",
+    "n": [
+     "Gajanan Maharaj of Shegaon",
+     "शेगावचे गजानन महाराज",
+     "શેગાંવના ગજાનન મહારાજ",
+     "शेगाँवका गजानन महाराज"
+    ]
+   },
+   {
+    "k": "Gorakhnath Guru Gorakshanath Nath yogi Gorakhpur",
+    "r": "hindu",
+    "n": [
+     "Guru Gorakhnath",
+     "गुरू गोरखनाथ",
+     "ગુરુ ગોરખનાથ",
+     "गुरु गोरखनाथ"
+    ]
+   },
+   {
+    "k": "Kabir dohe weaver Varanasi",
+    "r": "hindu",
+    "n": [
+     "Sant Kabir",
+     "संत कबीर",
+     "સંત કબીર",
+     "सन्त कबीर"
+    ]
+   },
+   {
+    "k": "Kanakadasa Udupi Krishna window",
+    "r": "hindu",
+    "n": [
+     "Kanakadasa and the Krishna Window",
+     "कनकदास आणि कृष्णाची खिडकी",
+     "કનકદાસ અને કૃષ્ણની બારી",
+     "कनकदास र कृष्णको झ्याल"
+    ]
+   },
+   {
+    "k": "Lahiri Mahasaya Kriya Yoga Varanasi",
+    "r": "hindu",
+    "n": [
+     "Lahiri Mahasaya",
+     "लाहिरी महाशय",
+     "લાહિરી મહાશય",
+     "लाहिडी महाशय"
+    ]
+   },
+   {
+    "k": "Lalleshwari Lal Ded Kashmir vakh",
+    "r": "hindu",
+    "n": [
+     "Lalleshwari (Lal Ded) of Kashmir",
+     "काश्मीरच्या लल्लेश्वरी (लल देद)",
+     "કાશ્મીરનાં લલ્લેશ્વરી (લલ દેદ)",
+     "कश्मीरकी लल्लेश्वरी (लल देद)"
+    ]
+   },
+   {
+    "k": "Loknath Baba Brahmachari Barodi",
+    "r": "hindu",
+    "n": [
+     "Loknath Baba",
+     "लोकनाथ बाबा",
+     "લોકનાથ બાબા",
+     "लोकनाथ बाबा"
+    ]
+   },
+   {
+    "k": "Madhvacharya Madhva Udupi Krishna",
+    "r": "hindu",
+    "n": [
+     "Madhvacharya of Udupi",
+     "उडुपीचे मध्वाचार्य",
+     "ઉડુપીના મધ્વાચાર્ય",
+     "उडुपीका मध्वाचार्य"
+    ]
+   },
+   {
+    "k": "Narada muni sage veena Narayana",
+    "r": "hindu",
+    "n": [
+     "Narada Muni, the Travelling Sage",
+     "नारद मुनी",
+     "નારદ મુનિ",
+     "नारद मुनि"
+    ]
+   },
+   {
+    "k": "Nimbarka Nimbarkacharya Radha Krishna",
+    "r": "hindu",
+    "n": [
+     "Nimbarkacharya",
+     "निंबार्काचार्य",
+     "નિમ્બાર્કાચાર્ય",
+     "निम्बार्काचार्य"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Temples and holy places",
+   "मंदिरे आणि तीर्थक्षेत्रे",
+   "મંદિરો અને તીર્થસ્થાનો",
+   "मन्दिर र तीर्थस्थल"
+  ],
+  "stories": [
+   {
+    "id": "trimbakeshwar",
+    "cover": "assets/diya/trimbakeshwar/c5-p1.jpg",
+    "k": "Trimbakeshwar Trimbak Nashik Maharashtra Godavari Gautama Ahalya Brahmagiri Kushavarta Shiva jyotirlinga Kumbh river",
+    "r": "hindu",
+    "n": [
+     "Trimbakeshwar, Where the Godavari Begins",
+     "त्र्यंबकेश्वर",
+     "ત્ર્યંબકેશ્વર",
+     "त्र्यम्बकेश्वर"
+    ]
+   },
+   {
+    "id": "kamakhya",
+    "cover": "assets/diya/kamakhya/c4-p2.jpg",
+    "k": "Kamakhya Guwahati Assam Nilachal Brahmaputra Sati Shiva Daksha Naraka mother goddess blue hill",
+    "r": "hindu",
+    "n": [
+     "Kamakhya, Mother on the Blue Hill",
+     "कामाख्या",
+     "કામાખ્યા",
+     "कामाख्या"
+    ]
+   },
+   {
+    "id": "kasardevi",
+    "cover": "assets/diya/kasardevi/c1-p3.jpg",
+    "k": "Kasar Devi Almora Uttarakhand Kumaon Katyayani goddess Vivekananda cave quiet meditation Himalaya pine",
+    "r": "hindu",
+    "n": [
+     "Kasar Devi, the Quiet Hill",
+     "कसार देवी",
+     "કસાર દેવી",
+     "कसार देवी"
+    ]
+   },
+   {
+    "id": "pashupatinath",
+    "cover": "assets/diya/pashupatinath/c3-p2.jpg",
+    "k": "Pashupatinath Pashupati Kathmandu Nepal Shiva Parvati Bagmati deer cow Nandi pagoda Shivaratri animals",
+    "r": "hindu",
+    "n": [
+     "Pashupatinath, Lord of All Living Things",
+     "पशुपतिनाथ",
+     "પશુપતિનાથ",
+     "पशुपतिनाथ"
+    ]
+   },
+   {
+    "id": "muktinath",
+    "cover": "assets/diya/muktinath/c3-p1.jpg",
+    "k": "Muktinath Mustang Nepal Vishnu Kali Gandaki shaligram fossil 108 water spouts Jwala Mai flame Buddhist Chumig Gyatsa Himalaya",
+    "r": "hindu",
+    "n": [
+     "Muktinath, the Temple in the Mountains",
+     "मुक्तिनाथ",
+     "મુક્તિનાથ",
+     "मुक्तिनाथ"
+    ]
+   },
+   {
+    "k": "Jyotirlinga Shiva Somnath Mallikarjuna Mahakaleshwar Omkareshwar Kedarnath Bhimashankar Kashi Vishwanath Trimbakeshwar Vaidyanath Nageshwar Rameshwaram Grishneshwar twelve moon Chandra Srisailam jasmine Kartikeya",
+    "r": "hindu",
+    "id": "jyotirlinga",
+    "cover": "assets/diya/jyotirlinga/c1-p1.jpg",
+    "n": [
+     "The Twelve Jyotirlingas",
+     "बारा ज्योतिर्लिंगे",
+     "બાર જ્યોતિર્લિંગ",
+     "बाह्र ज्योतिर्लिङ्ग"
+    ]
+   },
+   {
+    "k": "Somnath jyotirlinga Gujarat Shiva sea",
+    "r": "hindu",
+    "n": [
+     "Somnath, the First Jyotirlinga",
+     "सोमनाथ, पहिले ज्योतिर्लिंग",
+     "સોમનાથ, પ્રથમ જ્યોતિર્લિંગ",
+     "सोमनाथ, पहिलो ज्योतिर्लिङ्ग"
+    ]
+   },
+   {
+    "k": "Mallikarjuna Srisailam jyotirlinga Shiva Parvati",
+    "r": "hindu",
+    "n": [
+     "Mallikarjuna of Srisailam",
+     "श्रीशैलमचे मल्लिकार्जुन",
+     "શ્રીશૈલમના મલ્લિકાર્જુન",
+     "श्रीशैलम्‌का मल्लिकार्जुन"
+    ]
+   },
+   {
+    "k": "Mahakaleshwar Ujjain jyotirlinga Shiva",
+    "r": "hindu",
+    "n": [
+     "Mahakaleshwar of Ujjain",
+     "उज्जैनचे महाकालेश्वर",
+     "ઉજ્જૈનના મહાકાલેશ્વર",
+     "उज्जैनका महाकालेश्वर"
+    ]
+   },
+   {
+    "k": "Omkareshwar Narmada island Om jyotirlinga",
+    "r": "hindu",
+    "n": [
+     "Omkareshwar, the Om Island",
+     "ओंकारेश्वर, ॐ च्या आकाराचं बेट",
+     "ઓમકારેશ્વર, ૐ આકારનો ટાપુ",
+     "ओङ्कारेश्वर, ॐ आकारको टापु"
+    ]
+   },
+   {
+    "k": "Kedarnath Himalaya jyotirlinga Shiva snow",
+    "r": "hindu",
+    "n": [
+     "Kedarnath in the Himalaya",
+     "हिमालयातले केदारनाथ",
+     "હિમાલયના કેદારનાથ",
+     "हिमालयका केदारनाथ"
+    ]
+   },
+   {
+    "k": "Bhimashankar Sahyadri jyotirlinga Bhima river",
+    "r": "hindu",
+    "n": [
+     "Bhimashankar in the Sahyadri Hills",
+     "सह्याद्रीतले भीमाशंकर",
+     "સહ્યાદ્રિના ભીમાશંકર",
+     "सह्याद्रिका भीमाशङ्कर"
+    ]
+   },
+   {
+    "k": "Kashi Vishwanath Varanasi Ganga jyotirlinga",
+    "r": "hindu",
+    "n": [
+     "Kashi Vishwanath on the Ganga",
+     "गंगाकाठचे काशी विश्वनाथ",
+     "ગંગા કિનારાના કાશી વિશ્વનાથ",
+     "गङ्गा किनारका काशी विश्वनाथ"
+    ]
+   },
+   {
+    "k": "Vaidyanath Baidyanath Deoghar Parli jyotirlinga",
+    "r": "hindu",
+    "n": [
+     "Vaidyanath, Lord of Healing",
+     "वैद्यनाथ",
+     "વૈદ્યનાથ",
+     "वैद्यनाथ"
+    ]
+   },
+   {
+    "k": "Nageshwar Dwarka jyotirlinga Shiva",
+    "r": "hindu",
+    "n": [
+     "Nageshwar near Dwarka",
+     "द्वारकेजवळचे नागेश्वर",
+     "દ્વારકા પાસેના નાગેશ્વર",
+     "द्वारका नजिकका नागेश्वर"
+    ]
+   },
+   {
+    "k": "Rameswaram Ramanathaswamy jyotirlinga Rama",
+    "r": "hindu",
+    "n": [
+     "Rameswaram, Where Rama Prayed",
+     "रामेश्वरम, जिथे रामांनी पूजा केली",
+     "રામેશ્વરમ, જ્યાં રામે પૂજા કરી",
+     "रामेश्वरम्, जहाँ रामले पूजा गरे"
+    ]
+   },
+   {
+    "k": "Grishneshwar Ellora Verul jyotirlinga Ghushma",
+    "r": "hindu",
+    "n": [
+     "Grishneshwar near Ellora",
+     "वेरूळचे घृष्णेश्वर",
+     "ઇલોરા પાસેના ઘૃષ્ણેશ્વર",
+     "एलोरा नजिकका घृष्णेश्वर"
+    ]
+   },
+   {
+    "k": "Ambabai Mahalakshmi Kolhapur goddess",
+    "r": "hindu",
+    "n": [
+     "Ambabai of Kolhapur",
+     "कोल्हापूरची अंबाबाई",
+     "કોલ્હાપુરનાં અંબાબાઈ",
+     "कोल्हापुरकी अम्बाबाई"
+    ]
+   },
+   {
+    "k": "Shani Shingnapur Shani village no doors",
+    "r": "hindu",
+    "n": [
+     "Shani Shingnapur, the Village Without Doors",
+     "शनि शिंगणापूर, दारं नसलेलं गाव",
+     "શનિ શિંગણાપુર, દરવાજા વગરનું ગામ",
+     "शनि शिङ्गणापुर, ढोका नभएको गाउँ"
+    ]
+   },
+   {
+    "k": "Jagannath Puri Rath Yatra chariot Odisha Krishna",
+    "r": "hindu",
+    "n": [
+     "Jagannath of Puri and the Rath Yatra",
+     "पुरीचे जगन्नाथ आणि रथयात्रा",
+     "પુરીના જગન્નાથ અને રથયાત્રા",
+     "पुरीका जगन्नाथ र रथयात्रा"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Stories of Jesus",
+   "येशूच्या गोष्टी",
+   "ઈસુની વાર્તાઓ",
+   "येशूका कथाहरू"
+  ],
+  "stories": [
+   {
+    "k": "Christmas Jesus Mary Joseph Bethlehem Nazareth Bible nativity star shepherds wise men",
+    "r": "christian",
+    "id": "christmas",
+    "cover": "assets/diya/christmas/c2-p5.jpg",
+    "n": [
+     "The First Christmas",
+     "पहिला नाताळ",
+     "પહેલી નાતાલ",
+     "पहिलो क्रिसमस"
+    ]
+   },
+   {
+    "k": "Good Samaritan Jesus parable neighbour Jericho Jerusalem donkey inn kindness stranger Bible Luke",
+    "r": "christian",
+    "id": "samaritan",
+    "cover": "assets/diya/samaritan/c3-p2.jpg",
+    "n": [
+     "The Good Samaritan",
+     "दयाळू शोमरोनी",
+     "ભલો સમરૂની",
+     "दयालु सामरी"
+    ]
+   },
+   {
+    "k": "Lost Sheep Jesus parable shepherd hundred sheep lamb ninety-nine Bible Luke",
+    "r": "christian",
+    "id": "lostsheep",
+    "cover": "assets/diya/lostsheep/c2-p5.jpg",
+    "n": [
+     "The Lost Sheep",
+     "हरवलेलं मेंढरू",
+     "ખોવાયેલું ઘેટું",
+     "हराएको भेडा"
+    ]
+   },
+   {
+    "k": "Jesus loaves fishes five thousand boy sharing Bible Andrew Philip Galilee miracle baskets",
+    "r": "christian",
+    "id": "fiveloaves",
+    "cover": "assets/diya/fiveloaves/c1-p10.jpg",
+    "n": [
+     "The Boy with Five Loaves",
+     "पाच भाकरींचा मुलगा",
+     "પાંચ રોટલીવાળો છોકરો",
+     "पाँच रोटी बोकेको केटो"
+    ]
+   },
+   {
+    "k": "Jesus parable prodigal son father forgiveness Bible Luke",
+    "r": "christian",
+    "id": "lostson",
+    "cover": "assets/diya/lostson/c2-p3.jpg",
+    "n": [
+     "The Son Who Came Home",
+     "घरी परतलेला मुलगा",
+     "ઘરે પાછો આવેલો દીકરો",
+     "घर फर्केको छोरो"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Stories from Islam",
+   "इस्लाममधल्या गोष्टी",
+   "ઇસ્લામની વાર્તાઓ",
+   "इस्लामका कथाहरू"
+  ],
+  "stories": [
+   {
+    "k": "Islam Muslim Prophet Muhammad hadith thirsty dog well shoe camel garden Madinah Medina kindness animals mercy donkey",
+    "r": "muslim",
+    "id": "kindanimals",
+    "cover": "assets/diya/kindanimals/c1-p9.jpg",
+    "n": [
+     "Kindness to Animals",
+     "प्राण्यांवर दया",
+     "પ્રાણીઓ પર દયા",
+     "जनावरप्रति दया"
+    ]
+   },
+   {
+    "k": "Islam Muslim Ramadan Ramzan Eid al-Fitr fasting roza sehri suhoor iftar dates moon mosque Eidi sheer khurma sharing neighbours",
+    "r": "muslim",
+    "id": "ramadan",
+    "cover": "assets/diya/ramadan/c1-p1.jpg",
+    "n": [
+     "Ramadan and Eid",
+     "रमजान आणि ईद",
+     "રમઝાન અને ઈદ",
+     "रमजान र ईद"
+    ]
+   },
+   {
+    "k": "Islam Muslim Hajj Haj Makkah Mecca Kaaba Zamzam Hajar Safa Marwa Mina Arafat pilgrimage pilgrim white clothes equal journey",
+    "r": "muslim",
+    "id": "hajj",
+    "cover": "assets/diya/hajj/c2-p1.jpg",
+    "n": [
+     "The Journey to Makkah (Hajj)",
+     "मक्केची यात्रा (हज)",
+     "મક્કાની યાત્રા (હજ)",
+     "मक्काको यात्रा (हज)"
+    ]
+   },
+   {
+    "k": "Islam Muslim honesty trade market truthful merchant",
+    "r": "muslim",
+    "id": "honestmarket",
+    "cover": "assets/diya/honestmarket/c1-p10.jpg",
+    "n": [
+     "Honest in the Market",
+     "बाजारातला प्रामाणिकपणा",
+     "બજારમાં ઈમાનદારી",
+     "बजारमा इमानदारी"
+    ]
+   },
+   {
+    "k": "Islam Muslim neighbour neighbours kindness sharing",
+    "r": "muslim",
+    "id": "neighbours",
+    "cover": "assets/diya/neighbours/c2-p6.jpg",
+    "n": [
+     "Good Neighbours",
+     "चांगले शेजारी",
+     "સારા પડોશી",
+     "असल छिमेकी"
+    ]
+   },
+   {
+    "k": "Baba Farid Fariduddin Ganjshakar Sufi Pakpattan",
+    "r": "muslim",
+    "n": [
+     "Baba Farid, the Sweet-Spoken Sufi",
+     "बाबा फरीद",
+     "બાબા ફરીદ",
+     "बाबा फरीद"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Buddhist stories",
+   "बौद्ध गोष्टी",
+   "બૌદ્ધ વાર્તાઓ",
+   "बौद्ध कथाहरू"
+  ],
+  "stories": [
+   {
+    "k": "Buddha Siddhartha palace four sights Bodh Gaya enlightenment Channa Kanthaka Yasodhara Rahula",
+    "r": "buddhist",
+    "id": "siddhartha",
+    "cover": "assets/diya/siddhartha/c2-p5.jpg",
+    "n": [
+     "Siddhartha Leaves the Palace",
+     "सिद्धार्थ राजवाडा सोडतो",
+     "સિદ્ધાર્થ મહેલ છોડે છે",
+     "सिद्धार्थले दरबार छोड्छन्"
+    ]
+   },
+   {
+    "k": "Jataka tale Buddha banyan deer king kindness animals",
+    "r": "buddhist",
+    "id": "banyandeer",
+    "cover": "assets/diya/banyandeer/c1-p8.jpg",
+    "n": [
+     "The Banyan Deer (a Jataka tale)",
+     "वटमृग (जातक कथा)",
+     "વટમૃગ (જાતક કથા)",
+     "न्यग्रोध मृग (जातक कथा)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Stories of the Sikh Gurus",
+   "शीख गुरूंच्या गोष्टी",
+   "શીખ ગુરુઓની વાર્તાઓ",
+   "सिख गुरुहरूका कथा"
+  ],
+  "stories": [
+   {
+    "k": "Sikh Guru Nanak Sacha Sauda true bargain feeding hungry Punjab langar seva Nanaki",
+    "r": "sikh",
+    "id": "truebargain",
+    "cover": "assets/diya/truebargain/c1-p9.jpg",
+    "n": [
+     "Guru Nanak and the True Bargain",
+     "गुरू नानक आणि खरा सौदा",
+     "ગુરુ નાનક અને સાચો સોદો",
+     "गुरु नानक र साँचो सौदा"
+    ]
+   },
+   {
+    "k": "Sikh langar free kitchen Golden Temple Amritsar seva equality Guru Amar Das Akbar Goindval pangat sangat",
+    "r": "sikh",
+    "id": "langar",
+    "cover": "assets/diya/langar/c1-p8.jpg",
+    "n": [
+     "The Langar: One Kitchen for Everyone",
+     "लंगर: सगळ्यांसाठी एकच स्वयंपाकघर",
+     "લંગર: સૌ માટે એક રસોડું",
+     "लङ्गर: सबैका लागि एउटै भान्सा"
+    ]
+   },
+   {
+    "k": "Sikh Bhai Kanhaiya water wounded everyone seva Guru Gobind Singh",
+    "r": "sikh",
+    "id": "kanhaiya",
+    "cover": "assets/diya/kanhaiya/c1-p7.jpg",
+    "n": [
+     "Bhai Kanhaiya, Who Gave Water to All",
+     "सगळ्यांना पाणी देणारे भाई कन्हैया",
+     "સૌને પાણી પાનાર ભાઈ કન્હૈયા",
+     "सबैलाई पानी दिने भाइ कन्हैया"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Jain stories",
+   "जैन गोष्टी",
+   "જૈન વાર્તાઓ",
+   "जैन कथाहरू"
+  ],
+  "stories": [
+   {
+    "k": "Jain Mahavira ahimsa non-violence kindness Vardhaman Mahavir Jayanti",
+    "r": "jain",
+    "id": "mahavira",
+    "cover": "assets/diya/mahavira/c1-p9.jpg",
+    "n": [
+     "Mahavira and the Path of Kindness",
+     "महावीर आणि दयेचा मार्ग",
+     "મહાવીર અને દયાનો માર્ગ",
+     "महावीर र दयाको बाटो"
+    ]
+   },
+   {
+    "k": "Jain Meghkumar elephant rabbit forest fire compassion",
+    "r": "jain",
+    "id": "elephantrabbit",
+    "cover": "assets/diya/elephantrabbit/c2-p5.jpg",
+    "n": [
+     "The Elephant Who Sheltered a Rabbit",
+     "सशाला आसरा देणारा हत्ती",
+     "સસલાને આશરો આપનાર હાથી",
+     "खरायोलाई ओत दिने हात्ती"
+    ]
+   },
+   {
+    "k": "Bhadrabahu Acharya Shravanabelagola Chandragupta",
+    "r": "jain",
+    "n": [
+     "Acharya Bhadrabahu",
+     "आचार्य भद्रबाहू",
+     "આચાર્ય ભદ્રબાહુ",
+     "आचार्य भद्रबाहु"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Jewish stories",
+   "ज्यू गोष्टी",
+   "યહૂદી વાર્તાઓ",
+   "यहुदी कथाहरू"
+  ],
+  "stories": [
+   {
+    "k": "Jewish Judaism Hanukkah festival of lights menorah oil eight days",
+    "r": "jewish",
+    "id": "hanukkah",
+    "cover": "assets/diya/hanukkah/c2-p9.jpg",
+    "n": [
+     "Hanukkah, the Festival of Lights",
+     "हनुक्का, दिव्यांचा सण",
+     "હનુક્કા, દીવાઓનો તહેવાર",
+     "हनुक्का, बत्तीहरूको चाड"
+    ]
+   },
+   {
+    "k": "Jewish Judaism Ruth Naomi loyalty kindness harvest",
+    "r": "jewish",
+    "id": "ruth",
+    "cover": "assets/diya/ruth/c1-p8.jpg",
+    "n": [
+     "Ruth and Naomi",
+     "रूथ आणि नाओमी",
+     "રૂથ અને નાઓમી",
+     "रूथ र नाओमी"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Parsi stories",
+   "पारशी गोष्टी",
+   "પારસી વાર્તાઓ",
+   "पारसी कथाहरू"
+  ],
+  "stories": [
+   {
+    "k": "Parsi Zoroastrian Sanjan Gujarat milk sugar Jadi Rana welcome",
+    "r": "parsi",
+    "id": "milksugar",
+    "cover": "assets/diya/milksugar/c1-p7.jpg",
+    "n": [
+     "The Bowl of Milk and Sugar",
+     "दूध आणि साखरेचा कटोरा",
+     "દૂધ અને સાકરનો વાટકો",
+     "दूध र चिनीको कचौरा"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
+   "Baha'i stories",
+   "बहाई गोष्टी",
+   "બહાઈ વાર્તાઓ",
+   "बहाई कथाहरू"
+  ],
+  "stories": [
+   {
+    "k": "Baha'i Bahai unity one garden many flowers Lotus Temple Delhi",
+    "r": "bahai",
+    "id": "onegarden",
+    "cover": "assets/diya/onegarden/c1-p1.jpg",
+    "n": [
+     "One Garden, Many Flowers",
+     "एक बाग, अनेक फुलं",
+     "એક બાગ, અનેક ફૂલો",
+     "एउटै बगैँचा, धेरै फूल"
+    ]
+   }
+  ]
+ }
 ];
 window.YD_FESTIVALS = [
  { d:'2026-12-23', r:'hindu', story:'datta', n:['Datta Jayanti','दत्त जयंती','દત્ત જયંતી','दत्त जयन्ती'], b:['Families remember the birth of Datta.','या दिवशी दत्तांच्या जन्माची आठवण केली जाते.','આ દિવસે દત્તના જન્મને યાદ કરવામાં આવે છે.','यस दिन दत्तको जन्मको सम्झना गरिन्छ।'], info:{why:["Datta is loved as the teacher of teachers, who joins Brahma, Vishnu and Shiva in one. People celebrate the day he was born.", "दत्तगुरू हे गुरूंचे गुरू मानले जातात. त्यांच्यात ब्रह्मा, विष्णू आणि महेश एकत्र आहेत, असं मानतात. त्यांचा जन्मदिवस साजरा केला जातो.", "દત્ત ભગવાનને ગુરુઓના ગુરુ માનવામાં આવે છે. તેમનામાં બ્રહ્મા, વિષ્ણુ અને મહેશ એક સાથે છે, એવું મનાય છે. તેમનો જન્મદિવસ ઉજવાય છે.", "दत्तात्रेयलाई गुरुहरूका गुरु मानिन्छ। उहाँमा ब्रह्मा, विष्णु र महेश एकै ठाउँ छन् भन्ने विश्वास छ। उहाँको जन्मदिन मनाइन्छ।"], how:["Families go to Datta temples, sing his aarti in the evening, read his stories and share prasad. Many read the Guru Charitra in the days before.", "लोक दत्तमंदिरात जातात, संध्याकाळी आरती करतात, दत्तांच्या कथा वाचतात आणि प्रसाद वाटतात. अनेक जण आधीच्या दिवसांत गुरुचरित्र वाचतात.", "લોકો દત્ત મંદિરે જાય છે, સાંજે આરતી કરે છે, દત્તની કથાઓ વાંચે છે અને પ્રસાદ વહેંચે છે. ઘણા લોકો આગલા દિવસોમાં ગુરુચરિત્ર વાંચે છે.", "मानिसहरू दत्त मन्दिर जान्छन्, साँझ आरती गर्छन्, दत्तका कथा पढ्छन् र प्रसाद बाँड्छन्। धेरैले अघिल्ला दिनहरूमा गुरुचरित्र पढ्छन्।"], say:["Devotees say \"Shri Gurudev Datta\". It means: we bow to Datta, our dear teacher.", "भक्त म्हणतात: \"श्री गुरुदेव दत्त\". याचा अर्थ: आमच्या प्रिय गुरू दत्तांना नमस्कार.", "ભક્તો કહે છે: \"શ્રી ગુરુદેવ દત્ત\". તેનો અર્થ: અમારા પ્રિય ગુરુ દત્તને નમસ્કાર.", "भक्तहरू भन्छन्: \"श्री गुरुदेव दत्त\"। यसको अर्थ: हाम्रा प्यारा गुरु दत्तलाई नमस्कार।"], songs:["The evening Datta aarti: a short song of praise sung with lamps.\n\"Digambara Digambara Shripad Vallabh Digambara\": a simple chant sung again and again.", "दत्ताची आरती: दिवे ओवाळून म्हटलेलं स्तुतीचं छोटं गीत.\n\"दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा\": पुन्हा पुन्हा म्हटला जाणारा सोपा जप.", "દત્તની આરતી: દીવા સાથે ગવાતું સ્તુતિનું નાનું ગીત.\n\"દિગંબરા દિગંબરા શ્રીપાદ વલ્લભ દિગંબરા\": વારંવાર ગવાતો સરળ જાપ.", "दत्तको आरती: बत्ती घुमाउँदै गाइने स्तुतिको छोटो गीत।\n\"दिगम्बरा दिगम्बरा श्रीपाद वल्लभ दिगम्बरा\": बारम्बार गाइने सजिलो जप।"]} },
