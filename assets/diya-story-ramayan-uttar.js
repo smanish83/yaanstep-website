@@ -175,8 +175,92 @@
    "wonder": {
     "en": "What is something you have learned by heart, and who taught it to you?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 3: Lava and Kusha Sing the Ramayan"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "The old sage walks with the twin boys, who carry small stringed instruments, into a busy, decorated city where a big ceremony is under way.",
+     "text": {
+      "en": "One day, King Rama held a great ceremony in his capital, and people came from far and wide. Valmiki came too, bringing Lava and Kusha. Sing the story of Rama wherever people gather, he told them."
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "The twin boys sit on temple steps singing with their instruments, while a crowd of townspeople gathers, listening with wonder.",
+     "text": {
+      "en": "The twins sat on the steps and began to sing. Their voices were so sweet, and the story so wonderful, that crowds gathered around them. People forgot what they had come to do and just listened."
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "A royal messenger bows to the twin boys and points towards the palace, while the old sage nods with a gentle smile.",
+     "text": {
+      "en": "News of the two young singers reached the palace. A messenger came running. The king wishes to hear your song, he said. Please come to the royal court."
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "In the royal court, the twin boys sing with their instruments before King Rama on his throne, while the courtiers listen closely.",
+     "text": {
+      "en": "In the great court, Lava and Kusha sang before King Rama himself. They sang of a prince who went to the forest, of a brave monkey who leapt across the sea, and of a long journey home."
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "King Rama listens with tears in his eyes, while gentle pictures of the forest, a golden deer and a flying monkey float in the air above the court.",
+     "text": {
+      "en": "As Rama listened, his eyes filled with tears. The song was about his own life: the forest, the golden deer, Hanuman and Sita. He felt as if he were living it all again."
+     }
+    },
+    {
+     "img": "c3-p6.jpg",
+     "alt": "The old sage stands beside the twin boys with his hands on their shoulders, speaking gently to King Rama, who rises from his throne in wonder.",
+     "text": {
+      "en": "Who are you, young singers? Rama asked softly. Valmiki stepped forward and smiled. These boys are Lava and Kusha, he said. They are your own sons."
+     }
+    },
+    {
+     "img": "c3-p7.jpg",
+     "alt": "King Rama kneels and hugs both twin boys at once, with happy tears, while the courtiers smile and clap.",
+     "text": {
+      "en": "Rama came down from his throne and held his sons close. The boys who had sung his story all their lives now knew the hero of the song was their own father. The whole court cheered."
+     }
+    },
+    {
+     "img": "c3-p8.jpg",
+     "alt": "In a sunny palace garden full of flowers, Rama and Sita sit side by side with the twin boys between them, while Hanuman dances with joy.",
+     "text": {
+      "en": "Rama, Sita, Lava and Kusha were together at last. Hanuman danced with joy. This book ends here, with the family together. Grown-ups may tell you more of the Uttar Kand when you are older."
+     }
+    },
+    {
+     "img": "c3-p9.jpg",
+     "alt": "An old storyteller sings with a small drum to children in a village courtyard at night, while lamps glow and gentle pictures of Rama, Sita, Lakshmana and Hanuman smile from the clouds above.",
+     "text": {
+      "en": "The song that Lava and Kusha sang has never stopped. For thousands of years, people have sung and told the Ramayan in homes, temples and village squares, in many languages, all over the world."
+     }
+    },
+    {
+     "img": "c3-p10.jpg",
+     "alt": "Today, at bedtime, a boy in striped pyjamas sits in bed listening wide-eyed as his grandmother tells him a story, with a picture book on the quilt.",
+     "text": {
+      "en": "Today, Parth asked his grandmother for one more story at bedtime. She told him about two brothers who sang their father's story. Stories passed from grandparents to grandchildren are a gift that keeps going."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Lava and Kusha shared a beautiful story with everyone, and it brought their family together. Stories we share can carry love and wisdom for a very long time."
+   },
+   "wonder": {
+    "en": "Which story would you love to pass on to someone younger one day?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["ramayan-uttar"] = s; })();
