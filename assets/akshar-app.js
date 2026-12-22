@@ -1,10 +1,10 @@
 /* Yaanstep Akshar 0.5.0: listen and speak first.
    Every game round is made up on the spot from the word lists; no rounds are stored.
-   Only settings and which words are due for practice are kept, in this browser. Nothing is sent anywhere.
+   Only settings and the child's progress (sessions, days practised, which words are known or due) are kept, in this browser. Nothing is sent anywhere.
    The microphone (off unless a grown-up turns it on) records 5 seconds, plays it back once, and throws it away. */
 (function () {
   'use strict';
-  var VERSION = '0.5.0';
+  var VERSION = '0.6.0';
   var $ = function (id) { return document.getElementById(id); };
   var LANGS = window.YA_LANGS, WORDS = window.YA_WORDS, GROUPS = window.YA_GROUPS;
   var PICS = Object.assign({}, window.YS_PICTURES || {}, window.YA_PICTURES || {});
@@ -18,7 +18,10 @@
   if (!LANGS.some(function (l) { return l.id === lang; })) lang = 'es';
   var S = load('akshar-settings', { script: false, mic: false, phase: 0 });
   var MEM = load('akshar-mem', {}); /* MEM[lang] = { sessions: n, words: { en: [box, dueSession] } } */
-  function M() { if (!MEM[lang]) MEM[lang] = { sessions: 0, words: {} }; return MEM[lang]; }
+  function M() { var m = MEM[lang] || (MEM[lang] = {}); ['words', 'greet', 'nums', 'acts'].forEach(function (k) { if (!m[k]) m[k] = {}; }); if (!m.sessions) m.sessions = 0; if (!m.days) m.days = []; if (!m.frames) m.frames = 0; return m; }
+  function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function touchDay() { var m = M(), t = today(); if (m.days.indexOf(t) < 0) { m.days.push(t); if (m.days.length > 400) m.days.shift(); } save('akshar-mem', MEM); }
+  function tally(kind, key) { var m = M(); m[kind][key] = (m[kind][key] || 0) + 1; touchDay(); }
   function saveLang() { try { localStorage.setItem('akshar-lang', lang); } catch (e) {} }
 
   /* ---------- helpers ---------- */
@@ -27,8 +30,9 @@
   function pick(a) { return a[rnd(a.length)]; }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = rnd(i + 1); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  function hasPic(w) { return w.pic && PICS[w.pic]; }
-  function pic(w) { return hasPic(w) ? '<svg viewBox="0 0 64 64" role="img" aria-label="' + esc(w.en) + '">' + PICS[w.pic] + '</svg>' : '<div class="nopic" aria-hidden="true">' + esc(w.en) + '</div>'; }
+  function hasPic(w) { return (w.pic && PICS[w.pic]) || w.emo; }
+  function pic(w) { return w.pic && PICS[w.pic] ? '<svg viewBox="0 0 64 64" role="img" aria-label="' + esc(w.en) + '">' + PICS[w.pic] + '</svg>' : w.emo ? '<span class="emo" role="img" aria-label="' + esc(w.en) + '">' + w.emo + '</span>' : '<div class="nopic" aria-hidden="true">' + esc(w.en) + '</div>'; }
+  function picSmall(w) { return w.pic && PICS[w.pic] ? '<svg viewBox="0 0 64 64" aria-hidden="true">' + PICS[w.pic] + '</svg>' : '<span class="emo" aria-hidden="true">' + (w.emo || '') + '</span>'; }
   function nouns(groups) { return WORDS.filter(function (w) { return w[lang] && hasPic(w) && groups.indexOf(w.g) >= 0 && !(lang === 'es' && !w.esArt); }); }
   function phase() { if (S.phase) return S.phase; var n = M().sessions; return n < 8 ? 1 : n < 20 ? 2 : n < 35 ? 3 : 4; }
   /* How a word or phrase is shown: the English-letter hint first; the written word only if a grown-up turns it on. */
@@ -88,7 +92,7 @@
     out = out.concat(shuffle(pool.filter(function (w) { return out.indexOf(w) < 0; }))).slice(0, n);
     return shuffle(out);
   }
-  function mark(w, firstTry) { var m = M(), r = m.words[w.en] || [0, 0]; var box = firstTry ? Math.min(r[0] + 1, GAPS.length - 1) : 0; m.words[w.en] = [box, m.sessions + GAPS[box]]; save('akshar-mem', MEM); }
+  function mark(w, firstTry) { var m = M(), r = m.words[w.en] || [0, 0, 0, 0]; var box = firstTry ? Math.min(r[0] + 1, GAPS.length - 1) : 0; m.words[w.en] = [box, m.sessions + GAPS[box], (r[2] || 0) + 1, (r[3] || 0) + (firstTry ? 1 : 0)]; touchDay(); }
 
   /* ---------- small games, each made fresh each time ---------- */
   /* Hear and tap: the device says a word, the child taps its picture, then acts it out. */
@@ -130,7 +134,7 @@
         '<div class="opts">' + choices.map(function (c) { return '<button type="button" data-n="' + c + '">' + c + '</button>'; }).join('') + '</div>';
       Array.prototype.forEach.call(el.querySelectorAll('.opts button'), function (b) {
         b.onclick = function () {
-          if (+b.dataset.n === n) { b.className = 'ok'; el.querySelectorAll('.opts button').forEach(function (x) { x.disabled = true; }); $('msg').innerHTML = esc(nw[1]) + '! Say it with me.'; sayNow(nw[0], 0.75); i++; setTimeout(round, 2600); }
+          if (+b.dataset.n === n) { b.className = 'ok'; el.querySelectorAll('.opts button').forEach(function (x) { x.disabled = true; }); $('msg').innerHTML = esc(nw[1]) + '! Say it with me.'; sayNow(nw[0], 0.75); tally('nums', n); i++; setTimeout(round, 2600); }
           else { b.className = 'try'; b.disabled = true; $('msg').textContent = 'Count again slowly, touching each one.'; }
         };
       });
@@ -151,7 +155,7 @@
       $('g-hear').onclick = function () { sayNow(NUMS[lang][n][0]); };
       Array.prototype.forEach.call(el.querySelectorAll('.opts button'), function (b) {
         b.onclick = function () {
-          if (+b.dataset.n === n) { b.className = 'ok'; el.querySelectorAll('.opts button').forEach(function (x) { x.disabled = true; }); $('msg').textContent = 'Yes! ' + NUMS[lang][n][1] + ' is ' + n + '.'; i++; setTimeout(round, 2000); }
+          if (+b.dataset.n === n) { b.className = 'ok'; el.querySelectorAll('.opts button').forEach(function (x) { x.disabled = true; }); $('msg').textContent = 'Yes! ' + NUMS[lang][n][1] + ' is ' + n + '.'; tally('nums', n); i++; setTimeout(round, 2000); }
           else { b.className = 'try'; b.disabled = true; $('msg').textContent = 'Listen once more.'; sayNow(NUMS[lang][n][0], 0.65); }
         };
       });
@@ -170,7 +174,7 @@
       $('g-hear').onclick = function () { sayNow(g[lang][0]); };
       Array.prototype.forEach.call(el.querySelectorAll('.opts button'), function (b) {
         b.onclick = function () {
-          if (b.dataset.en === g.en) { b.className = 'ok'; el.querySelectorAll('.opts button').forEach(function (x) { x.disabled = true; }); $('msg').textContent = 'Yes! ' + g[lang][1] + ' means ' + g.en.toLowerCase() + '. Say it back!'; sayNow(g[lang][0]); i++; setTimeout(round, 2600); }
+          if (b.dataset.en === g.en) { b.className = 'ok'; el.querySelectorAll('.opts button').forEach(function (x) { x.disabled = true; }); $('msg').textContent = 'Yes! ' + g[lang][1] + ' means ' + g.en.toLowerCase() + '. Say it back!'; sayNow(g[lang][0]); tally('greet', g.en); i++; setTimeout(round, 2600); }
           else { b.className = 'try'; b.disabled = true; $('msg').textContent = 'Listen once more.'; sayNow(g[lang][0], 0.7); }
         };
       });
@@ -200,6 +204,83 @@
       play();
     }
     round();
+  }
+
+
+  /* Do what I say: the device says an action, the child does it, the grown-up taps Done. */
+  function gameActions(el, rounds, done) {
+    var list = shuffle(window.YA_ACTIONS).slice(0, rounds), i = 0;
+    function round() {
+      if (i >= list.length) return done();
+      var a = list[i];
+      el.innerHTML = '<div class="card big" style="text-align:center"><div class="e">Listen and do it! (' + (i + 1) + ' of ' + list.length + ')</div><div class="ico" id="a-ico" style="filter:blur(10px)">' + a.emo + '</div>' +
+        '<div id="a-say" hidden>' + shown(a[lang], a.en, true) + '</div><div class="row center"><button type="button" class="primary big" id="a-hear">🔊 Say it again</button><button type="button" id="a-show">Show me</button></div>' +
+        '<div class="row center"><button type="button" class="big" id="a-done">✅ Done it</button></div><p class="soft">Grown-up: do it together the first time. Then let the child do it alone, and swap: the child says it, you do it.</p></div>';
+      $('a-hear').onclick = function () { sayNow(a[lang][0]); };
+      $('a-show').onclick = function () { $('a-ico').style.filter = ''; $('a-say').hidden = false; };
+      $('a-done').onclick = function () { tally('acts', a.en); i++; round(); };
+      sayNow(a[lang][0]);
+    }
+    round();
+  }
+  /* Touch it: a "touch the ___" sentence made from body words and things in the room. */
+  function gameTouch(el, rounds, done) {
+    var pool = WORDS.filter(function (w) { return w[lang] && (w.g === 5 || (w.g === 0 && w.en !== 'house')) && !(lang === 'es' && !w.esArt); });
+    var list = shuffle(pool).slice(0, rounds), i = 0;
+    function round() {
+      if (i >= list.length) return done();
+      var w = list[i], s = window.YA_TOUCH[lang](w);
+      el.innerHTML = '<div class="card big" style="text-align:center"><div class="e">Listen, then touch it for real (' + (i + 1) + ' of ' + list.length + ')</div><div id="tt-pic" style="filter:blur(12px)">' + pic(w) + '</div>' +
+        '<div id="tt-say" hidden>' + shown([s[0], s[1]], s[2], true) + '</div><div class="row center"><button type="button" class="primary big" id="tt-hear">🔊 Say it again</button><button type="button" id="tt-show">Show me</button></div>' +
+        '<div class="row center"><button type="button" class="big" id="tt-ok">✅ Touched it</button></div></div>';
+      $('tt-hear').onclick = function () { sayNow(s[0]); };
+      $('tt-show').onclick = function () { $('tt-pic').style.filter = ''; $('tt-say').hidden = false; };
+      $('tt-ok').onclick = function () { mark(w, $('tt-say').hidden); i++; round(); };
+      sayNow(s[0]);
+    }
+    round();
+  }
+  /* Find two: hear two words, tap both pictures in the same order. Trains listening memory. */
+  function gameFindTwo(el, rounds, groups, done) {
+    var i = 0;
+    function round() {
+      if (i >= rounds) return done();
+      var pool = shuffle(nouns(groups || [0, 1, 2, 4, 9])), a = pool[0], b = pool[1], opts = shuffle(pool.slice(0, 6)), got = 0, miss = false;
+      el.innerHTML = '<div class="card" style="text-align:center"><div class="e">Listen to two words. Tap them in the same order. (' + (i + 1) + ' of ' + rounds + ')</div><div class="row center"><button type="button" class="primary big" id="g-hear">🔊 Hear them again</button></div></div><p id="msg" role="status"></p>' +
+        '<div class="opts">' + opts.map(function (o) { return '<button type="button" data-en="' + esc(o.en) + '" aria-label="' + esc(o.en) + '">' + pic(o) + '</button>'; }).join('') + '</div>';
+      function play() { sayList([a[lang][0], b[lang][0]], 600); }
+      $('g-hear').onclick = play;
+      Array.prototype.forEach.call(el.querySelectorAll('.opts button'), function (btn) {
+        btn.onclick = function () {
+          var want = got === 0 ? a : b;
+          if (btn.dataset.en === want.en) { btn.className = 'ok'; btn.disabled = true; mark(want, !miss); got++; miss = false;
+            if (got === 2) { $('msg').textContent = 'Both found! ' + a[lang][1] + ' and ' + b[lang][1] + '.'; el.querySelectorAll('.opts button').forEach(function (x) { x.disabled = true; }); i++; setTimeout(round, 2200); } else $('msg').textContent = 'Yes! Now the second word.'; }
+          else { miss = true; btn.className = 'try'; btn.disabled = true; $('msg').textContent = 'Listen again.'; play(); }
+        };
+      });
+      play();
+    }
+    round();
+  }
+
+  /* ---------- progress, kept on this device ---------- */
+  function progress(full) {
+    var m = M(), all = WORDS.filter(function (w) { return w[lang]; });
+    var heard = all.filter(function (w) { return m.words[w.en]; }), learned = all.filter(function (w) { var r = m.words[w.en]; return r && r[0] >= 2; }), strong = all.filter(function (w) { var r = m.words[w.en]; return r && r[0] >= 4; });
+    var greet = GREET.filter(function (g) { return m.greet[g.en]; }).length, nums = Object.keys(m.nums).length, acts = Object.keys(m.acts).length;
+    function bar(n, t) { var pc = t ? Math.round(100 * n / t) : 0; return '<div style="background:var(--tint);border-radius:8px;height:12px;overflow:hidden"><div style="width:' + pc + '%;height:12px;background:var(--teal)"></div></div>'; }
+    var h = '<div class="card"><h3>⭐ Progress in ' + esc(L().name) + '</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(130px,1fr))">' +
+      [['📅', m.days.length, 'days practised'], ['☀️', m.sessions, 'sessions done'], ['🧠', learned.length, 'words remembered'], ['🌟', strong.length, 'words known well'], ['👋', greet + ' of ' + GREET.length, 'greetings'], ['🔢', nums + ' of 21', 'numbers'], ['🤸', acts + ' of ' + window.YA_ACTIONS.length, 'actions done'], ['💬', m.frames, 'sentences heard']]
+        .map(function (x) { return '<div class="tile" style="min-height:0"><span class="ico">' + x[0] + '</span><span class="sayw">' + x[1] + '</span><span class="e">' + x[2] + '</span></div>'; }).join('') + '</div>' +
+      '<p class="soft">Words heard: ' + heard.length + ' of ' + all.length + '.</p>' + bar(learned.length, all.length);
+    if (full) {
+      h += '<h3>By group</h3>' + GROUPS.map(function (g, gi) { var gw = all.filter(function (w) { return w.g === gi; }), gl = gw.filter(function (w) { var r = m.words[w.en]; return r && r[0] >= 2; }); return gw.length ? '<div style="margin:6px 0"><div class="e">' + esc(g) + ': ' + gl.length + ' of ' + gw.length + '</div>' + bar(gl.length, gw.length) + '</div>' : ''; }).join('');
+      var hard = all.filter(function (w) { var r = m.words[w.en]; return r && r[2] >= 2 && r[3] / r[2] < 0.5; });
+      if (hard.length) h += '<p class="soft">Words to practise more: ' + hard.slice(0, 12).map(function (w) { return esc(w[lang][1]) + ' (' + esc(w.en) + ')'; }).join(', ') + '.</p>';
+    }
+    if (learned.length) h += '<h3>Sticker book</h3><div class="stickers">' + learned.map(function (w) { return '<span title="' + esc(w.en) + '">' + picSmall(w) + '</span>'; }).join('') + '</div>';
+    else h += '<p class="soft">Stickers appear here as words are remembered.</p>';
+    return h + '<p class="soft">Saved on this device only. It is not sent anywhere.</p></div>';
   }
 
   /* ---------- cards ---------- */
@@ -240,7 +321,7 @@
     var el = $('v-today'), p = phase(), m = M();
     el.innerHTML = '<div class="card hero"><div style="font-size:2.4rem">☀️</div><h2>Today\'s 10 minutes</h2><p>' + esc(L().name) + ' · Step ' + p + ': ' + esc(PHASES[p - 1].t) + '</p>' +
       '<p class="soft">Short and every day works better than long and once a week. Do it together: a grown-up and child side by side.</p>' +
-      '<div class="row center"><button type="button" class="primary big" id="t-go">Start</button></div><p class="soft">' + (m.sessions ? 'Sessions done in ' + esc(L().name) + ': ' + m.sessions : 'First session in ' + esc(L().name) + '.') + '</p></div><div id="t-stage"></div>';
+      '<div class="row center"><button type="button" class="primary big" id="t-go">Start</button></div><p class="soft">Each day mixes different games, picked fresh.</p></div><div id="t-stage"></div><div id="t-prog">' + progress(false) + '</div>';
     $('t-go').onclick = function () { runSession(); };
   }
   function runSession() {
@@ -254,29 +335,34 @@
       if (p > 1) { $('sg2-h').onclick = function () { sayNow(g2[lang][0]); }; wireRec('sg2-r'); }
       sayNow(g[lang][0]); wireNext(next);
     } });
-    steps.push({ t: 'Listen game', run: function (el, next) { gameGreeting(el, 3, next); } });
-    if (p === 1) {
-      var c = pick(CLUES[lang]);
-      steps.push({ t: 'Sound clue', run: function (el, next) { el.innerHTML = clueCard(c, 'sc') + nextBtn(); wireClue(c, 'sc'); wireNext(next); } });
-      var pc = CLUES[lang].filter(function (x) { return x.pair; })[0];
-      if (pc) steps.push({ t: 'Same or different?', run: function (el, next) { gameSameDiff(el, pc, 3, next); } });
-    }
+    /* The rest of today's session is picked at random from the games that fit this step, so no two days are the same. */
+    var pool = [{ t: 'Which greeting?', run: function (el, next) { gameGreeting(el, 3, next); } }];
+    var pc = CLUES[lang].filter(function (x) { return x.pair; });
+    if (p <= 2 && pc.length) pool.push({ t: 'Same or different?', run: function (el, next) { gameSameDiff(el, pick(pc), 3, next); } });
+    if (p === 1) { var c = pick(CLUES[lang]); pool.push({ t: 'Sound clue', run: function (el, next) { el.innerHTML = clueCard(c, 'sc') + nextBtn(); wireClue(c, 'sc'); wireNext(next); } }); }
+    pool.push({ t: 'Do what I say', run: function (el, next) { gameActions(el, p === 1 ? 3 : 4, next); } });
     if (p >= 2) {
-      steps.push({ t: 'Hear and tap', run: function (el, next) { gameHearTap(el, practiseWords(p === 2 ? 5 : 4), next); } });
-      steps.push({ t: 'How many?', run: function (el, next) { gameHowMany(el, 3, m.sessions < 14 ? 10 : 20, next); } });
+      pool.push({ t: 'Hear and tap', run: function (el, next) { gameHearTap(el, practiseWords(5), next); } });
+      pool.push({ t: 'How many?', run: function (el, next) { gameHowMany(el, 3, m.sessions < 14 ? 10 : 20, next); } });
+      pool.push({ t: 'Hear the number', run: function (el, next) { gameHearNumber(el, 3, m.sessions < 14 ? 10 : 20, next); } });
+      pool.push({ t: 'Touch it', run: function (el, next) { gameTouch(el, 4, next); } });
+      pool.push({ t: 'Find two', run: function (el, next) { gameFindTwo(el, 2, null, next); } });
     }
+    var take = p === 1 ? 3 : 4, chosen = shuffle(pool).slice(0, take);
+    if (p >= 2 && !chosen.some(function (x) { return x.t === 'Hear and tap'; })) chosen[0] = pool.filter(function (x) { return x.t === 'Hear and tap'; })[0];
+    chosen.forEach(function (x) { steps.push(x); });
     if (p >= 3) {
       var fr = shuffle(FRAMES).slice(0, 2);
       steps.push({ t: 'Little sentences', run: function (el, next) {
         var a = frameCard(fr[0], 'f1'), b = frameCard(fr[1], 'f2'); el.innerHTML = a.html + b.html + nextBtn();
-        wireFrame(fr[0], 'f1', a.s); wireFrame(fr[1], 'f2', b.s); sayNow(a.s[0]); wireNext(next);
+        wireFrame(fr[0], 'f1', a.s); wireFrame(fr[1], 'f2', b.s); sayNow(a.s[0]); M().frames += 2; touchDay(); wireNext(next);
       } });
     }
     if (p >= 4) steps.push({ t: 'Language window', run: function (el, next) { el.innerHTML = '<div class="card"><h3>🪟 Today\'s language window</h3><p>Pick one everyday moment, such as the car ride, brushing teeth or tidying up after dinner, and use only ' + esc(L().name) + ' greetings, words and sentences for those few minutes. Same moment every day.</p><p class="soft">Ideas: count the stairs, ask "' + esc(FRAMES[2][lang](pick(nouns([0])))[1]) + '", or play shop with snacks.</p></div>' + nextBtn(); wireNext(next); } });
     var i = 0;
     function show() {
       if (i >= steps.length) {
-        m.sessions++; save('akshar-mem', MEM);
+        m.sessions++; touchDay();
         stage.innerHTML = '<div class="card hero"><div style="font-size:2.6rem">🌟</div><h2>All done for today!</h2><p>Same time tomorrow. Use today\'s greeting for real, at least once, before bedtime.</p><div class="row center"><button type="button" class="primary" id="t-again">Back to Today</button></div></div>';
         $('t-again').onclick = viewToday; return;
       }
@@ -285,12 +371,12 @@
       $('t-stop').onclick = function () { try { speechSynthesis.cancel(); } catch (e) {} viewToday(); };
       steps[i].run($('t-step'), function () { i++; show(); try { $('t-stage').scrollIntoView({ block: 'start', behavior: 'smooth' }); } catch (e) {} });
     }
-    $('t-go').closest('.card').hidden = true; show();
+    $('t-go').closest('.card').hidden = true; $('t-prog').hidden = true; show();
   }
   function nextBtn() { return '<div class="row center"><button type="button" class="primary big" id="t-next">Next</button></div>'; }
   function wireNext(next) { $('t-next').onclick = function () { try { speechSynthesis.cancel(); } catch (e) {} next(); }; }
   function wireFrame(f, id, s) {
-    $(id + '-h').onclick = function () { sayNow(s[0]); };
+    $(id + '-h').onclick = function () { sayNow(s[0]); M().frames++; touchDay(); };
     $(id + '-n').onclick = function () { var c = frameCard(f, id), box = $(id + '-h').closest('.card'), tmp = document.createElement('div'); tmp.innerHTML = c.html; box.replaceWith(tmp.firstChild); wireFrame(f, id, c.s); sayNow(c.s[0]); };
     wireRec(id + '-r');
   }
@@ -316,7 +402,7 @@
     var el = $('v-things'), gi = grp, list = WORDS.filter(function (w) { return w.g === gi && w[lang]; });
     el.innerHTML = '<h2>🧸 Things around you</h2><p class="soft">Pick a room or a group. Learn 6 to 8 at a time, with the real thing in your hand when you can.</p>' +
       '<div class="row">' + GROUPS.map(function (g, i) { return '<button type="button" class="gbtn" data-g="' + i + '" aria-pressed="' + (i === gi) + '">' + esc(g) + '</button>'; }).join('') + '</div>' +
-      '<div class="row"><button type="button" class="primary" id="th-game">Play: hear and tap</button></div><div id="th-stage"></div><div class="grid">' +
+      '<div class="row"><button type="button" class="primary" id="th-game">Play: hear and tap</button><button type="button" id="th-two">Play: find two</button><button type="button" id="th-touch">Play: touch it</button></div><div id="th-stage"></div><div class="grid">' +
       list.map(function (w) { return '<button type="button" class="tile" data-en="' + esc(w.en) + '">' + pic(w) + shown(w[lang], w.en) + '</button>'; }).join('') + '</div>' +
       '<h2>🔢 Numbers 0 to 20</h2><p class="soft">Count real things: stairs, grapes, toys. Ask "how many?" about small piles, not just counting in order.</p>' +
       '<div class="row"><button type="button" class="primary" id="n-count">Play: how many?</button><button type="button" id="n-hear">Play: hear the number</button><button type="button" id="n-chant">Counting chant</button></div><div id="n-stage"></div><div class="grid">' +
@@ -328,6 +414,8 @@
         $('tw-h').onclick = function () { sayNow(w[lang][0]); }; wireRec('tw-r'); sayNow(w[lang][0]); try { $('th-stage').scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {} };
     });
     $('th-game').onclick = function () { gameHearTap($('th-stage'), practiseWords(5, hasPicGroup(gi) ? [gi] : null), function () { $('th-stage').innerHTML = '<p class="card" style="text-align:center">Well done! 🌟 Words you found hard will come back next time.</p>'; }); };
+    $('th-two').onclick = function () { gameFindTwo($('th-stage'), 3, hasPicGroup(gi) && nouns([gi]).length >= 6 ? [gi] : null, function () { $('th-stage').innerHTML = '<p class="card" style="text-align:center">Super listening! 👂</p>'; }); };
+    $('th-touch').onclick = function () { gameTouch($('th-stage'), 5, function () { $('th-stage').innerHTML = '<p class="card" style="text-align:center">Great touching! 🌟</p>'; }); };
     Array.prototype.forEach.call(el.querySelectorAll('.nb'), function (b) { b.onclick = function () { sayNow(NUMS[lang][+b.dataset.n][0], 0.75); }; });
     $('n-count').onclick = function () { gameHowMany($('n-stage'), 5, 10, function () { $('n-stage').innerHTML = '<p class="card" style="text-align:center">Great counting! 🌟</p>'; }); };
     $('n-hear').onclick = function () { gameHearNumber($('n-stage'), 5, 20, function () { $('n-stage').innerHTML = '<p class="card" style="text-align:center">Great listening! 👂</p>'; }); };
@@ -348,15 +436,19 @@
     var el = $('v-talk'), not = window.YA_NOT[lang];
     el.innerHTML = '<h2>💬 Little sentences</h2><p class="soft">Ready-made chunks: say the whole sentence and swap in a new word. No grammar rules to learn: the right form comes with the chunk.</p>' +
       FRAMES.map(function (f, i) { return '<div id="tk' + i + '"></div>'; }).join('') +
+      '<h2>🤸 Action words</h2><p class="soft">Say it, do it, then swap: the child gives the orders.</p><div class="row"><button type="button" class="primary" id="tk-act">Play: do what I say</button></div><div id="tk-stage"></div><div class="grid">' +
+      window.YA_ACTIONS.map(function (a, i) { return '<button type="button" class="tile ak" data-i="' + i + '"><span class="ico">' + a.emo + '</span>' + shown(a[lang], a.en) + '</button>'; }).join('') + '</div>' +
       '<div class="card big" style="text-align:center"><div class="e">Handy chunk: Not that one</div>' + shown(not, 'Not that one.', true) + '<div class="row center"><button type="button" class="primary" id="tk-not">🔊 Listen</button></div></div>';
     FRAMES.forEach(function (f, i) { var c = frameCard(f, 'tf' + i); $('tk' + i).innerHTML = c.html; wireFrame(f, 'tf' + i, c.s); });
     $('tk-not').onclick = function () { sayNow(not[0]); };
+    $('tk-act').onclick = function () { gameActions($('tk-stage'), 5, function () { $('tk-stage').innerHTML = '<p class="card" style="text-align:center">Great moves! 🌟</p>'; }); };
+    Array.prototype.forEach.call(el.querySelectorAll('.ak'), function (b) { b.onclick = function () { var a = window.YA_ACTIONS[+b.dataset.i]; sayNow(a[lang][0]); tally('acts', a.en); }; });
   }
 
   /* ---------- Grown-ups ---------- */
   function viewGrown() {
     var el = $('v-grown'), p = phase();
-    el.innerHTML = '<h2>🧑‍🧒 For grown-ups</h2>' +
+    el.innerHTML = '<h2>🧑‍🧒 For grown-ups</h2>' + progress(true) +
       '<div class="card"><h3>How Akshar teaches</h3><ul class="list"><li><strong>Ears first.</strong> The child hears and says every word before seeing it written. Spelling is hidden unless you turn it on, so English reading habits do not change the sounds.</li><li><strong>Little and often.</strong> 10 minutes a day beats a long weekend lesson.</li><li><strong>Do it together.</strong> Children learn far more with a grown-up beside them than from a screen alone. Say the words, play the games, act things out.</li><li><strong>Actions, not translation.</strong> Every word has an action and a real thing to hold.</li><li><strong>Words come back.</strong> Words the child found hard come back the next day; easy ones come back later.</li><li><strong>Chunks before rules.</strong> Sentences are learned whole, and the child swaps in new words.</li></ul></div>' +
       '<h3>The four steps</h3><p class="soft">Akshar moves to the next step by itself as sessions are done. You can choose a step yourself.</p><div class="phase">' +
       PHASES.map(function (x) { return '<button type="button" class="ph" data-p="' + x.n + '" aria-pressed="' + (x.n === p) + '"><strong>Step ' + x.n + ': ' + esc(x.t) + '</strong><span class="e">' + esc(x.w) + '</span><br><span class="e">' + esc(x.d) + '</span></button>'; }).join('') + '</div>' +
@@ -389,7 +481,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { if (b.dataset.tab === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
     try { window.scrollTo(0, 0); } catch (e) {}
   }
-  Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { b.onclick = function () { if (b.dataset.tab === 'today') viewToday(); go(b.dataset.tab); }; });
+  Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { b.onclick = function () { ({ today: viewToday, hello: viewHello, things: viewThings, talk: viewTalk, grown: viewGrown })[b.dataset.tab](); go(b.dataset.tab); }; });
   function renderAll() { viewToday(); viewHello(); viewThings(); viewTalk(); viewGrown(); voiceNote(); }
 
   $('fix').onclick = function () { $('fixbox').hidden = !$('fixbox').hidden; };
