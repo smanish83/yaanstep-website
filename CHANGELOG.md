@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.145.0** (22 Dec 2026): Ramayan, Ayodhya Kand: chapters 2 and 3, Kaikeyi's Two Wishes and Leaving Home (English first).
 - **0.144.0** (22 Dec 2026): Ramayan: Bala Kand complete with chapter 5, Four Weddings and a Proud Sage; Ayodhya Kand begins with A Crown for Rama (English first)
 - **0.143.0** (22 Dec 2026): Ramayan: Bala Kand chapters 3 and 4: Lessons on the Road and The Great Bow of Mithila (English first)
 - **0.142.0** (22 Dec 2026): Ramayan: Bala Kand begins: Four Princes Are Born and The Sage Asks for Help (English first). Coming-later stories now open from one button

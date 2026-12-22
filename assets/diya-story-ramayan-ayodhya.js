@@ -92,6 +92,172 @@
    "wonder": {
     "en": "What can you do when someone whispers something unkind to you?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 2: Kaikeyi's Two Wishes"
+   },
+   "pages": [
+    {
+     "img": "c2-p1.jpg",
+     "alt": "Long ago, a young queen in green bravely drives a golden chariot with two white horses through clouds of dust, carrying the king to safety.",
+     "text": {
+      "en": "Long ago, in a great battle, the king was hurt. Queen Kaikeyi bravely drove his chariot away to safety and saved his life. The grateful king said, Ask me for any two wishes, and I promise I will grant them. Kaikeyi smiled and said, I will ask one day."
+     }
+    },
+    {
+     "img": "c2-p2.jpg",
+     "alt": "In a dim palace room, the queen in green sits on the floor with her back turned and her jewellery scattered beside her.",
+     "text": {
+      "en": "Now, filled with Manthara's worried whispers, Kaikeyi went to a quiet room. She took off her jewels and her crown, let down her hair, and sat on the floor, sad and upset."
+     }
+    },
+    {
+     "img": "c2-p3.jpg",
+     "alt": "The old king kneels beside the queen with a worried, loving face, reaching out to her, while she looks away.",
+     "text": {
+      "en": "When King Dasharatha came, he was surprised to find her so unhappy. He knelt beside her and said gently, My dear queen, what is wrong? Tell me, and I will make it right."
+     }
+    },
+    {
+     "img": "c2-p4.jpg",
+     "alt": "The queen stands and speaks firmly while the old king sits with his head in his hands in deep sorrow.",
+     "text": {
+      "en": "Kaikeyi reminded him of his promise. My first wish, she said, is that my son Bharata becomes king. My second wish is that Rama goes to live in the forest for fourteen years. The king's heart filled with sorrow. He loved Rama so much, but he had given his word."
+     }
+    },
+    {
+     "img": "c2-p5.jpg",
+     "alt": "At sunrise, the sad old king stands alone at a palace window while the decorated city below waits for the celebration.",
+     "text": {
+      "en": "All night the king could not sleep. In the morning, the whole city was ready for Rama's crowning. Flags waved and flowers lined the streets. Only the king knew that everything was about to change."
+     }
+    },
+    {
+     "img": "c2-p6.jpg",
+     "alt": "The elderly minister with a grey moustache and white turban bows at a doorway, calling Rama, who turns calmly beside Sita.",
+     "text": {
+      "en": "Sumantra, the king's old and faithful minister, came to Rama's home. Your father wishes to see you at once, he said. Rama said goodbye to Sita and went to the palace straight away."
+     }
+    },
+    {
+     "img": "c2-p7.jpg",
+     "alt": "Rama stands calmly with folded hands listening to the queen in green, while the sad old king sits nearby, unable to look up.",
+     "text": {
+      "en": "The king was too sad to speak, so Kaikeyi told Rama about the two wishes. Rama listened quietly. Then he said, Mother, if this keeps my father's promise, I will go happily. Let Bharata be king. A promise must be kept."
+     }
+    },
+    {
+     "img": "c2-p8.jpg",
+     "alt": "Rama kneels and touches the old king's feet, while the king weeps and rests a hand on his head.",
+     "text": {
+      "en": "Rama bowed and touched his father's feet. The king wept and blessed his son. Rama was not angry with anyone, not even with Kaikeyi. He knew she had been misled by unkind whispers."
+     }
+    },
+    {
+     "img": "c2-p9.jpg",
+     "alt": "Rama walks calmly out through a grand palace corridor, while courtiers stare in surprise and some wipe their tears.",
+     "text": {
+      "en": "As Rama walked out of the palace, the courtiers were amazed. A prince who had just lost a kingdom was still calm and smiling. Rama's peace did not come from a crown. It came from doing what was right."
+     }
+    },
+    {
+     "img": "c2-p10.jpg",
+     "alt": "Today, a boy waves kindly to friends playing cricket on the street and turns to help his grandmother carry flower pots.",
+     "text": {
+      "en": "Today, Pranav was about to play cricket with his friends when his grandmother asked for help with her heavy flower pots. He had promised to help her that morning. He waved to his friends, Later! and carried every pot. Keeping a promise felt better than winning a game."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Rama kept his father's promise calmly and without anger, even when it was hard for him. Keeping your word, and staying kind when things do not go your way, shows real strength."
+   },
+   "wonder": {
+    "en": "Can you remember a time when you kept a promise even though it was hard?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 3: Leaving Home"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "Rama gently holds the hands of his crying mother in a lamp-lit room and comforts her with a soft smile.",
+     "text": {
+      "en": "Rama went to his mother, Queen Kausalya. When she heard the news, she cried. Rama held her hands and said gently, Mother, fourteen years will pass. I will come back. Please look after Father, he needs you now."
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "Sita stands firmly holding Rama's hand, looking into his eyes with love and determination.",
+     "text": {
+      "en": "Then Rama told Sita. You can stay here in comfort, he said. But Sita shook her head. Where you go, I go, she said. The forest with you is better than a palace without you."
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "In a garden, Lakshmana kneels with folded hands before Rama, who rests a hand on his shoulder while Sita smiles.",
+     "text": {
+      "en": "Lakshmana knelt before Rama. Brother, please take me with you. I will guard you and Sita day and night. Rama could see how much his brother loved him, and he agreed."
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "Rama, Sita and Lakshmana hand out jewellery, fine cloth and grain to poor families and old people in a palace courtyard.",
+     "text": {
+      "en": "Before they left, the three gave away their fine things. Gold, silk clothes and sacks of grain went to the poor, to old teachers and to families who needed help. They kept only what they truly needed."
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "Rama, Sita and Lakshmana stand ready in simple brown forest clothes with their bows and a small bundle.",
+     "text": {
+      "en": "They took off their royal clothes and put on simple clothes made for forest life. Rama and Lakshmana tied up their hair like forest sages. Now they looked like hermits, not a prince and princess."
+     }
+    },
+    {
+     "img": "c3-p6.jpg",
+     "alt": "Rama, Sita and Lakshmana bow before the queens, who bless them with raised hands and tears.",
+     "text": {
+      "en": "They bowed to the three queens and to their father. Kausalya and Sumitra blessed them with tears. Sumitra told Lakshmana, Look after Rama as you would look after your father, and Sita as you would look after me."
+     }
+    },
+    {
+     "img": "c3-p7.jpg",
+     "alt": "The elderly minister holds the reins of a golden chariot with white horses as Rama, Sita and Lakshmana climb aboard.",
+     "text": {
+      "en": "Old Sumantra was waiting with a golden chariot and white horses. Rama, Sita and Lakshmana climbed in, and the chariot began to roll slowly out of the palace gate."
+     }
+    },
+    {
+     "img": "c3-p8.jpg",
+     "alt": "The chariot moves down a city street while townspeople reach out and a small boy runs after it, and petals fall from balconies.",
+     "text": {
+      "en": "The whole of Ayodhya came out onto the streets. People cried and reached out to Rama. Children ran after the chariot, and people threw flowers from their balconies. Rama waved gently and asked them to be brave and to love the new king."
+     }
+    },
+    {
+     "img": "c3-p9.jpg",
+     "alt": "At sunset, the chariot stands by a calm river at the forest's edge, with the three looking towards the trees and the city far behind.",
+     "text": {
+      "en": "By evening they reached the edge of the kingdom, beside a calm river. Ahead was the deep green forest. Behind them, far away, golden Ayodhya glowed in the sunset. A new journey was beginning."
+     }
+    },
+    {
+     "img": "c3-p10.jpg",
+     "alt": "Today, a girl happily packs her nicest toys and books into a plain cardboard box while her mother smiles from the doorway.",
+     "text": {
+      "en": "Today, Charvi heard that children at the community centre had very few toys. She picked out her nicest books and her favourite teddy, and packed them into a box. Giving away something you love, she discovered, makes your heart feel full, not empty."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Sita and Lakshmana chose to stay by Rama's side when times were hard, and all three gave their fine things to people who needed them. Love and sharing matter more than comfort and riches."
+   },
+   "wonder": {
+    "en": "Who in your family would you stand by, even when things are difficult?"
+   }
   }
  ]
 };
