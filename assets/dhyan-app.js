@@ -4,7 +4,7 @@
    Favourites, settings and a session log are kept in this browser only. Nothing is sent anywhere. Free for everyone. */
 (function () {
   'use strict';
-  var VERSION = '0.1.0';
+  var VERSION = '0.1.1';
   var $ = function (id) { return document.getElementById(id); };
   var SOUNDS = window.DH_SOUNDS, MANTRAS = window.DH_MANTRAS, MEDS = window.DH_MEDITATIONS;
   function load(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
@@ -68,7 +68,7 @@
       '<div class="ringwrap"><svg viewBox="0 0 120 120" class="ring"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" class="prog" id="p-ring"/></svg><div class="ringtxt"><div id="p-count">0</div><div class="soft" id="p-of">of ' + m.reps + '</div></div></div>' +
       '<div class="lines" id="p-lines">' + m.lines.map(function (l, i) { return '<div class="line" data-i="' + i + '"><div class="scr" dir="auto">' + esc(l[0]) + '</div>' + (l[1] ? '<div class="tr">' + esc(l[1]) + '</div>' : '') + (l[2] ? '<div class="mean">' + esc(l[2]) + '</div>' : '') + '</div>'; }).join('') + '</div>' +
       (m.words.length ? '<details><summary>Word by word</summary><ul class="list">' + m.words.map(function (w) { return '<li><strong>' + esc(w[0]) + '</strong>: ' + esc(w[1]) + '</li>'; }).join('') + '</ul></details>' : '') +
-      '<p class="tip">💡 ' + esc(m.tip) + '</p>' + (m.audio ? '<p class="soft">This voice is synthetic (made by computer), not a recording of a person.</p>' : '') + '</div>' +
+      '<p class="tip">💡 ' + esc(m.tip) + '</p>' + (m.credit ? '<p class="soft">🎙️ ' + esc(m.credit) + ' <a href="' + m.creditUrl + '" style="color:inherit" target="_blank" rel="noopener">Source</a></p>' : '') + '</div>' +
       '<div class="card"><h3>How long</h3><div class="row"><label>Repeat <select id="p-mode"><option value="once">Once</option><option value="count" selected>Count</option><option value="time">For a time</option><option value="both">Count or time, whichever first</option></select></label>' +
       '<label id="p-cl">Times <input type="number" id="p-n" min="1" max="1008" value="' + m.reps + '"></label><label id="p-tl" hidden>Minutes <input type="number" id="p-min" min="1" max="120" value="10"></label></div>' +
       '<div class="row"><button type="button" class="seg" id="p-voice" aria-pressed="true">🗣️ With voice</button><button type="button" class="seg" id="p-self" aria-pressed="false">📿 I will chant (tap to count)</button></div>' +
@@ -184,7 +184,7 @@
       '<h3>Recent sessions</h3>' + (LOG.length ? '<ul class="list">' + LOG.slice(0, 20).map(function (l) { return '<li>' + esc(l.d) + ': ' + esc(l.n) + (l.c ? ', ' + l.c + ' times' : '') + ', ' + l.m + ' min</li>'; }).join('') + '</ul>' : '<p class="soft">Your sessions will appear here. No streaks, no pressure.</p>') +
       '<div class="card"><h3>Settings</h3><div class="row"><button type="button" id="st-gentle" aria-pressed="' + !!S.gentle + '">🤍 Gentle volume (never above half)</button></div><div class="row"><button type="button" id="st-keep" aria-pressed="' + !!S.keepOn + '">💡 Keep the screen on while a spoken mantra plays</button></div>' +
       '<div class="row"><button type="button" id="st-offline">⬇️ Save everything for offline use</button><span class="soft" id="st-off-msg"></span></div></div>' +
-      '<div class="card"><h3>About Yaanstep Dhyan</h3><p>Free for everyone. No sign-in, no ads, no streaks. Favourites and history stay on this device.</p><p class="soft">All music and nature sounds were made by Yaanstep from scratch. The Om voice is synthetic. Other mantras use your device\'s own voice. Mantra meanings were written by AI agents and have not yet been checked by a teacher of each tradition.</p></div>';
+      '<div class="card"><h3>About Yaanstep Dhyan</h3><p>Free for everyone. No sign-in, no ads, no streaks. Favourites and history stay on this device.</p><p class="soft">All music and nature sounds were made by Yaanstep from scratch. The Om and Mahamrityunjaya recordings come from Wikimedia Commons under free licences (credited on each mantra). Other mantras use your device\'s own voice for now. Mantra meanings were written by AI agents and have not yet been checked by a teacher of each tradition.</p></div>';
     Array.prototype.forEach.call(document.querySelectorAll('#v-saved .tile'), function (b) { b.onclick = function () { openMantra(MANTRAS.filter(function (m) { return m.id === b.dataset.id; })[0]); }; });
     $('st-gentle').onclick = function () { S.gentle = !S.gentle; save('dhyan-settings', S); renderSaved(); };
     $('st-keep').onclick = function () { S.keepOn = !S.keepOn; save('dhyan-settings', S); renderSaved(); };

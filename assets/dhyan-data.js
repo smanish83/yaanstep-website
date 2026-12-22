@@ -1,6 +1,6 @@
 /* Yaanstep Dhyan: mantras, meditations and calm sounds. Version 0.1.0 (preview).
    Mantra texts are traditional and public domain. Meanings are written by AI agents in plain words and have not yet been checked by a teacher of each tradition.
-   Every sound file is made by Yaanstep from scratch (no recordings, no licences needed). "Om" is a synthetic voice, labelled as such. */
+   Music and nature sounds are made by Yaanstep from scratch. Mantra recordings come from Wikimedia Commons under free licences, credited on each mantra. */
 window.DH_SOUNDS = {
   music: [
     { id: 'tanpura', name: 'Tanpura drone', icon: '🪕', note: 'A steady plucked drone, as used under Indian chanting.' },
@@ -22,7 +22,7 @@ window.DH_SOUNDS = {
 
 /* Mantras. lines: [script, transliteration, meaning]; words: [word, meaning]. voice: the device voice used to say it. */
 window.DH_MANTRAS = [
-  { id: 'om', name: 'Om', faith: 'Hindu, Jain and Buddhist', icon: '🕉️', voice: 'hi', audio: 'om', reps: 108,
+  { id: 'om', name: 'Om', faith: 'Hindu, Jain and Buddhist', icon: '🕉️', voice: 'hi', audio: 'om-voice', reps: 108, credit: 'Voice recording by Tito Dutta, from Wikimedia Commons, CC0 (free to use).', creditUrl: 'https://commons.wikimedia.org/wiki/File:Om.ogg',
     lines: [['ॐ', 'Om (A-U-M)', 'The sacred sound. Many traditions say it holds the sound of the whole universe.']],
     words: [['A-U-M', 'Said as three sounds that melt together: a, u, then a hum on m.']],
     tip: 'Let the m hum through your lips and nose until your breath is nearly out.' },
@@ -41,7 +41,7 @@ window.DH_MANTRAS = [
       ['धियो यो नः प्रचोदयात्', 'dhiyo yo naḥ pracodayāt', 'May it light up and guide our minds.']],
     words: [['savitur', 'of the sun, the giver of life'], ['vareṇyaṃ', 'most worthy'], ['bhargo', 'shining light'], ['dhīmahi', 'we meditate on'], ['dhiyo', 'our minds, our thinking'], ['pracodayāt', 'may it inspire and guide']],
     tip: 'Some families learn this mantra from a teacher. Follow your own family tradition.' },
-  { id: 'mrityunjaya', name: 'Mahamrityunjaya Mantra', faith: 'Hindu (Rig Veda 7.59.12)', icon: '🌙', voice: 'hi', speak: 'ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्॥', reps: 108,
+  { id: 'mrityunjaya', name: 'Mahamrityunjaya Mantra', faith: 'Hindu (Rig Veda 7.59.12)', icon: '🌙', voice: 'hi', audio: 'mrityunjaya-voice', credit: 'Chanted by Rameshvar, from Wikimedia Commons, Free Art License 1.3 (free to share and use, with credit). Converted to MP3 by Yaanstep.', creditUrl: 'https://commons.wikimedia.org/wiki/File:Mrityunjaya.ogg', speak: 'ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्॥', reps: 108,
     lines: [['ॐ त्र्यम्बकं यजामहे', 'Om tryambakaṃ yajāmahe', 'We worship the three-eyed one, Shiva,'],
       ['सुगन्धिं पुष्टिवर्धनम्', 'sugandhiṃ puṣṭi-vardhanam', 'fragrant, who helps all life grow strong.'],
       ['उर्वारुकमिव बन्धनान्', 'urvārukam iva bandhanān', 'Like a ripe cucumber that comes free from its vine,'],

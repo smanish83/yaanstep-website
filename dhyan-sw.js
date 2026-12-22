@@ -1,6 +1,6 @@
 /* Yaanstep Dhyan offline support. Only Dhyan's own files are cached; every other page on the site is left alone. */
-var CACHE = 'dhyan-0.1.0';
-var CORE = ['dhyan-preview.html', 'dhyan.webmanifest', 'assets/dhyan-data.js?v=0.1.0', 'assets/dhyan-app.js?v=0.1.0', 'assets/logo-mark.svg', 'assets/dhyan/chime.mp3', 'assets/dhyan/om.mp3'];
+var CACHE = 'dhyan-0.1.1';
+var CORE = ['dhyan-preview.html', 'dhyan.webmanifest', 'assets/dhyan-data.js?v=0.1.1', 'assets/dhyan-app.js?v=0.1.1', 'assets/logo-mark.svg', 'assets/dhyan/chime.mp3', 'assets/dhyan/om.mp3', 'assets/dhyan/om-voice.mp3', 'assets/dhyan/mrityunjaya-voice.mp3'];
 var SOUNDS = ['tanpura', 'bowls', 'pad', 'rain', 'ocean', 'forest', 'thunder', 'fan', 'steady', 'heartbeat'].map(function (s) { return 'assets/dhyan/' + s + '.mp3'; });
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) { e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k.indexOf('dhyan-') === 0 && k !== CACHE; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); })); });
