@@ -1414,6 +1414,18 @@ window.YD_SHELVES = [
     "cover": "assets/diya/parshvanath/c1-p1.jpg"
    },
    {
+    "r": "jain",
+    "k": "Jain Paryushan Das Lakshana Michhami Dukkadam forgiveness Samvatsari fasting temple sorry",
+    "n": [
+     "Paryushan and Michhami Dukkadam",
+     "पर्युषण आणि मिच्छामि दुक्कडम",
+     "પર્યુષણ અને મિચ્છામિ દુક્કડમ",
+     "पर्युषण र मिच्छामि दुक्कडम"
+    ],
+    "id": "paryushan",
+    "cover": "assets/diya/paryushan/c1-p1.jpg"
+   },
+   {
     "k": "Bhadrabahu Acharya Shravanabelagola Chandragupta",
     "r": "jain",
     "n": [
