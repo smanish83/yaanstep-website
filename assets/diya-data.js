@@ -1402,6 +1402,18 @@ window.YD_SHELVES = [
     ]
    },
    {
+    "r": "jain",
+    "k": "Jain Parshvanath Parshva snakes fire log Kamath kindness ahimsa Varanasi Dharanendra Padmavati",
+    "n": [
+     "Parshvanath and the Two Snakes",
+     "पार्श्वनाथ आणि दोन साप",
+     "પાર્શ્વનાથ અને બે સાપ",
+     "पार्श्वनाथ र दुई सर्प"
+    ],
+    "id": "parshvanath",
+    "cover": "assets/diya/parshvanath/c1-p1.jpg"
+   },
+   {
     "k": "Bhadrabahu Acharya Shravanabelagola Chandragupta",
     "r": "jain",
     "n": [
