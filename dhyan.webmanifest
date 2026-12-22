@@ -1,0 +1,11 @@
+{
+  "name": "Yaanstep Dhyan",
+  "short_name": "Dhyan",
+  "description": "Mantras, meditation and calm sounds. Free, works offline.",
+  "start_url": "dhyan-preview.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F3FB",
+  "theme_color": "#3B2F63",
+  "icons": [{ "src": "assets/logo-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
