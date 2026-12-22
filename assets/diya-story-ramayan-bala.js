@@ -341,8 +341,92 @@
    "wonder": {
     "en": "How can you be kind when you win at something?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: Four Weddings and a Proud Sage"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "A grand royal procession of elephants, horses and golden chariots arrives at the white city of Mithila, with the old king smiling in the front chariot.",
+     "text": {
+      "en": "When the happy news reached Ayodhya, King Dasharatha set off at once for Mithila. Elephants, horses, golden chariots and musicians came with him. Bharata and Shatrughna rode by their father's side, excited to see their brothers."
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "In the Mithila palace courtyard, two kings embrace warmly while the two princes bow to their father and the sage smiles.",
+     "text": {
+      "en": "King Janaka came out to meet King Dasharatha, and the two kings embraced like old friends. Rama and Lakshmana bowed to their father. Two good families were becoming one."
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "Four young brides in red, orange, green and pink wedding saris stand together smiling, presented by King Janaka and his brother.",
+     "text": {
+      "en": "King Janaka had another daughter, Urmila. His brother had two daughters, Mandavi and Shrutakirti. The families agreed that all four princes would marry on the same day: Rama and Sita, Lakshmana and Urmila, Bharata and Mandavi, Shatrughna and Shrutakirti."
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "Under a flower-decked canopy, four young couples walk hand in hand around a sacred fire while priests chant and the families watch with joy.",
+     "text": {
+      "en": "On the wedding day, the four couples walked around the sacred fire together, making promises to care for each other always. The priests chanted, the families smiled, and flower petals fell like soft rain."
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "At night, Mithila glows with thousands of lamps; musicians play and dancers twirl, while the four newly married couples wave from a palace balcony.",
+     "text": {
+      "en": "Mithila celebrated for many days with music, dancing and delicious food. Thousands of lamps lit up the city. Then it was time to go home to Ayodhya, and the brides waved goodbye to their families with happy and tearful eyes."
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "On the road home, a sudden wind whirls dust and leaves as a tall, proud sage with an axe on his shoulder and a big bow strides out in front of the royal procession.",
+     "text": {
+      "en": "On the way home, a strong wind suddenly swirled up dust and leaves. Out stepped the great sage Parashurama, tall and proud, with an axe on his shoulder and a bow in his hand. He was angry that Lord Shiva's bow had been broken."
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "The tall sage holds out a huge shining blue bow towards Rama, who stands calm and respectful with folded hands, as the family watches anxiously.",
+     "text": {
+      "en": "Parashurama held out a huge bow. This is the bow of Lord Vishnu, he said. If you are so strong, string this one! King Dasharatha was worried. But Rama stayed calm and spoke to the sage with respect."
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "Rama calmly strings the huge shining bow with ease, glowing with soft light, while the tall sage steps back in amazement, his frown fading.",
+     "text": {
+      "en": "Rama took the bow and strung it easily, as if it were a toy. Soft light glowed around him. Parashurama stepped back in wonder. The book tells that he understood at that moment who Rama truly was."
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "At sunset, the tall sage raises his hand in blessing over Rama, who bows respectfully, while the procession cheers and Ayodhya glows on the horizon.",
+     "text": {
+      "en": "Parashurama's anger melted away. He blessed Rama and walked off peacefully towards the mountains. There was no fight at all. Calm and respect had won. Soon the family reached Ayodhya, where the whole city welcomed the four couples with lamps and songs."
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today: on a living-room rug with a board game, a boy in an orange T-shirt calmly suggests an idea while his older cousin, cross a moment ago, starts to smile.",
+     "text": {
+      "en": "Today, Samar's older cousin got angry during a board game and said the rules were unfair. Samar did not shout back. He stayed calm and said, Let us make a new rule together. His cousin's frown slowly turned into a smile, and the game was fun again."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Rama met anger with calm and respect, and the anger melted away without a fight. Families grow stronger when they welcome each other with love."
+   },
+   "wonder": {
+    "en": "What helps you stay calm when someone is angry with you?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["ramayan-bala"] = s; })();

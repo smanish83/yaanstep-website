@@ -79,7 +79,9 @@ window.YD_SHELVES = [
      "रामायण: अयोध्याकांड",
      "રામાયણ: અયોધ્યાકાંડ",
      "रामायण: अयोध्याकाण्ड"
-    ]
+    ],
+    "id": "ramayan-ayodhya",
+    "cover": "assets/diya/ramayan-ayodhya/c1-p1.jpg"
    },
    {
     "k": "Ramayana Aranya Kand forest Panchavati golden deer Jatayu Shabari",
