@@ -258,6 +258,172 @@
    "wonder": {
     "en": "Who in your family would you stand by, even when things are difficult?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 4: Guha the Boatman"
+   },
+   "pages": [
+    {
+     "img": "c4-p1.jpg",
+     "alt": "At a riverside village, the chief of the boat people runs to welcome Rama, Sita and Lakshmana, while his people carry baskets of fruit.",
+     "text": {
+      "en": "The chariot reached the wide river Ganga, near a village of boat people. Their chief, Guha, was an old friend of Rama. When he heard that Rama had come, he ran to meet him, with his people carrying baskets of fruit."
+     }
+    },
+    {
+     "img": "c4-p2.jpg",
+     "alt": "Rama hugs the laughing chief warmly while the villagers offer plates of fruit and sweets.",
+     "text": {
+      "en": "Guha hugged Rama and said, My home and all I have are yours. Stay here and rule over us. Rama smiled and thanked him. I have promised to live simply in the forest, he said. Water for us and some grass for the horses is all we need."
+     }
+    },
+    {
+     "img": "c4-p3.jpg",
+     "alt": "Under a big tree at night, Rama and Sita sleep on a bed of grass while Lakshmana and the chief keep watch by a small fire.",
+     "text": {
+      "en": "That night, Rama and Sita slept on a bed of grass under a big tree. Lakshmana would not sleep. He stood guard with his bow. Guha stayed awake beside him to keep watch too."
+     }
+    },
+    {
+     "img": "c4-p4.jpg",
+     "alt": "Lakshmana and the chief sit side by side by the campfire, talking quietly like close friends.",
+     "text": {
+      "en": "By the fire, Lakshmana told Guha how kind and good his brother was. Guha listened and said, Rama is my friend, and now you are my friend too. A prince and a boatman talked like brothers all night long."
+     }
+    },
+    {
+     "img": "c4-p5.jpg",
+     "alt": "At sunrise by the river, Rama holds the hands of the old minister and gently asks him to go home; the minister wipes his tears.",
+     "text": {
+      "en": "In the morning, Rama said to old Sumantra, Please go back to Ayodhya. Tell my father and mothers that we are well, and ask them not to worry. Sumantra cried. He did not want to leave them in the forest."
+     }
+    },
+    {
+     "img": "c4-p6.jpg",
+     "alt": "The old minister drives the empty chariot away along a dusty road, looking back sadly.",
+     "text": {
+      "en": "At last, Sumantra turned the empty chariot towards home. All along the road he kept looking back, until the three small figures by the river could not be seen any more."
+     }
+    },
+    {
+     "img": "c4-p7.jpg",
+     "alt": "The chief and his boatmen pull a strong wooden boat to the water's edge and lay a soft mat inside it.",
+     "text": {
+      "en": "Guha brought his best boat to the river bank and laid a soft mat inside it. His boatmen got ready to row. Come, my friends, he said with a smile, I will take you across myself."
+     }
+    },
+    {
+     "img": "c4-p8.jpg",
+     "alt": "A wooden boat crosses the shining river while the boatmen row and Sita folds her hands in prayer.",
+     "text": {
+      "en": "The boat glided across the shining Ganga. In the middle of the river, Sita folded her hands and prayed to the river: Mother Ganga, please keep my husband safe, and bring us home again one day."
+     }
+    },
+    {
+     "img": "c4-p9.jpg",
+     "alt": "On the far bank, Rama hugs the chief goodbye like a brother, while Sita and Lakshmana smile.",
+     "text": {
+      "en": "On the other side, Rama hugged Guha goodbye. You helped us like a true brother, he said. Then Rama, Sita and Lakshmana walked into the green forest, and Guha waved until they were gone."
+     }
+    },
+    {
+     "img": "c4-p10.jpg",
+     "alt": "Today, a boy gives a small potted plant to the smiling school bus driver at the school gate.",
+     "text": {
+      "en": "Today, Hrishi noticed that the school bus driver greeted every child each morning, but few children greeted him back. So Hrishi grew a little plant and gave it to him. The driver laughed with joy. Friendship does not care who is big or small, rich or poor."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Rama, a prince, and Guha, a boatman, were true friends. Real friendship sees the heart, not money, jobs or titles, and true friends help each other in hard times."
+   },
+   "wonder": {
+    "en": "Who is someone that helps you every day whom you could thank?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: The King's Sorrow"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "The old minister drives the empty chariot back into a quiet city, while sad townspeople watch from their doorways.",
+     "text": {
+      "en": "When Sumantra drove the empty chariot back into Ayodhya, the city was very quiet. People came to their doorways, hoping to see Rama. When they saw the chariot was empty, they went back inside, sad."
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "In a lamp-lit room, the old minister kneels and gives the news to the sad old king and his queen.",
+     "text": {
+      "en": "Sumantra knelt before the king and Queen Kausalya. Rama, Sita and Lakshmana have crossed the Ganga, he said. They are well, and they send you their love. The king closed his eyes. He missed his son very much."
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "By a single lamp at night, the old king holds his queen's hand and looks at a small toy bow, remembering his son.",
+     "text": {
+      "en": "That night, the king held Kausalya's hand. In his other hand was a little toy bow that Rama had played with as a child. He remembered Rama's first steps, his laughter and his kindness, and his heart ached."
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "A small lamp on a palace window ledge has just gone out under a quiet starry sky, with one bright star shining over the city.",
+     "text": {
+      "en": "The king's love for Rama was so great that his heart was filled with sorrow. That night, very peacefully, King Dasharatha passed away. Like a lamp that has burned for a long time, his life gently came to an end."
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "In the morning, the three queens sit close together on a mat with heads bowed, comforting each other.",
+     "text": {
+      "en": "In the morning, the whole palace was filled with sadness. Kausalya, Sumitra and Kaikeyi sat together and cried. When we are sad, being close to others helps, and the queens held each other's hands."
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "The wise royal teacher with a long white beard gives instructions to three messengers standing beside their horses.",
+     "text": {
+      "en": "Sage Vasishtha, the wise teacher of the royal family, knew what must be done. Bharata and Shatrughna were far away at their uncle's home. He called his fastest messengers. Ride quickly and bring the princes home, he said."
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "Three messengers gallop on brown horses across green hills and a river towards a far kingdom under snowy mountains.",
+     "text": {
+      "en": "The messengers rode day and night, over hills and across rivers, towards the kingdom of Kekaya, where Bharata's grandfather and uncle lived, far away near the snowy mountains."
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "In a mountain palace, two worried young princes and their uncle receive the messengers, who bow.",
+     "text": {
+      "en": "The messengers bowed to Bharata and Shatrughna. You must come home at once, they said, but they did not tell them the sad news yet. Bharata felt worried. He had dreamed sad dreams about his father."
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "The two young princes ride quickly in a chariot along a long road towards a distant golden city, looking worried.",
+     "text": {
+      "en": "Bharata and Shatrughna said goodbye to their grandfather and uncle and hurried home. All the way, Bharata wondered, Why is everything so quiet? Is Father well? Where is my brother Rama?"
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today, a boy sits close to his father on a sofa, looking at a family photo album together and smiling softly.",
+     "text": {
+      "en": "Today, Ritvik was missing his grandpa, who had passed away. His father sat with him and they looked at old family photos together. They talked about Grandpa's jokes and his garden. Sharing sad feelings with someone you love makes them a little lighter."
+     }
+    }
+   ],
+   "learn": {
+    "en": "The king loved Rama so much that missing him filled his heart with sorrow. It is all right to feel sad when we miss someone, and it helps to share those feelings with people who love us."
+   },
+   "wonder": {
+    "en": "Who do you talk to when you feel sad?"
+   }
   }
  ]
 };
