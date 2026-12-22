@@ -1266,6 +1266,18 @@ window.YD_SHELVES = [
     "cover": "assets/diya/spiderdove/c1-p1.jpg"
    },
    {
+    "r": "muslim",
+    "k": "Islam Muslim Eid al-Adha Qurbani sharing three parts poor neighbours Ibrahim Ismail trust",
+    "n": [
+     "Eid al-Adha: Sharing in Three",
+     "ईद-उल-अधा: तीन भागांत वाटणी",
+     "ઈદ-ઉલ-અઝહા: ત્રણ ભાગમાં વહેંચણી",
+     "ईद-उल-अजहा: तीन भागमा बाँडफाँड"
+    ],
+    "id": "eidadha",
+    "cover": "assets/diya/eidadha/c1-p1.jpg"
+   },
+   {
     "k": "Baba Farid Fariduddin Ganjshakar Sufi Pakpattan",
     "r": "muslim",
     "n": [
