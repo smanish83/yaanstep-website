@@ -973,6 +973,206 @@ window.YD_SHELVES = [
  },
  {
   "name": [
+   "Christian saints",
+   "ख्रिस्ती संत",
+   "ખ્રિસ્તી સંતો",
+   "क्रिस्चियन सन्तहरू"
+  ],
+  "stories": [
+   {
+    "k": "Mary Mother of Jesus Virgin Mary Mariam",
+    "r": "christian",
+    "n": [
+     "Mary, Mother of Jesus",
+     "येशूची आई मरिया",
+     "ઈસુનાં માતા મરિયમ",
+     "येशूकी आमा मरियम"
+    ]
+   },
+   {
+    "k": "Joseph carpenter Nazareth father of Jesus",
+    "r": "christian",
+    "n": [
+     "St. Joseph, the Carpenter of Nazareth",
+     "संत योसेफ, नाझरेथचे सुतार",
+     "સંત યૂસફ, નાઝરેથના સુથાર",
+     "सन्त योसेफ, नासरतका सिकर्मी"
+    ]
+   },
+   {
+    "k": "Peter apostle fisherman first pope",
+    "r": "christian",
+    "n": [
+     "St. Peter, the Fisherman Apostle",
+     "संत पेत्र, कोळी प्रेषित",
+     "સંત પિતર, માછીમાર પ્રેરિત",
+     "सन्त पत्रुस, माझी प्रेरित"
+    ]
+   },
+   {
+    "k": "Paul apostle letters journeys",
+    "r": "christian",
+    "n": [
+     "St. Paul, the Travelling Apostle",
+     "संत पौल, प्रवासी प्रेषित",
+     "સંત પાઉલ, પ્રવાસી પ્રેરિત",
+     "सन्त पावल, यात्री प्रेरित"
+    ]
+   },
+   {
+    "k": "Francis of Assisi animals nature birds wolf",
+    "r": "christian",
+    "n": [
+     "St. Francis of Assisi, Friend of Animals",
+     "असिसीचे संत फ्रान्सिस, प्राण्यांचे मित्र",
+     "આસિસીના સંત ફ્રાન્સિસ, પ્રાણીઓના મિત્ર",
+     "असिसीका सन्त फ्रान्सिस, जनावरका साथी"
+    ]
+   },
+   {
+    "k": "Anthony of Padua lost things",
+    "r": "christian",
+    "n": [
+     "St. Anthony of Padua",
+     "पादुआचे संत अँथनी",
+     "પાદુઆના સંત એન્થની",
+     "पादुआका सन्त एन्थोनी"
+    ]
+   },
+   {
+    "k": "Jude Thaddeus apostle hope",
+    "r": "christian",
+    "n": [
+     "St. Jude, Saint of Hope",
+     "संत यहूदा, आशेचे संत",
+     "સંત યહૂદા, આશાના સંત",
+     "सन्त यहूदा, आशाका सन्त"
+    ]
+   },
+   {
+    "k": "Patrick Ireland shamrock",
+    "r": "christian",
+    "n": [
+     "St. Patrick of Ireland",
+     "आयर्लंडचे संत पॅट्रिक",
+     "આયર્લેન્ડના સંત પેટ્રિક",
+     "आयरल्यान्डका सन्त प्याट्रिक"
+    ]
+   },
+   {
+    "k": "Nicholas Santa Claus children gifts Christmas",
+    "r": "christian",
+    "n": [
+     "St. Nicholas, the Secret Gift-Giver",
+     "संत निकोलस, गुपचूप भेट देणारे",
+     "સંત નિકોલસ, છાની ભેટ આપનાર",
+     "सन्त निकोलस, गोप्य उपहार दिने"
+    ]
+   },
+   {
+    "k": "Valentine love kindness",
+    "r": "christian",
+    "n": [
+     "St. Valentine",
+     "संत व्हॅलेंटाईन",
+     "સંત વેલેન્ટાઇન",
+     "सन्त भ्यालेन्टाइन"
+    ]
+   },
+   {
+    "k": "Joan of Arc France courage",
+    "r": "christian",
+    "n": [
+     "St. Joan of Arc",
+     "संत जोन ऑफ आर्क",
+     "સંત જોન ઑફ આર્ક",
+     "सन्त जोन अफ आर्क"
+    ]
+   },
+   {
+    "k": "Michael archangel angel",
+    "r": "christian",
+    "n": [
+     "St. Michael the Archangel",
+     "मुख्य देवदूत संत मायकल",
+     "મુખ્ય દેવદૂત સંત માઇકલ",
+     "प्रधान स्वर्गदूत सन्त माइकल"
+    ]
+   },
+   {
+    "k": "Christopher travellers river child",
+    "r": "christian",
+    "n": [
+     "St. Christopher, Friend of Travellers",
+     "संत क्रिस्टोफर, प्रवाशांचे मित्र",
+     "સંત ક્રિસ્ટોફર, મુસાફરોના મિત્ર",
+     "सन्त क्रिस्टोफर, यात्रीका साथी"
+    ]
+   },
+   {
+    "k": "Mother Teresa Kolkata Calcutta poor sick",
+    "r": "christian",
+    "n": [
+     "St. Teresa of Kolkata (Mother Teresa)",
+     "कोलकात्याच्या संत तेरेसा (मदर तेरेसा)",
+     "કોલકાતાનાં સંત ટેરેસા (મધર ટેરેસા)",
+     "कोलकाताकी सन्त टेरेसा (मदर टेरेसा)"
+    ]
+   },
+   {
+    "k": "Augustine of Hippo Monica",
+    "r": "christian",
+    "n": [
+     "St. Augustine of Hippo",
+     "हिप्पोचे संत ऑगस्टीन",
+     "હિપ્પોના સંત ઑગસ્ટિન",
+     "हिप्पोका सन्त अगस्टिन"
+    ]
+   },
+   {
+    "k": "Thomas Aquinas students scholars learning",
+    "r": "christian",
+    "n": [
+     "St. Thomas Aquinas, Friend of Students",
+     "संत थॉमस अक्विनास, विद्यार्थ्यांचे मित्र",
+     "સંત થોમસ એક્વિનાસ, વિદ્યાર્થીઓના મિત્ર",
+     "सन्त थोमस एक्विनास, विद्यार्थीका साथी"
+    ]
+   },
+   {
+    "k": "Therese of Lisieux Little Flower little way",
+    "r": "christian",
+    "n": [
+     "St. Thérèse, the Little Flower",
+     "संत तेरेसा, छोटं फूल",
+     "સંત થેરેસ, નાનું ફૂલ",
+     "सन्त तेरेसा, सानो फूल"
+    ]
+   },
+   {
+    "k": "Padre Pio Pietrelcina",
+    "r": "christian",
+    "n": [
+     "St. Padre Pio",
+     "संत पाद्रे पिओ",
+     "સંત પાદ્રે પિયો",
+     "सन्त पाद्रे पियो"
+    ]
+   },
+   {
+    "k": "John Paul II pope Poland",
+    "r": "christian",
+    "n": [
+     "St. John Paul II",
+     "संत जॉन पॉल दुसरे",
+     "સંત જૉન પૉલ બીજા",
+     "सन्त जोन पल द्वितीय"
+    ]
+   }
+  ]
+ },
+ {
+  "name": [
    "Stories from Islam",
    "इस्लाममधल्या गोष्टी",
    "ઇસ્લામની વાર્તાઓ",

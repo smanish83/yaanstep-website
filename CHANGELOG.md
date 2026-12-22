@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.139.0** (22 Dec 2026): Coming soon: a new shelf of Christian saints, from Mary and Joseph to St. Francis, St. Nicholas and Mother Teresa
 - **0.138.0** (22 Dec 2026): Coming soon: stories of 25 more saints and teachers, the twelve jyotirlingas one by one, Ambabai of Kolhapur, Shani Shingnapur and Jagannath of Puri
 - **0.137.0** (22 Dec 2026): Places: 14 more holy places in India: Ambabai in Kolhapur, Shani Shingnapur, Ganagapur and Narsobawadi of Shri Nrusimha Saraswati, Jagannath Puri, and all twelve jyotirlingas now listed
 - **0.136.0** (21 Dec 2026): Shri Sai Satcharitra is now complete: all 48 chapters, ending with old friends, a precious coconut and the lamp that keeps shining
