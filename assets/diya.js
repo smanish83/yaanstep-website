@@ -148,8 +148,14 @@
     b.appendChild(c); b.appendChild(el('span','n',tr(x.n))); b.appendChild(el('span','m',count(st)));
     b.setAttribute('aria-label',tr(x.n)+', '+count(st)+(pg.done?', '+X[lang].fin:''));
     b.onclick=function(){ openStory(x.id); }; return b; }
-  function soon(list,into){ if(!list.length) return; var h=el('div','shelfh'); h.appendChild(el('h2',null,U2[lang].coming)); into.appendChild(h);
-    var s=el('div','soon'); list.forEach(function(x){ s.appendChild(el('span',null,tr(x.n))); }); into.appendChild(s); }
+  function chipsOf(list){ var s=el('div','soon'); list.forEach(function(x){ s.appendChild(el('span',null,tr(x.n))); }); return s; }
+  function soon(list,into,inline){ if(!list.length) return;
+    if(inline){ var h=el('div','shelfh'); h.appendChild(el('h2',null,U2[lang].coming)); into.appendChild(h); into.appendChild(chipsOf(list)); return; }
+    var b=el('button','soonbtn',(U2[lang].soonbtn||U2.en.soonbtn).replace('{n}',list.length)); b.type='button';
+    b.onclick=function(){ var bx=$('soonbody'); bx.textContent=''; $('soontitle').textContent=U2[lang].coming; var pc=(window.YD_PLACESUI[lang]||window.YD_PLACESUI.en).close; $('soonclose').textContent=pc; $('soonclose').setAttribute('aria-label',pc); bx.appendChild(el('p',null,U2[lang].soonintro||U2.en.soonintro));
+      SHELVES.forEach(function(sh){ var l=list.filter(function(x){ return sh.stories.indexOf(x)>=0; }); if(!l.length) return; bx.appendChild(el('h3',null,tr(sh.name)+' ('+l.length+')')); bx.appendChild(chipsOf(l)); });
+      $('soondlg')._from=b; openDlg('soondlg'); bx.scrollTop=0; $('soonclose').focus(); };
+    into.appendChild(b); }
   /* "What shall we read today?": a story the reader has not opened yet, chosen at random. A tradition is drawn first and then a story
      inside it, so every tradition has the same chance however many stories it has. A story being read keeps a smaller card below. */
   var todayPick=null;
@@ -184,7 +190,7 @@
     if(words.length){ var hits=[]; groups.forEach(function(g){ g.list.forEach(function(x){ if(match(x,g.s,words)) hits.push(x); }); });
       var op=hits.filter(isOpen); if(!hits.length){ sh.appendChild(el('p','soft empty',X[lang].none)); return all; }
       if(op.length){ var gr=el('div','gridx'); gr.style.paddingTop='14px'; op.forEach(function(x){ gr.appendChild(book(x)); }); sh.appendChild(gr); }
-      soon(hits.filter(function(x){return !isOpen(x);}),sh); return all; }
+      soon(hits.filter(function(x){return !isOpen(x);}),sh,true); return all; }
     if(shelfSel==='all'){
       groups.forEach(function(g){ if(!g.open.length) return; var h=el('div','shelfh'); h.appendChild(el('h2',null,tr(g.s.name)));
         var sa=el('button',null,X[lang].see+' ('+g.open.length+')'); sa.type='button'; sa.onclick=function(){ shelfSel=g.si; shelves(); window.scrollTo(0,0); }; h.appendChild(sa); sh.appendChild(h);
@@ -295,6 +301,7 @@
   $('setdone').onclick=function(){ stop(); closeDlg('settings'); };
   $('festclose').onclick=function(){ closeDlg('festdlg'); };
   $('pldclose').onclick=function(){ closeDlg('pldlg'); };
+  $('soonclose').onclick=function(){ closeDlg('soondlg'); }; $('soondlg').addEventListener('close',function(){ var f=$('soondlg')._from; if(f&&f.focus) f.focus(); }); $('soondlg').addEventListener('click',function(e){ if(e.target===this) closeDlg('soondlg'); });
   $('pldlg').addEventListener('click',function(e){ if(e.target===this) closeDlg('pldlg'); });
   $('pldlg').addEventListener('close',function(){ var b=this._from; this._from=null; if(b&&document.body.contains(b)) b.focus(); });
   $('plseg-f').onclick=function(){ plView='f'; renderPlaces(); $('plseg-f').focus(); };
