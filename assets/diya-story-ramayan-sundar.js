@@ -92,6 +92,172 @@
    "wonder": {
     "en": "What problem did you solve by thinking of a new way to try?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 2: Searching Lanka"
+   },
+   "pages": [
+    {
+     "img": "c2-p1.jpg",
+     "alt": "At night, a tiny Hanuman creeps along a moonlit golden street between grand palaces with glowing lamps.",
+     "text": {
+      "en": "Inside Lanka, tiny Hanuman began his search. The streets were paved with gold, and lamps glowed in every window. Where could Sita be in such a huge city?"
+     }
+    },
+    {
+     "img": "c2-p2.jpg",
+     "alt": "Inside a golden hall, big guards are fast asleep against the pillars while tiny Hanuman tiptoes past them.",
+     "text": {
+      "en": "He crept through grand halls where big guards were fast asleep, snoring against the pillars. Hanuman held his breath and tiptoed past without making a sound."
+     }
+    },
+    {
+     "img": "c2-p3.jpg",
+     "alt": "Tiny Hanuman peeks from a window ledge into a dazzling palace of gold and sees a golden flying chariot in the courtyard.",
+     "text": {
+      "en": "He peeped into Ravana's palace. It was more dazzling than anything he had ever seen, full of gold, jewels and silk. In the courtyard stood Pushpaka, the flying chariot shaped like a little palace. But Sita was not there."
+     }
+    },
+    {
+     "img": "c2-p4.jpg",
+     "alt": "On a rooftop at night, tiny Hanuman sits with his head in his hands, sad and tired.",
+     "text": {
+      "en": "Hanuman searched for hours, house by house and garden by garden. He could not find Sita anywhere. He sat on a rooftop with his head in his hands. What if I fail Rama? he thought sadly."
+     }
+    },
+    {
+     "img": "c2-p5.jpg",
+     "alt": "On the same rooftop, tiny Hanuman stands up again with hands joined and a hopeful face as the moon comes out.",
+     "text": {
+      "en": "Then he thought of Rama's kind face and his trust. I will not give up, Hanuman said to himself. Giving up is the only real way to fail. He stood up and started again."
+     }
+    },
+    {
+     "img": "c2-p6.jpg",
+     "alt": "In a quiet corner, a calm man prays in a simple house with a lamp and tulsi plants, while tiny Hanuman listens from the wall, surprised.",
+     "text": {
+      "en": "In a quiet corner of the city, Hanuman saw a simple house with tulsi plants and a lamp by the door. Inside, a calm man was praying and softly saying Rama's name. This was Vibhishana, Ravana's younger brother. Even in Lanka, there is a good heart, Hanuman thought."
+     }
+    },
+    {
+     "img": "c2-p7.jpg",
+     "alt": "Tiny Hanuman leaps from rooftop to rooftop across the golden city in the moonlight.",
+     "text": {
+      "en": "Hanuman leapt from rooftop to rooftop, searching every corner he had not yet seen. The night was nearly over."
+     }
+    },
+    {
+     "img": "c2-p8.jpg",
+     "alt": "At dawn, tiny Hanuman looks down from a high wall at a beautiful garden full of trees covered in red flowers.",
+     "text": {
+      "en": "As the sky turned pink at dawn, he saw a beautiful garden he had not searched yet. It was full of Ashoka trees covered in red flowers, with ponds and winding paths."
+     }
+    },
+    {
+     "img": "c2-p9.jpg",
+     "alt": "Tiny Hanuman hides among the leaves of a big flowering tree, peeking down at a lady sitting below.",
+     "text": {
+      "en": "Hanuman climbed quietly into a big Ashoka tree and hid among the leaves. Below, under the tree, sat a lady in a simple sari, looking sad but calm. His heart leapt. Could this be Sita?"
+     }
+    },
+    {
+     "img": "c2-p10.jpg",
+     "alt": "Today, a boy searches under a sofa cushion with a torch and finds his little sister's lost toy rabbit.",
+     "text": {
+      "en": "Today, Rishi's little sister lost her favourite toy rabbit. They looked everywhere and almost gave up. But Rishi kept searching, one place at a time, and at last found it under a sofa cushion. Keeping going, even when it is hard, often leads to success."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Hanuman felt like giving up, but he remembered Rama's trust and kept searching. When something is hard, taking a breath and trying again is how great things get done."
+   },
+   "wonder": {
+    "en": "When did you keep trying even though you wanted to give up?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 3: Sita in the Ashoka Grove"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "In the garden of red-flowering trees, Sita sits on a stone, sad but calm, while stern guard women stand at a distance.",
+     "text": {
+      "en": "Sita sat under the Ashoka tree, far from home. She wore no jewels, and she ate very little, but she stayed strong. She thought of Rama every moment. Stern rakshasi women guarded her day and night."
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "The ten-headed king walks into the garden with attendants and holds out his hands to Sita, who turns her face away.",
+     "text": {
+      "en": "Soon Ravana came into the garden with his attendants. Forget Rama, he said. Marry me, and you will be queen of all Lanka, with every treasure you could wish for."
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "Sita sits up straight, holding a single blade of grass upright in front of her and looking at it, not at the frowning king.",
+     "text": {
+      "en": "Sita picked up a single blade of grass and held it between them. She would not even look at him. To me, you are no more than this blade of grass, she said. Rama is my husband, and I will never leave him in my heart."
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "Seen from behind, the ten-headed king storms out of the garden with his attendants, while Sita stays calmly seated.",
+     "text": {
+      "en": "Ravana was furious. He shouted and stormed away, and gave her more time to change her mind. But Sita stayed exactly where she was, calm and firm."
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "A kind elderly woman holds Sita's hands and comforts her, while a dreamy cloud above shows Rama riding a white elephant.",
+     "text": {
+      "en": "One of the guards, a kind old rakshasi named Trijata, sat beside Sita and held her hands. Last night I had a dream, she whispered. I saw Rama riding a white elephant in bright sunshine. He will win, and you will go home."
+     }
+    },
+    {
+     "img": "c3-p6.jpg",
+     "alt": "Hidden in the tree, tiny Hanuman softly sings with his eyes closed, while Sita looks up in surprise.",
+     "text": {
+      "en": "That evening, from high in the tree, a gentle voice began to sing. It sang the story of Rama: his birth, his wedding, his journey to the forest. Sita looked up in wonder. Who could be singing Rama's story here, in Lanka?"
+     }
+    },
+    {
+     "img": "c3-p7.jpg",
+     "alt": "Small Hanuman climbs down from the tree and bows politely to Sita, who looks at him carefully.",
+     "text": {
+      "en": "Hanuman climbed down and bowed to her. Mother, I am Hanuman, Rama's messenger, he said. At first Sita was unsure. Was this another of Ravana's tricks?"
+     }
+    },
+    {
+     "img": "c3-p8.jpg",
+     "alt": "Sita holds Rama's gold ring close to her heart with tears of joy, while Hanuman kneels before her smiling.",
+     "text": {
+      "en": "Then Hanuman gave her Rama's ring. Sita knew it at once. She held it to her heart and wept with joy. Rama has not forgotten me, she said. He is coming!"
+     }
+    },
+    {
+     "img": "c3-p9.jpg",
+     "alt": "Sita places a small round golden hair jewel with a red gem into Hanuman's joined hands.",
+     "text": {
+      "en": "Sita took off the jewel she wore in her hair, called the chudamani, and gave it to Hanuman. Give this to Rama, she said, so he knows you found me. And tell him to come soon."
+     }
+    },
+    {
+     "img": "c3-p10.jpg",
+     "alt": "Today, a girl gives a homemade sunflower drawing to her friend who is resting in bed with a cold.",
+     "text": {
+      "en": "Today, Ritika's friend was stuck at home with a bad cold and felt lonely. Ritika drew her a sunflower and took it to her. Her friend's face lit up. A small message from someone who cares can bring hope on a sad day."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Sita stayed brave and true even when she was alone and far from home, and Hanuman brought her hope with Rama's ring. Courage can be quiet, and a message of love can light up someone's darkest day."
+   },
+   "wonder": {
+    "en": "How can you bring hope to someone who feels alone?"
+   }
   }
  ]
 };
