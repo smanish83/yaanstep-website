@@ -424,8 +424,92 @@
    "wonder": {
     "en": "Who do you talk to when you feel sad?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 6: Bharata and the Sandals"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "Two young princes step down from their chariot into a quiet palace courtyard where sad servants bow.",
+     "text": {
+      "en": "Bharata and Shatrughna reached Ayodhya. The city was silent. No music played, and no one smiled. Bharata hurried into the palace, his heart full of worry."
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "Bharata stands with a hand on his heart, sad and upset, turning away from Queen Kaikeyi, who bows her head, sorry.",
+     "text": {
+      "en": "Kaikeyi told Bharata everything: the two wishes, Rama in the forest, and that his father had passed away. Bharata was heartbroken. Mother, he said quietly, I never wanted a crown. How could I take my brother's place? Kaikeyi bowed her head. She was truly sorry."
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "In the royal hall, Bharata pushes away a crown offered by the wise white-bearded sage, while ministers watch in surprise.",
+     "text": {
+      "en": "With Sage Vasishtha, the family said a gentle goodbye to the king with prayers. Then the ministers offered Bharata the crown. He pushed it away. The throne belongs to Rama, he said. I will go to the forest and bring him home."
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "A long procession of princes, the old sage, the queens in carts and many townspeople leaves the city along a road into the hills.",
+     "text": {
+      "en": "So Bharata set out for the forest. Shatrughna, the three queens, Sage Vasishtha and thousands of people from Ayodhya went with him. Bharata walked at the front, in simple clothes."
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "At the river, the chief of the boat people bows warmly to Bharata, with many boats waiting behind them.",
+     "text": {
+      "en": "At the river Ganga they met Guha. At first Guha was unsure why such a big crowd had come. But when he saw Bharata's tears and heard that he wanted to bring Rama home, Guha bowed and brought his boats to carry everyone across."
+     }
+    },
+    {
+     "img": "c6-p6.jpg",
+     "alt": "By a leaf hut in the forest, Bharata kneels at Rama's feet, and Rama lifts him up to hug him while Sita and Lakshmana watch.",
+     "text": {
+      "en": "At last, in the green hills of Chitrakoot, they found Rama's little leaf hut. Bharata ran and fell at Rama's feet. Rama lifted him up and hugged him tightly. The brothers cried together when Rama heard about their father."
+     }
+    },
+    {
+     "img": "c6-p7.jpg",
+     "alt": "Rama sits on a rock gently holding Bharata's hands as he pleads, while the queens, the old sage, Sita and Lakshmana listen.",
+     "text": {
+      "en": "Please come home and be our king, Bharata begged. Everyone joined in. Rama held his brother's hands and said gently, Father gave his word, and I gave mine. A promise must be kept. In fourteen years I will come back."
+     }
+    },
+    {
+     "img": "c6-p8.jpg",
+     "alt": "Bharata kneels and holds Rama's wooden sandals on his head with tears, while Rama raises his hand in blessing.",
+     "text": {
+      "en": "Then give me your sandals, Bharata said. I will place them on the throne. They will rule, and I will only be their helper until you return. Rama gave him his wooden sandals, and Bharata held them on his head with love."
+     }
+    },
+    {
+     "img": "c6-p9.jpg",
+     "alt": "In a simple village hall, wooden sandals rest on a flower-decked throne, while Bharata sits humbly on a mat beside it, listening to the people.",
+     "text": {
+      "en": "Bharata did not live in the palace. He stayed in the village of Nandigram, wore simple clothes and slept on the floor, just like Rama in the forest. Every day he looked after the people in Rama's name, with the sandals on the throne beside him."
+     }
+    },
+    {
+     "img": "c6-p10.jpg",
+     "alt": "Today, a girl waters the class plants and feeds the goldfish while her teacher is away.",
+     "text": {
+      "en": "Today, Ojasvi's teacher was away for a week and asked her to care for the class plants and goldfish. Ojasvi did it every single day, exactly as her teacher would have. Looking after something for someone you love is a way of keeping them close."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Bharata could have become king, but he chose to stay loyal to his brother. He looked after the kingdom humbly in Rama's name. Real love means doing what is right, not what is easy or what gives us power."
+   },
+   "wonder": {
+    "en": "What is something you could look after carefully for someone else?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["ramayan-ayodhya"] = s; })();

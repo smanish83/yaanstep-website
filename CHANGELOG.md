@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.148.0** (22 Dec 2026): Ramayan: Ayodhya Kand complete with chapter 6, Bharata and the Sandals (English first).
 - **0.147.0** (22 Dec 2026): Places: five more world holy places added (Triveni Sangam in Prayagraj, Mount Kailash, the Church of the Nativity in Bethlehem, the Sanctuary of Lourdes, and Al-Aqsa Mosque in Jerusalem).
 - **0.146.0** (22 Dec 2026): Ramayan, Ayodhya Kand: chapters 4 and 5, Guha the Boatman and The King's Sorrow (English first).
 - **0.145.0** (22 Dec 2026): Ramayan, Ayodhya Kand: chapters 2 and 3, Kaikeyi's Two Wishes and Leaving Home (English first).
