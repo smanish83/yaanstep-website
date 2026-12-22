@@ -1,6 +1,8 @@
 (function(){
   var STS=window.YD_STORIES, S=STS.datta, L=window.YD_LANGS, UI=window.YD_UI, U2=window.YD_UI2, ORD=window.YD_ORDER, REL=window.YD_RELIGIONS, SHELVES=window.YD_SHELVES;
   var CFG=(window.YS_CONFIG&&window.YS_CONFIG.diya)||{};
+  // English first: a story or chapter written only in English shows the English text in every language until it is translated.
+  (function fill(o){ if(!o||typeof o!=='object') return; if(Array.isArray(o)){ o.forEach(fill); return; } if(typeof o.en==='string') ['mr','gu','ne'].forEach(function(k){ if(!o[k]) o[k]=o.en; }); Object.keys(o).forEach(function(k){ if(k!=='en'&&typeof o[k]==='object') fill(o[k]); }); })(STS);
   var SK='diya-story', LK='diya-lang', RK='diya-religion', ci=0, pi=0, lang=null, rel='all', tab='stories', started=false, shelfSel='all', query='', reading=false, pend=null;
   var X={ en:{share:'Share this story',copied:'Link copied. Paste it in a message.',sub:'Stories that light the way',hello:'What shall we read today?',start:'A story for today',see:'See all',fin:'Finished',fest:'Festivals',vals:'Values',find:'Find a story or a place',none:'Nothing found. Try another word.'},
           mr:{share:'ही गोष्ट शेअर करा',copied:'लिंक कॉपी झाली. ती संदेशात पेस्ट करा.',sub:'वाट उजळणाऱ्या गोष्टी',hello:'आज कोणती गोष्ट वाचूया?',start:'आजची गोष्ट',see:'सर्व पहा',fin:'वाचून झाली',fest:'सण',vals:'संस्कार',find:'गोष्ट किंवा ठिकाण शोधा',none:'काही सापडले नाही. दुसरा शब्द वापरून पहा.'},
