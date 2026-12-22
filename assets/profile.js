@@ -202,6 +202,55 @@
       gone.forEach(function (k) { ls.removeItem(k); });
     } catch (e) { /* nothing stored */ }
   }
+
+  /* ---------- the new look (preview, 22 Dec 2026) ----------
+     Switched on by visiting sprouts-preview.html, kept as "sprouts-look" = "new" on this device, switched off from that page.
+     While it is on: the Diya-style skin loads, the grown-up notes fold into one line, "Back" links go to the new home,
+     and the points show only on pages where a game is played. */
+  var LOOK_KEY = 'sprouts-look';
+  var PAGE = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '');
+  function newLook() {
+    if (PAGE === 'sprouts-preview') return true;
+    try { return window.localStorage.getItem(LOOK_KEY) === 'new'; } catch (e) { return false; }
+  }
+  // Pages with no puzzles: no points at all. Pages that mix reading or browsing with a small game: points appear after the first point this visit.
+  var NO_SCORE = ['sprouts-preview', 'sprouts', 'drawing', 'calm', 'stories', 'watch', 'reading'];
+  var SCORE_LATER = ['words', 'topics', 'library'];
+  var scoredHere = false;
+  function scoreHidden() {
+    if (!newLook()) return false;
+    if (NO_SCORE.indexOf(PAGE) >= 0) return true;
+    return SCORE_LATER.indexOf(PAGE) >= 0 && !scoredHere;
+  }
+  function applyLook() {
+    if (!newLook()) return;
+    var root = document.documentElement;
+    if (PAGE === 'sprouts-preview') return; // that page carries its own look
+    if (!root.classList.contains('ys-new')) {
+      root.classList.add('ys-new');
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'assets/sprouts-skin.css'; document.head.appendChild(l);
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="sprouts.html"], a[href="learning.html"]'), function (a) {
+      if (!a.closest('.ys-keep-link')) { a.href = 'sprouts-preview.html'; if (/Back to/.test(a.textContent)) a.textContent = '\u2190 Yaanstep Sprouts'; }
+    });
+    var main = document.querySelector('main');
+    if (main && !document.getElementById('ys-about')) {
+      var notes = [], n = main.firstElementChild;
+      while (n) {
+        var next = n.nextElementSibling;
+        if (n.matches && n.matches('p.note, p.notice') && n.id !== 'novoice' && n.id !== 'loaderr') notes.push(n);
+        else if (!(n.matches && n.matches('.back, h1, .lead, p.note, p.notice, details.ys-about'))) break;
+        n = next;
+      }
+      if (notes.length) {
+        var d = el('details', { id: 'ys-about', 'class': 'ys-about' });
+        d.appendChild(el('summary', {}, 'For grown-ups: about this page'));
+        notes[0].parentNode.insertBefore(d, notes[0]);
+        notes.forEach(function (x) { x.hidden = false; d.appendChild(x); });
+      }
+    }
+  }
+
   /* ---------- points: one store for every game, split by subject ----------
      Each game calls YSPoints.add(area, n) when a question is answered right. Kept under "sprouts:points"
      as { maths, english, world }, so "Delete progress" wipes it with the other "sprouts:" keys.
@@ -238,12 +287,14 @@
     var o = ownPoints();
     o[area] += n;
     try { window.localStorage.setItem(PTS_KEY, JSON.stringify(o)); } catch (e) { return false; }
+    scoredHere = true;
     showPoints();
     return true;
   }
   /** Writes the points into the badge, if it is on the page. */
   function showPoints() {
     var n = $('ys-pts'); if (!n) return;
+    var bd = $('ys-badge'); if (bd) bd.classList.toggle('ys-noscore', scoreHidden());
     var t = totals(), want = [ptsWord(t.total), splitText(t), splitWords(t) + '.'];
     [n, $('ys-split'), $('ys-pts-sr')].forEach(function (node, i) { if (node && node.textContent !== want[i]) node.textContent = want[i]; });
   }
@@ -677,7 +728,7 @@
       old.parentNode.insertBefore(note, old);
     } else if (!has && note) note.remove();
   }
-  function refresh() { applyComfort(); drawAsk(); drawBadge(); applyFilter(); placeReset(); wireComfortLinks(); }
+  function refresh() { applyLook(); applyComfort(); drawAsk(); drawBadge(); applyFilter(); placeReset(); wireComfortLinks(); }
   function init() {
     var st = el('style', { id: 'ys-profile-css' });
     st.textContent = CSS;
@@ -698,6 +749,8 @@
   window.YSComfort = { on: comfortOn, fewer: fewer, say: function (t) { reader.speak(t); }, open: openComfort };
   // Shared hook for the game pages: a point for each question answered right, by subject (maths, english, world).
   window.YSPoints = { add: addPoints, totals: totals };
+  // The new look: on, off, and whether it is on.
+  window.YSLook = { on: newLook, set: function (on) { try { if (on) window.localStorage.setItem(LOOK_KEY, 'new'); else window.localStorage.removeItem(LOOK_KEY); } catch (e) {} } };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

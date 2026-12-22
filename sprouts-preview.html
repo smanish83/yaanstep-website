@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yaanstep Sprouts (new look, preview) | Yaanstep</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F7F5F0">
+<style>
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:700;font-display:swap;src:url(assets/diya-fonts/baloo-2-latin-700.woff2) format("woff2")}
+:root{--teal:#1F7A6D;--teal2:#155C52;--ink:#17312D;--muted:#55655F;--bg:#F7F5F0;--line:#E4DFD3;--tint:#EAF4F1;--amber:#F2A93B;--amber2:#FFE9C2;
+ --disp:"Baloo 2",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+ --maths:#FFE9C2;--reading:#DCEFE9;--puzzles:#ECE6F7;--world:#DFEDF9;--make:#FCE3DA}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.5;padding-bottom:96px}
+h1,h2,h3,p{margin:0}
+a{color:var(--teal)}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid #E8A33D;outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:0 16px}
+.mast{display:flex;align-items:center;gap:12px;padding:14px 0 6px}
+.mast svg{width:40px;height:40px;flex:none}
+.mast h1{font:700 1.6rem/1.05 var(--disp);white-space:nowrap}
+.mast p{color:var(--muted);font-size:.9rem;font-weight:600}
+.mast .home{margin-left:auto;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap}
+.hello{color:var(--muted);margin:6px 0 12px;font-weight:600}
+/* today */
+.today{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;text-decoration:none;color:inherit;position:relative;overflow:hidden}
+.today .art{width:120px;height:120px;border-radius:20px;display:flex;align-items:center;justify-content:center}
+.today .art svg{width:84px;height:84px}
+.today small{display:block;font-weight:700;color:var(--teal);letter-spacing:.02em}
+.today h2{font:700 1.5rem/1.15 var(--disp);margin:2px 0 4px}
+.today p{color:var(--muted);font-size:.92rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.today .go{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:var(--amber);color:var(--ink);font-weight:800;border-radius:999px;padding:8px 18px 8px 12px}
+.today .go svg{width:22px;height:22px}
+.today:hover{border-color:#cfc8b8}
+/* chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;padding:6px 16px;font-weight:700}
+.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+/* shelves */
+.shelf{margin-top:22px}
+.shelf-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+.shelf-h h2{font:700 1.35rem/1.2 var(--disp)}
+.shelf-h button{border:0;background:none;color:var(--teal);font-weight:700;min-height:44px;padding:0 4px}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;scrollbar-width:thin}
+.shelf.open .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));overflow:visible}
+.tile{flex:none;width:140px;scroll-snap-align:start;text-decoration:none;color:inherit;display:block}
+.shelf.open .tile{width:auto}
+.tile .art{aspect-ratio:1/1;border-radius:20px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(23,49,45,.06)}
+.tile .art svg{width:58%;height:58%}
+.tile h3{font:700 1rem/1.2 var(--disp);margin-top:8px}
+.tile span{display:block;color:var(--muted);font-size:.82rem;font-weight:600}
+.tile:hover .art{filter:brightness(.97)}
+.bg-maths{background:var(--maths)}.bg-reading{background:var(--reading)}.bg-puzzles{background:var(--puzzles)}.bg-world{background:var(--world)}.bg-make{background:var(--make)}
+.empty{color:var(--muted)}
+/* grown-ups */
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px;margin-top:14px}
+.panel h2{font:700 1.3rem/1.2 var(--disp);margin-bottom:6px}
+.panel p+p{margin-top:8px}
+.panel .muted{color:var(--muted);font-size:.92rem}
+.pill{display:inline-flex;align-items:center;min-height:44px;border-radius:14px;border:2px solid var(--teal);background:#fff;padding:6px 16px;font-weight:700;text-decoration:none;color:var(--ink);margin:8px 8px 0 0}
+.pill.primary{background:var(--teal);color:#fff}
+.preview-note{background:var(--amber2);border:1px solid #F0D49A;border-radius:14px;padding:10px 14px;font-size:.9rem;margin:6px 0 0}
+/* tab bar */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.97);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.tabs div{display:flex;width:100%;max-width:560px;justify-content:space-around}
+.tabs button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:64px;min-height:52px;font-size:.78rem;font-weight:700;color:var(--muted);padding:4px 6px;border-radius:16px}
+.tabs svg{width:24px;height:24px}
+.tabs button[aria-current="page"]{color:var(--teal)}
+.tabs button[aria-current="page"] svg{background:var(--tint);border-radius:999px;padding:2px 10px;width:44px;box-sizing:content-box}
+[hidden]{display:none!important}
+/* the age question from profile.js, in this page's look */
+.ys-ask{background:#fff!important;border:1px solid var(--line)!important;border-radius:20px!important;margin-top:14px!important}
+.ys-ask h2{font-family:var(--disp)}
+.ys-badge.ys-noscore #ys-pts,.ys-badge.ys-noscore #ys-split{display:none!important}
+.ys-badge{bottom:84px!important;border-radius:20px!important;border:1px solid var(--line)!important;background:#fff!important;box-shadow:0 4px 14px rgba(23,49,45,.12)!important}
+@media (min-width:700px){.tile{width:164px}.today{grid-template-columns:160px 1fr}.today .art{width:160px;height:160px}.today .art svg{width:110px;height:110px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body data-ask-age>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<header class="mast">
+<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#DCEFE9"/><path d="M32 52V30" stroke="#1F7A6D" stroke-width="4" stroke-linecap="round"/><path d="M32 34c-10 0-15-7-15-15 9 0 15 5 15 15z" fill="#3E9B6B"/><path d="M32 30c0-9 6-15 16-15 0 9-6 15-16 15z" fill="#1F7A6D"/><path d="M20 52h24" stroke="#8A5A2B" stroke-width="4" stroke-linecap="round"/></svg>
+<div><h1>Yaanstep Sprouts</h1><p>Maths and reading, 3 to 12</p></div>
+<a class="home" href="index.html">&larr; Yaanstep</a>
+</header>
+
+<section id="v-home" aria-label="Home">
+<p class="hello lead" id="hello">What shall we play today?</p>
+<a class="today" id="today" href="#"><span class="art" id="t-art"></span><span><small>Today's game</small><h2 id="t-title"></h2><p id="t-desc"></p><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#17312D"/><path d="M10 8l6 4-6 4z" fill="#F2A93B"/></svg>Play</span></span></a>
+<div class="chips" role="group" aria-label="Show games about">
+<button type="button" class="chip" data-f="all" aria-pressed="true">All</button>
+<button type="button" class="chip" data-f="maths" aria-pressed="false">Maths</button>
+<button type="button" class="chip" data-f="reading" aria-pressed="false">Reading</button>
+<button type="button" class="chip" data-f="puzzles" aria-pressed="false">Puzzles</button>
+<button type="button" class="chip" data-f="world" aria-pressed="false">World</button>
+<button type="button" class="chip" data-f="make" aria-pressed="false">Draw and calm</button>
+</div>
+<div id="shelves"></div>
+<p class="empty" id="agenote" hidden></p>
+</section>
+
+<section id="v-grown" aria-labelledby="g-h" hidden>
+<div class="panel">
+<h2 id="g-h">For grown-ups</h2>
+<p>Yaanstep Sprouts has short lessons and games in maths and reading for ages 3 to 12, best played with a grown-up. Every puzzle is made fresh when it is played, so no two rounds are the same.</p>
+<p class="muted">Made by Yaanstep's AI team and not yet tested with children. Not a replacement for school. No sign-in and no ads. We count visits and which games are used, never who you are. Points are kept only on this device, and only once you set a child profile (tap the picture in the corner).</p>
+<p><a class="pill" href="parents.html">Tips for parents</a><a class="pill" href="sprouts.html#comfort">Comfort settings</a><a class="pill" href="whats-new.html#yaanstep-sprouts">What's new</a></p>
+</div>
+<div class="panel">
+<h2>About this new look</h2>
+<p class="preview-note">This is a preview of the new Yaanstep Sprouts look, matched to Yaanstep Diya. It is not public yet. While it is on, every Sprouts game page on this device uses the new look, points show only on pages with a game, and notes for grown-ups fold into one line at the top.</p>
+<p><button type="button" class="pill" id="look-off">Go back to the old look</button></p>
+<p class="muted" id="look-msg" role="status"></p>
+</div>
+<p class="muted" style="margin-top:14px;font-size:.85rem">Yaanstep Sprouts version 0.1.0 (new look preview) &middot; Website version 4.3.0 &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="accessibility.html">Accessibility</a></p>
+</section>
+</main>
+
+<nav class="tabs" aria-label="Sprouts"><div>
+<button type="button" data-tab="all" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Play</button>
+<button type="button" data-tab="maths"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h6M8 4v6M14 7h5M5 17h6M14 15h5M14 19h5"/></svg>Maths</button>
+<button type="button" data-tab="reading"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 6v14"/></svg>Reading</button>
+<button type="button" data-tab="explore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z" stroke-linejoin="round"/></svg>Explore</button>
+<button type="button" data-tab="grown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.2"/><path d="M15.5 14.5c2.5-.3 5.5 1 5.5 4"/></svg>Grown-ups</button>
+</div></nav>
+
+<script>
+(function () {
+  'use strict';
+  var GAMES = [{"s": "maths", "t": "Maths", "d": "Counting, adding, taking away, times tables, money and clocks. Each chapter has a short lesson, then ten questions that start easy.", "h": "maths.html", "a": "3-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"6\" y=\"8\" width=\"52\" height=\"48\" rx=\"6\" fill=\"#FFF6DD\" stroke=\"#17312D\" stroke-width=\"2.5\"/><path d=\"M10 22h44M10 34h44M10 46h44\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"18\" cy=\"22\" r=\"5\" fill=\"#C8402F\"/><circle cx=\"29\" cy=\"22\" r=\"5\" fill=\"#C8402F\"/><circle cx=\"44\" cy=\"34\" r=\"5\" fill=\"#2F6FBF\"/><circle cx=\"18\" cy=\"34\" r=\"5\" fill=\"#2F6FBF\"/><circle cx=\"29\" cy=\"46\" r=\"5\" fill=\"#3E9B6B\"/><circle cx=\"40\" cy=\"46\" r=\"5\" fill=\"#3E9B6B\"/><circle cx=\"51\" cy=\"46\" r=\"5\" fill=\"#3E9B6B\"/></svg>"}, {"s": "maths", "t": "Quick maths games", "d": "A short moving-picture lesson, then five questions. It starts easy for your child's age, then gets a little harder or easier from the answers.", "h": "sprouts.html#play-quick-maths", "a": "6-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"8\" y=\"10\" width=\"34\" height=\"34\" rx=\"7\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2.5\"/><circle cx=\"17\" cy=\"19\" r=\"3.5\" fill=\"#17312D\"/><circle cx=\"25\" cy=\"27\" r=\"3.5\" fill=\"#17312D\"/><circle cx=\"33\" cy=\"35\" r=\"3.5\" fill=\"#17312D\"/><rect x=\"30\" y=\"26\" width=\"26\" height=\"26\" rx=\"6\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"2.5\"/><circle cx=\"37\" cy=\"33\" r=\"3\" fill=\"#fff\"/><circle cx=\"49\" cy=\"45\" r=\"3\" fill=\"#fff\"/></svg>"}, {"s": "maths", "t": "Bar models", "d": "Word problems you can see. Draw a bar for each person, change the bars one sentence at a time, then put the question mark where the answer goes.", "h": "bar-models.html", "a": "5-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"6\" y=\"14\" width=\"34\" height=\"14\" rx=\"3\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"6\" y=\"36\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#E07B2A\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"26\" y=\"36\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"36\" y=\"48\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#17312D\" font-family=\"sans-serif\">?</text><path d=\"M46 21h12\" stroke=\"#17312D\" stroke-width=\"2\"/></svg>"}, {"s": "maths", "t": "Number bonds", "d": "Count the counters, see two parts make a whole, take away balloons, and hop a frog along a number track.", "h": "number-bonds.html", "a": "5-7", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M32 20L16 44M32 20l16 24\" stroke=\"#17312D\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"16\" r=\"11\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"16\" cy=\"46\" r=\"10\" fill=\"#3E9B6B\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"48\" cy=\"46\" r=\"10\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\"/></svg>"}, {"s": "maths", "t": "Tens and ones", "d": "Count rods of ten and single cubes, build numbers up to 99, and compare two numbers by looking at the tens first.", "h": "tens-and-ones.html", "a": "6-8", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"8\" y=\"6\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"11\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"16\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"21\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"26\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"31\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"36\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"41\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"46\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"8\" y=\"51\" width=\"12\" height=\"5\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1\"/><rect x=\"30\" y=\"30\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#E07B2A\" stroke=\"#17312D\" stroke-width=\"1.5\"/><rect x=\"43\" y=\"30\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#E07B2A\" stroke=\"#17312D\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"43\" width=\"11\" height=\"11\" rx=\"2\" fill=\"#E07B2A\" stroke=\"#17312D\" stroke-width=\"1.5\"/></svg>"}, {"s": "maths", "t": "Fractions", "d": "Name the shaded part, find the bar cut into equal parts, and shade halves, thirds, quarters, sixths and eighths.", "h": "fractions.html", "a": "7-9", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2.5\"/><path d=\"M32 32V8a24 24 0 0 1 24 24z\" fill=\"#7B4FB8\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M32 8v48M8 32h48\" stroke=\"#17312D\" stroke-width=\"2\"/></svg>"}, {"s": "maths", "t": "Fractions, decimals and percent", "d": "Pizza and pie slices, a fraction of a number with bar models, decimals with money and rulers, percent on a 100 grid, and real-life tips, sales and splitting a bill.", "h": "parts.html", "a": "7-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"22\" cy=\"30\" r=\"18\" fill=\"#F2C14E\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M22 30V12A18 18 0 0 1 39.1 35.6Z\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"14\" cy=\"34\" r=\"2.6\" fill=\"#C8402F\"/><circle cx=\"24\" cy=\"40\" r=\"2.6\" fill=\"#C8402F\"/><rect x=\"8\" y=\"52\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"8\" y=\"52\" width=\"36\" height=\"8\" rx=\"2\" fill=\"#3E9B6B\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"16\" r=\"3.4\" fill=\"none\" stroke=\"#17312D\" stroke-width=\"2.4\"/><circle cx=\"58\" cy=\"34\" r=\"3.4\" fill=\"none\" stroke=\"#17312D\" stroke-width=\"2.4\"/><path d=\"M60 12L48 38\" stroke=\"#17312D\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg>"}, {"s": "maths", "t": "Money and coins", "d": "Meet the US coins, count money biggest coin first, pay the exact price and work out change.", "h": "money.html", "a": "5-9", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"26\" cy=\"34\" r=\"20\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2.5\"/><circle cx=\"26\" cy=\"34\" r=\"14\" fill=\"none\" stroke=\"#B88A00\" stroke-width=\"2\"/><text x=\"26\" y=\"40\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#17312D\" font-family=\"sans-serif\">$</text><circle cx=\"48\" cy=\"20\" r=\"11\" fill=\"#C9CED6\" stroke=\"#17312D\" stroke-width=\"2\"/><text x=\"48\" y=\"25\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#17312D\" font-family=\"sans-serif\">¢</text></svg>"}, {"s": "maths", "t": "Clocks and time", "d": "The two hands, o'clock, half past, quarter past and to, how long things take, the time around the world, and setting a kitchen timer for baking bread.", "h": "clocks.html", "a": "5-9", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"3\"/><circle cx=\"32.0\" cy=\"12.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"42.0\" cy=\"14.7\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"49.3\" cy=\"22.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"52.0\" cy=\"32.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"49.3\" cy=\"42.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"42.0\" cy=\"49.3\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"32.0\" cy=\"52.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"22.0\" cy=\"49.3\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"14.7\" cy=\"42.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"12.0\" cy=\"32.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"14.7\" cy=\"22.0\" r=\"1.8\" fill=\"#17312D\"/><circle cx=\"22.0\" cy=\"14.7\" r=\"1.8\" fill=\"#17312D\"/><path d=\"M32 32V16M32 32l10 6\" stroke=\"#C8402F\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"32\" r=\"3\" fill=\"#17312D\"/></svg>"}, {"s": "maths", "t": "Big and small", "d": "Which balloon is bigger? Is a cup smaller than a bucket? Compare sizes, groups of things and numbers, with pictures.", "h": "compare.html", "a": "3-8", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 40c-6 0-9-6-9-12s4-12 9-12s9 6 9 12s-3 12-9 12z\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M14 40l-2 4h4z\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1.5\"/><path d=\"M14 44q-3 6 0 14\" fill=\"none\" stroke=\"#17312D\" stroke-width=\"1.5\"/><path d=\"M42 36c-11 0-17-10-17-20S31 0 42 0s17 6 17 16s-6 20-17 20z\" transform=\"translate(0 6)\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M42 42l-3 5h6z\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"1.5\"/><path d=\"M42 47q4 6 0 13\" fill=\"none\" stroke=\"#17312D\" stroke-width=\"1.5\"/></svg>"}, {"s": "reading", "t": "Reading", "d": "Letter sounds, picture words, tap to blend, and common words in short sentences.", "h": "reading.html", "a": "3-7", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M32 16c-8-6-18-6-26-4v38c8-2 18-2 26 4c8-6 18-6 26-4V12c-8-2-18-2-26 4z\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M32 16v38\" stroke=\"#17312D\" stroke-width=\"2\"/><text x=\"19\" y=\"40\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#C8402F\" font-family=\"sans-serif\">a</text><text x=\"45\" y=\"40\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2F6FBF\" font-family=\"sans-serif\">b</text></svg>"}, {"s": "reading", "t": "Story library", "d": "Hundreds of complete picture books to read together. Pick by age and length, and let the voice read along with a marker on each word.", "h": "library.html", "a": "3-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"8\" y=\"12\" width=\"12\" height=\"42\" rx=\"2\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"20\" y=\"8\" width=\"12\" height=\"46\" rx=\"2\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"32\" y=\"16\" width=\"10\" height=\"38\" rx=\"2\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"43\" y=\"14\" width=\"11\" height=\"40\" rx=\"2\" fill=\"#3E9B6B\" stroke=\"#17312D\" stroke-width=\"2\" transform=\"rotate(8 48 34)\"/><path d=\"M4 56h56\" stroke=\"#17312D\" stroke-width=\"3\"/></svg>"}, {"s": "reading", "t": "Word of the day", "d": "A new word every day with its meaning, parts, word family and example sentences, and a picture dictionary to look words up.", "h": "words.html", "a": "3-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"8\" y=\"6\" width=\"48\" height=\"52\" rx=\"5\" fill=\"#FFF6DD\" stroke=\"#17312D\" stroke-width=\"2.5\"/><rect x=\"8\" y=\"6\" width=\"48\" height=\"14\" rx=\"5\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"2.5\"/><circle cx=\"20\" cy=\"6\" r=\"2.5\" fill=\"#17312D\"/><circle cx=\"44\" cy=\"6\" r=\"2.5\" fill=\"#17312D\"/><text x=\"32\" y=\"47\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2F6FBF\" font-family=\"sans-serif\">Aa</text></svg>"}, {"s": "reading", "t": "Grammar", "d": "Naming words, doing words, describing words, plurals, tenses and capitals, with colored word blocks and practice.", "h": "grammar.html", "a": "4-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"4\" y=\"12\" width=\"18\" height=\"14\" rx=\"3\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"24\" y=\"12\" width=\"16\" height=\"14\" rx=\"3\" fill=\"#3E9B6B\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"42\" y=\"12\" width=\"18\" height=\"14\" rx=\"3\" fill=\"#E07B2A\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"4\" y=\"34\" width=\"24\" height=\"14\" rx=\"3\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"30\" y=\"34\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#7B4FB8\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"44\" r=\"3.5\" fill=\"#17312D\"/></svg>"}, {"s": "reading", "t": "Sounds and beats", "d": "Find the picture that starts with a sound, and count the beats in a word.", "h": "sounds.html", "a": "4-6", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"28\" cy=\"22\" rx=\"20\" ry=\"7\" fill=\"#F4D7A1\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M8 22v22c0 4 9 7 20 7s20-3 20-7V22\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M8 30l40 12M48 30L8 42\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M42 6l14 10M50 4l8 14\" stroke=\"#17312D\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"}, {"s": "reading", "t": "Parts of a sentence", "d": "A short lesson on who, doing, where and what it is like, then fill the gap in five sentences.", "h": "sentences.html", "a": "5-7", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M8 10h48a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H26l-10 10V44H8a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><rect x=\"10\" y=\"18\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#2F6FBF\"/><rect x=\"27\" y=\"18\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#3E9B6B\"/><rect x=\"42\" y=\"18\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#E07B2A\"/><rect x=\"10\" y=\"30\" width=\"22\" height=\"7\" rx=\"2\" fill=\"#E0B93B\"/></svg>"}, {"s": "reading", "t": "Rhymes and letter teams", "d": "Find the picture that rhymes, read four short rhymes together, and learn letter teams like sh and ee.", "h": "rhymes.html", "a": "3-7", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"4\" y=\"16\" width=\"26\" height=\"30\" rx=\"5\" fill=\"#FFF6DD\" stroke=\"#17312D\" stroke-width=\"2\"/><text x=\"17\" y=\"38\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7B4FB8\" font-family=\"sans-serif\">sh</text><path d=\"M44 12v28\" stroke=\"#17312D\" stroke-width=\"3\"/><path d=\"M44 12l14 4v8l-14-4\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"38\" cy=\"42\" rx=\"7\" ry=\"5\" fill=\"#17312D\"/></svg>"}, {"s": "reading", "t": "Phonogram games", "d": "A moving lesson on phonograms, the letters and letter teams that write one sound. Then split words, spell them and read them.", "h": "phonograms.html", "a": "5-7", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"4\" y=\"14\" width=\"24\" height=\"30\" rx=\"5\" fill=\"#E7F2FB\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"30\" y=\"14\" width=\"24\" height=\"30\" rx=\"5\" fill=\"#E7F2FB\" stroke=\"#17312D\" stroke-width=\"2\"/><text x=\"16\" y=\"36\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#C8402F\" font-family=\"sans-serif\">e</text><text x=\"42\" y=\"36\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#C8402F\" font-family=\"sans-serif\">e</text><path d=\"M10 52q19 8 38 0\" fill=\"none\" stroke=\"#17312D\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>"}, {"s": "reading", "t": "Opposites", "d": "Hundreds of opposites: pictures for little ones, words read aloud for bigger kids, and making opposites with un, dis and im. Some words, like plastic, have no opposite: find out why.", "h": "opposites.html", "a": "3-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"4\" y=\"8\" width=\"27\" height=\"48\" rx=\"6\" fill=\"#FFE7B8\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"17.5\" cy=\"32\" r=\"8\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M17.5 17v5M17.5 42v5M8 32h3M24 32h3\" stroke=\"#B88A00\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"33\" y=\"8\" width=\"27\" height=\"48\" rx=\"6\" fill=\"#E3F2FA\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M46.5 20v24M36 26l21 12M57 26L36 38\" stroke=\"#2F6FBF\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"}, {"s": "puzzles", "t": "Brain games", "d": "Find the pairs, what comes next, odd one out, shape puzzles and look closely. Each starts with a short moving lesson.", "h": "brain.html", "a": "3-8", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10 22h12a6 6 0 1 1 10 0h12v12a6 6 0 1 1 0 10v12H10V44a6 6 0 1 0 0-10z\" fill=\"#7B4FB8\" stroke=\"#17312D\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"24\" cy=\"38\" r=\"3\" fill=\"#fff\"/></svg>"}, {"s": "puzzles", "t": "Find the difference", "d": "Spot the odd one out, and find what changed between two pictures. It gets a little harder or easier as your child plays.", "h": "find-difference.html", "a": "3-8", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"10\" width=\"26\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2\"/><rect x=\"33\" y=\"10\" width=\"26\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"16\" cy=\"22\" r=\"5\" fill=\"#E07B2A\"/><circle cx=\"46\" cy=\"22\" r=\"5\" fill=\"#3E9B6B\"/><path d=\"M8 34h16M38 34h16\" stroke=\"#17312D\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"44\" r=\"10\" fill=\"#E7F2FB\" fill-opacity=\".6\" stroke=\"#17312D\" stroke-width=\"3\"/><path d=\"M51 51l9 9\" stroke=\"#17312D\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"}, {"s": "puzzles", "t": "Same and different", "d": "Find the pair, spot the odd one out, match a shadow and sort into baskets. The things, colors, patterns and shapes change every game.", "h": "sprouts.html#play-sorting", "a": "3-5", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 8h12v16l8 4c4 2 3 8-2 8H8c-2 0-2-2-2-4z\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M26 8h12v16l8 4c4 2 3 8-2 8H28c-2 0-2-2-2-4z\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M6 12h12M26 12h12\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M44 38h12v16l-2 0\" fill=\"none\"/><path d=\"M42 36h12v16l-8 4c-4 2-3 8 2 8\" fill=\"none\"/><circle cx=\"46\" cy=\"48\" r=\"11\" fill=\"#E07B2A\" stroke=\"#17312D\" stroke-width=\"2\"/><text x=\"46\" y=\"53\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\">?</text></svg>"}, {"s": "puzzles", "t": "Shapes, colors, numbers and animals", "d": "Find shapes and watch them being drawn, find colors and see two colors mix, count to 10, and play who says moo.", "h": "first-steps.html", "a": "3-5", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"18\" cy=\"20\" r=\"12\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M44 8l14 24H30z\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"8\" y=\"36\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"2\"/><text x=\"44\" y=\"56\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3E9B6B\" font-family=\"sans-serif\">3</text></svg>"}, {"s": "world", "t": "Learn about the world", "d": "Food, my body, feelings, family, things that go, seasons, plants, animal homes, countries and flags, space and more, each with a moving lesson and a game.", "h": "topics.html", "a": "3-8", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#8CC7EA\" stroke=\"#17312D\" stroke-width=\"2.5\"/><path d=\"M18 18c6 2 8 8 4 12s2 10-4 14M38 12c-2 6 4 8 10 8s6 10 2 14-8 2-8 10\" fill=\"#3E9B6B\" stroke=\"#17312D\" stroke-width=\"1.5\"/></svg>"}, {"s": "world", "t": "The Sun and the planets", "d": "All the planets in one picture, in order and about the right sizes. Tap one to hear about it.", "h": "topics.html#space", "a": "3-8", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10\" cy=\"32\" r=\"22\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2\" transform=\"translate(-14 0)\"/><circle cx=\"20\" cy=\"32\" r=\"3\" fill=\"#A8A29E\" stroke=\"#17312D\" stroke-width=\"1.2\"/><circle cx=\"29\" cy=\"32\" r=\"4\" fill=\"#2F6FBF\" stroke=\"#17312D\" stroke-width=\"1.2\"/><circle cx=\"46\" cy=\"32\" r=\"9\" fill=\"#E9C38E\" stroke=\"#17312D\" stroke-width=\"1.8\"/><ellipse cx=\"46\" cy=\"32\" rx=\"16\" ry=\"4\" fill=\"none\" stroke=\"#17312D\" stroke-width=\"2\"/></svg>"}, {"s": "world", "t": "Weather and temperature", "d": "Sunny, rainy, snowy, windy and stormy days that move, what to wear, and reading a thermometer in °F or °C.", "h": "weather.html", "a": "3-8", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"24\" cy=\"22\" r=\"11\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"2\"/><path d=\"M24 4v5M6 22h5M11 9l4 4M37 9l-4 4\" stroke=\"#B88A00\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M22 52q-10 0-10-9q0-8 9-8q3-9 13-9q11 0 13 10q9 0 9 8q0 8-9 8z\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"}, {"s": "world", "t": "Slow things to watch", "d": "A slowly turning fan, soft glowing lights, a lava lamp, fish, falling snow and more. No sound, and it stops when you tap Stop.", "h": "watch.html", "a": "3-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"32\" cy=\"32\" r=\"26\" fill=\"#EAF1F7\" stroke=\"#6E8CA8\" stroke-width=\"2\"/><g fill=\"#A9C4DC\" stroke=\"#17312D\" stroke-width=\"1.5\"><path d=\"M32 32C26 22 28 10 34 8c4 6 2 16-2 24z\"/><path d=\"M32 32c11-1 21 6 21 12c-7 2-15-4-21-12z\"/><path d=\"M32 32c-5 10-16 15-21 11c2-7 12-11 21-11z\"/></g><circle cx=\"32\" cy=\"32\" r=\"5\" fill=\"#17312D\"/></svg>"}, {"s": "world", "t": "Calm corner", "d": "Pop slow bubbles, breathe with a growing circle, color a picture and make a \"First, then\" picture plan. No score and no way to lose.", "h": "calm.html", "a": "3-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"22\" cy=\"38\" r=\"15\" fill=\"#E3F2FA\" stroke=\"#5B8FB0\" stroke-width=\"2.5\"/><circle cx=\"44\" cy=\"20\" r=\"10\" fill=\"#E3F2FA\" stroke=\"#5B8FB0\" stroke-width=\"2.5\"/><circle cx=\"48\" cy=\"46\" r=\"6\" fill=\"#E3F2FA\" stroke=\"#5B8FB0\" stroke-width=\"2.5\"/><path d=\"M15 31q3-5 9-6M40 15q2-2 5-2\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"}, {"s": "make", "t": "Drawing and coloring", "d": "Color pictures on the screen, print them or save them, and learn to draw things step by step, one line at a time.", "h": "drawing.html", "a": "3-12", "svg": "<svg class=\"ic\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"6\" y=\"8\" width=\"40\" height=\"48\" rx=\"4\" fill=\"#fff\" stroke=\"#17312D\" stroke-width=\"2.5\"/><path d=\"M14 40q6-14 12-4t12-6\" fill=\"none\" stroke=\"#3E9B6B\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"22\" r=\"5\" fill=\"#E0B93B\" stroke=\"#17312D\" stroke-width=\"1.5\"/><path d=\"M44 52l14-30l4 2l-14 30l-5 3z\" fill=\"#C8402F\" stroke=\"#17312D\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M44 52l-1 5l5-3\" fill=\"#17312D\"/></svg>"}];
+  var NAMES = { maths: 'Maths', reading: 'Reading and words', puzzles: 'Brain games and puzzles', world: 'The world around us', make: 'Draw and calm' };
+  var ORDER = ['maths', 'reading', 'puzzles', 'world', 'make'];
+  var TAB_SECTIONS = { all: ORDER, maths: ['maths'], reading: ['reading'], explore: ['puzzles', 'world', 'make'] };
+  var $ = function (id) { return document.getElementById(id); };
+  var filter = 'all', tab = 'all', showAll = false;
+  // This page switches the new look on for this device; profile.js reads it on every Sprouts page.
+  if (window.YSLook) window.YSLook.set(true); else try { localStorage.setItem('sprouts-look', 'new'); } catch (e) {}
+
+  function age() { try { var p = JSON.parse(localStorage.getItem('ys-profile') || 'null'); return p && p.age ? +p.age : 0; } catch (e) { return 0; } }
+  function fits(g, a) { if (!a) return true; var r = g.a.split('-'); return a >= +r[0] && a <= +r[1]; }
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function ages(g) { return 'Ages ' + g.a.replace('-', ' to '); }
+  function list() { var a = showAll ? 0 : age(); return GAMES.filter(function (g) { return fits(g, a); }); }
+
+  function drawToday() {
+    var pool = list().filter(function (g) { return g.s !== 'make'; });
+    if (!pool.length) pool = GAMES;
+    var d = new Date(), n = d.getFullYear() * 400 + d.getMonth() * 32 + d.getDate();
+    var g = pool[n % pool.length];
+    $('today').href = g.h; $('t-art').className = 'art bg-' + g.s; $('t-art').innerHTML = g.svg;
+    $('t-title').textContent = g.t; $('t-desc').textContent = g.d;
+    $('today').setAttribute('aria-label', "Today's game: " + g.t + '. ' + ages(g) + '. Play');
+  }
+  function tile(g) {
+    return '<a class="tile" href="' + esc(g.h) + '"><span class="art bg-' + g.s + '">' + g.svg + '</span><h3>' + esc(g.t) + '</h3><span>' + ages(g) + '</span></a>';
+  }
+  function drawShelves() {
+    var secs = TAB_SECTIONS[tab] || ORDER, games = list(), html = '';
+    if (tab === 'all' && filter !== 'all') secs = [filter];
+    secs.forEach(function (s) {
+      var gs = games.filter(function (g) { return g.s === s; });
+      if (!gs.length) return;
+      var open = tab !== 'all' || filter !== 'all';
+      html += '<section class="shelf' + (open ? ' open' : '') + '" aria-labelledby="sh-' + s + '"><div class="shelf-h"><h2 id="sh-' + s + '">' + NAMES[s] + '</h2>' +
+        (open ? '' : '<button type="button" data-open="' + s + '" aria-label="See all ' + NAMES[s] + ' games">See all (' + gs.length + ')</button>') + '</div><div class="row">' + gs.map(tile).join('') + '</div></section>';
+    });
+    $('shelves').innerHTML = html;
+    var a = age();
+    $('agenote').hidden = !a;
+    $('agenote').innerHTML = showAll ? 'Showing games for every age. <button type="button" class="chip" id="fitonly">Only age ' + a + '</button>' : 'Showing games that fit age ' + a + '. <button type="button" class="chip" id="showall">Show every age</button>';
+    var b = $('showall') || $('fitonly'); if (b) b.onclick = function () { showAll = !showAll; draw(); };
+    Array.prototype.forEach.call(document.querySelectorAll('[data-open]'), function (b) {
+      b.onclick = function () { b.closest('.shelf').classList.add('open'); b.remove(); };
+    });
+  }
+  function draw() {
+    var home = tab !== 'grown';
+    $('v-home').hidden = !home; $('v-grown').hidden = home;
+    $('today').hidden = tab !== 'all'; document.querySelector('.chips').hidden = tab !== 'all';
+    $('hello').textContent = { all: 'What shall we play today?', maths: 'Maths games', reading: 'Reading and word games', explore: 'Puzzles, the world, drawing and calm' }[tab] || '';
+    if (home) { drawToday(); drawShelves(); }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-f]'), function (c) {
+    c.onclick = function () { filter = c.getAttribute('data-f'); Array.prototype.forEach.call(document.querySelectorAll('.chip[data-f]'), function (x) { x.setAttribute('aria-pressed', String(x === c)); }); drawShelves(); };
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (b) {
+    b.onclick = function () {
+      tab = b.getAttribute('data-tab'); filter = 'all';
+      Array.prototype.forEach.call(document.querySelectorAll('.chip[data-f]'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-f') === 'all')); });
+      Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (x) { if (x === b) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
+      draw(); window.scrollTo(0, 0);
+    };
+  });
+  $('look-off').onclick = function () {
+    if (window.YSLook) window.YSLook.set(false); else try { localStorage.removeItem('sprouts-look'); } catch (e) {}
+    $('look-msg').textContent = 'The old look is back on this device. Opening the old Sprouts page…';
+    setTimeout(function () { location.href = 'sprouts.html'; }, 700);
+  };
+  // The age can change from the picture in the corner (profile.js), so look again now and then.
+  var last = age();
+  setInterval(function () { var a = age(); if (a !== last) { last = a; draw(); } }, 800);
+  window.addEventListener('storage', draw);
+  draw();
+}());
+</script>
+<script src="assets/voices.js"></script><script src="assets/analytics-config.js" defer></script><script src="assets/analytics.js" defer></script>
+<script src="assets/profile.js"></script>
+</body>
+</html>

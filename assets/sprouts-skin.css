@@ -1,0 +1,41 @@
+/* Yaanstep Sprouts: the new look, matched to Yaanstep Diya (preview, 22 Dec 2026).
+   Loaded by profile.js only when the new look is switched on, so the live pages do not change until Manish approves. */
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:700;font-display:swap;src:url(diya-fonts/baloo-2-latin-700.woff2) format("woff2")}
+html.ys-new{--bg:#F7F5F0;--ink:#17312D;--teal:#1F7A6D;--teal2:#155C52;--muted:#55655F;--card:#fff;--line:#E4DFD3;--tint:#EAF4F1;--amber:#F2A93B;--amber2:#FFE9C2;
+  --disp:"Baloo 2",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+html.ys-new body{background:var(--bg)!important;color:var(--ink)!important;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+html.ys-new main{max-width:720px}
+html.ys-new h1,html.ys-new h2,html.ys-new h3,html.ys-new .ask,html.ys-new .step{font-family:var(--disp)!important;font-weight:700;letter-spacing:.005em}
+html.ys-new main h1{font-size:1.8rem!important;line-height:1.15;margin:.15em 0 .35em!important}
+html.ys-new main h2{font-size:1.3rem}
+
+/* top: a small pill back to the Sprouts home, like Diya's back link */
+html.ys-new .back{margin:4px 0 6px!important}
+html.ys-new .back a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--teal)!important;font-weight:700;text-decoration:none;font-size:.95rem}
+html.ys-new .back a:hover{background:var(--tint)}
+
+/* grown-up notes fold into one line at the top */
+html.ys-new details.ys-about{margin:0 0 12px;border:1px solid var(--line);border-radius:14px;background:#fff}
+html.ys-new details.ys-about>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:8px 14px;font-weight:600;color:var(--muted);font-size:.92rem;list-style:none}
+html.ys-new details.ys-about>summary::-webkit-details-marker{display:none}
+html.ys-new details.ys-about>summary::after{content:"Show";margin-left:auto;color:var(--teal);font-weight:700}
+html.ys-new details.ys-about[open]>summary::after{content:"Hide"}
+html.ys-new details.ys-about .note{margin:0 12px 10px!important}
+html.ys-new .note{background:#FFF8EA!important;border:1px solid #F0DDB4!important;border-radius:12px!important;color:var(--ink)}
+
+/* cards and buttons */
+html.ys-new .card{background:#fff!important;border:1px solid var(--line)!important;border-radius:20px!important;box-shadow:0 1px 0 rgba(23,49,45,.04)}
+html.ys-new main button:not(.ys-badge):not(.tile):not([class*="cell"]){border-radius:14px}
+html.ys-new main button.primary,html.ys-new main .btn.primary{background:var(--teal)!important;border-color:var(--teal)!important;color:#fff!important}
+html.ys-new .step{border:1px solid var(--line)!important;border-left:6px solid var(--teal)!important;border-radius:16px!important;background:#fff!important;font-size:1.15rem!important}
+html.ys-new .step:hover{background:var(--tint)!important}
+html.ys-new .step small{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:400;color:var(--muted)}
+html.ys-new .done{background:var(--amber2)!important;border:2px solid var(--amber)!important;border-radius:20px!important}
+html.ys-new .done b{font-family:var(--disp)}
+html.ys-new .parent{border-top:1px solid var(--line)!important;color:var(--muted)!important}
+
+/* the profile badge: a round avatar chip, points only where a game is played */
+html.ys-new .ys-badge{border-radius:20px!important;border:1px solid var(--line)!important;background:#fff!important;box-shadow:0 4px 14px rgba(23,49,45,.12)!important}
+html.ys-new .ys-badge.ys-noscore #ys-pts,html.ys-new .ys-badge.ys-noscore #ys-split,html.ys-new .ys-badge.ys-noscore #ys-pts-sr{display:none!important}
+html.ys-new body.ys-has-badge{padding-bottom:110px}
+@media print{html.ys-new details.ys-about{display:none}}

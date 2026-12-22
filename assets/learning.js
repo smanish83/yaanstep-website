@@ -1360,6 +1360,10 @@
     open(function () { return buildPractice(kind, max, style, lesson); }, mathsBtn);
   });
 
+  // A link from the new Sprouts home can start a game straight away: sprouts.html#play-quick-maths or #play-sorting.
+  if (location.hash === '#play-quick-maths' && autoBtn) setTimeout(function () { autoBtn.click(); }, 0);
+  if (location.hash === '#play-sorting' && sortBtn) setTimeout(function () { sortBtn.click(); }, 0);
+
   /* Used only by the automated test that checks generated questions. */
   window.yaanstepMakeQuestion = makeQuestion;
   window.yaanstepMakeFact = makeFact;
