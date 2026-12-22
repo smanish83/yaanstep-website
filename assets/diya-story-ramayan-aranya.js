@@ -341,8 +341,92 @@
    "wonder": {
     "en": "Who is the bravest helper you know, and what did they do?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: Shabari's Berries"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "Rama and Lakshmana come towards a little ashram by a lotus lake, where a very old woman sweeps the path and scatters flowers.",
+     "text": {
+      "en": "Walking south, Rama and Lakshmana came to a small ashram beside a lake of lotuses. A very old woman was sweeping the path and scattering fresh flowers on it, as if she was expecting a special guest."
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "The old woman bows with tears of joy as Rama gently lifts her up, while Lakshmana smiles.",
+     "text": {
+      "en": "Her name was Shabari. When she saw Rama, she folded her hands and wept with joy. You have come at last! she said. Rama gently lifted her up. Mother, he said, why have you been waiting for me?"
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "Long ago, a young woman listens as an old sage speaks kindly to her and points down the forest path.",
+     "text": {
+      "en": "Long ago, when Shabari was young, she came to live and serve at the ashram of Sage Matanga. Before the sage left this world, he told her, One day Rama will come here. Wait for him, and he will bless you."
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "The old woman picks small red berries from a bush into a basket, glancing hopefully down the empty path.",
+     "text": {
+      "en": "So Shabari waited. For years and years, every single day, she swept the path, picked fresh berries and looked down the road, hoping that today would be the day Rama came."
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "The old woman tastes a red berry, putting the sweet ones on a leaf plate and the sour ones in a basket.",
+     "text": {
+      "en": "Many people tell that Shabari did something special. She tasted each berry, one by one. The sour ones she kept aside. Only the sweetest ones went onto a leaf plate for Rama. She wanted him to have the very best."
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "Inside the hut, the old woman offers a leaf plate of berries to Rama, while Lakshmana raises his eyebrows in surprise.",
+     "text": {
+      "en": "She offered Rama the plate of berries. Lakshmana was surprised. Brother, she has already tasted them, he whispered. In those days, people did not usually give someone food they had already tasted."
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "Rama happily eats a berry, smiling with delight, while the old woman watches with happy tears.",
+     "text": {
+      "en": "But Rama smiled and ate the berries happily. These are the sweetest berries I have ever eaten, he said, because they were given with so much love. Love matters more than any rule."
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "Outside the ashram, the old woman points towards a blue lake among rocky hills, while Rama and Lakshmana listen.",
+     "text": {
+      "en": "Then Shabari told them, Go to Pampa lake. On the hill nearby lives Sugriva, a monkey prince. He will help you find Sita. After she had met Rama at last, Shabari's long wait was over, and she left this world peacefully, full of joy."
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "Rama and Lakshmana walk along the shore of a beautiful lake full of lotuses and swans, with rocky hills ahead.",
+     "text": {
+      "en": "Rama and Lakshmana walked on to Pampa lake. Lotuses floated on the water, swans glided by, and spring flowers bloomed. For the first time in many days, they felt hope."
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today, a girl proudly gives her father a lopsided homemade cake, and he hugs her with a big smile.",
+     "text": {
+      "en": "Today, Anvi baked a cake for her father's birthday. It was lopsided and the icing was messy. But her father said it was the best cake he had ever had. Things made with love are special, even when they are not perfect."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Shabari had no riches, only simple berries and a loving heart, and that is what Rama cared about. What we give with love matters far more than how grand or perfect it is."
+   },
+   "wonder": {
+    "en": "What is a simple thing you could make or do for someone with love?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["ramayan-aranya"] = s; })();

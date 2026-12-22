@@ -103,7 +103,9 @@ window.YD_SHELVES = [
      "रामायण: किष्किंधाकांड",
      "રામાયણ: કિષ્કિંધાકાંડ",
      "रामायण: किष्किन्धाकाण्ड"
-    ]
+    ],
+    "id": "ramayan-kishkindha",
+    "cover": "assets/diya/ramayan-kishkindha/c1-p1.jpg"
    },
    {
     "k": "Ramayana Sundar Kand Sundara Hanuman leap ocean Lanka Sita ring Ashoka grove",
