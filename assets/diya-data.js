@@ -115,7 +115,9 @@ window.YD_SHELVES = [
      "रामायण: सुंदरकांड",
      "રામાયણ: સુંદરકાંડ",
      "रामायण: सुन्दरकाण्ड"
-    ]
+    ],
+    "id": "ramayan-sundar",
+    "cover": "assets/diya/ramayan-sundar/c1-p1.jpg"
    },
    {
     "k": "Ramayana Yuddha Kand Lanka Kand bridge squirrel Vibhishana Sanjeevani return",

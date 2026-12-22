@@ -258,8 +258,92 @@
    "wonder": {
     "en": "How do you make things right after a mistake?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 4: Hanuman Remembers His Strength"
+   },
+   "pages": [
+    {
+     "img": "c4-p1.jpg",
+     "alt": "Hanuman, young Angada, the old bear and many monkeys trudge tired and thirsty across dry, rocky hills.",
+     "text": {
+      "en": "The southern search party walked for days and days. They searched hills, forests and caves, but found no sign of Sita. The land grew dry, and everyone was tired and thirsty."
+     }
+    },
+    {
+     "img": "c4-p2.jpg",
+     "alt": "Inside a dark cave, the search party steps into a glowing secret garden where a kind lady hermit in white welcomes them.",
+     "text": {
+      "en": "They followed some birds into a deep, dark cave, hoping to find water. Holding hands, they walked through the darkness until they came out into a glowing secret garden. There a kind lady hermit named Swayamprabha gave them fruit and cool water."
+     }
+    },
+    {
+     "img": "c4-p3.jpg",
+     "alt": "With their eyes closed, the monkeys and the bear suddenly appear in a swirl of sparkles on a wide beach beside the ocean.",
+     "text": {
+      "en": "You will never find the way out alone, she said. Close your eyes. When they opened them, they were standing on a wide beach beside the endless ocean."
+     }
+    },
+    {
+     "img": "c4-p4.jpg",
+     "alt": "At sunset, the tired monkeys, the young prince and the old bear sit sadly on the sand, staring at the ocean.",
+     "text": {
+      "en": "But the month Sugriva had given them was over, and they still had not found Sita. They sat sadly on the sand. How will we ever find her now? sighed young Angada."
+     }
+    },
+    {
+     "img": "c4-p5.jpg",
+     "alt": "On a cliff above the beach, a huge, very old eagle with no wings looks down kindly at the surprised monkeys.",
+     "text": {
+      "en": "Just then, a huge old eagle with no wings looked down from a cliff. I am Sampati, Jatayu's older brother, he said. Long ago I flew too close to the sun to protect my brother, and I lost my wings."
+     }
+    },
+    {
+     "img": "c4-p6.jpg",
+     "alt": "The old wingless eagle gazes far out over the ocean towards a tiny golden city on the horizon, while the monkeys look with hope.",
+     "text": {
+      "en": "Sampati's eyes could see very far. Across the sea, he said, I can see the golden city of Lanka. Sita is there, in a garden, sad but safe. Then he sent a message of love to his brave brother's memory."
+     }
+    },
+    {
+     "img": "c4-p7.jpg",
+     "alt": "The monkeys and bears stand in a circle showing how far they could jump, while Hanuman sits quietly apart on a rock.",
+     "text": {
+      "en": "But Lanka was very, very far across the sea. Who could leap so far? One monkey said, I can jump only part of the way. Another said, I can jump a little further. No one could jump all the way. Hanuman sat quietly, looking at the waves."
+     }
+    },
+    {
+     "img": "c4-p8.jpg",
+     "alt": "The wise old bear puts a paw on Hanuman's shoulder, and a dreamy picture above shows a baby monkey leaping towards the sun.",
+     "text": {
+      "en": "Wise old Jambavan went to him. Hanuman, have you forgotten? he said kindly. When you were a little baby, you saw the rising sun and leapt up to catch it, thinking it was a ripe mango! You are the son of the Wind. You can do this."
+     }
+    },
+    {
+     "img": "c4-p9.jpg",
+     "alt": "On a mountain top by the sea, Hanuman, now giant-sized and glowing, stands with hands joined, ready to leap.",
+     "text": {
+      "en": "As Hanuman listened, he remembered his strength. He began to grow bigger and bigger, glowing like the sun. He climbed Mount Mahendra by the sea, bowed to Rama in his heart and got ready to leap."
+     }
+    },
+    {
+     "img": "c4-p10.jpg",
+     "alt": "Today, a boy stands unsure at the edge of a swimming pool while his kind coach gives him a thumbs up.",
+     "text": {
+      "en": "Today, Yug was afraid he could not swim a whole length of the pool. His coach said, Remember last week? You swam halfway, and you are stronger now. Yug took a deep breath, jumped in and swam all the way. Sometimes we just need someone to remind us what we can do."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Hanuman had great strength inside him, but he needed a friend to remind him. We often can do more than we think, and helping a friend believe in themselves is a wonderful gift."
+   },
+   "wonder": {
+    "en": "Who reminds you that you can do hard things?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["ramayan-kishkindha"] = s; })();
