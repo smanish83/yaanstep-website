@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yaanstep Akshar: listen and speak (preview)</title>
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<style>
+:root{--teal:#1F7A6D;--ink:#17312D;--muted:#4F615E;--bg:#F7F5F0;--card:#fff;--line:#DAD6CB;--tint:#EAF4F1;--sun:#E8A33D}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;padding-bottom:84px}
+main{max-width:760px;margin:0 auto;padding:12px 16px}
+h1{font-size:1.35rem;margin:.1rem 0}h2{font-size:1.15rem;margin:1rem 0 .4rem}h3{font-size:1rem;margin:.8rem 0 .3rem}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.top a{color:var(--teal);font-weight:700;text-decoration:none}
+.note{background:#FFF8E6;border:2px solid #E3CF7D;border-radius:12px;padding:8px 12px;font-size:.92rem}
+.soft{color:var(--muted);font-size:.95rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.center{justify-content:center}.between{justify-content:space-between}
+button,select{font:inherit;min-height:44px;border-radius:14px;border:2px solid var(--teal);background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer}
+button.primary{background:var(--teal);color:#fff;font-weight:700}button.big{min-height:56px;font-size:1.1rem;padding:10px 20px}
+button[aria-pressed="true"]{background:var(--tint);font-weight:700}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;margin:12px 0}
+.hero{background:linear-gradient(135deg,#EAF4F1,#FFF6E3);border-color:#CFE5DE;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border:2px solid var(--line);background:var(--card);border-radius:16px;min-height:120px;text-align:center}
+.tile svg{width:56px;height:56px}.tile .sayw{font-size:1.1rem;font-weight:800}.tile .e,.e{font-size:.88rem;color:var(--muted)}
+.tile .ico{font-size:2rem;line-height:1.2}
+.script{font-size:1.15rem}.script[hidden]{display:none}
+.nopic{width:56px;height:56px;border-radius:50%;background:var(--tint);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--teal);font-size:.8rem}
+.big svg,.big .nopic{width:120px;height:120px;margin:0 auto}.big .ico{font-size:4rem}
+.bigsay{font-size:1.6rem;font-weight:800;line-height:1.25;margin:.3rem 0}.bigscript{font-size:1.5rem}.bigen{font-size:1.05rem;color:var(--muted)}
+.act{background:#FFF6E3;border-radius:12px;padding:6px 10px;display:inline-block;margin-top:6px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.opts button{min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-color:var(--line);font-size:1.6rem;font-weight:800}
+.opts button svg{width:64px;height:64px}.opts button .e{font-size:.85rem;font-weight:400}
+.opts button.ok{border-color:#2E8B4E;background:#E8F5EC}.opts button.try{border-color:#8C97D6;background:#EEF0FA}
+.count{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:420px;margin:0 auto}.count svg{width:44px;height:44px}
+.dots{display:flex;gap:6px;justify-content:center;margin:6px 0}.dots span{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots span.on{background:var(--teal)}.dots span.done{background:#9CCFC3}
+#msg{min-height:1.6em;font-weight:700;text-align:center}
+.phase{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.phase button{text-align:left;display:block;border-color:var(--line)}.phase button strong{display:block}
+.list{padding-left:1.1rem}.list li{margin:.35rem 0}
+.rec{border-color:#C8402F;color:#8E2A1D}
+.tabbar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--line);z-index:5}
+.tabbar div{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+.tabbar button{border:0;border-radius:0;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.78rem;padding:4px;background:#fff}
+.tabbar button .i{font-size:1.4rem;line-height:1}.tabbar button[aria-current="page"]{color:var(--teal);font-weight:800;background:var(--tint)}
+.ys-version{font-size:.8rem;color:var(--muted);text-align:center;margin:24px 0 8px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><a href="index.html">&larr; Yaanstep</a><label class="soft">Learning <select id="lang" aria-label="Language I am learning"></select></label></div>
+<h1>Yaanstep Akshar: listen and speak</h1>
+<p data-show="akshar.aiNote" hidden class="note"><strong>Early preview.</strong> Made by AI agents. The words have not been checked by a speaker of each language yet, and this page has not been tested with children.</p>
+<p id="voicenote" class="note" hidden><span id="vtext"></span> <button id="fix" type="button">How to fix the sound</button></p>
+<div id="fixbox" class="note" hidden><strong>To hear <span id="fixlang"></span> words, this device needs a voice for that language.</strong><ul style="margin:.4rem 0 0 1.1rem;padding:0"><li><strong>Windows computer:</strong> the easiest way is to open this page in Microsoft Edge, which comes with voices for these languages. To use Chrome instead: open Windows Settings, then Time &amp; language, then Language &amp; region, choose Add a language, pick the language, tick Text-to-speech if it is offered, install, then close and reopen the browser.</li><li><strong>Android phone or tablet:</strong> open Settings, search for Text-to-speech, open the Google speech settings, choose Install voice data and download the language. Then reload this page.</li><li><strong>iPhone or iPad:</strong> open Settings, then Accessibility, then Spoken Content, then Voices, and download a voice if the language is listed.</li></ul><p style="margin:.4rem 0 0">Not every device offers every language. Until then, a grown-up can read the words aloud from the English letters.</p></div>
+
+<section id="v-today"></section>
+<section id="v-hello" hidden></section>
+<section id="v-things" hidden></section>
+<section id="v-talk" hidden></section>
+<section id="v-grown" hidden></section>
+
+<p class="ys-version" id="ver"></p>
+<p class="ys-version"><a href="whats-new.html#yaanstep-akshar">What's new in Yaanstep Akshar</a></p>
+</main>
+<nav class="tabbar" aria-label="Yaanstep Akshar"><div>
+<button type="button" data-tab="today"><span class="i" aria-hidden="true">☀️</span>Today</button>
+<button type="button" data-tab="hello"><span class="i" aria-hidden="true">👋</span>Hello and sounds</button>
+<button type="button" data-tab="things"><span class="i" aria-hidden="true">🧸</span>Things and numbers</button>
+<button type="button" data-tab="talk"><span class="i" aria-hidden="true">💬</span>Talk</button>
+<button type="button" data-tab="grown"><span class="i" aria-hidden="true">🧑‍🧒</span>Grown-ups</button>
+</div></nav>
+<script src="assets/pictures.js"></script>
+<script src="assets/akshar-words.js?v=0.5.0"></script>
+<script src="assets/akshar-pictures.js?v=0.5.0"></script>
+<script src="assets/akshar-speak.js?v=0.5.0"></script>
+<script src="assets/akshar-app.js?v=0.5.0"></script>
+<script src="assets/site-config.js"></script><script src="assets/site-flags.js"></script>
+</body>
+</html>
