@@ -91,7 +91,9 @@ window.YD_SHELVES = [
      "रामायण: अरण्यकांड",
      "રામાયણ: અરણ્યકાંડ",
      "रामायण: अरण्यकाण्ड"
-    ]
+    ],
+    "id": "ramayan-aranya",
+    "cover": "assets/diya/ramayan-aranya/c1-p1.jpg"
    },
    {
     "k": "Ramayana Kishkindha Kand Hanuman Sugriva friendship monkeys search",
