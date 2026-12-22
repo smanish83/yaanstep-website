@@ -269,7 +269,7 @@
     var heard = all.filter(function (w) { return m.words[w.en]; }), learned = all.filter(function (w) { var r = m.words[w.en]; return r && r[0] >= 2; }), strong = all.filter(function (w) { var r = m.words[w.en]; return r && r[0] >= 4; });
     var greet = GREET.filter(function (g) { return m.greet[g.en]; }).length, nums = Object.keys(m.nums).length, acts = Object.keys(m.acts).length;
     function bar(n, t) { var pc = t ? Math.round(100 * n / t) : 0; return '<div style="background:var(--tint);border-radius:8px;height:12px;overflow:hidden"><div style="width:' + pc + '%;height:12px;background:var(--teal)"></div></div>'; }
-    var h = '<div class="card"><h3>⭐ Progress in ' + esc(L().name) + '</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(130px,1fr))">' +
+    var h = '<div class="card"><h3>Progress in ' + esc(L().name) + '</h3><div class="grid stats">' +
       [['📅', m.days.length, 'days practised'], ['☀️', m.sessions, 'sessions done'], ['🧠', learned.length, 'words remembered'], ['🌟', strong.length, 'words known well'], ['👋', greet + ' of ' + GREET.length, 'greetings'], ['🔢', nums + ' of 21', 'numbers'], ['🤸', acts + ' of ' + window.YA_ACTIONS.length, 'actions done'], ['💬', m.frames, 'sentences heard']]
         .map(function (x) { return '<div class="tile" style="min-height:0"><span class="ico">' + x[0] + '</span><span class="sayw">' + x[1] + '</span><span class="e">' + x[2] + '</span></div>'; }).join('') + '</div>' +
       '<p class="soft">Words heard: ' + heard.length + ' of ' + all.length + '.</p>' + bar(learned.length, all.length);
@@ -294,7 +294,7 @@
       '<div class="act">Use it every day: ' + esc(g.when) + '</div><div class="row center"><button type="button" class="primary" id="' + id + '-h">🔊 Listen</button>' + recButton(id + '-r') + '</div><p class="soft">Call and response: the grown-up says it, the child says it back, then swap.</p></div>';
   }
   function clueCard(c, id) {
-    return '<div class="card"><h3>🔎 Sound clue: ' + esc(c.t) + '</h3><p>' + esc(c.d) + '</p><div class="row">' +
+    return '<div class="card"><h3>Sound clue: ' + esc(c.t) + '</h3><p>' + esc(c.d) + '</p><div class="row">' +
       c.ex.map(function (x, i) { return '<button type="button" id="' + id + '-' + i + '">🔊 ' + esc(x[1]) + ' <span class="e">(' + esc(x[2]) + ')</span>' + (S.script ? ' <span lang="' + lang + '">' + esc(x[0]) + '</span>' : '') + '</button>'; }).join('') + '</div></div>';
   }
   function wireClue(c, id) { c.ex.forEach(function (x, i) { var b = $(id + '-' + i); if (b) b.onclick = function () { sayNow(x[0], 0.65); }; }); }
@@ -319,7 +319,7 @@
   ];
   function viewToday() {
     var el = $('v-today'), p = phase(), m = M();
-    el.innerHTML = '<div class="card hero"><div style="font-size:2.4rem">☀️</div><h2>Today\'s 10 minutes</h2><p>' + esc(L().name) + ' · Step ' + p + ': ' + esc(PHASES[p - 1].t) + '</p>' +
+    el.innerHTML = '<div class="card hero"><h2>Today\'s 10 minutes</h2><p>' + esc(L().name) + ' · Step ' + p + ': ' + esc(PHASES[p - 1].t) + '</p>' +
       '<p class="soft">Short and every day works better than long and once a week. Do it together: a grown-up and child side by side.</p>' +
       '<div class="row center"><button type="button" class="primary big" id="t-go">Start</button></div><p class="soft">Each day mixes different games, picked fresh.</p></div><div id="t-stage"></div><div id="t-prog">' + progress(false) + '</div>';
     $('t-go').onclick = function () { runSession(); };
@@ -358,7 +358,7 @@
         wireFrame(fr[0], 'f1', a.s); wireFrame(fr[1], 'f2', b.s); sayNow(a.s[0]); M().frames += 2; touchDay(); wireNext(next);
       } });
     }
-    if (p >= 4) steps.push({ t: 'Language window', run: function (el, next) { el.innerHTML = '<div class="card"><h3>🪟 Today\'s language window</h3><p>Pick one everyday moment, such as the car ride, brushing teeth or tidying up after dinner, and use only ' + esc(L().name) + ' greetings, words and sentences for those few minutes. Same moment every day.</p><p class="soft">Ideas: count the stairs, ask "' + esc(FRAMES[2][lang](pick(nouns([0])))[1]) + '", or play shop with snacks.</p></div>' + nextBtn(); wireNext(next); } });
+    if (p >= 4) steps.push({ t: 'Language window', run: function (el, next) { el.innerHTML = '<div class="card"><h3>Today\'s language window</h3><p>Pick one everyday moment, such as the car ride, brushing teeth or tidying up after dinner, and use only ' + esc(L().name) + ' greetings, words and sentences for those few minutes. Same moment every day.</p><p class="soft">Ideas: count the stairs, ask "' + esc(FRAMES[2][lang](pick(nouns([0])))[1]) + '", or play shop with snacks.</p></div>' + nextBtn(); wireNext(next); } });
     var i = 0;
     function show() {
       if (i >= steps.length) {
@@ -384,11 +384,11 @@
   /* ---------- Hello and sounds ---------- */
   function viewHello() {
     var el = $('v-hello');
-    el.innerHTML = '<h2>👋 Greetings</h2><p class="soft">Lock in one phrase per moment of the day. Tap to hear.</p><div class="grid">' +
+    el.innerHTML = '<h2>Greetings</h2><p class="soft">Lock in one phrase per moment of the day. Tap to hear.</p><div class="grid">' +
       GREET.map(function (g, i) { return '<button type="button" class="tile" data-i="' + i + '"><span class="ico">' + g.icon + '</span>' + shown(g[lang], g.en) + '</button>'; }).join('') + '</div>' +
       '<div class="row"><button type="button" class="primary" id="h-game">Play: which greeting?</button></div><div id="h-stage"></div>' +
-      '<h2>🔎 Sound clues</h2><p class="soft">Just the few sounds that English does not have. No alphabet to learn.</p><div id="h-clues"></div>' +
-      '<h2>🤖 Warm-ups</h2><div id="h-warm"></div>';
+      '<h2>Sound clues</h2><p class="soft">Just the few sounds that English does not have. No alphabet to learn.</p><div id="h-clues"></div>' +
+      '<h2>Warm-ups</h2><div id="h-warm"></div>';
     Array.prototype.forEach.call(el.querySelectorAll('.tile'), function (b) { b.onclick = function () { var g = GREET[+b.dataset.i]; $('h-stage').innerHTML = greetCard(g, 'hg'); $('hg-h').onclick = function () { sayNow(g[lang][0]); }; wireRec('hg-r'); sayNow(g[lang][0]); try { $('h-stage').scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {} }; });
     $('h-game').onclick = function () { gameGreeting($('h-stage'), 5, function () { $('h-stage').innerHTML = '<p class="card" style="text-align:center">Well done! 🌟</p>'; }); };
     $('h-clues').innerHTML = CLUES[lang].map(function (c, i) { return clueCard(c, 'hc' + i) + (c.pair ? '<div class="row"><button type="button" id="hcp' + i + '">Play: same or different?</button></div><div id="hcs' + i + '"></div>' : ''); }).join('');
@@ -400,11 +400,11 @@
   var grp = 0;
   function viewThings() {
     var el = $('v-things'), gi = grp, list = WORDS.filter(function (w) { return w.g === gi && w[lang]; });
-    el.innerHTML = '<h2>🧸 Things around you</h2><p class="soft">Pick a room or a group. Learn 6 to 8 at a time, with the real thing in your hand when you can.</p>' +
+    el.innerHTML = '<h2>Things around you</h2><p class="soft">Pick a room or a group. Learn 6 to 8 at a time, with the real thing in your hand when you can.</p>' +
       '<div class="row">' + GROUPS.map(function (g, i) { return '<button type="button" class="gbtn" data-g="' + i + '" aria-pressed="' + (i === gi) + '">' + esc(g) + '</button>'; }).join('') + '</div>' +
       '<div class="row"><button type="button" class="primary" id="th-game">Play: hear and tap</button><button type="button" id="th-two">Play: find two</button><button type="button" id="th-touch">Play: touch it</button></div><div id="th-stage"></div><div class="grid">' +
       list.map(function (w) { return '<button type="button" class="tile" data-en="' + esc(w.en) + '">' + pic(w) + shown(w[lang], w.en) + '</button>'; }).join('') + '</div>' +
-      '<h2>🔢 Numbers 0 to 20</h2><p class="soft">Count real things: stairs, grapes, toys. Ask "how many?" about small piles, not just counting in order.</p>' +
+      '<h2>Numbers 0 to 20</h2><p class="soft">Count real things: stairs, grapes, toys. Ask "how many?" about small piles, not just counting in order.</p>' +
       '<div class="row"><button type="button" class="primary" id="n-count">Play: how many?</button><button type="button" id="n-hear">Play: hear the number</button><button type="button" id="n-chant">Counting chant</button></div><div id="n-stage"></div><div class="grid">' +
       NUMS[lang].map(function (x, n) { return '<button type="button" class="tile nb" data-n="' + n + '"><span class="ico" style="font-weight:800">' + n + '</span>' + shown(x, '') + '</button>'; }).join('') + '</div>';
     Array.prototype.forEach.call(el.querySelectorAll('.gbtn'), function (b) { b.onclick = function () { grp = +b.dataset.g; viewThings(); }; });
@@ -434,9 +434,9 @@
   /* ---------- Talk: sentence frames ---------- */
   function viewTalk() {
     var el = $('v-talk'), not = window.YA_NOT[lang];
-    el.innerHTML = '<h2>💬 Little sentences</h2><p class="soft">Ready-made chunks: say the whole sentence and swap in a new word. No grammar rules to learn: the right form comes with the chunk.</p>' +
+    el.innerHTML = '<h2>Little sentences</h2><p class="soft">Ready-made chunks: say the whole sentence and swap in a new word. No grammar rules to learn: the right form comes with the chunk.</p>' +
       FRAMES.map(function (f, i) { return '<div id="tk' + i + '"></div>'; }).join('') +
-      '<h2>🤸 Action words</h2><p class="soft">Say it, do it, then swap: the child gives the orders.</p><div class="row"><button type="button" class="primary" id="tk-act">Play: do what I say</button></div><div id="tk-stage"></div><div class="grid">' +
+      '<h2>Action words</h2><p class="soft">Say it, do it, then swap: the child gives the orders.</p><div class="row"><button type="button" class="primary" id="tk-act">Play: do what I say</button></div><div id="tk-stage"></div><div class="grid">' +
       window.YA_ACTIONS.map(function (a, i) { return '<button type="button" class="tile ak" data-i="' + i + '"><span class="ico">' + a.emo + '</span>' + shown(a[lang], a.en) + '</button>'; }).join('') + '</div>' +
       '<div class="card big" style="text-align:center"><div class="e">Handy chunk: Not that one</div>' + shown(not, 'Not that one.', true) + '<div class="row center"><button type="button" class="primary" id="tk-not">🔊 Listen</button></div></div>';
     FRAMES.forEach(function (f, i) { var c = frameCard(f, 'tf' + i); $('tk' + i).innerHTML = c.html; wireFrame(f, 'tf' + i, c.s); });
@@ -448,7 +448,7 @@
   /* ---------- Grown-ups ---------- */
   function viewGrown() {
     var el = $('v-grown'), p = phase();
-    el.innerHTML = '<h2>🧑‍🧒 For grown-ups</h2>' + progress(true) +
+    el.innerHTML = '<h2>For grown-ups</h2>' + progress(true) +
       '<div class="card"><h3>How Akshar teaches</h3><ul class="list"><li><strong>Ears first.</strong> The child hears and says every word before seeing it written. Spelling is hidden unless you turn it on, so English reading habits do not change the sounds.</li><li><strong>Little and often.</strong> 10 minutes a day beats a long weekend lesson.</li><li><strong>Do it together.</strong> Children learn far more with a grown-up beside them than from a screen alone. Say the words, play the games, act things out.</li><li><strong>Actions, not translation.</strong> Every word has an action and a real thing to hold.</li><li><strong>Words come back.</strong> Words the child found hard come back the next day; easy ones come back later.</li><li><strong>Chunks before rules.</strong> Sentences are learned whole, and the child swaps in new words.</li></ul></div>' +
       '<h3>The four steps</h3><p class="soft">Akshar moves to the next step by itself as sessions are done. You can choose a step yourself.</p><div class="phase">' +
       PHASES.map(function (x) { return '<button type="button" class="ph" data-p="' + x.n + '" aria-pressed="' + (x.n === p) + '"><strong>Step ' + x.n + ': ' + esc(x.t) + '</strong><span class="e">' + esc(x.w) + '</span><br><span class="e">' + esc(x.d) + '</span></button>'; }).join('') + '</div>' +
