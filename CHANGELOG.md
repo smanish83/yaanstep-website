@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.161.0** (22 Dec 2026): Diya: new Islam story, The Spider and the Dove, in 2 chapters (English): Leaving Makkah at Night and The Cave of Thawr. The Prophet and Abu Bakr are never drawn.
 - **0.160.0** (22 Dec 2026): Diya: Ramayan, Uttar Kand chapter 3, Lava and Kusha Sing the Ramayan. The Uttar Kand book is complete, and so is the whole Ramayan.
 - **0.159.0** (22 Dec 2026): Ramayan: Uttar Kand begins with chapters 1 and 2, Rama Rules with Care and Valmiki's Ashram and the Twins (English first).
 - **0.158.0** (22 Dec 2026): Ramayan: Yuddha Kand complete with chapters 5 and 6, Light Wins and Home to Ayodhya (English first).

@@ -1254,6 +1254,18 @@ window.YD_SHELVES = [
     ]
    },
    {
+    "r": "muslim",
+    "k": "Islam Muslim Hijra cave Thawr spider web dove nest trust Makkah Madinah",
+    "n": [
+     "The Spider and the Dove",
+     "कोळी आणि कबुतर",
+     "કરોળિયો અને કબૂતર",
+     "माकुरो र परेवा"
+    ],
+    "id": "spiderdove",
+    "cover": "assets/diya/spiderdove/c1-p1.jpg"
+   },
+   {
     "k": "Baba Farid Fariduddin Ganjshakar Sufi Pakpattan",
     "r": "muslim",
     "n": [
