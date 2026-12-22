@@ -139,7 +139,9 @@ window.YD_SHELVES = [
      "रामायण: उत्तरकांड",
      "રામાયણ: ઉત્તરકાંડ",
      "रामायण: उत्तरकाण्ड"
-    ]
+    ],
+    "id": "ramayan-uttar",
+    "cover": "assets/diya/ramayan-uttar/c1-p1.jpg"
    }
   ]
  },
