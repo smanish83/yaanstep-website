@@ -54,7 +54,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #E8A33D;outline-offset:2p
 main{max-width:980px;margin:0 auto;padding:0 16px}
 .mast{display:flex;align-items:center;gap:12px;padding:14px 0 6px}
 .mast svg{width:40px;height:40px;flex:none}
-.mast h1{font:700 1.6rem/1.05 var(--disp);white-space:nowrap}
+.mast h1{font:700 1.6rem/1.05 var(--disp)}
+@media (max-width:359px){.mast h1{font-size:1.35rem}.mast .home{font-size:.85rem}}
 .mast p{color:var(--muted);font-size:.9rem;font-weight:600}
 .mast .home{margin-left:auto;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap}
 .hello{color:var(--muted);margin:6px 0 12px;font-weight:600}
