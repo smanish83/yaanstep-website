@@ -127,7 +127,9 @@ window.YD_SHELVES = [
      "रामायण: युद्धकांड",
      "રામાયણ: યુદ્ધકાંડ",
      "रामायण: युद्धकाण्ड"
-    ]
+    ],
+    "id": "ramayan-yuddha",
+    "cover": "assets/diya/ramayan-yuddha/c1-p1.jpg"
    },
    {
     "k": "Ramayana Uttar Kand Uttara homecoming Ayodhya Diwali crowning Rama Rajya Lava Kusha",
