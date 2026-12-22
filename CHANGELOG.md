@@ -13,6 +13,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **4.3.0** (22 Dec 2026): The What's new page now shows every change, including the early website versions 1.x and 2.x, with links at the top to jump to the website or to each app. Yaanstep Diya and Yaanstep Akshar each link to their own section from the bottom of their page.
 - **4.2.0** (20 Dec 2026): New "What's new" page, linked from the footer: every improvement to the website and each app by version number, without dates. The home page now says how many Yaanstep Diya stories and picture books are published; the number is counted from the published stories and rounded down.
 - **4.1.2** (19 Dec 2026): The coming-soon "What if" product is now named Yaanstep Imagine If (name chosen by Manish); the "working name" note is removed.
 - **4.1.1** (19 Dec 2026): The coming-soon mantra and meditation app is now named Yaanstep Dhyan (was the working name Yaanstep Naad), as Manish chose.

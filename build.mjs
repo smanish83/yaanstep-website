@@ -13,20 +13,23 @@ const versionLine = file => {
   return (p ? `${p.name} version ${p.version} · ` : '') + `Website version ${ver.site}`;
 };
 // "What's new" page: built from CHANGELOG.md, with version numbers and no dates. Lines that mention people, AI agents,
-// hidden drafts or the admin pages are internal notes and are left off the public page.
+// and the AI team are trimmed; every entry is shown.
 {
   const log = readFileSync('CHANGELOG.md', 'utf8');
   const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/`([^`]*)`/g, '$1');
-  let body = '', left = 0, shown = 0, open = false;
+  let body = '', left = 0, shown = 0, open = false; const sections = [];
   for (const line of log.slice(log.indexOf('\n## ')).split('\n')) {
     const h = line.match(/^## (.+)$/);
-    if (h) { if (open) body += '</ul>\n'; body += `<h2>${esc(h[1])}</h2>\n<ul class="log">\n`; open = true; continue; }
-    const m = line.match(/^- \*\*([0-9.]+)\*\*(?: \([^)]*\))?: (.+)$/);
+    if (h) { if (open) body += '</ul>\n'; { const id = h[1].toLowerCase().replace(/[^a-z0-9]+/g, '-'); sections.push([id, h[1]]); body += `<h2 id="${id}">${esc(h[1])}</h2>\n<ul class="log">\n`; } open = true; continue; }
+    const m = line.match(/^- \*\*([0-9.x]+)\*\*(?: \([^)]*\))?: (.+)$/);
     if (!m) continue;
     const text = m[2].replace(/ \((?:name chosen|design [^)]*approved) by Manish\)/g, '').replace(/ \(design ([^,)]*), ("[^"]*"), approved by Manish\)/g, '')
       .replace(/, as Manish chose/g, '').replace(/, approved by Manish/g, '');
-    if (/\bAI\b|agent|Manish|Rusha|admin|hidden|not linked|draft|working name/i.test(text)) { left++; continue; }
-    body += `<li><strong>Version ${m[1]}</strong> ${esc(text)}</li>\n`; shown++;
+    // Every entry is shown. Only internal wording is trimmed: who decided, and sentences about the AI team, which the site keeps hidden.
+    const clean = text.replace(/ \((?:decided|chosen) by Manish\)/g, '').replace(/ \(name chosen by Manish\)/g, '').replace(/;\s*the AI agent [^.;]*/g, '')
+      .split(/(?<=\.)\s+/).filter(x => !/AI agent|AI team|AI notes/.test(x)).join(' ');
+    if (!clean.trim()) { left++; continue; }
+    body += `<li><strong>Version ${m[1]}</strong> ${esc(clean)}</li>\n`; shown++;
   }
   if (open) body += '</ul>\n';
   const page = `<!doctype html>
@@ -41,14 +44,15 @@ const versionLine = file => {
 <link rel="stylesheet" href="assets/themes.css">
 <script src="assets/theme.js"></script>
 <script src="assets/analytics-config.js" defer></script><script src="assets/analytics.js" defer></script>
-<style>.log{padding-left:1.1rem}.log li{margin:.5rem 0}.log strong{display:block}</style>
+<style>.jump{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-weight:700}.log{padding-left:1.1rem}.log li{margin:.5rem 0}.log strong{display:block}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"></header>
 <main id="main" class="wrap">
 <h1>What's new</h1>
-<p>Every improvement to the website and to each app, newest first, by version number.</p>
+<p>Every change to the website and to each app, newest first, by version number.</p>
+<p class="jump">${sections.map(([id, n]) => `<a href="#${id}">${esc(n)}</a>`).join(' · ')}</p>
 ${body}</main>
 <footer class="site"></footer>
 </body>
