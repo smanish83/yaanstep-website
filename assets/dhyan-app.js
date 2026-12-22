@@ -10,6 +10,17 @@
   function load(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   var S = load('dhyan-settings', { gentle: false, keepOn: true, musicVol: 0.5, natureVol: 0.4, voiceVol: 1 });
+  if (!S.mlang) S.mlang = 'en';
+  var LANGS = window.DH_MEAN_LANGS || [['en', 'English']];
+  /* The meaning of one line in the chosen language; English when there is no translation. */
+  function meanOf(m, i, l) {
+    var t = S.mlang !== 'en' && window.DH_MEAN && window.DH_MEAN[S.mlang] && window.DH_MEAN[S.mlang][m.id];
+    return t && t[i] ? t[i] : l[2];
+  }
+  function langSelect(id) {
+    return '<label class="mlang">Meaning in <select id="' + id + '">' + LANGS.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === S.mlang ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label>';
+  }
+  function aiNote() { return S.mlang === 'en' ? '' : '<p class="soft">Meanings in this language are AI translations, not yet checked by a native speaker.</p>'; }
   var FAV = load('dhyan-fav', []), LOG = load('dhyan-log', []);
   function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function cap(v) { return S.gentle ? Math.min(v, 0.5) : v; }
@@ -60,13 +71,16 @@
     $('mx-vv').oninput = function () { S.voiceVol = +this.value; voice.volume = cap(S.voiceVol); save('dhyan-settings', S); };
   }
 
+  function linesHtml(m) {
+    return m.lines.map(function (l, i) { var mn = meanOf(m, i, l); return '<div class="line" data-i="' + i + '"><div class="scr" dir="auto">' + esc(l[0]) + '</div>' + (l[1] ? '<div class="tr">' + esc(l[1]) + '</div>' : '') + (mn ? '<div class="mean" dir="auto">' + esc(mn) + '</div>' : '') + '</div>'; }).join('');
+  }
   function openMantra(m) {
     stopAll(true);
     var isFav = FAV.indexOf(m.id) >= 0, voiceOk = m.audio || voiceFor(m.voice) || (m.fallback && voiceFor(m.fallback));
     $('player').innerHTML = '<div class="row between"><button type="button" id="p-back">← Back</button><button type="button" id="p-fav" aria-pressed="' + isFav + '">' + (isFav ? '★ Saved' : '☆ Save') + '</button></div>' +
       '<div class="pcard"><div class="big">' + m.icon + '</div><h2>' + esc(m.name) + '</h2><p class="soft">' + esc(m.faith) + '</p>' +
       '<div class="ringwrap"><svg viewBox="0 0 120 120" class="ring"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" class="prog" id="p-ring"/></svg><div class="ringtxt"><div id="p-count">0</div><div class="soft" id="p-of">of ' + m.reps + '</div></div></div>' +
-      '<div class="lines" id="p-lines">' + m.lines.map(function (l, i) { return '<div class="line" data-i="' + i + '"><div class="scr" dir="auto">' + esc(l[0]) + '</div>' + (l[1] ? '<div class="tr">' + esc(l[1]) + '</div>' : '') + (l[2] ? '<div class="mean">' + esc(l[2]) + '</div>' : '') + '</div>'; }).join('') + '</div>' +
+      langSelect('p-lang') + '<div class="lines" id="p-lines">' + linesHtml(m) + '</div><div id="p-ai">' + aiNote() + '</div>' +
       (m.words.length ? '<details><summary>Word by word</summary><ul class="list">' + m.words.map(function (w) { return '<li><strong>' + esc(w[0]) + '</strong>: ' + esc(w[1]) + '</li>'; }).join('') + '</ul></details>' : '') +
       '<p class="tip">💡 ' + esc(m.tip) + '</p>' + (m.credit ? '<p class="soft">🎙️ ' + esc(m.credit) + ' <a href="' + m.creditUrl + '" style="color:inherit" target="_blank" rel="noopener">Source</a></p>' : '') + '</div>' +
       '<div class="card"><h3>How long</h3><div class="row"><label>Repeat <select id="p-mode"><option value="once">Once</option><option value="count" selected>Count</option><option value="time">For a time</option><option value="both">Count or time, whichever first</option></select></label>' +
@@ -78,6 +92,7 @@
       '<div class="row center"><button type="button" class="primary big" id="p-go">▶ Start</button><button type="button" class="big" id="p-stop" hidden>■ Stop</button></div>' +
       '<div class="row center"><button type="button" class="bead" id="p-bead" hidden>Tap for each mantra</button></div>';
     show('player'); setRing(0, m.reps);
+    $('p-lang').onchange = function () { S.mlang = this.value; save('dhyan-settings', S); $('p-lines').innerHTML = linesHtml(m); $('p-ai').innerHTML = aiNote(); };
     $('p-back').onclick = function () { stopAll(); show(lastTab); };
     $('p-fav').onclick = function () { var i = FAV.indexOf(m.id); if (i >= 0) FAV.splice(i, 1); else FAV.push(m.id); save('dhyan-fav', FAV); openMantra(m); };
     $('p-mode').onchange = function () { $('p-cl').hidden = this.value === 'time' || this.value === 'once'; $('p-tl').hidden = this.value === 'count' || this.value === 'once'; };
@@ -182,7 +197,7 @@
     var favs = MANTRAS.filter(function (m) { return FAV.indexOf(m.id) >= 0; });
     $('v-saved').innerHTML = '<h2>Saved and history</h2>' + (favs.length ? '<div class="grid">' + favs.map(function (m) { return '<button type="button" class="tile" data-id="' + m.id + '"><span class="ico">' + m.icon + '</span><strong>' + esc(m.name) + '</strong></button>'; }).join('') + '</div>' : '<p class="soft">Tap ☆ Save on any mantra to keep it here.</p>') +
       '<h3>Recent sessions</h3>' + (LOG.length ? '<ul class="list">' + LOG.slice(0, 20).map(function (l) { return '<li>' + esc(l.d) + ': ' + esc(l.n) + (l.c ? ', ' + l.c + ' times' : '') + ', ' + l.m + ' min</li>'; }).join('') + '</ul>' : '<p class="soft">Your sessions will appear here. No streaks, no pressure.</p>') +
-      '<div class="card"><h3>Settings</h3><div class="row"><button type="button" id="st-gentle" aria-pressed="' + !!S.gentle + '">🤍 Gentle volume (never above half)</button></div><div class="row"><button type="button" id="st-keep" aria-pressed="' + !!S.keepOn + '">💡 Keep the screen on while a spoken mantra plays</button></div>' +
+      '<div class="card"><h3>Settings</h3><div class="row">' + langSelect('st-lang') + '</div><div class="row"><button type="button" id="st-gentle" aria-pressed="' + !!S.gentle + '">🤍 Gentle volume (never above half)</button></div><div class="row"><button type="button" id="st-keep" aria-pressed="' + !!S.keepOn + '">💡 Keep the screen on while a spoken mantra plays</button></div>' +
       '<div class="row"><button type="button" id="st-offline">⬇️ Save everything for offline use</button><span class="soft" id="st-off-msg"></span></div></div>' +
       '<div class="card"><h3>About Yaanstep Dhyan</h3><p>Free for everyone. No sign-in, no ads, no streaks. Favourites and history stay on this device.</p><p class="soft">All music and nature sounds were made by Yaanstep from scratch. The Om and Mahamrityunjaya recordings come from Wikimedia Commons under free licences (credited on each mantra). Other mantras use your device\'s own voice for now. Mantra meanings were written by AI agents and have not yet been checked by a teacher of each tradition.</p></div>' +
       '<div class="card" id="credits"><h3>Credits and sources</h3>' +
@@ -190,9 +205,11 @@
       '<p><strong>Mantra words</strong></p><p class="soft">The mantra texts are traditional prayers from Hindu, Jain, Buddhist, Sikh, Muslim and Christian practice, shared freely for centuries. Where a mantra comes from a known scripture, its source is named on the mantra (for example Rig Veda 7.59.12).</p>' +
       '<p><strong>Music, nature and gentle sounds</strong></p><p class="soft">Tanpura, singing bowls, soft pad, rain, ocean, forest, thunder, fan, steady hum and heartbeat were all made from scratch by Yaanstep with computer code. No outside recordings were used.</p>' +
       '<p><strong>Other mantras</strong></p><p class="soft">Mantras without a recording are read aloud by your own device\'s voice.</p>' +
+      '<p><strong>Meanings in Hindi, Marathi, Gujarati, Nepali and Spanish</strong></p><p class="soft">AI translations of the English meanings, made by Yaanstep\'s AI agents and not yet checked by a native speaker.</p>' +
       '<p><strong>Meditation scripts and meanings</strong></p><p class="soft">Written by Yaanstep\'s AI agents. They are labelled AI-written and have not yet been checked by a teacher of each tradition. This app is for calm and practice; it is not therapy.</p>' +
       '<p class="soft">Is your work here and the credit wrong, or would you like it removed? Email sandbhor.manish@gmail.com and we will fix it.</p></div>';
     Array.prototype.forEach.call(document.querySelectorAll('#v-saved .tile'), function (b) { b.onclick = function () { openMantra(MANTRAS.filter(function (m) { return m.id === b.dataset.id; })[0]); }; });
+    $('st-lang').onchange = function () { S.mlang = this.value; save('dhyan-settings', S); };
     $('st-gentle').onclick = function () { S.gentle = !S.gentle; save('dhyan-settings', S); renderSaved(); };
     $('st-keep').onclick = function () { S.keepOn = !S.keepOn; save('dhyan-settings', S); renderSaved(); };
     $('st-offline').onclick = function () {
