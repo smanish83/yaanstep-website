@@ -4,7 +4,7 @@
    The microphone (off unless a grown-up turns it on) records 5 seconds, plays it back once, and throws it away. */
 (function () {
   'use strict';
-  var VERSION = '0.6.0';
+  var VERSION = '0.7.0';
   var $ = function (id) { return document.getElementById(id); };
   var LANGS = window.YA_LANGS, WORDS = window.YA_WORDS, GROUPS = window.YA_GROUPS;
   var PICS = Object.assign({}, window.YS_PICTURES || {}, window.YA_PICTURES || {});
@@ -84,7 +84,7 @@
   /* ---------- spaced practice: words come back after 1, 2, 4 and 8 sessions ---------- */
   var GAPS = [1, 2, 4, 8, 16];
   function practiseWords(n, groups) {
-    var m = M(), now = m.sessions, pool = nouns(groups || [0, 1, 2, 4, 5]);
+    var m = M(), now = m.sessions, pool = nouns(groups || [0, 1, 2, 4, 5, 8, 9, 10]);
     var due = shuffle(pool.filter(function (w) { var r = m.words[w.en]; return r && r[1] <= now; }));
     var fresh = pool.filter(function (w) { return !m.words[w.en]; });
     var out = due.slice(0, Math.min(due.length, n - Math.min(2, fresh.length)));
@@ -101,7 +101,7 @@
     function round() {
       if (i >= words.length) return done();
       var w = words[i]; tries = 0;
-      var opts = shuffle([w].concat(shuffle(nouns([0, 1, 2, 4, 5]).filter(function (x) { return x !== w; })).slice(0, 2)));
+      var opts = shuffle([w].concat(shuffle(nouns([0, 1, 2, 4, 5, 8, 9, 10]).filter(function (x) { return x !== w; })).slice(0, 2)));
       el.innerHTML = '<div class="card big" style="text-align:center"><div class="e">Listen, then tap the picture</div><div class="row center"><button type="button" class="primary big" id="g-hear">🔊 Hear it again</button></div></div>' +
         '<p id="msg" role="status"></p><div class="opts">' + opts.map(function (o) { return '<button type="button" data-en="' + esc(o.en) + '" aria-label="' + esc(o.en) + '">' + pic(o) + '</button>'; }).join('') + '</div>' +
         '<p class="soft" style="text-align:center">Word ' + (i + 1) + ' of ' + words.length + '</p>';
@@ -245,7 +245,7 @@
     var i = 0;
     function round() {
       if (i >= rounds) return done();
-      var pool = shuffle(nouns(groups || [0, 1, 2, 4, 9])), a = pool[0], b = pool[1], opts = shuffle(pool.slice(0, 6)), got = 0, miss = false;
+      var pool = shuffle(nouns(groups || [0, 1, 2, 4, 9, 10])), a = pool[0], b = pool[1], opts = shuffle(pool.slice(0, 6)), got = 0, miss = false;
       el.innerHTML = '<div class="card" style="text-align:center"><div class="e">Listen to two words. Tap them in the same order. (' + (i + 1) + ' of ' + rounds + ')</div><div class="row center"><button type="button" class="primary big" id="g-hear">🔊 Hear them again</button></div></div><p id="msg" role="status"></p>' +
         '<div class="opts">' + opts.map(function (o) { return '<button type="button" data-en="' + esc(o.en) + '" aria-label="' + esc(o.en) + '">' + pic(o) + '</button>'; }).join('') + '</div>';
       function play() { sayList([a[lang][0], b[lang][0]], 600); }
