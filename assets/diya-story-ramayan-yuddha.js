@@ -341,8 +341,175 @@
    "wonder": {
     "en": "How do you take care of someone in your family when they are not well?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: Light Wins"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "A huge, round-faced giant sleeps snoring on a giant bed while tiny soldiers blow conch shells and bang drums to wake him.",
+     "text": {
+      "en": "Ravana grew worried. He decided to wake his giant brother, Kumbhakarna, who slept for months at a time. It took drums, conch shells, trumpets and mountains of food just to wake him up!"
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "Far away on a plain outside Lanka, a giant figure strides through clouds of dust while tiny monkeys scatter around his feet.",
+     "text": {
+      "en": "Even Kumbhakarna told Ravana that taking Sita was wrong. But he was loyal to his brother, so he went out to fight. He was so huge that the monkeys ran from his feet. At last Rama stopped him, and the great giant fell."
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "At dawn, Rama stands calmly facing the sun with folded hands, praying, while Lakshmana and Hanuman stand behind him.",
+     "text": {
+      "en": "On the last morning, Rama stood quietly and prayed to the rising sun for strength and a clear mind. Today, good must win, he said softly."
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "A shining golden chariot with white horses comes down from the clouds, and Rama looks up in wonder.",
+     "text": {
+      "en": "Then a shining chariot came down from the sky, sent by Indra, the king of the gods. Its driver, Matali, bowed to Rama. The gods are with you, he said."
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "Far away in the sky, two tiny chariots face each other among swirling clouds, with flashes of light between them.",
+     "text": {
+      "en": "Rama and Ravana faced each other at last. Their chariots flashed through the sky like lightning, and their arrows lit up the clouds. The battle went on for a long time. Everyone below watched and held their breath."
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "Over the golden city, dark storm clouds part and a beam of golden light rises into a clearing sky, while the army cheers.",
+     "text": {
+      "en": "At last, with one mighty, shining arrow, Rama ended the battle, and Ravana fell. The dark clouds over Lanka cleared, the sun shone through, and the monkeys and bears cheered. Goodness had won."
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "At sunset by the sea, Rama stands with folded hands, speaking gently to the man in white, who bows his head sadly.",
+     "text": {
+      "en": "Rama did not gloat. Ravana was a great warrior and very learned, even though he did wrong, Rama said. Give him a proper and respectful farewell. Vibhishana did so, with prayers by the sea."
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "In the decorated golden court, the man in white is crowned king of Lanka, while the people, monkeys and bears cheer.",
+     "text": {
+      "en": "Then Vibhishana was crowned king of Lanka, just as Rama had promised. The people of Lanka were happy to have a wise and kind king at last."
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "In the garden of red-flowering trees, Hanuman bows and tells Sita the good news, and her face lights up with joy.",
+     "text": {
+      "en": "Hanuman raced to the Ashoka garden. Mother, Rama has won! he said. You are free! Sita clasped her hands to her heart, and her eyes filled with happy tears."
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today, after a race, a girl from the winning team shakes hands kindly with a girl from the other team.",
+     "text": {
+      "en": "Today, Saisha's team won the school relay race. Instead of boasting, she walked over to the other team and said, You ran really well. A true winner is kind and respectful to everyone."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Rama won because he stood for what was right, and even then he did not boast; he honoured his enemy's courage. Goodness, patience and respect are stronger than pride."
+   },
+   "wonder": {
+    "en": "How can you be kind when you win?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 6: Home to Ayodhya"
+   },
+   "pages": [
+    {
+     "img": "c6-p1.jpg",
+     "alt": "In a sunny garden, Sita walks to Rama and they hold both hands, smiling with happy tears, while friends smile around them.",
+     "text": {
+      "en": "At last, Sita and Rama were together again. They held each other's hands and smiled through happy tears. All their friends smiled too. The long, hard time apart was over."
+     }
+    },
+    {
+     "img": "c6-p2.jpg",
+     "alt": "A golden flying chariot shaped like a palace rises into the sky carrying Rama, Sita and their friends over the sea.",
+     "text": {
+      "en": "Vibhishana gave them Pushpaka, the flying chariot. Rama, Sita, Lakshmana, Hanuman, Sugriva, Vibhishana and many friends climbed aboard, and it rose high into the sky. They were going home!"
+     }
+    },
+    {
+     "img": "c6-p3.jpg",
+     "alt": "Inside the flying chariot, Rama points down to show Sita the bridge, hills and forests below, and she smiles.",
+     "text": {
+      "en": "As they flew, Rama pointed down and showed Sita the places of their journey: the bridge across the sea, the hills of Kishkindha, Panchavati and the river where Guha had helped them."
+     }
+    },
+    {
+     "img": "c6-p4.jpg",
+     "alt": "The flying chariot rests by a riverside ashram where the three bow to an old sage, while Hanuman flies ahead.",
+     "text": {
+      "en": "They stopped at the ashram of Sage Bharadwaja. The fourteen years are almost over, Rama said. Hanuman, please fly ahead and tell Bharata that we are coming."
+     }
+    },
+    {
+     "img": "c6-p5.jpg",
+     "alt": "In a simple village hall, Bharata looks up with tears of joy as Hanuman lands before him with folded hands.",
+     "text": {
+      "en": "Hanuman flew to Nandigram, where Bharata was still living simply and caring for the kingdom. Rama is coming home! said Hanuman. Bharata wept with joy."
+     }
+    },
+    {
+     "img": "c6-p6.jpg",
+     "alt": "Bharata kneels and places wooden sandals back on Rama's feet, while Rama lifts him up, and the family weeps with joy.",
+     "text": {
+      "en": "When the chariot landed, Bharata ran to meet Rama. He knelt and put Rama's wooden sandals back on his feet. The kingdom is yours again, brother, he said. Rama hugged him, and the three queens hugged their sons and Sita."
+     }
+    },
+    {
+     "img": "c6-p7.jpg",
+     "alt": "At night, the whole city of Ayodhya glows with endless rows of clay lamps while the golden chariot glides in.",
+     "text": {
+      "en": "It was a dark, moonless night, but Ayodhya was not dark at all. The happy people had lit rows and rows of little clay lamps on every roof, wall and window, to light the way home for Rama and Sita."
+     }
+    },
+    {
+     "img": "c6-p8.jpg",
+     "alt": "In the lamp-lit streets, crowds throw flower petals, dance and play drums as Rama, Sita and Lakshmana walk through.",
+     "text": {
+      "en": "The people threw flowers, danced and played music in the streets. That is why, every year, families light lamps for Diwali, the festival of lights, to remember the day that light came home and goodness won."
+     }
+    },
+    {
+     "img": "c6-p9.jpg",
+     "alt": "Rama and Sita sit on the golden throne in royal robes and crowns, with their family and friends around them and Hanuman at their feet.",
+     "text": {
+      "en": "Soon Rama and Sita were crowned king and queen of Ayodhya. Rama ruled with kindness and fairness, and the people were happy. Hanuman stayed close to Rama always, his most loving friend."
+     }
+    },
+    {
+     "img": "c6-p10.jpg",
+     "alt": "Today, on Diwali evening, a girl lights a clay lamp on a balcony with her grandmother, while her little brother places one on a rangoli.",
+     "text": {
+      "en": "Today, on Diwali evening, Kashvi lit little clay lamps on the balcony with her grandmother. Grandma told her the story of Rama coming home. Each little light, Kashvi thought, is a reminder that goodness and love can light up even the darkest night."
+     }
+    }
+   ],
+   "learn": {
+    "en": "After a long journey, Rama came home, and the whole city lit lamps to welcome him. Diwali reminds us that light wins over darkness, and that love, patience and doing right bring us home in the end."
+   },
+   "wonder": {
+    "en": "What does Diwali, or another festival of light, mean to your family?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["ramayan-yuddha"] = s; })();

@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.158.0** (22 Dec 2026): Ramayan: Yuddha Kand complete with chapters 5 and 6, Light Wins and Home to Ayodhya (English first).
 - **0.157.0** (22 Dec 2026): Ramayan, Yuddha Kand: chapters 3 and 4, Angada's Message and The Mountain of Herbs (English first).
 - **0.156.0** (22 Dec 2026): Ramayan: Yuddha Kand begins with chapters 1 and 2, Vibhishana Chooses Right and The Bridge and the Squirrel (English first).
 - **0.155.0** (22 Dec 2026): Ramayan: Sundar Kand complete with chapters 4 and 5, The Burning Tail and Good News for Rama (English first).
