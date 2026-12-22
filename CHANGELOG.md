@@ -40,6 +40,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.142.0** (22 Dec 2026): Ramayan: Bala Kand begins: Four Princes Are Born and The Sage Asks for Help (English first). Coming-later stories now open from one button
 - **0.141.0** (22 Dec 2026): Places: the synagogue card now has a real photo, of the Paradesi Synagogue in Kochi
 - **0.140.0** (22 Dec 2026): New stories can now arrive in English first; until a translation is ready, the English text is shown in every language
 - **0.139.0** (22 Dec 2026): Coming soon: a new shelf of Christian saints, from Mary and Joseph to St. Francis, St. Nicholas and Mother Teresa

@@ -67,7 +67,9 @@ window.YD_SHELVES = [
      "रामायण: बालकांड",
      "રામાયણ: બાલકાંડ",
      "रामायण: बालकाण्ड"
-    ]
+    ],
+    "id": "ramayan-bala",
+    "cover": "assets/diya/ramayan-bala/c1-p1.jpg"
    },
    {
     "k": "Ramayana Ayodhya Kand Dasharatha Kaikeyi exile Bharata sandals Guha",
