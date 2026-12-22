@@ -5471,9 +5471,203 @@
     "gu": "તારું મન ભટકે ત્યારે તેને હળવેથી પાછું વાળવામાં તને શું મદદ કરે છે?",
     "ne": "तिम्रो मन बहकिँदा त्यसलाई बिस्तारै फर्काउन तिमीलाई केले मद्दत गर्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 47: Old Friends and a Precious Coconut",
+    "mr": "अध्याय ४७: जुने मित्र आणि मौल्यवान नारळ",
+    "gu": "અધ્યાય ૪૭: જૂના મિત્રો અને કીમતી નાળિયેર",
+    "ne": "अध्याय ४७: पुराना साथी र अनमोल नरिवल"
+   },
+   "pages": [
+    {
+     "img": "c47-p1.jpg",
+     "alt": "In a green hill garden, a man in a maroon turban leans on a walking stick while a friend in a black cap points into the distance, telling him something.",
+     "text": {
+      "en": "Kakasaheb Dixit was a busy lawyer in Bombay. In an accident he had hurt his foot, and it stayed sore even after many treatments. One day at Lonavla he met his old friend Nanasaheb Chandorkar. Go to Sai Baba, Nanasaheb told him. Kakasaheb decided to ask Baba for peace of mind, as well as help for his leg.",
+      "mr": "काकासाहेब दीक्षित मुंबईतले एक व्यस्त वकील होते. एका अपघातात त्यांच्या पायाला दुखापत झाली होती, आणि अनेक उपचारांनंतरही तो दुखत होता. एके दिवशी लोणावळ्यात त्यांना त्यांचे जुने मित्र नानासाहेब चांदोरकर भेटले. साईबाबांकडे जा, नानासाहेब म्हणाले. काकासाहेबांनी ठरवलं, बाबांकडे पायासाठी मदत आणि मनाची शांतीही मागायची.",
+      "gu": "કાકાસાહેબ દીક્ષિત મુંબઈના એક વ્યસ્ત વકીલ હતા. એક અકસ્માતમાં તેમના પગે ઈજા થઈ હતી, અને ઘણી સારવાર પછી પણ તે દુખતો હતો. એક દિવસ લોનાવલામાં તેમને તેમના જૂના મિત્ર નાનાસાહેબ ચાંદોરકર મળ્યા. સાઈબાબા પાસે જાઓ, નાનાસાહેબે કહ્યું. કાકાસાહેબે નક્કી કર્યું, બાબા પાસે પગ માટે મદદ અને મનની શાંતિ પણ માગવી.",
+      "ne": "काकासाहेब दीक्षित मुम्बईका एक व्यस्त वकिल थिए। एउटा दुर्घटनामा उनको खुट्टामा चोट लागेको थियो, र धेरै उपचारपछि पनि दुखिरहन्थ्यो। एक दिन लोणावळामा उनले आफ्ना पुराना साथी नानासाहेब चान्दोरकरलाई भेटे। साईबाबाकहाँ जानुहोस्, नानासाहेबले भने। काकासाहेबले बाबासँग खुट्टाका लागि सहयोग र मनको शान्ति पनि माग्ने निधो गरे।"
+     }
+    },
+    {
+     "img": "c47-p2.jpg",
+     "alt": "In a grand room, a young man in a green turban pulls back a curtain to show a large painting of Sai Baba, and a man in a maroon turban bows to it while Shama smiles.",
+     "text": {
+      "en": "Some time later, Kakasaheb was in Ahmednagar, staying with friends. Baba had sent Shama to the same town! At the friends' house, a large picture of Baba was uncovered, and Kakasaheb bowed to it with love. The picture was to go to Shirdi, and so was he.",
+      "mr": "काही काळानंतर काकासाहेब अहमदनगरला मित्रांकडे राहत होते. बाबांनी शामांनाही त्याच गावी पाठवलं होतं! मित्रांच्या घरी बाबांचं एक मोठं चित्र उघडलं गेलं, आणि काकासाहेबांनी त्याला प्रेमाने नमस्कार केला. ते चित्र शिर्डीला जाणार होतं, आणि ते स्वतःसुद्धा.",
+      "gu": "થોડા સમય પછી કાકાસાહેબ અહમદનગરમાં મિત્રોને ત્યાં રહેતા હતા. બાબાએ શામાને પણ એ જ ગામ મોકલ્યા હતા! મિત્રોના ઘરે બાબાનું એક મોટું ચિત્ર ખોલવામાં આવ્યું, અને કાકાસાહેબે તેને પ્રેમથી નમન કર્યું. એ ચિત્ર શિરડી જવાનું હતું, અને તેઓ પોતે પણ.",
+      "ne": "केही समयपछि काकासाहेब अहमदनगरमा साथीहरूकहाँ बस्दै थिए। बाबाले शामालाई पनि त्यही सहरमा पठाउनुभएको थियो! साथीहरूको घरमा बाबाको एउटा ठूलो चित्र खोलियो, र काकासाहेबले मायाले त्यसलाई ढोगे। त्यो चित्र शिर्डी जाँदै थियो, र उनी आफैँ पनि।"
+     }
+    },
+    {
+     "img": "c47-p3.jpg",
+     "alt": "Inside an old first-class railway carriage, a man in a maroon turban and Shama sit facing each other, smiling, with a large cloth-wrapped picture beside them.",
+     "text": {
+      "en": "They travelled together by train, carrying the picture carefully. The carriage they wanted was full, but a kind guard who knew Kakasaheb gave them seats in first class. On the way they met Nanasaheb, bathed in the Godavari river, and went on happily to Shirdi.",
+      "mr": "चित्र जपून घेऊन ते रेल्वेने एकत्र निघाले. त्यांना हवा तो डबा भरलेला होता, पण काकासाहेबांना ओळखणाऱ्या एका दयाळू गार्डने त्यांना पहिल्या वर्गात जागा दिली. वाटेत त्यांना नानासाहेब भेटले, त्यांनी गोदावरीत स्नान केलं, आणि आनंदाने शिर्डीला पोहोचले.",
+      "gu": "ચિત્ર સાચવીને લઈને તેઓ ટ્રેનમાં સાથે નીકળ્યા. તેમને જોઈતો ડબ્બો ભરેલો હતો, પણ કાકાસાહેબને ઓળખતા એક દયાળુ ગાર્ડે તેમને પહેલા વર્ગમાં જગ્યા આપી. રસ્તામાં તેમને નાનાસાહેબ મળ્યા, તેમણે ગોદાવરીમાં સ્નાન કર્યું, અને આનંદથી શિરડી પહોંચ્યા.",
+      "ne": "चित्र होसियारीसाथ बोकेर उनीहरू रेलमा सँगै गए। उनीहरूले चाहेको डिब्बा भरिएको थियो, तर काकासाहेबलाई चिन्ने एक दयालु गार्डले उनीहरूलाई पहिलो दर्जामा ठाउँ दिए। बाटोमा उनीहरूले नानासाहेबलाई भेटे, गोदावरीमा नुहाए, र खुसीसाथ शिर्डी पुगे।"
+     }
+    },
+    {
+     "img": "c47-p4.jpg",
+     "alt": "In the mosque, a man in a maroon turban kneels with tears of joy before Sai Baba, who opens his arms in welcome while Shama smiles behind.",
+     "text": {
+      "en": "When Kakasaheb saw Baba, tears filled his eyes. Baba smiled and said, I have been waiting for you. That is why I sent Shama ahead to bring you here. Kakasaheb felt he had come home.",
+      "mr": "बाबांना पाहताच काकासाहेबांचे डोळे भरून आले. बाबा हसून म्हणाले, मी तुझी वाटच पाहत होतो. म्हणूनच तुला आणायला मी शामाला पुढे पाठवलं. काकासाहेबांना वाटलं, आपण घरी आलो.",
+      "gu": "બાબાને જોતાં જ કાકાસાહેબની આંખો ભરાઈ આવી. બાબાએ હસીને કહ્યું, હું તારી જ રાહ જોતો હતો. એટલે જ તને લાવવા મેં શામાને આગળ મોકલ્યો. કાકાસાહેબને લાગ્યું કે તેઓ ઘરે આવ્યા છે.",
+      "ne": "बाबालाई देख्नेबित्तिकै काकासाहेबका आँखा भरिए। बाबाले मुस्कुराउँदै भन्नुभयो, म तिम्रै बाटो हेरिरहेको थिएँ। त्यसैले तिमीलाई ल्याउन मैले शामालाई अगाडि पठाएँ। काकासाहेबलाई आफू घर आइपुगेझैँ लाग्यो।"
+     }
+    },
+    {
+     "img": "c47-p5.jpg",
+     "alt": "On the steps of a two-storey stone guest house with a wooden balcony, a man in a maroon turban welcomes young pilgrims carrying bundles.",
+     "text": {
+      "en": "Kakasaheb stayed close to Baba for many years. He built a guest house in Shirdi, which people still call Dixit Wada, where pilgrims could rest. Many years later, in 1926, he passed away peacefully on a train while talking about Baba with Hemadpant, just as devotees believe Baba had promised him.",
+      "mr": "काकासाहेब अनेक वर्षं बाबांजवळ राहिले. त्यांनी शिर्डीत एक धर्मशाळा बांधली, जिला लोक आजही दीक्षितवाडा म्हणतात, जिथे यात्रेकरू विसावा घेत. पुढे अनेक वर्षांनी, १९२६ मध्ये, हेमाडपंतांसोबत रेल्वेत बाबांबद्दल बोलत असताना ते शांतपणे गेले, भक्त मानतात तसं, बाबांनी त्यांना दिलेल्या वचनाप्रमाणे.",
+      "gu": "કાકાસાહેબ ઘણાં વર્ષો બાબાની પાસે રહ્યા. તેમણે શિરડીમાં એક ધર્મશાળા બાંધી, જેને લોકો આજે પણ દીક્ષિતવાડો કહે છે, જ્યાં યાત્રાળુઓ આરામ કરતા. પછી ઘણાં વર્ષો પછી, ૧૯૨૬માં, હેમાડપંત સાથે ટ્રેનમાં બાબા વિશે વાત કરતાં તેઓ શાંતિથી ગયા, ભક્તો માને છે તેમ, બાબાએ તેમને આપેલા વચન મુજબ.",
+      "ne": "काकासाहेब धेरै वर्ष बाबाको नजिक बसे। उनले शिर्डीमा एउटा धर्मशाला बनाए, जसलाई मानिसहरू आज पनि दीक्षितवाडा भन्छन्, जहाँ तीर्थयात्री आराम गर्थे। धेरै वर्षपछि, सन् १९२६ मा, हेमाडपन्तसँग रेलमा बाबाबारे कुरा गर्दै गर्दा उनी शान्तसँग गए, भक्तहरूको विश्वासअनुसार, बाबाले उनलाई दिएको वाचाझैँ।"
+     }
+    },
+    {
+     "img": "c47-p6.jpg",
+     "alt": "By a wide river at sunset, a monk in saffron with a short black beard sits by a small sacred fire and hands a coconut to a young man in a blue turban.",
+     "text": {
+      "en": "Far away, on the banks of the Godavari, lived a great saint named Tembe Swami. Like Baba, he kept a sacred fire always burning. One day a lawyer named Pundalikrao visited him and spoke of Baba. The Swami gave him a coconut. Please offer this to my brother in Shirdi, he said, and ask him to remember me.",
+      "mr": "दूर गोदावरीच्या काठी टेंबे स्वामी नावाचे एक महान संत राहत. बाबांसारखी तेही नेहमी पवित्र धुनी पेटती ठेवत. एके दिवशी पुंडलिकराव नावाचे वकील त्यांना भेटले आणि बाबांबद्दल बोलले. स्वामींनी त्यांना एक नारळ दिला. हा शिर्डीतल्या माझ्या भावाला अर्पण करा, ते म्हणाले, आणि माझी आठवण ठेवायला सांगा.",
+      "gu": "દૂર ગોદાવરીના કિનારે ટેંબે સ્વામી નામના એક મહાન સંત રહેતા. બાબાની જેમ તેઓ પણ હંમેશાં પવિત્ર ધૂણી સળગતી રાખતા. એક દિવસ પુંડલિકરાવ નામના વકીલ તેમને મળ્યા અને બાબા વિશે વાત કરી. સ્વામીએ તેમને એક નાળિયેર આપ્યું. આ શિરડીમાં મારા ભાઈને ધરજો, તેમણે કહ્યું, અને મને યાદ રાખવા કહેજો.",
+      "ne": "टाढा गोदावरीको किनारमा टेम्बे स्वामी नाम गरेका एक महान् सन्त बस्थे। बाबाझैँ उनी पनि सधैँ पवित्र धुनी बालेर राख्थे। एक दिन पुण्डलिकराव नाम गरेका वकिल उनलाई भेट्न आए र बाबाबारे कुरा गरे। स्वामीले उनलाई एउटा नरिवल दिए। यो शिर्डीमा मेरा दाजुलाई चढाइदिनुहोस्, उनले भने, र मलाई सम्झिरहन भन्नुहोस्।"
+     }
+    },
+    {
+     "img": "c47-p7.jpg",
+     "alt": "In an old railway carriage, three young travellers eat a spicy snack mixed with coconut pieces, and the man in the blue turban suddenly clutches his forehead, remembering.",
+     "text": {
+      "en": "On the long train journey, Pundalikrao and his friends grew hungry. They broke a coconut to mix with their spicy snack. It tasted wonderful! Then Pundalikrao suddenly remembered: that was the coconut for Baba! He felt terrible.",
+      "mr": "लांबच्या रेल्वे प्रवासात पुंडलिकराव आणि त्यांच्या मित्रांना भूक लागली. त्यांनी तिखट चिवड्यात घालायला एक नारळ फोडला. चव छान लागली! आणि अचानक पुंडलिकरावांना आठवलं: तो तर बाबांसाठीचा नारळ होता! त्यांना फार वाईट वाटलं.",
+      "gu": "લાંબી ટ્રેન મુસાફરીમાં પુંડલિકરાવ અને તેમના મિત્રોને ભૂખ લાગી. તેમણે તીખા ચેવડામાં નાખવા એક નાળિયેર ફોડ્યું. સ્વાદ સરસ લાગ્યો! અને અચાનક પુંડલિકરાવને યાદ આવ્યું: એ તો બાબા માટેનું નાળિયેર હતું! તેમને બહુ ખરાબ લાગ્યું.",
+      "ne": "लामो रेलयात्रामा पुण्डलिकराव र उनका साथीहरूलाई भोक लाग्यो। उनीहरूले पिरो चिउरामा मिसाउन एउटा नरिवल फोडे। स्वाद मीठो भयो! अनि अचानक पुण्डलिकरावलाई याद आयो: त्यो त बाबाका लागि ल्याएको नरिवल थियो! उनलाई निकै नराम्रो लाग्यो।"
+     }
+    },
+    {
+     "img": "c47-p8.jpg",
+     "alt": "In the mosque, a young man in a blue turban kneels, looking sorry, holding out a new coconut, while Sai Baba smiles and gently pushes it back.",
+     "text": {
+      "en": "In Shirdi, before he could say a word, Baba asked, Where is the coconut my brother sent? Pundalikrao told the truth and offered a new one. Baba said no. That coconut was worth far more than any other. But do not worry, Baba said kindly. It broke because I willed it. Do not think I did this good thing or I did that bad thing. Stay humble.",
+      "mr": "शिर्डीत ते काही बोलण्याआधीच बाबांनी विचारलं, माझ्या भावाने पाठवलेला नारळ कुठे आहे? पुंडलिकरावांनी खरं सांगितलं आणि नवा नारळ देऊ केला. बाबा म्हणाले, नको. तो नारळ इतर कोणत्याही नारळापेक्षा मौल्यवान होता. पण काळजी करू नकोस, बाबा प्रेमाने म्हणाले. माझ्या इच्छेने तो फुटला. हे चांगलं मी केलं, ते वाईट मी केलं, असं मानू नकोस. नम्र राहा.",
+      "gu": "શિરડીમાં તેઓ કંઈ બોલે તે પહેલાં જ બાબાએ પૂછ્યું, મારા ભાઈએ મોકલેલું નાળિયેર ક્યાં છે? પુંડલિકરાવે સાચું કહ્યું અને નવું નાળિયેર આપવા કહ્યું. બાબાએ ના પાડી. એ નાળિયેર બીજા કોઈ પણ નાળિયેર કરતાં ઘણું કીમતી હતું. પણ ચિંતા ન કર, બાબાએ પ્રેમથી કહ્યું. મારી ઇચ્છાથી એ ફૂટ્યું. આ સારું મેં કર્યું, પેલું ખરાબ મેં કર્યું, એમ ન માન. નમ્ર રહે.",
+      "ne": "शिर्डीमा उनी केही बोल्नुअघि नै बाबाले सोध्नुभयो, मेरा भाइले पठाएको नरिवल कहाँ छ? पुण्डलिकरावले साँचो कुरा भने र नयाँ नरिवल दिन खोजे। बाबाले नाइँ भन्नुभयो। त्यो नरिवल अरू कुनै नरिवलभन्दा धेरै अनमोल थियो। तर चिन्ता नगर, बाबाले मायाले भन्नुभयो। मेरो इच्छाले त्यो फुट्यो। यो राम्रो मैले गरेँ, त्यो नराम्रो मैले गरेँ, भनेर नसोच। नम्र बस।"
+     }
+    },
+    {
+     "img": "c47-p9.jpg",
+     "alt": "In the mosque, three brothers in black coats bow with folded hands, one wiping a tear, while Sai Baba holds out his arms to welcome them like old friends.",
+     "text": {
+      "en": "In 1912, Baba told everyone, Many of my own people are coming today. Soon the Dhurandhar brothers from Bombay arrived. Baba greeted them like old friends, and they were moved to tears. One brother, Balaram, had long had trouble breathing. The book tells that after Baba blessed him, his breathing eased for many years. Doctors and medicine also help the body to heal.",
+      "mr": "१९१२ मध्ये बाबांनी सगळ्यांना सांगितलं, आज माझी बरीच माणसं येणार आहेत. लवकरच मुंबईहून धुरंधर बंधू आले. बाबांनी त्यांचं जुन्या मित्रांसारखं स्वागत केलं, आणि त्यांच्या डोळ्यांत पाणी आलं. बलराम नावाच्या एका भावाला बऱ्याच काळापासून श्वासाचा त्रास होता. ग्रंथ सांगतो की बाबांच्या आशीर्वादानंतर अनेक वर्षं त्यांचा श्वास मोकळा राहिला. डॉक्टर आणि औषधंही शरीर बरं व्हायला मदत करतात.",
+      "gu": "૧૯૧૨માં બાબાએ બધાને કહ્યું, આજે મારા ઘણા પોતાના લોકો આવવાના છે. થોડી વારમાં મુંબઈથી ધુરંધર ભાઈઓ આવ્યા. બાબાએ તેમનું જૂના મિત્રોની જેમ સ્વાગત કર્યું, અને તેમની આંખોમાં આંસુ આવ્યાં. બલરામ નામના એક ભાઈને ઘણા સમયથી શ્વાસની તકલીફ હતી. ગ્રંથ કહે છે કે બાબાના આશીર્વાદ પછી ઘણાં વર્ષો સુધી તેમનો શ્વાસ સરળ રહ્યો. ડૉક્ટર અને દવાઓ પણ શરીરને સાજું થવામાં મદદ કરે છે.",
+      "ne": "सन् १९१२ मा बाबाले सबैलाई भन्नुभयो, आज मेरा धेरै आफ्ना मानिस आउँदैछन्। छिट्टै मुम्बईबाट धुरन्धर दाजुभाइ आइपुगे। बाबाले उनीहरूलाई पुराना साथीझैँ स्वागत गर्नुभयो, र उनीहरूका आँखा रसाए। बलराम नाम गरेका एक भाइलाई लामो समयदेखि सास फेर्न गाह्रो थियो। ग्रन्थ भन्छ, बाबाको आशीर्वादपछि धेरै वर्षसम्म उनलाई सास फेर्न सजिलो भयो। डाक्टर र औषधिले पनि शरीर निको हुन मद्दत गर्छन्।"
+     }
+    },
+    {
+     "img": "c47-p10.jpg",
+     "alt": "Today: in a bright classroom, a boy in a navy T-shirt holds out a nearly empty cookie box, looking sorry but brave, while his teacher kneels and smiles warmly.",
+     "text": {
+      "en": "Today, Tejas was carrying a box of cookies his mother had baked for his teacher. On the bus he ate one, then another, then another! At school he held out the nearly empty box. I am sorry, he said. I ate them. His teacher smiled. Thank you for telling me the truth, Tejas. That is the best gift of all.",
+      "mr": "आज तेजस आईने बाईंसाठी केलेल्या बिस्किटांचा डबा घेऊन जात होता. बसमध्ये त्याने एक खाल्लं, मग दुसरं, मग तिसरं! शाळेत त्याने जवळजवळ रिकामा डबा पुढे केला. माफ करा, तो म्हणाला. मी ती खाल्ली. बाई हसल्या. खरं सांगितल्याबद्दल धन्यवाद, तेजस. हीच सगळ्यात छान भेट आहे.",
+      "gu": "આજે તેજસ મમ્મીએ ટીચર માટે બનાવેલી બિસ્કિટનો ડબ્બો લઈ જતો હતો. બસમાં તેણે એક ખાધું, પછી બીજું, પછી ત્રીજું! શાળામાં તેણે લગભગ ખાલી ડબ્બો આગળ ધર્યો. માફ કરજો, તેણે કહ્યું. મેં એ ખાઈ લીધાં. ટીચર હસ્યાં. સાચું કહેવા બદલ આભાર, તેજસ. આ જ સૌથી સરસ ભેટ છે.",
+      "ne": "आज तेजस आमाले शिक्षिकाका लागि बनाएका बिस्कुटको बट्टा लिएर जाँदै थियो। बसमा उसले एउटा खायो, अनि अर्को, अनि अर्को! विद्यालयमा उसले झन्डै खाली बट्टा अगाडि सार्यो। माफ गर्नुहोस्, उसले भन्यो। मैले ती खाएँ। शिक्षिका मुस्कुराउनुभयो। साँचो बोलेकोमा धन्यवाद, तेजस। यही सबैभन्दा राम्रो उपहार हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba gathered his devotees with love, like old friends. And when we make a mistake, telling the truth and staying humble matter more than anything we could give.",
+    "mr": "बाबांनी आपल्या भक्तांना जुन्या मित्रांसारखं प्रेमाने जवळ केलं. आणि चूक झाली की खरं सांगणं आणि नम्र राहणं, हे आपण देऊ शकणाऱ्या कोणत्याही भेटीपेक्षा मोठं असतं.",
+    "gu": "બાબાએ પોતાના ભક્તોને જૂના મિત્રોની જેમ પ્રેમથી અપનાવ્યા. અને ભૂલ થાય ત્યારે સાચું કહેવું અને નમ્ર રહેવું, આપણે આપી શકીએ તે કોઈ પણ ભેટ કરતાં મોટું છે.",
+    "ne": "बाबाले आफ्ना भक्तलाई पुराना साथीझैँ मायाले अँगाल्नुभयो। र गल्ती हुँदा साँचो बोल्नु र नम्र रहनु, हामीले दिन सक्ने कुनै पनि उपहारभन्दा ठूलो हो।"
+   },
+   "wonder": {
+    "en": "When did telling the truth make something better for you?",
+    "mr": "खरं सांगितल्याने तुझ्यासाठी एखादी गोष्ट कधी चांगली झाली?",
+    "gu": "સાચું કહેવાથી તારે માટે કોઈ વાત ક્યારે સારી થઈ?",
+    "ne": "साँचो बोल्दा तिम्रो लागि कुनै कुरा कहिले राम्रो भयो?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 48: The Lamp Keeps Shining",
+    "mr": "अध्याय ४८: दिवा तेवत राहतो",
+    "gu": "અધ્યાય ૪૮: દીવો ઝળહળતો રહે છે",
+    "ne": "अध्याय ४८: दियो बलिरहन्छ"
+   },
+   "pages": [
+    {
+     "img": "c48-p1.jpg",
+     "alt": "At night by an oil lamp, a man in a black cap and round glasses gently closes a large finished book, smiling gratefully, with a marigold garland beside it.",
+     "text": {
+      "en": "And so Hemadpant finished his great book about Sai Baba's life. He wrote it with love and thanks, hoping it would be read in every home. Later, another devotee named Deo helped complete the last parts, so that the book could reach everyone.",
+      "mr": "अशा रीतीने हेमाडपंतांनी साईबाबांच्या जीवनावरचा आपला महान ग्रंथ पूर्ण केला. तो घराघरात वाचला जावा अशा आशेने त्यांनी तो प्रेमाने आणि कृतज्ञतेने लिहिला. पुढे देव नावाच्या दुसऱ्या भक्ताने शेवटचे भाग पूर्ण करायला मदत केली, म्हणजे हा ग्रंथ सगळ्यांपर्यंत पोहोचू शकेल.",
+      "gu": "આમ હેમાડપંતે સાઈબાબાના જીવન વિશેનો પોતાનો મહાન ગ્રંથ પૂરો કર્યો. તે ઘરેઘરે વંચાય એવી આશાથી તેમણે તે પ્રેમ અને આભાર સાથે લખ્યો. પછી દેવ નામના બીજા એક ભક્તે છેલ્લા ભાગ પૂરા કરવામાં મદદ કરી, જેથી આ ગ્રંથ બધા સુધી પહોંચી શકે.",
+      "ne": "यसरी हेमाडपन्तले साईबाबाको जीवनबारेको आफ्नो महान् ग्रन्थ पूरा गरे। यो घरघरमा पढियोस् भन्ने आशाले उनले यसलाई माया र कृतज्ञताका साथ लेखे। पछि देव नाम गरेका अर्का भक्तले अन्तिम भागहरू पूरा गर्न मद्दत गरे, ताकि यो ग्रन्थ सबैसम्म पुगोस्।"
+     }
+    },
+    {
+     "img": "c48-p2.jpg",
+     "alt": "On a calm golden sea, Sai Baba steers a wooden sailing boat carrying many kinds of people safely across the water.",
+     "text": {
+      "en": "What does the book teach us? Have faith and patience, which devotees call shraddha and saburi. Love every living being. Hemadpant said that life can feel like a wide, stormy sea, full of anger, greed and worry, and a true teacher is like a boat that carries us safely across.",
+      "mr": "हा ग्रंथ आपल्याला काय शिकवतो? श्रद्धा आणि सबुरी ठेवा. प्रत्येक जीवावर प्रेम करा. हेमाडपंत म्हणतात, आयुष्य कधी कधी राग, लोभ आणि काळजीने भरलेल्या मोठ्या, वादळी समुद्रासारखं वाटतं, आणि खरा गुरू एका नावेसारखा असतो, जो आपल्याला सुखरूप पलीकडे नेतो.",
+      "gu": "આ ગ્રંથ આપણને શું શીખવે છે? શ્રદ્ધા અને સબુરી રાખો. દરેક જીવને પ્રેમ કરો. હેમાડપંત કહે છે, જીવન ક્યારેક ગુસ્સો, લોભ અને ચિંતાથી ભરેલા મોટા, તોફાની દરિયા જેવું લાગે છે, અને સાચા ગુરુ એક હોડી જેવા છે, જે આપણને સલામત સામે પાર લઈ જાય છે.",
+      "ne": "यो ग्रन्थले हामीलाई के सिकाउँछ? श्रद्धा र सबुरी राख। हरेक जीवलाई माया गर। हेमाडपन्त भन्छन्, जीवन कहिलेकाहीँ रिस, लोभ र चिन्ताले भरिएको ठूलो, आँधीवाला समुद्रजस्तो लाग्छ, र साँचो गुरु एउटा डुङ्गाजस्तै हुन्, जसले हामीलाई सुरक्षित पारि पुर्याउँछन्।"
+     }
+    },
+    {
+     "img": "c48-p3.jpg",
+     "alt": "In a peaceful shrine hall, a young priest waves a five-flame brass lamp before a garlanded painting of Sai Baba while many devotees sing with folded hands.",
+     "text": {
+      "en": "At the end of the book is the Arati, a song of love sung to Baba, asking for shelter at his feet. In Shirdi, devotees still sing the Arati every morning and evening, with lamps, bells and flowers, just as they did long ago. Thursdays are especially joyful.",
+      "mr": "ग्रंथाच्या शेवटी आरती आहे, बाबांच्या चरणी आश्रय मागणारं प्रेमाचं गीत. शिर्डीत भक्त आजही रोज सकाळ-संध्याकाळ दिवे, घंटा आणि फुलांसह आरती गातात, अगदी पूर्वीसारखीच. गुरुवार विशेष आनंदाचा असतो.",
+      "gu": "ગ્રંથના અંતે આરતી છે, બાબાના ચરણોમાં આશરો માગતું પ્રેમનું ગીત. શિરડીમાં ભક્તો આજે પણ રોજ સવાર-સાંજ દીવા, ઘંટ અને ફૂલો સાથે આરતી ગાય છે, બરાબર પહેલાંની જેમ. ગુરુવાર ખાસ આનંદનો હોય છે.",
+      "ne": "ग्रन्थको अन्त्यमा आरती छ, बाबाको चरणमा शरण माग्ने मायाको गीत। शिर्डीमा भक्तहरू आज पनि हरेक बिहान-बेलुका दियो, घण्टी र फूलसहित आरती गाउँछन्, ठ्याक्कै पहिलेझैँ। बिहीबार विशेष आनन्दको दिन हुन्छ।"
+     }
+    },
+    {
+     "img": "c48-p4.jpg",
+     "alt": "In a cosy living room, a young mother and father and their two children sit on a mat reading a big picture book together, beside a small lamp and marigolds.",
+     "text": {
+      "en": "Hemadpant hoped families would read the book together, a little at a time. Many devotees read it on special days such as Guru Purnima, Ram Navami and Dasara. Even one small page a day, read with a calm and loving heart, can light up your whole day.",
+      "mr": "कुटुंबांनी हा ग्रंथ एकत्र, थोडा थोडा वाचावा अशी हेमाडपंतांची इच्छा होती. अनेक भक्त गुरुपौर्णिमा, रामनवमी आणि दसरा अशा खास दिवशी तो वाचतात. शांत आणि प्रेमळ मनाने रोज वाचलेलं एक छोटं पानसुद्धा आपला सगळा दिवस उजळू शकतं.",
+      "gu": "કુટુંબો આ ગ્રંથ સાથે મળીને, થોડો થોડો વાંચે એવી હેમાડપંતની ઇચ્છા હતી. ઘણા ભક્તો ગુરુપૂર્ણિમા, રામનવમી અને દશેરા જેવા ખાસ દિવસે તે વાંચે છે. શાંત અને પ્રેમાળ મનથી રોજ વાંચેલું એક નાનું પાનું પણ આખો દિવસ ઉજાળી શકે છે.",
+      "ne": "परिवारहरूले यो ग्रन्थ सँगै, अलि-अलि गरेर पढून् भन्ने हेमाडपन्तको इच्छा थियो। धेरै भक्त गुरुपूर्णिमा, रामनवमी र दशैँजस्ता विशेष दिनमा यो पढ्छन्। शान्त र मायालु मनले हरेक दिन पढेको एउटा सानो पानाले पनि दिनभरि उज्यालो पार्न सक्छ।"
+     }
+    },
+    {
+     "img": "c48-p5.jpg",
+     "alt": "Today: on a balcony at dusk with fairy lights, a girl in a turquoise kurta lights a small clay lamp with her smiling grandmother.",
+     "text": {
+      "en": "Today, Mahi and her grandmother read the very last page of Baba's story together. They lit a little clay lamp on the balcony. What did you learn? Grandma asked. Mahi thought. To be patient, to tell the truth, to share, and to be kind to every living thing. Grandma smiled. Then the lamp will keep shining.",
+      "mr": "आज माही आणि तिच्या आजीने बाबांच्या गोष्टीचं अगदी शेवटचं पान एकत्र वाचलं. त्यांनी बाल्कनीत एक छोटी पणती लावली. तू काय शिकलीस? आजीने विचारलं. माहीने विचार केला. धीर धरायला, खरं बोलायला, वाटून घ्यायला, आणि प्रत्येक जीवाशी प्रेमाने वागायला. आजी हसली. मग हा दिवा तेवत राहील.",
+      "gu": "આજે માહી અને તેનાં દાદીએ બાબાની વાતનું છેક છેલ્લું પાનું સાથે વાંચ્યું. તેમણે બાલ્કનીમાં એક નાનો માટીનો દીવો પ્રગટાવ્યો. તું શું શીખી? દાદીએ પૂછ્યું. માહીએ વિચાર્યું. ધીરજ રાખવાનું, સાચું બોલવાનું, વહેંચવાનું, અને દરેક જીવ સાથે પ્રેમથી વર્તવાનું. દાદી હસ્યાં. તો આ દીવો ઝળહળતો રહેશે.",
+      "ne": "आज माही र उसकी हजुरआमाले बाबाको कथाको एकदमै अन्तिम पाना सँगै पढे। उनीहरूले बार्दलीमा एउटा सानो माटोको दियो बाले। तिमीले के सिक्यौ? हजुरआमाले सोध्नुभयो। माहीले सोची। धैर्य राख्न, साँचो बोल्न, बाँडेर खान, र हरेक जीवसँग मायालु हुन। हजुरआमा मुस्कुराउनुभयो। अनि यो दियो बलिरहनेछ।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "The whole story of Sai Baba teaches faith and patience, honesty and sharing, and love for every living being. Like a lamp, these lessons keep shining whenever we live them.",
+    "mr": "साईबाबांची संपूर्ण कथा श्रद्धा आणि सबुरी, प्रामाणिकपणा आणि वाटून घेणं, आणि प्रत्येक जीवावर प्रेम शिकवते. दिव्यासारख्या, ही शिकवण आपण आचरणात आणतो तेव्हा तेवत राहते.",
+    "gu": "સાઈબાબાની આખી કથા શ્રદ્ધા અને સબુરી, પ્રામાણિકતા અને વહેંચણી, અને દરેક જીવ માટે પ્રેમ શીખવે છે. દીવાની જેમ, આ શીખ આપણે જીવનમાં ઉતારીએ ત્યારે ઝળહળતી રહે છે.",
+    "ne": "साईबाबाको सम्पूर्ण कथाले श्रद्धा र सबुरी, इमानदारी र बाँडचुँड, र हरेक जीवप्रति माया सिकाउँछ। दियोझैँ, यी शिक्षा हामीले जीवनमा उतार्दा बलिरहन्छन्।"
+   },
+   "wonder": {
+    "en": "Which lesson from Baba's story would you most like to keep with you?",
+    "mr": "बाबांच्या कथेतली कोणती शिकवण तुला सगळ्यात जास्त जपून ठेवायला आवडेल?",
+    "gu": "બાબાની કથાની કઈ શીખ તને સૌથી વધુ સાચવી રાખવી ગમશે?",
+    "ne": "बाबाको कथाको कुन शिक्षा तिमी सबैभन्दा बढी आफूसँग राख्न चाहन्छौ?"
+   }
   }
  ],
- "complete": false
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.saisatcharitra = s; })();
