@@ -258,8 +258,175 @@
    "wonder": {
     "en": "How can you bring hope to someone who feels alone?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 4: The Burning Tail"
+   },
+   "pages": [
+    {
+     "img": "c4-p1.jpg",
+     "alt": "In the garden of red-flowering trees, Hanuman cheekily shakes a tree so flowers and fruit fly everywhere, while startled guards run towards him.",
+     "text": {
+      "en": "Before leaving, Hanuman wanted to see Ravana face to face and warn him. So he made himself big again and shook the trees of the garden until flowers and fruit flew everywhere. Guards came running from all sides."
+     }
+    },
+    {
+     "img": "c4-p2.jpg",
+     "alt": "A young prince in dark armour casts a glowing golden magic rope around Hanuman, who calmly lets himself be tied.",
+     "text": {
+      "en": "Ravana's son, Prince Indrajit, threw a magic rope around Hanuman. Hanuman could have broken free, but he let himself be caught. This way, they will take me straight to Ravana, he thought with a smile."
+     }
+    },
+    {
+     "img": "c4-p3.jpg",
+     "alt": "In the golden court, Hanuman sits calmly on his own tail coiled up as tall as the ten-headed king's throne.",
+     "text": {
+      "en": "In the court, no one offered Hanuman a seat. So he curled up his long tail into a tall tower and sat on it, as high as Ravana's throne. Then he said boldly, Give Sita back to Rama and say sorry. That is the only wise thing to do."
+     }
+    },
+    {
+     "img": "c4-p4.jpg",
+     "alt": "A calm man in white steps forward and raises his hand to the angry ten-headed king, while Hanuman stands nearby.",
+     "text": {
+      "en": "Ravana was furious and shouted that Hanuman must be punished. But his brother Vibhishana stepped forward. A messenger must never be harmed, he said. That is the rule of kings. So Ravana thought of another plan."
+     }
+    },
+    {
+     "img": "c4-p5.jpg",
+     "alt": "In the garden at dusk, Sita kneels in prayer beside a small lamp, with a cool blue glow around her.",
+     "text": {
+      "en": "Set his tail on fire! Ravana ordered. When Sita heard, she folded her hands and prayed to Agni, the god of fire. Please, be cool and gentle to Hanuman. And her prayer was heard."
+     }
+    },
+    {
+     "img": "c4-p6.jpg",
+     "alt": "Hanuman, grown big, stands calmly slipping free of a loosened rope, the tip of his tail glowing with a small flame held high.",
+     "text": {
+      "en": "The guards wrapped Hanuman's tail in cloth and set it alight, but it did not hurt him at all. It felt as cool as a breeze. Hanuman smiled, grew bigger, and slipped right out of the ropes."
+     }
+    },
+    {
+     "img": "c4-p7.jpg",
+     "alt": "Far away at night, a small figure with a glowing tail leaps in an arc over the golden rooftops, a few distant roofs glowing orange.",
+     "text": {
+      "en": "With a mighty leap, Hanuman jumped onto the rooftops. He bounded from roof to roof, and the golden roofs of Lanka caught fire behind him. It was a warning to Ravana: Rama's friends are strong, and wrongdoing cannot last."
+     }
+    },
+    {
+     "img": "c4-p8.jpg",
+     "alt": "At night, the garden of red-flowering trees stays calm and safe, with Sita sitting peacefully, while far-off rooftops glow.",
+     "text": {
+      "en": "But Hanuman was careful. He made sure the garden where Sita sat stayed completely safe. Not a single leaf of her tree was touched."
+     }
+    },
+    {
+     "img": "c4-p9.jpg",
+     "alt": "At dawn by the sea, Hanuman dips the tip of his tail into the water with a happy sigh, while little fish peek up at him.",
+     "text": {
+      "en": "Then Hanuman ran down to the seashore and dipped his tail into the cool water. Ahhh, he sighed, as a little puff of steam rose up. Now it was time to go home."
+     }
+    },
+    {
+     "img": "c4-p10.jpg",
+     "alt": "Today, a boy stands up and politely but bravely speaks up in class, while other children listen and a teacher watches.",
+     "text": {
+      "en": "Today, some older children in Shlok's class kept taking over the reading corner so the younger ones could not use it. Shlok stood up and said politely but clearly, Please share, it is for everyone. Speaking the truth calmly, even to someone bigger, takes courage."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Hanuman spoke the truth bravely to a powerful king, and Vibhishana stood up for what was fair. Being brave means saying what is right, politely and clearly, even when it is not easy."
+   },
+   "wonder": {
+    "en": "When have you spoken up for what was fair?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 5: Good News for Rama"
+   },
+   "pages": [
+    {
+     "img": "c5-p1.jpg",
+     "alt": "In the safe garden at dawn, Hanuman bows goodbye to Sita, who smiles hopefully and blesses him.",
+     "text": {
+      "en": "Hanuman went to Sita one last time. Do not worry, Mother, he said. Rama will come very soon. Sita smiled for the first time in a long while and blessed him."
+     }
+    },
+    {
+     "img": "c5-p2.jpg",
+     "alt": "Hanuman flies happily back over the blue ocean in bright sunshine, with green land ahead.",
+     "text": {
+      "en": "Then Hanuman leapt into the sky once more and flew back across the ocean. This time his heart was light and happy. He had found Sita!"
+     }
+    },
+    {
+     "img": "c5-p3.jpg",
+     "alt": "On the beach, monkeys, the young prince and the old bear dance and cheer as Hanuman lands with a big grin.",
+     "text": {
+      "en": "On the shore, his friends were waiting anxiously. When they saw him coming, they jumped and cheered. Did you find her? cried Angada. I found her! said Hanuman, and everyone danced on the sand."
+     }
+    },
+    {
+     "img": "c5-p4.jpg",
+     "alt": "In a garden full of honey trees, happy monkeys swing and lick honey while an old garden keeper throws up his hands.",
+     "text": {
+      "en": "On the way home, the happy monkeys stopped at Madhuvan, King Sugriva's honey garden. They were so excited that they ate all the honey and fruit! The old garden keeper was cross. But when Sugriva heard, he laughed. They must have good news, he said."
+     }
+    },
+    {
+     "img": "c5-p5.jpg",
+     "alt": "A happy crowd of monkeys and bears marches back over green hills towards Rama, Lakshmana and the monkey king on a hilltop.",
+     "text": {
+      "en": "Soon the search party reached Kishkindha. Rama, Lakshmana and Sugriva stood on the hilltop, watching them come, their hearts beating fast."
+     }
+    },
+    {
+     "img": "c5-p6.jpg",
+     "alt": "Hanuman kneels and holds up a small golden hair jewel with a red gem to Rama, who reaches for it with tears in his eyes.",
+     "text": {
+      "en": "Hanuman bowed before Rama and held out Sita's hair jewel, the chudamani. Rama took it and held it close. It is Sita's, he whispered, and tears filled his eyes."
+     }
+    },
+    {
+     "img": "c5-p7.jpg",
+     "alt": "Rama hugs Hanuman tightly with tears of joy, while Lakshmana, the monkey king and the monkeys smile.",
+     "text": {
+      "en": "Rama hugged Hanuman tightly. You have done what no one else could do, he said. I can never repay you. Hanuman's eyes shone. Serving you is my greatest joy, he replied."
+     }
+    },
+    {
+     "img": "c5-p8.jpg",
+     "alt": "Sitting in a circle on the hilltop, Hanuman tells his adventure with excited gestures while everyone listens with wide eyes.",
+     "text": {
+      "en": "Then everyone sat in a circle, and Hanuman told the whole story: the great leap, the clever escape from Surasa, the golden city, Sita's courage and his burning tail. Everyone listened with wide eyes."
+     }
+    },
+    {
+     "img": "c5-p9.jpg",
+     "alt": "A huge, cheerful army of monkeys and bears marches south towards the sea, led by Rama, Lakshmana and their friends.",
+     "text": {
+      "en": "Now we know where Sita is, said Rama. Let us go and bring her home. Sugriva called his whole army of monkeys and bears, and they began the long march south towards the sea."
+     }
+    },
+    {
+     "img": "c5-p10.jpg",
+     "alt": "Today, a boy runs in through the front door and happily hugs his grandmother, showing her a small medal.",
+     "text": {
+      "en": "Today, Arush passed his swimming test and could not wait to tell his grandmother. He ran all the way home and hugged her. Sharing good news with the people we love makes happiness twice as big."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Hanuman worked hard and never gave up, and he brought hope back to Rama. Good news, shared with love, can fill a whole group with new strength and joy."
+   },
+   "wonder": {
+    "en": "Who is the first person you like to tell your good news to?"
+   }
   }
- ]
+ ],
+ "complete": true
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["ramayan-sundar"] = s; })();
