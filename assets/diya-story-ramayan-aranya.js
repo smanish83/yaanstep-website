@@ -175,6 +175,172 @@
    "wonder": {
     "en": "When might you need to say no firmly but kindly?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 3: The Golden Deer"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "A shining golden deer with silver spots steps out near the hut, and Sita points at it with delight.",
+     "text": {
+      "en": "One morning, a beautiful deer appeared near the hut. Its coat shone like gold, it had silver spots, and its antlers sparkled like jewels. Sita had never seen anything so lovely."
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "Sita holds Rama's arm and asks him to catch the deer, while Lakshmana raises a hand in warning.",
+     "text": {
+      "en": "Please catch it for me, Sita asked Rama. Lakshmana frowned. Brother, no real deer looks like that, he said. It may be a trick. But Rama wanted to make Sita happy. Stay here and look after Sita, he told Lakshmana."
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "Rama runs through the forest with his bow, chasing the golden deer, which always leaps just out of reach.",
+     "text": {
+      "en": "Rama followed the deer into the forest. Each time he came close, it leaped away again. Deeper and deeper it led him, far from the hut."
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "Rama stands surprised as, far away, the deer's glow fades into a dark misty shape drifting away like smoke.",
+     "text": {
+      "en": "Lakshmana was right. The deer was really Maricha, a rakshasa in disguise, sent by Ravana. When Rama's arrow touched him, his disguise melted away. But before he vanished, he cried out loudly in Rama's own voice: Help me, Sita! Help me, Lakshmana!"
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "At the hut, Sita, frightened, begs Lakshmana to go and help Rama, while he hesitates.",
+     "text": {
+      "en": "Sita heard the cry and was terrified. Go quickly, Rama is in danger! she begged. No one can hurt Rama, Lakshmana said gently. But Sita was so frightened that at last Lakshmana agreed to go."
+     }
+    },
+    {
+     "img": "c3-p6.jpg",
+     "alt": "Lakshmana draws a softly glowing line around the hut with the tip of his bow, while Sita watches from the doorway.",
+     "text": {
+      "en": "Many people tell that before he left, Lakshmana drew a line around the hut. Please do not step outside this line, he said. While you are inside it, you will be safe. Then he ran into the forest to find Rama."
+     }
+    },
+    {
+     "img": "c3-p7.jpg",
+     "alt": "An old holy man with a grey beard and a begging bowl stands outside the glowing line, and Sita comes to the door with fruit.",
+     "text": {
+      "en": "Soon an old holy man came to the hut, leaning on his stick. I am hungry, he said. Please give me some food. In those days, every guest was treated with care, so Sita brought out a basket of fruit."
+     }
+    },
+    {
+     "img": "c3-p8.jpg",
+     "alt": "Sita steps over the glowing line to give fruit to the holy man, whose shadow shows a king with ten heads.",
+     "text": {
+      "en": "Come out and give it to me properly, the holy man said. Sita did not want to be rude to a guest, so she stepped over the line. At once his shadow changed. This was no holy man. It was Ravana, the ten-headed king of Lanka."
+     }
+    },
+    {
+     "img": "c3-p9.jpg",
+     "alt": "Ravana, a huge king with ten crowned heads, rises into the sky in a golden flying chariot, with brave Sita inside looking back.",
+     "text": {
+      "en": "Ravana put Sita into his golden flying chariot and rose into the sky. Sita was not afraid to speak. Rama will come for me, she told him bravely. You cannot hide from what is right."
+     }
+    },
+    {
+     "img": "c3-p10.jpg",
+     "alt": "Today, a girl steps back towards her mother when a stranger at the park holds out a puppy.",
+     "text": {
+      "en": "Today, at the park, a man Aadya did not know smiled and said, Come and see my puppy over by my car. Aadya stepped back and held her mother's hand. Even when someone seems nice, we never go anywhere with a stranger. We stay with our grown-up and tell them."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Ravana used tricks and disguises to fool Sita. Things that look beautiful or kind are not always what they seem, so it is wise to stay with the people who care for us and listen to their warnings."
+   },
+   "wonder": {
+    "en": "What would you do if a stranger asked you to go somewhere with them?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 4: Brave Jatayu"
+   },
+   "pages": [
+    {
+     "img": "c4-p1.jpg",
+     "alt": "High in the sky above the forest, the huge old eagle flies up towards the small golden flying chariot.",
+     "text": {
+      "en": "High above the forest, old Jatayu heard Sita calling for help. Although he was very old, he spread his great wings and flew straight up towards Ravana's chariot. Stop! he cried. Let Sita go!"
+     }
+    },
+    {
+     "img": "c4-p2.jpg",
+     "alt": "Far away in a stormy sky, the eagle swoops at the small golden chariot among swirling clouds and floating feathers.",
+     "text": {
+      "en": "Jatayu fought bravely, swooping and diving at the chariot. He broke Ravana's bow and his chariot. But Ravana was young and strong, and Jatayu was very old. At last Ravana struck Jatayu's wing, and the brave eagle fell to the ground."
+     }
+    },
+    {
+     "img": "c4-p3.jpg",
+     "alt": "On a hilltop, a group of monkeys looks up in surprise as a bundle of golden jewellery wrapped in yellow cloth falls from the sky.",
+     "text": {
+      "en": "As Ravana flew on towards Lanka, Sita saw some monkeys sitting on a hilltop. Quickly she wrapped some of her jewellery in her yellow scarf and dropped it down. Perhaps someone would find it and help Rama follow her."
+     }
+    },
+    {
+     "img": "c4-p4.jpg",
+     "alt": "Rama and Lakshmana find the hut empty, with fruit spilled and flowers scattered, and Rama calls out.",
+     "text": {
+      "en": "Meanwhile, Rama and Lakshmana hurried back to the hut. It was empty. The basket of fruit had fallen, and flowers lay scattered on the ground. Sita! Sita! Rama called. But there was no answer."
+     }
+    },
+    {
+     "img": "c4-p5.jpg",
+     "alt": "Rama gently asks a group of spotted deer, and the deer all turn their heads to look towards the south.",
+     "text": {
+      "en": "The brothers searched everywhere. Rama even asked the trees, the river and the animals. Have you seen Sita? The deer could not speak, but they all turned their heads to the south, as if to say, She went that way."
+     }
+    },
+    {
+     "img": "c4-p6.jpg",
+     "alt": "Among quiet rocks, the old eagle rests on the ground with his wings folded, and Rama kneels beside him.",
+     "text": {
+      "en": "Walking south, they found Jatayu lying on the ground among the rocks, too weak to fly. Rama knelt beside his old friend at once."
+     }
+    },
+    {
+     "img": "c4-p7.jpg",
+     "alt": "Rama gently holds the eagle's head in his lap and listens closely, while Lakshmana kneels with folded hands.",
+     "text": {
+      "en": "Rama held Jatayu's head gently in his lap. With his last strength, Jatayu told them, Ravana, king of Lanka, has taken Sita south. I tried to stop him. Then, peacefully, in Rama's arms, the brave old eagle closed his eyes for the last time."
+     }
+    },
+    {
+     "img": "c4-p8.jpg",
+     "alt": "At dusk by a river, Rama and Lakshmana stand with folded hands before a small sandalwood fire with garlands and a single feather.",
+     "text": {
+      "en": "Rama said goodbye to Jatayu just as a son says goodbye to his father, with prayers, flowers and a sandalwood fire by the river. Jatayu gave his life to protect someone else. He would always be remembered as a hero."
+     }
+    },
+    {
+     "img": "c4-p9.jpg",
+     "alt": "In the morning, Rama and Lakshmana walk side by side with determined faces towards distant rocky hills in the south.",
+     "text": {
+      "en": "The next morning, Rama and Lakshmana set off towards the south. Their hearts were sad, but they were determined. We will find Sita, Rama said, no matter how far we have to go."
+     }
+    },
+    {
+     "img": "c4-p10.jpg",
+     "alt": "Today, a boy gently places a small pigeon with a hurt wing into a box lined with a towel, while his father smiles.",
+     "text": {
+      "en": "Today, Ishir found a pigeon with a hurt wing in his backyard. He did not walk away. With his father's help, he put it gently in a soft box and they took it to the animal doctor. Being brave can mean helping when someone is in trouble, even someone small."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Old Jatayu knew Ravana was stronger, but he still tried to protect Sita. Courage means doing the right thing to help others, even when it is hard and even when we are afraid."
+   },
+   "wonder": {
+    "en": "Who is the bravest helper you know, and what did they do?"
+   }
   }
  ]
 };
