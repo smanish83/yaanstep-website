@@ -5227,6 +5227,250 @@
     "gu": "ઝઘડા પછી ગુસ્સો છોડવામાં તને શું મદદ કરે છે?",
     "ne": "झगडापछि रिस छोड्न तिमीलाई केले मद्दत गर्छ?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 45: The Coconut and the Blessing",
+    "mr": "अध्याय ४५: नारळ आणि आशीर्वाद",
+    "gu": "અધ્યાય ૪૫: નાળિયેર અને આશીર્વાદ",
+    "ne": "अध्याय ४५: नरिवल र आशीर्वाद"
+   },
+   "pages": [
+    {
+     "img": "c45-p1.jpg",
+     "alt": "In an old classroom, young law students laugh at a calm student in a blue turban who rests his hand on his heart, while a student in a red turban and black coat laughs loudest.",
+     "text": {
+      "en": "Long ago, some young men were studying law together. One of them, Shevade, was the least ready for the exam, and the others laughed at him. Shevade smiled calmly. My Sai Baba says I will pass, he said, and his words never fail. A student named Sapatnekar laughed loudest of all, at Shevade and at Baba too.",
+      "mr": "फार पूर्वी काही तरुण एकत्र कायद्याचा अभ्यास करत होते. त्यांच्यातला शेवडे परीक्षेसाठी सगळ्यात कमी तयार होता, म्हणून बाकीचे त्याला हसले. शेवडे शांतपणे हसला. माझे साईबाबा म्हणतात मी पास होईन, तो म्हणाला, आणि त्यांचे शब्द कधीच खोटे ठरत नाहीत. सपटणेकर नावाचा विद्यार्थी सगळ्यात जास्त हसला, शेवडेवर आणि बाबांवरही.",
+      "gu": "બહુ પહેલાં કેટલાક યુવાનો સાથે કાયદાનો અભ્યાસ કરતા હતા. તેમાંનો શેવડે પરીક્ષા માટે સૌથી ઓછો તૈયાર હતો, એટલે બીજા તેના પર હસ્યા. શેવડે શાંતિથી હસ્યો. મારા સાઈબાબા કહે છે કે હું પાસ થઈશ, તેણે કહ્યું, અને તેમના શબ્દો કદી ખોટા પડતા નથી. સપટણેકર નામનો વિદ્યાર્થી સૌથી વધુ હસ્યો, શેવડે પર અને બાબા પર પણ.",
+      "ne": "धेरै पहिले केही युवा सँगै कानुन पढ्दै थिए। तीमध्ये शेवडे परीक्षाका लागि सबैभन्दा कम तयार थिए, त्यसैले अरूले उनलाई हाँसो उडाए। शेवडे शान्त भएर मुस्कुराए। मेरा साईबाबा भन्नुहुन्छ म पास हुन्छु, उनले भने, र उहाँका शब्द कहिल्यै झुटा हुँदैनन्। सपटणेकर नाम गरेका विद्यार्थी सबैभन्दा बढी हाँसे, शेवडेमाथि र बाबामाथि पनि।"
+     }
+    },
+    {
+     "img": "c45-p2.jpg",
+     "alt": "At dusk by a window, a young man in a red turban and black coat sits looking sad, while his wife in a yellow sari gently holds his hand.",
+     "text": {
+      "en": "Years later, Sapatnekar became a lawyer. Then a deep sorrow came to his family: he and his wife lost their only child. Sapatnekar could find no peace anywhere. At last he remembered Shevade's words about Sai Baba, and he set off for Shirdi with his brother.",
+      "mr": "अनेक वर्षांनी सपटणेकर वकील झाले. मग त्यांच्या कुटुंबावर मोठं दुःख आलं: त्यांनी आणि त्यांच्या पत्नीने आपलं एकुलतं एक मूल गमावलं. सपटणेकरांना कुठेच शांती मिळेना. शेवटी त्यांना शेवडेचे साईबाबांबद्दलचे शब्द आठवले, आणि ते आपल्या भावासोबत शिर्डीला निघाले.",
+      "gu": "ઘણાં વર્ષો પછી સપટણેકર વકીલ બન્યા. પછી તેમના કુટુંબ પર મોટું દુઃખ આવ્યું: તેમણે અને તેમનાં પત્નીએ પોતાનું એકનું એક બાળક ગુમાવ્યું. સપટણેકરને ક્યાંય શાંતિ ન મળી. છેવટે તેમને શેવડેના સાઈબાબા વિશેના શબ્દો યાદ આવ્યા, અને તેઓ પોતાના ભાઈ સાથે શિરડી ગયા.",
+      "ne": "धेरै वर्षपछि सपटणेकर वकिल भए। अनि उनको परिवारमा ठूलो दुःख आयो: उनी र उनकी पत्नीले आफ्नो एक्लो सन्तान गुमाए। सपटणेकरलाई कतै शान्ति मिलेन। अन्त्यमा उनलाई शेवडेले साईबाबाबारे भनेका कुरा याद आए, र उनी आफ्नो भाइसँग शिर्डी गए।"
+     }
+    },
+    {
+     "img": "c45-p3.jpg",
+     "alt": "In the mosque, Sai Baba waves a hand firmly while a young man in a red turban and black coat kneels holding out a coconut, looking surprised.",
+     "text": {
+      "en": "In the mosque, Sapatnekar bowed and offered Baba a coconut. But Baba waved his hand and said, Get away! Sapatnekar was surprised and hurt. He moved back and sat quietly at the side.",
+      "mr": "मशिदीत सपटणेकरांनी नमस्कार करून बाबांना नारळ अर्पण केला. पण बाबांनी हात हलवला आणि म्हणाले, चालता हो! सपटणेकरांना आश्चर्य वाटलं आणि वाईटही वाटलं. ते मागे सरकले आणि बाजूला शांत बसले.",
+      "gu": "મસ્જિદમાં સપટણેકરે નમન કરીને બાબાને નાળિયેર ધર્યું. પણ બાબાએ હાથ હલાવ્યો અને કહ્યું, ચાલ્યો જા! સપટણેકરને નવાઈ લાગી અને દુઃખ પણ થયું. તેઓ પાછા ખસ્યા અને બાજુમાં ચૂપચાપ બેઠા.",
+      "ne": "मस्जिदमा सपटणेकरले ढोगेर बाबालाई नरिवल चढाए। तर बाबाले हात हल्लाउँदै भन्नुभयो, जाऊ यहाँबाट! सपटणेकर छक्क परे र दुःखी पनि भए। उनी पछि सरे र छेउमा चुपचाप बसे।"
+     }
+    },
+    {
+     "img": "c45-p4.jpg",
+     "alt": "On a dusty road leading away from a small white mosque, a young man in a red turban walks sadly with his head down, while his brother rests a hand on his shoulder.",
+     "text": {
+      "en": "He tried again later, but each time Baba said, Get out! At last Sapatnekar went home, sad and confused. Still, deep inside, he hoped that one day Baba would accept him.",
+      "mr": "नंतर त्यांनी पुन्हा प्रयत्न केला, पण प्रत्येक वेळी बाबा म्हणाले, निघून जा! शेवटी सपटणेकर दुःखी आणि गोंधळलेल्या मनाने घरी गेले. तरीही मनाच्या खोल कोपऱ्यात त्यांना आशा होती की एक दिवस बाबा त्यांना जवळ करतील.",
+      "gu": "પછી તેમણે ફરી પ્રયત્ન કર્યો, પણ દર વખતે બાબાએ કહ્યું, નીકળી જા! છેવટે સપટણેકર દુઃખી અને મૂંઝાયેલા મને ઘરે ગયા. છતાં મનના ઊંડા ખૂણે તેમને આશા હતી કે એક દિવસ બાબા તેમને અપનાવશે.",
+      "ne": "पछि उनले फेरि प्रयास गरे, तर हरेक पटक बाबाले भन्नुभयो, निस्क! अन्त्यमा सपटणेकर दुःखी र अलमलिएको मन लिएर घर गए। तैपनि मनको गहिराइमा उनलाई आशा थियो, एक दिन बाबाले उनलाई अपनाउनुहुनेछ।"
+     }
+    },
+    {
+     "img": "c45-p5.jpg",
+     "alt": "In a glowing dream, a young woman in a yellow sari holds a brass water pot by a village well, while Sai Baba stands under a neem tree offering to help.",
+     "text": {
+      "en": "A year later, Mrs Sapatnekar had a dream. She was fetching water at a well, and a fakir standing under a neem tree kindly offered to fill her pot. She was startled and woke up. Husband and wife felt the dream was a good sign, and they decided to go to Shirdi together.",
+      "mr": "एका वर्षानंतर सौ. सपटणेकरांना एक स्वप्न पडलं. त्या एका विहिरीवर पाणी भरत होत्या, आणि कडुनिंबाखाली उभ्या एका फकिराने प्रेमाने त्यांची घागर भरून देण्याची तयारी दाखवली. त्या दचकल्या आणि जाग्या झाल्या. पती-पत्नीला हे स्वप्न शुभ वाटलं, आणि त्यांनी एकत्र शिर्डीला जायचं ठरवलं.",
+      "gu": "એક વર્ષ પછી શ્રીમતી સપટણેકરને એક સપનું આવ્યું. તેઓ એક કૂવે પાણી ભરતાં હતાં, અને લીમડા નીચે ઊભેલા એક ફકીરે પ્રેમથી તેમનું બેડું ભરી આપવાનું કહ્યું. તેઓ ચોંકી ગયાં અને જાગી ગયાં. પતિ-પત્નીને આ સપનું શુભ લાગ્યું, અને તેમણે સાથે શિરડી જવાનું નક્કી કર્યું.",
+      "ne": "एक वर्षपछि श्रीमती सपटणेकरले एउटा सपना देखिन्। उनी एउटा इनारमा पानी भर्दै थिइन्, र नीमको रूखमुनि उभिएका एक फकिरले मायाले उनको गाग्री भरिदिने कुरा गरे। उनी झस्किइन् र ब्यूँझिइन्। पति-पत्नीलाई यो सपना शुभ लाग्यो, र उनीहरूले सँगै शिर्डी जाने निधो गरे।"
+     }
+    },
+    {
+     "img": "c45-p6.jpg",
+     "alt": "In the mosque, a young woman in a yellow sari bows humbly before Sai Baba with a face full of wonder, while her husband stands in the doorway.",
+     "text": {
+      "en": "When Baba came back from his walk, Mrs Sapatnekar was amazed. He was the very fakir from her dream! She bowed humbly. Baba was pleased with her, and he told a story about pains that had gone away. The book tells that her own pains soon went away too. Doctors and medicine also help the body to heal.",
+      "mr": "बाबा फेरफटका मारून परत आले, तेव्हा सौ. सपटणेकर थक्क झाल्या. स्वप्नातले तेच फकीर! त्यांनी नम्रपणे नमस्कार केला. बाबा त्यांच्यावर प्रसन्न झाले, आणि त्यांनी वेदना नाहीशा झाल्याची एक गोष्ट सांगितली. ग्रंथ सांगतो की लवकरच त्यांच्याही वेदना नाहीशा झाल्या. डॉक्टर आणि औषधंही शरीर बरं व्हायला मदत करतात.",
+      "gu": "બાબા ફરીને પાછા આવ્યા, ત્યારે શ્રીમતી સપટણેકર નવાઈ પામ્યાં. સપનાવાળા એ જ ફકીર! તેમણે નમ્રતાથી નમન કર્યું. બાબા તેમના પર પ્રસન્ન થયા, અને તેમણે દુખાવો મટી ગયાની એક વાત કહી. ગ્રંથ કહે છે કે થોડા સમયમાં તેમનો પોતાનો દુખાવો પણ મટી ગયો. ડૉક્ટર અને દવાઓ પણ શરીરને સાજું થવામાં મદદ કરે છે.",
+      "ne": "बाबा घुमेर फर्कनुहुँदा श्रीमती सपटणेकर छक्क परिन्। सपनाका तिनै फकिर! उनले नम्र भएर ढोगिन्। बाबा उनीसँग प्रसन्न हुनुभयो, र दुखाइ हराएको एउटा कथा सुनाउनुभयो। ग्रन्थ भन्छ, छिट्टै उनको आफ्नै दुखाइ पनि हरायो। डाक्टर र औषधिले पनि शरीर निको हुन मद्दत गर्छन्।"
+     }
+    },
+    {
+     "img": "c45-p7.jpg",
+     "alt": "In a quiet corner of the mosque, a young man in a red turban bows with his head at Sai Baba's feet, tears on his cheeks, while Baba rests a hand gently on his head.",
+     "text": {
+      "en": "This time, when Baba said Get out, Sapatnekar did not feel angry. He felt sorry and humble instead. In a quiet moment he laid his head at Baba's feet, and Baba placed a hand on his head. Then Baba told a story that was really Sapatnekar's own life, even his deepest sorrow. Baba comforted him and said, Trust me fully. Sapatnekar's tears fell on Baba's feet.",
+      "mr": "या वेळी बाबा निघून जा म्हणाले, तेव्हा सपटणेकरांना राग आला नाही. उलट त्यांना पश्चात्ताप झाला आणि ते नम्र झाले. एका शांत क्षणी त्यांनी आपलं डोकं बाबांच्या पायांवर ठेवलं, आणि बाबांनी त्यांच्या डोक्यावर हात ठेवला. मग बाबांनी एक गोष्ट सांगितली, जी खरं तर सपटणेकरांच्याच आयुष्याची होती, त्यांच्या सगळ्यात मोठ्या दुःखासकट. बाबांनी त्यांना धीर दिला आणि म्हणाले, माझ्यावर पूर्ण विश्वास ठेव. सपटणेकरांचे अश्रू बाबांच्या पायांवर पडले.",
+      "gu": "આ વખતે બાબાએ નીકળી જા કહ્યું, ત્યારે સપટણેકરને ગુસ્સો ન આવ્યો. ઊલટું તેમને પસ્તાવો થયો અને તેઓ નમ્ર બન્યા. એક શાંત પળે તેમણે પોતાનું માથું બાબાના પગે મૂક્યું, અને બાબાએ તેમના માથે હાથ મૂક્યો. પછી બાબાએ એક વાત કહી, જે ખરેખર સપટણેકરના જ જીવનની હતી, તેમના સૌથી મોટા દુઃખ સાથે. બાબાએ તેમને હિંમત આપી અને કહ્યું, મારા પર પૂરો વિશ્વાસ રાખ. સપટણેકરનાં આંસુ બાબાના પગે પડ્યાં.",
+      "ne": "यस पटक बाबाले निस्क भन्दा सपटणेकरलाई रिस उठेन। बरु उनलाई पछुतो लाग्यो र उनी नम्र भए। एउटा शान्त घडीमा उनले आफ्नो टाउको बाबाको पाउमा राखे, र बाबाले उनको टाउकोमा हात राख्नुभयो। अनि बाबाले एउटा कथा सुनाउनुभयो, जुन वास्तवमा सपटणेकरकै जीवनको थियो, उनको सबैभन्दा ठूलो दुःख समेत। बाबाले उनलाई ढाडस दिँदै भन्नुभयो, ममाथि पूरा भरोसा राख। सपटणेकरका आँसु बाबाको पाउमा खसे।"
+     }
+    },
+    {
+     "img": "c45-p8.jpg",
+     "alt": "In the mosque, Sai Baba smiles and hands a coconut to a young woman in a yellow sari, who receives it joyfully in the fold of her sari, while her husband folds his hands.",
+     "text": {
+      "en": "Before leaving, Sapatnekar planned to offer Baba one rupee, and one more if Baba asked, keeping the rest for the journey home. Baba asked for a second rupee, just as he had guessed! Then Baba blessed him. Take this coconut, put it in your wife's sari fold, and go home without worry.",
+      "mr": "निघण्यापूर्वी सपटणेकरांनी ठरवलं होतं की बाबांना एक रुपया द्यायचा, आणि बाबांनी मागितला तर आणखी एक, बाकी घरी जाण्यासाठी ठेवायचे. बाबांनी दुसरा रुपया मागितला, अगदी त्यांनी विचार केला होता तसाच! मग बाबांनी आशीर्वाद दिला. हा नारळ घे, पत्नीच्या ओटीत ठेव, आणि निश्चिंत मनाने घरी जा.",
+      "gu": "જતાં પહેલાં સપટણેકરે નક્કી કર્યું હતું કે બાબાને એક રૂપિયો આપવો, અને બાબા માગે તો એક વધુ, બાકીના ઘરે જવા રાખવા. બાબાએ બીજો રૂપિયો માગ્યો, બરાબર તેમણે ધાર્યું હતું તેમ જ! પછી બાબાએ આશીર્વાદ આપ્યા. આ નાળિયેર લે, પત્નીના ખોળામાં મૂક, અને નિશ્ચિંત થઈને ઘરે જા.",
+      "ne": "जानुअघि सपटणेकरले बाबालाई एक रुपैयाँ दिने, र बाबाले मागे अर्को एक दिने, बाँकी घर फर्कन राख्ने सोचेका थिए। बाबाले दोस्रो रुपैयाँ माग्नुभयो, ठ्याक्कै उनले सोचेझैँ! अनि बाबाले आशीर्वाद दिनुभयो। यो नरिवल लेऊ, पत्नीको काखमा राख, र निर्धक्क घर जाऊ।"
+     }
+    },
+    {
+     "img": "c45-p9.jpg",
+     "alt": "A happy young couple gently lay their smiling baby boy, wrapped in soft cloth, before Sai Baba, who leans forward with a delighted, loving smile.",
+     "text": {
+      "en": "Within a year, a baby boy was born to the Sapatnekars! When he was eight months old, they brought him to Shirdi and laid him at Baba's feet with joy and thanks. They named him Murlidhar. Later two more sons were born. The Sapatnekars always said that Baba's words came true.",
+      "mr": "वर्षभरात सपटणेकरांच्या घरी एका बाळाचा जन्म झाला! बाळ आठ महिन्यांचं झालं, तेव्हा ते त्याला शिर्डीला घेऊन आले आणि आनंदाने, कृतज्ञतेने बाबांच्या पायाशी ठेवलं. त्यांनी त्याचं नाव मुरलीधर ठेवलं. पुढे आणखी दोन मुलं झाली. बाबांचे शब्द खरे ठरले, असं सपटणेकर नेहमी म्हणत.",
+      "gu": "વર્ષની અંદર સપટણેકરને ત્યાં એક દીકરાનો જન્મ થયો! બાળક આઠ મહિનાનું થયું, ત્યારે તેઓ તેને શિરડી લઈ આવ્યા અને આનંદ અને આભાર સાથે બાબાના પગ પાસે મૂક્યું. તેમણે તેનું નામ મુરલીધર રાખ્યું. પછી બીજા બે દીકરા થયા. બાબાના શબ્દો સાચા પડ્યા, એમ સપટણેકર હંમેશાં કહેતા.",
+      "ne": "एक वर्षभित्रै सपटणेकरको घरमा एउटा छोरा जन्मियो! बच्चा आठ महिनाको हुँदा उनीहरू उसलाई शिर्डी ल्याए र खुसी र कृतज्ञताका साथ बाबाको पाउमा राखे। उनीहरूले उसको नाम मुरलीधर राखे। पछि अरू दुई छोरा जन्मे। बाबाका शब्द साँचो भए, सपटणेकर सधैँ भन्थे।"
+     }
+    },
+    {
+     "img": "c45-p10.jpg",
+     "alt": "Today: in a school hall, a girl in a red dress practises her lines on a small stage with a happy, determined face, while her teacher claps from the front row.",
+     "text": {
+      "en": "Today, Anika did not get a part in the class play. She felt sad, but she did not give up. She kept practising every day and helped paint the stage trees. Next month, when the class did another play, her teacher smiled. You worked so hard, Anika. This part is yours.",
+      "mr": "आज अनिकाला वर्गाच्या नाटकात भूमिका मिळाली नाही. तिला वाईट वाटलं, पण तिने हार मानली नाही. ती रोज सराव करत राहिली आणि रंगमंचावरची झाडं रंगवायलाही मदत केली. पुढच्या महिन्यात वर्गाने दुसरं नाटक केलं, तेव्हा बाई हसून म्हणाल्या, अनिका, तू खूप मेहनत केलीस. ही भूमिका तुझी.",
+      "gu": "આજે અનિકાને વર્ગના નાટકમાં ભૂમિકા ન મળી. તેને દુઃખ થયું, પણ તેણે હાર ન માની. તે રોજ મહાવરો કરતી રહી અને મંચ પરનાં ઝાડ રંગવામાં પણ મદદ કરી. પછીના મહિને વર્ગે બીજું નાટક કર્યું, ત્યારે ટીચરે હસીને કહ્યું, અનિકા, તેં ખૂબ મહેનત કરી. આ ભૂમિકા તારી.",
+      "ne": "आज अनिकाले कक्षाको नाटकमा भूमिका पाइन। उसलाई दुःख लाग्यो, तर उसले हार मानिन। ऊ हरेक दिन अभ्यास गरिरही र मञ्चका रूख रङ्गाउन पनि मद्दत गरी। अर्को महिना कक्षाले अर्को नाटक गर्दा शिक्षिकाले मुस्कुराउँदै भन्नुभयो, अनिका, तिमीले धेरै मेहनत गर्यौ। यो भूमिका तिम्रो हो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "When the answer at first is no, staying humble and patient can open the door later. Sapatnekar stopped feeling angry, trusted Baba, and found peace and blessing.",
+    "mr": "सुरुवातीला नकार मिळाला तरी नम्र आणि धीर धरून राहिल्याने पुढे दार उघडू शकतं. सपटणेकरांनी राग सोडला, बाबांवर विश्वास ठेवला, आणि त्यांना शांती आणि आशीर्वाद मिळाला.",
+    "gu": "શરૂઆતમાં ના મળે તોય નમ્ર અને ધીરજવાળા રહેવાથી પછી દરવાજો ખૂલી શકે છે. સપટણેકરે ગુસ્સો છોડ્યો, બાબા પર વિશ્વાસ રાખ્યો, અને તેમને શાંતિ અને આશીર્વાદ મળ્યા.",
+    "ne": "सुरुमा होइन भन्ने उत्तर आए पनि नम्र र धैर्यवान् रहँदा पछि ढोका खुल्न सक्छ। सपटणेकरले रिस छोडे, बाबामाथि भरोसा राखे, र उनले शान्ति र आशीर्वाद पाए।"
+   },
+   "wonder": {
+    "en": "Has something gone better for you after you kept trying patiently?",
+    "mr": "धीराने प्रयत्न करत राहिल्यावर तुझ्यासाठी एखादी गोष्ट चांगली झाली आहे का?",
+    "gu": "ધીરજથી પ્રયત્ન કરતા રહ્યા પછી તારે માટે કોઈ વાત સારી થઈ છે?",
+    "ne": "धैर्यसाथ प्रयास गरिरहेपछि तिम्रो लागि कुनै कुरा राम्रो भएको छ?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 46: The Sandals, the Flags and the Restless Mind",
+    "mr": "अध्याय ४६: वहाणा, ध्वज आणि चंचल मन",
+    "gu": "અધ્યાય ૪૬: ચંપલ, ધજા અને ચંચળ મન",
+    "ne": "अध्याय ४६: चप्पल, झन्डा र चञ्चल मन"
+   },
+   "pages": [
+    {
+     "img": "c46-p1.jpg",
+     "alt": "At the edge of Shirdi village, a young city gentleman in a white kurta, a red turban with a gold lace border and new leather sandals steps down from a bullock cart, looking doubtful.",
+     "text": {
+      "en": "A gentleman from Bombay named Hari Kanoba had heard many stories about Baba, but he did not believe them. I will go and test this fakir myself, he thought. He came to Shirdi wearing a fine turban with a gold lace border and a brand-new pair of sandals.",
+      "mr": "मुंबईच्या हरी कानोबा नावाच्या गृहस्थांनी बाबांबद्दल बऱ्याच गोष्टी ऐकल्या होत्या, पण त्यांचा विश्वास बसत नव्हता. मी स्वतः जाऊन या फकिराची परीक्षा घेतो, त्यांनी ठरवलं. ते जरीच्या काठाचा सुंदर फेटा आणि अगदी नवे वहाणा घालून शिर्डीला आले.",
+      "gu": "મુંબઈના હરિ કાનોબા નામના સજ્જને બાબા વિશે ઘણી વાતો સાંભળી હતી, પણ તેમને વિશ્વાસ નહોતો. હું જાતે જઈને આ ફકીરની પરીક્ષા લઉં, તેમણે વિચાર્યું. તેઓ જરીની કિનારવાળો સુંદર સાફો અને તદ્દન નવાં ચંપલ પહેરીને શિરડી આવ્યા.",
+      "ne": "मुम्बईका हरि कानोबा नाम गरेका सज्जनले बाबाबारे धेरै कुरा सुनेका थिए, तर उनलाई विश्वास थिएन। म आफैँ गएर यो फकिरको परीक्षा लिन्छु, उनले सोचे। उनी जरीको किनारा भएको सुन्दर पगडी र एकदमै नयाँ चप्पल लगाएर शिर्डी आए।"
+     }
+    },
+    {
+     "img": "c46-p2.jpg",
+     "alt": "In the mosque courtyard, the young gentleman in the gold-lace turban stands barefoot, scratching his head and staring at an empty corner where his sandals had been.",
+     "text": {
+      "en": "He left his new sandals in a corner of the courtyard, went in, and bowed to Baba. But when he came out, his sandals were gone! Hari Kanoba looked everywhere. He felt cross, and went for his meal still thinking about them.",
+      "mr": "त्यांनी आपले नवे वहाणा अंगणाच्या एका कोपऱ्यात काढले, आत गेले आणि बाबांना नमस्कार केला. पण बाहेर आले तेव्हा वहाणा गायब! हरी कानोबांनी सगळीकडे शोधलं. त्यांना राग आला, आणि जेवायला जातानाही त्यांच्या मनात तेच विचार होते.",
+      "gu": "તેમણે પોતાનાં નવાં ચંપલ આંગણાના એક ખૂણે ઉતાર્યાં, અંદર ગયા અને બાબાને નમન કર્યું. પણ બહાર આવ્યા ત્યારે ચંપલ ગાયબ! હરિ કાનોબાએ બધે શોધ્યાં. તેમને ગુસ્સો આવ્યો, અને જમવા જતાં પણ તેમના મનમાં એ જ વિચાર હતા.",
+      "ne": "उनले आफ्ना नयाँ चप्पल आँगनको एउटा कुनामा फुकाले, भित्र गए र बाबालाई ढोगे। तर बाहिर आउँदा चप्पल गायब! हरि कानोबाले जताततै खोजे। उनलाई रिस उठ्यो, र खाना खान जाँदा पनि मनमा त्यही कुरा थियो।"
+     }
+    },
+    {
+     "img": "c46-p3.jpg",
+     "alt": "In a village lane, a cheerful boy in a yellow shirt carries a stick with new sandals hanging from it, while the young gentleman in the gold-lace turban hurries up, pointing at himself in amazement.",
+     "text": {
+      "en": "After the meal, a boy came down the lane with the sandals hanging from a stick. He called out: Baba sent me! These belong to Hari, son of Kanoba, who wears a turban with a gold lace border! Hari Kanoba was amazed. This was his first visit. How did Baba know his name, and even his father's name?",
+      "mr": "जेवणानंतर एक मुलगा काठीला वहाणा लटकवून गल्लीतून आला. तो ओरडत होता: मला बाबांनी पाठवलं आहे! हे जरीचा फेटा घालणाऱ्या, कानोबांच्या मुलाचे, हरीचे वहाणा आहेत! हरी कानोबा थक्क झाले. ही त्यांची पहिलीच भेट होती. बाबांना त्यांचं नाव, आणि वडिलांचं नावसुद्धा, कसं कळलं?",
+      "gu": "જમ્યા પછી એક છોકરો લાકડી પર ચંપલ લટકાવીને ગલીમાં આવ્યો. તે બૂમ પાડતો હતો: મને બાબાએ મોકલ્યો છે! આ જરીનો સાફો પહેરનાર, કાનોબાના દીકરા, હરિનાં ચંપલ છે! હરિ કાનોબા નવાઈ પામ્યા. આ તેમની પહેલી જ મુલાકાત હતી. બાબાને તેમનું નામ, અને પિતાનું નામ પણ, કેવી રીતે ખબર પડી?",
+      "ne": "खानापछि एउटा केटो लौरोमा चप्पल झुन्ड्याएर गल्लीमा आयो। ऊ कराउँदै थियो: मलाई बाबाले पठाउनुभएको हो! यी जरीको पगडी लगाउने, कानोबाका छोरा, हरिका चप्पल हुन्! हरि कानोबा छक्क परे। यो उनको पहिलो भेट थियो। बाबालाई उनको नाम, र बुबाको नाम पनि, कसरी थाहा भयो?"
+     }
+    },
+    {
+     "img": "c46-p4.jpg",
+     "alt": "A young monk in saffron with a black hair bun and short black beard rides in a bullock cart with two companions, shading his eyes and looking at a distant mosque with coloured flags.",
+     "text": {
+      "en": "Another visitor was Somadeva Swami, a monk from Haridwar. He heard about Baba from Kakasaheb Dixit's brother and set off for Shirdi. As he came near, he saw bright flags flying over Baba's mosque.",
+      "mr": "दुसरे पाहुणे होते हरिद्वारचे सोमदेव स्वामी, एक संन्यासी. काकासाहेब दीक्षितांच्या भावाकडून त्यांनी बाबांबद्दल ऐकलं आणि ते शिर्डीला निघाले. जवळ आल्यावर त्यांना बाबांच्या मशिदीवर फडकणारे रंगीत ध्वज दिसले.",
+      "gu": "બીજા મહેમાન હતા હરિદ્વારના સોમદેવ સ્વામી, એક સંન્યાસી. કાકાસાહેબ દીક્ષિતના ભાઈ પાસેથી તેમણે બાબા વિશે સાંભળ્યું અને તેઓ શિરડી જવા નીકળ્યા. નજીક આવતાં તેમણે બાબાની મસ્જિદ પર ફરકતી રંગીન ધજાઓ જોઈ.",
+      "ne": "अर्का पाहुना थिए हरिद्वारका सोमदेव स्वामी, एक संन्यासी। काकासाहेब दीक्षितका भाइबाट उनले बाबाबारे सुने र शिर्डीतिर लागे। नजिक आउँदा उनले बाबाको मस्जिदमाथि फहराइरहेका रङ्गीन झन्डा देखे।"
+     }
+    },
+    {
+     "img": "c46-p5.jpg",
+     "alt": "Beside the bullock cart, the young monk in saffron frowns and points at the distant flags, turning to go back, while two smiling companions gently hold his arms.",
+     "text": {
+      "en": "The Swami frowned. A true saint does not need flags to show off, he thought. I will turn back. But his fellow travellers said, Baba does not care about flags. His devotees put them up out of love for him. So the Swami agreed to go on.",
+      "mr": "स्वामींच्या कपाळावर आठ्या आल्या. खऱ्या संताला मिरवण्यासाठी ध्वजांची गरज नसते, त्यांना वाटलं. मी परत जातो. पण सहप्रवासी म्हणाले, बाबांना ध्वजांचं काही नाही. त्यांचे भक्त प्रेमापोटी ते लावतात. म्हणून स्वामी पुढे जायला तयार झाले.",
+      "gu": "સ્વામીનાં ભવાં ચડી ગયાં. સાચા સંતને દેખાડો કરવા ધજાની જરૂર ન હોય, તેમણે વિચાર્યું. હું પાછો જાઉં. પણ સાથી મુસાફરોએ કહ્યું, બાબાને ધજાની કંઈ પડી નથી. તેમના ભક્તો પ્રેમથી એ લગાવે છે. એટલે સ્વામી આગળ જવા તૈયાર થયા.",
+      "ne": "स्वामीको निधार खुम्चियो। साँचो सन्तलाई देखावटका लागि झन्डा चाहिँदैन, उनले सोचे। म फर्कन्छु। तर सहयात्रीहरूले भने, बाबालाई झन्डाको केही मतलब छैन। उहाँका भक्तहरूले मायाले ती राख्छन्। त्यसैले स्वामी अघि बढ्न राजी भए।"
+     }
+    },
+    {
+     "img": "c46-p6.jpg",
+     "alt": "In the mosque, Sai Baba sits by the dhuni with a stern face, pointing towards the gate, while the young monk in saffron stands frozen with folded hands and wide eyes.",
+     "text": {
+      "en": "But when the Swami came to bow, Baba spoke sternly. Go back home! he said. Why come to someone who flies flags over his mosque? The Swami was stunned. Those were the very thoughts he had kept secret in his own mind!",
+      "mr": "पण स्वामी नमस्कार करायला आले, तेव्हा बाबा कडक शब्दांत बोलले. परत घरी जा! ते म्हणाले. मशिदीवर ध्वज फडकवणाऱ्याकडे कशाला आलास? स्वामी स्तब्ध झाले. हेच तर विचार त्यांनी आपल्या मनात गुपचूप ठेवले होते!",
+      "gu": "પણ સ્વામી નમન કરવા આવ્યા, ત્યારે બાબા કડક શબ્દોમાં બોલ્યા. પાછો ઘરે જા! તેમણે કહ્યું. મસ્જિદ પર ધજા ફરકાવનાર પાસે શા માટે આવ્યો? સ્વામી સ્તબ્ધ થઈ ગયા. આ જ વિચારો તો તેમણે પોતાના મનમાં છાના રાખ્યા હતા!",
+      "ne": "तर स्वामी ढोग्न आउँदा बाबा कडा स्वरमा बोल्नुभयो। घर फर्क! उहाँले भन्नुभयो। मस्जिदमाथि झन्डा फहराउनेकहाँ किन आयौ? स्वामी स्तब्ध भए। यिनै त थिए उनले आफ्नो मनमा लुकाएर राखेका विचार!"
+     }
+    },
+    {
+     "img": "c46-p7.jpg",
+     "alt": "Inside the mosque, Sai Baba hugs a young farmer and gives sweets to a smiling girl, while the young monk in saffron watches with tears of understanding and folded hands.",
+     "text": {
+      "en": "The Swami stayed and watched. Baba was hugging people, comforting them and giving them sweets with great love. Then the Swami understood. Baba's stern words were a mirror for his own unkind thoughts. From that day, the Swami became one of Baba's most faithful devotees.",
+      "mr": "स्वामी तिथे थांबून पाहत राहिले. बाबा लोकांना मिठी मारत होते, त्यांना धीर देत होते आणि मोठ्या प्रेमाने खाऊ देत होते. मग स्वामींना कळलं. बाबांचे कडक शब्द म्हणजे त्यांच्याच मनातल्या वाईट विचारांचा आरसा होता. त्या दिवसापासून स्वामी बाबांचे निष्ठावान भक्त झाले.",
+      "gu": "સ્વામી ત્યાં રોકાઈને જોતા રહ્યા. બાબા લોકોને ભેટતા હતા, તેમને હિંમત આપતા હતા અને ખૂબ પ્રેમથી મીઠાઈ આપતા હતા. પછી સ્વામીને સમજાયું. બાબાના કડક શબ્દો તેમના પોતાના મનના ખરાબ વિચારોનો અરીસો હતા. એ દિવસથી સ્વામી બાબાના સૌથી નિષ્ઠાવાન ભક્તોમાંના એક બન્યા.",
+      "ne": "स्वामी त्यहीँ बसेर हेरिरहे। बाबा मानिसहरूलाई अँगालो हाल्दै, ढाडस दिँदै र ठूलो मायाले मिठाई दिँदै हुनुहुन्थ्यो। अनि स्वामीले बुझे। बाबाका कडा शब्द उनकै मनका नराम्रा विचारको ऐना थिए। त्यस दिनदेखि स्वामी बाबाका सबैभन्दा निष्ठावान् भक्तमध्ये एक भए।"
+     }
+    },
+    {
+     "img": "c46-p8.jpg",
+     "alt": "In the mosque, a visiting family bows before Sai Baba, a man in a green cap and two women in long dark veils, while Nanasaheb sits to one side looking restless.",
+     "text": {
+      "en": "One day, Nanasaheb Chandorkar was sitting with Baba when a family from far away came to visit. As one of the ladies bowed, her veil slipped for a moment. Nanasaheb's mind became restless. Even after she had gone, he could not stop thinking about how beautiful she was.",
+      "mr": "एके दिवशी नानासाहेब चांदोरकर बाबांजवळ बसले होते, तेव्हा दूरहून एक कुटुंब भेटायला आलं. एका बाईंनी नमस्कार करताना क्षणभर त्यांचा बुरखा सरकला. नानासाहेबांचं मन चंचल झालं. त्या गेल्यानंतरही त्या किती सुंदर होत्या, हा विचार त्यांच्या मनातून जाईना.",
+      "gu": "એક દિવસ નાનાસાહેબ ચાંદોરકર બાબા પાસે બેઠા હતા, ત્યારે દૂરથી એક કુટુંબ મળવા આવ્યું. એક બહેને નમન કરતાં ક્ષણભર તેમનો બુરખો ખસી ગયો. નાનાસાહેબનું મન ચંચળ થઈ ગયું. તેઓ ગયા પછી પણ તેઓ કેટલાં સુંદર હતાં, એ વિચાર તેમના મનમાંથી ન ગયો.",
+      "ne": "एक दिन नानासाहेब चान्दोरकर बाबाको छेउमा बसेका थिए, त्यतिबेला टाढाबाट एउटा परिवार भेट्न आयो। एक महिलाले ढोग्दा एकछिन उनको घुम्टो सर्कियो। नानासाहेबको मन चञ्चल भयो। उनी गइसकेपछि पनि उनी कति सुन्दर थिइन् भन्ने कुरा मनबाट गएन।"
+     }
+    },
+    {
+     "img": "c46-p9.jpg",
+     "alt": "At sunset, Nanasaheb in a black cap and Shama walk home along a village path talking, while above them, drawn softly like a dream, a calm young charioteer guides a lively white horse.",
+     "text": {
+      "en": "Baba smiled. Do not be restless, he said. Beauty is God's creation. Look at it with a pure heart, and slowly the mind grows calm. On the way home, Shama asked what Baba meant. Nanasaheb explained: the mind is like a lively horse. Good sense must hold the reins, so that we see God in all beauty and keep our thoughts kind.",
+      "mr": "बाबा हसले. अस्वस्थ होऊ नकोस, ते म्हणाले. सौंदर्य ही देवाची निर्मिती आहे. शुद्ध मनाने त्याच्याकडे पाहा, म्हणजे हळूहळू मन शांत होतं. घरी जाताना शामांनी विचारलं, बाबांना काय म्हणायचं होतं? नानासाहेबांनी समजावलं: मन एका चपळ घोड्यासारखं आहे. विवेकाने त्याचा लगाम धरला पाहिजे, म्हणजे आपण प्रत्येक सौंदर्यात देव पाहू आणि आपले विचार चांगले ठेवू.",
+      "gu": "બાબા હસ્યા. અધીરો ન થા, તેમણે કહ્યું. સુંદરતા ભગવાનની રચના છે. શુદ્ધ મનથી તેને જો, એટલે ધીમે ધીમે મન શાંત થાય છે. ઘરે જતાં શામાએ પૂછ્યું, બાબાનો અર્થ શું હતો? નાનાસાહેબે સમજાવ્યું: મન એક ચપળ ઘોડા જેવું છે. વિવેકે તેની લગામ પકડવી જોઈએ, જેથી આપણે દરેક સુંદરતામાં ભગવાન જોઈએ અને આપણા વિચારો સારા રાખીએ.",
+      "ne": "बाबा मुस्कुराउनुभयो। अशान्त नहोऊ, उहाँले भन्नुभयो। सुन्दरता भगवान्‌को सृष्टि हो। शुद्ध मनले हेर, बिस्तारै मन शान्त हुन्छ। घर फर्कँदा शामाले सोधे, बाबाको अर्थ के थियो? नानासाहेबले बुझाए: मन एउटा चञ्चल घोडाजस्तै हो। विवेकले त्यसको लगाम समात्नुपर्छ, ताकि हामी हरेक सुन्दरतामा भगवान् देखौँ र आफ्ना विचार असल राखौँ।"
+     }
+    },
+    {
+     "img": "c46-p10.jpg",
+     "alt": "Today: at a cosy desk, a boy in a teal T-shirt turns back to his notebook, away from a face-down tablet, while his mother smiles and shows him a loose kite string.",
+     "text": {
+      "en": "Today, Shaurya's mind kept running off to his cartoons while he did his homework. His mother showed him a kite string. When the kite drifts, we do not shout at it, she said. We gently pull it back. So whenever his thoughts wandered, Shaurya gently brought them back to his work, and soon he was done.",
+      "mr": "आज गृहपाठ करताना शौर्यचं मन सारखं कार्टूनकडे पळत होतं. आईने त्याला पतंगाचा मांजा दाखवला. पतंग भरकटला की आपण त्याच्यावर ओरडत नाही, ती म्हणाली. आपण त्याला हळूच परत ओढतो. मग जेव्हा जेव्हा विचार भरकटले, तेव्हा शौर्यने ते हळूच पुन्हा अभ्यासाकडे आणले, आणि थोड्याच वेळात त्याचं काम पूर्ण झालं.",
+      "gu": "આજે ગૃહકાર્ય કરતાં શૌર્યનું મન વારેવારે કાર્ટૂન તરફ દોડી જતું હતું. મમ્મીએ તેને પતંગની દોરી બતાવી. પતંગ ભટકે ત્યારે આપણે તેના પર બૂમ નથી પાડતા, તેમણે કહ્યું. આપણે તેને હળવેથી પાછો ખેંચીએ છીએ. પછી જ્યારે જ્યારે વિચારો ભટક્યા, ત્યારે શૌર્યએ તેમને હળવેથી કામ પર પાછા વાળ્યા, અને થોડી વારમાં કામ પૂરું થઈ ગયું.",
+      "ne": "आज गृहकार्य गर्दा शौर्यको मन घरिघरि कार्टुनतिर दौडिन्थ्यो। आमाले उसलाई चङ्गाको धागो देखाउनुभयो। चङ्गा बहकिँदा हामी त्यसमाथि कराउँदैनौँ, उहाँले भन्नुभयो। हामी त्यसलाई बिस्तारै तानेर फर्काउँछौँ। अनि जब जब विचार बहकिए, शौर्यले तिनलाई बिस्तारै कामतिर फर्कायो, र छिट्टै उसको काम सकियो।"
+     }
+    }
+   ],
+   "learn": {
+    "en": "Baba knew what was in people's hearts. He taught that our own thoughts shape how we see others, and that a restless mind can be gently guided back with good sense and kindness.",
+    "mr": "बाबांना लोकांच्या मनातलं कळायचं. आपले स्वतःचे विचार आपण इतरांना कसं पाहतो ते ठरवतात, आणि चंचल मनाला विवेक आणि प्रेमाने हळूच परत आणता येतं, असं त्यांनी शिकवलं.",
+    "gu": "બાબા લોકોના મનની વાત જાણતા. આપણા પોતાના વિચારો આપણે બીજાને કેવી રીતે જોઈએ તે નક્કી કરે છે, અને ચંચળ મનને વિવેક અને પ્રેમથી હળવેથી પાછું વાળી શકાય, એમ તેમણે શીખવ્યું.",
+    "ne": "बाबालाई मानिसको मनको कुरा थाहा हुन्थ्यो। हाम्रा आफ्नै विचारले हामी अरूलाई कसरी हेर्छौँ भन्ने तय गर्छन्, र चञ्चल मनलाई विवेक र मायाले बिस्तारै फर्काउन सकिन्छ, उहाँले सिकाउनुभयो।"
+   },
+   "wonder": {
+    "en": "When your mind wanders, what helps you bring it gently back?",
+    "mr": "तुझं मन भरकटतं, तेव्हा ते हळूच परत आणायला तुला कशाची मदत होते?",
+    "gu": "તારું મન ભટકે ત્યારે તેને હળવેથી પાછું વાળવામાં તને શું મદદ કરે છે?",
+    "ne": "तिम्रो मन बहकिँदा त्यसलाई बिस्तारै फर्काउन तिमीलाई केले मद्दत गर्छ?"
+   }
   }
  ],
  "complete": false
