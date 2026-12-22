@@ -92,6 +92,172 @@
    "wonder": {
     "en": "What kind words could you say to someone new?"
    }
+  },
+  {
+   "title": {
+    "en": "Chapter 2: Sugriva's Promise"
+   },
+   "pages": [
+    {
+     "img": "c2-p1.jpg",
+     "alt": "The monkey prince shows a yellow bundle of jewellery; Rama holds a necklace to his heart with tears, and Lakshmana picks up two small anklets.",
+     "text": {
+      "en": "Sugriva brought out a yellow bundle. A lady dropped this from the sky, he said. Rama opened it and saw Sita's jewellery. He held her necklace to his heart and wept. Lakshmana picked up two small anklets. These are hers, he said. I bowed at her feet every morning, so I know them well."
+     }
+    },
+    {
+     "img": "c2-p2.jpg",
+     "alt": "Rama and the monkey prince hold hands and walk around a small sacred fire, while Hanuman tends the fire and others watch.",
+     "text": {
+      "en": "Hanuman lit a small sacred fire. Rama and Sugriva held hands and walked around it together. From today we are friends, they promised. Your joys and sorrows are mine. I will help you, and you will help me."
+     }
+    },
+    {
+     "img": "c2-p3.jpg",
+     "alt": "In a cave palace, a big, strong monkey king with a golden crown sits on a stone throne beside his wife and young son.",
+     "text": {
+      "en": "Sugriva told Rama his story. His older brother, Vali, was the mighty king of Kishkindha, a city in the caves. After a big misunderstanding, Vali grew angry and chased Sugriva away. Ever since, Sugriva had lived in fear on the hill."
+     }
+    },
+    {
+     "img": "c2-p4.jpg",
+     "alt": "At the rocky gates of the cave city, the monkey prince calls out bravely while Rama and Lakshmana watch from behind a tree.",
+     "text": {
+      "en": "Rama promised to help. So Sugriva went to the gates of Kishkindha, wearing a garland so that Rama could tell the two brothers apart, and called Vali out to fight."
+     }
+    },
+    {
+     "img": "c2-p5.jpg",
+     "alt": "Far away on a rocky field, two tiny figures wrestle in a cloud of dust, while Rama watches from behind a tree.",
+     "text": {
+      "en": "The two brothers wrestled fiercely in a cloud of dust. In the end, Rama used his bow to help Sugriva, and Vali fell. It was a hard and sad moment. People still think and talk about whether Rama did right."
+     }
+    },
+    {
+     "img": "c2-p6.jpg",
+     "alt": "In a quiet glade, Rama kneels and speaks kindly to a gentle monkey queen and her young son.",
+     "text": {
+      "en": "Before he passed away, Vali made peace with his brother and asked him to look after his son, Angada. Rama spoke gently to Vali's wife, Tara, and to young Angada. You will both be cared for, he promised."
+     }
+    },
+    {
+     "img": "c2-p7.jpg",
+     "alt": "In the decorated cave palace, the monkey prince is crowned king, with young Angada beside him as crown prince, while monkeys cheer.",
+     "text": {
+      "en": "Sugriva was crowned king of Kishkindha, and young Angada was made the crown prince. The monkeys celebrated with music and flowers. Sugriva promised, After the rains, we will all search for Sita."
+     }
+    },
+    {
+     "img": "c2-p8.jpg",
+     "alt": "Heavy rain pours outside as Rama and Lakshmana sit by a small fire inside a dry hillside cave.",
+     "text": {
+      "en": "Then the monsoon came. Heavy rain poured for months, and no one could travel. Rama and Lakshmana waited in a cave on a nearby hill, watching the rivers fill and the peacocks dance."
+     }
+    },
+    {
+     "img": "c2-p9.jpg",
+     "alt": "On a clear night, Rama sits alone at the cave mouth gazing at the full moon, holding Sita's necklace.",
+     "text": {
+      "en": "Every night, Rama looked at the moon and thought of Sita. Is she looking at the same moon? he wondered. Waiting was hard, but he never lost hope."
+     }
+    },
+    {
+     "img": "c2-p10.jpg",
+     "alt": "Today, two friends link pinky fingers in a promise at a library table covered with paper and pencils.",
+     "text": {
+      "en": "Today, Kairav and his friend made a promise to work on their science poster together, every day after school, until it was done. Good friends keep their promises to each other, in easy times and hard times."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Rama and Sugriva promised to help each other and became true friends. A real friend stands by you, and a promise between friends is something precious to keep."
+   },
+   "wonder": {
+    "en": "What promise have you made to a friend?"
+   }
+  },
+  {
+   "title": {
+    "en": "Chapter 3: The Monkey Army Gathers"
+   },
+   "pages": [
+    {
+     "img": "c3-p1.jpg",
+     "alt": "In the cave palace on a sunny day, the monkey king lounges on cushions eating fruit and listening to music.",
+     "text": {
+      "en": "At last the rains ended and the sky turned clear and blue. But Sugriva was enjoying being king so much, with music, feasts and comfort, that he forgot his promise to Rama."
+     }
+    },
+    {
+     "img": "c3-p2.jpg",
+     "alt": "At the cave mouth, Rama looks sad and worried and speaks to Lakshmana, who stands ready with his bow.",
+     "text": {
+      "en": "Rama waited and waited. The rains are over, but Sugriva has not come, he said sadly. Lakshmana, please go and remind him of his promise."
+     }
+    },
+    {
+     "img": "c3-p3.jpg",
+     "alt": "At the gates of the cave city, Lakshmana stands firm and plucks his bowstring so it hums, while monkey guards peek out nervously.",
+     "text": {
+      "en": "Lakshmana strode to Kishkindha. He was upset, and when he plucked his bowstring it hummed so loudly that the monkey guards hid behind the rocks. He wanted Sugriva to remember, not to fight."
+     }
+    },
+    {
+     "img": "c3-p4.jpg",
+     "alt": "Inside the palace entrance, the gentle monkey queen calmly speaks to Lakshmana with folded hands, and he lowers his bow.",
+     "text": {
+      "en": "Wise Tara came out to meet him. Please do not be angry, she said calmly. The king has not forgotten you. He has already sent messengers to call every monkey and bear. Lakshmana's anger cooled. Kind, calm words can make anger melt away."
+     }
+    },
+    {
+     "img": "c3-p5.jpg",
+     "alt": "The monkey king hugs Rama after saying sorry, while Lakshmana, Hanuman and other friends look on.",
+     "text": {
+      "en": "Sugriva hurried to Rama, bowed and said, I am sorry. I forgot my promise for a while, but I will keep it now. Rama smiled and hugged him. Everyone makes mistakes, he said. What matters is that we put them right."
+     }
+    },
+    {
+     "img": "c3-p6.jpg",
+     "alt": "Huge crowds of monkeys and kind bears stream down from the mountains, led by a very old, wise bear with a walking stick.",
+     "text": {
+      "en": "Then from every mountain and forest, the monkeys and bears came, more than anyone could count. Among them was Jambavan, the very old and very wise king of the bears."
+     }
+    },
+    {
+     "img": "c3-p7.jpg",
+     "alt": "Standing on a high rock, the monkey king points in different directions, sending four groups off towards the north, east, west and south.",
+     "text": {
+      "en": "Sugriva divided them into four search parties. Go north, east, west and south, he said. Search every forest, cave and mountain. Find Sita and come back within one month."
+     }
+    },
+    {
+     "img": "c3-p8.jpg",
+     "alt": "Rama places a small gold ring into Hanuman's open palm, and Hanuman receives it with deep respect.",
+     "text": {
+      "en": "Rama called Hanuman to him. I feel that you will be the one to find her, he said. He gave Hanuman his ring. Show this to Sita, so she knows that I sent you."
+     }
+    },
+    {
+     "img": "c3-p9.jpg",
+     "alt": "A search party led by Hanuman, young Angada and the old bear sets off south, while Rama and Lakshmana wave from a hill.",
+     "text": {
+      "en": "Hanuman, Prince Angada and wise Jambavan led the party that went south. Rama and Lakshmana watched them go, full of hope."
+     }
+    },
+    {
+     "img": "c3-p10.jpg",
+     "alt": "Today, a girl hugs her mother to say sorry and then happily helps carry grocery bags into the kitchen.",
+     "text": {
+      "en": "Today, Dhriti forgot that she had promised to help her mother with the shopping. When she remembered, she said sorry, gave her mother a hug and carried all the bags in. Saying sorry and making it right is what counts."
+     }
+    }
+   ],
+   "learn": {
+    "en": "Sugriva forgot his promise, but when he was reminded, he said sorry and made things right. Everyone forgets sometimes; a good friend apologises and keeps their word."
+   },
+   "wonder": {
+    "en": "How do you make things right after a mistake?"
+   }
   }
  ]
 };
