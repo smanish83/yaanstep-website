@@ -1,14 +1,14 @@
-"""Builds sprouts-preview.html (the new Yaanstep Sprouts home, Diya style) from the game cards in sprouts.html,
+"""Builds sprouts.html (the Yaanstep Sprouts home, Diya style) from the game cards in sprouts-classic.html (the old home),
 so the two pages always list the same games with the same icons."""
 import re, json, html, sys
 
 import os
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
-src = open(SITE + 'sprouts.html', encoding='utf8').read()
+src = open(SITE + 'sprouts-classic.html', encoding='utf8').read()
 ver = re.search(r'Yaanstep Sprouts version ([0-9.]+) · Website version ([0-9.]+)', src)
 
 SECTION = {'frame-maths': 'maths', 'frame-english': 'reading', 'frame-puzzles': 'puzzles', 'frame-world': 'world', 'frame-drawing': 'make'}
-LINK_FOR_BUTTON = {'start-maths-auto': 'sprouts.html#play-quick-maths', 'start-sorting': 'sprouts.html#play-sorting'}
+LINK_FOR_BUTTON = {'start-maths-auto': 'sprouts-classic.html#play-quick-maths', 'start-sorting': 'sprouts-classic.html#play-sorting'}
 
 games = []
 for fr in re.finditer(r'<section class="frame ([^"]*)"[^>]*>(.*?)</ul>', src, re.S):
@@ -35,8 +35,8 @@ PAGE = r'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yaanstep Sprouts (new look, preview) | Yaanstep</title>
-<meta name="robots" content="noindex">
+<title>Yaanstep Sprouts: learning for ages 3 to 12 | Yaanstep</title>
+<meta name="description" content="Yaanstep Sprouts: free maths and reading games for children aged 3 to 12, to play with a grown-up. No sign-in. We count visits, never who you are.">
 <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
 <meta name="theme-color" content="#F7F5F0">
 <style>
@@ -126,7 +126,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 </header>
 
 <section id="v-home" aria-label="Home">
-<p class="preview-note" id="look-off-note" hidden>The new look is switched off on this device, so the game pages use the old look. <button type="button" class="chip" id="look-on">Switch it back on</button></p>
+<p class="preview-note" id="look-off-note" hidden>You chose the old look on this device, so the game pages use it. <button type="button" class="chip" id="look-on">Switch it back on</button></p>
 <p class="hello lead" id="hello">What shall we play today?</p>
 <a class="today" id="today" href="#"><span class="art" id="t-art"></span><span><small>Today's game</small><h2 id="t-title"></h2><p id="t-desc"></p><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#17312D"/><path d="M10 8l6 4-6 4z" fill="#F2A93B"/></svg>Play</span></span></a>
 <div class="chips" role="group" aria-label="Show games about">
@@ -146,15 +146,15 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 <h2 id="g-h">For grown-ups</h2>
 <p>Yaanstep Sprouts has short lessons and games in maths and reading for ages 3 to 12, best played with a grown-up. Every puzzle is made fresh when it is played, so no two rounds are the same.</p>
 <p class="muted">Made by Yaanstep's AI team and not yet tested with children. Not a replacement for school. No sign-in and no ads. We count visits and which games are used, never who you are. Points are kept only on this device, and only once you set a child profile (tap the picture in the corner).</p>
-<p><a class="pill" href="parents.html">Tips for parents</a><a class="pill" href="sprouts.html#comfort">Comfort settings</a><a class="pill" href="whats-new.html#yaanstep-sprouts">What's new</a></p>
+<p><a class="pill" href="parents.html">Tips for parents</a><a class="pill" href="sprouts-classic.html#comfort">Comfort settings</a><a class="pill" href="whats-new.html#yaanstep-sprouts">What's new</a></p>
 </div>
 <div class="panel">
-<h2>About this new look</h2>
-<p class="preview-note">This is a preview of the new Yaanstep Sprouts look, matched to Yaanstep Diya. It is not public yet. While it is on, every Sprouts game page on this device uses the new look, points show only on pages with a game, and notes for grown-ups fold into one line at the top.</p>
+<h2>Prefer the old look?</h2>
+<p class="muted">Sprouts now has the same look as Yaanstep Diya. Points show only on pages with a game. If you liked the old pages better, you can switch back on this device.</p>
 <p><button type="button" class="pill" id="look-off">Go back to the old look</button></p>
 <p class="muted" id="look-msg" role="status"></p>
 </div>
-<p class="muted" style="margin-top:14px;font-size:.85rem">Yaanstep Sprouts version __PV__ (new look preview) &middot; Website version __WV__ &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="accessibility.html">Accessibility</a></p>
+<p class="muted" style="margin-top:14px;font-size:.85rem">Yaanstep Sprouts version __PV__ &middot; Website version __WV__ &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="accessibility.html">Accessibility</a></p>
 </section>
 </main>
 
@@ -237,8 +237,8 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
   $('look-on').onclick = function () { try { localStorage.setItem('sprouts-look', 'new'); } catch (e) {} $('look-off-note').hidden = true; var h = $('hello'); h.setAttribute('tabindex', '-1'); h.textContent = 'The new look is back on. What shall we play today?'; h.focus(); };
   $('look-off').onclick = function () {
     try { localStorage.setItem('sprouts-look', 'old'); } catch (e) {}
-    $('look-msg').textContent = 'The old look is back on this device. Opening the old Sprouts page…';
-    setTimeout(function () { location.href = 'sprouts.html'; }, 700);
+    $('look-msg').textContent = 'The old look is back on this device. Opening the old Sprouts home…';
+    setTimeout(function () { location.href = 'sprouts-classic.html'; }, 700);
   };
   // The age can change from the picture in the corner (profile.js), so look again now and then.
   var last = age();
@@ -253,4 +253,4 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 </html>
 '''
 out = PAGE.replace('__GAMES__', json.dumps(games, ensure_ascii=False)).replace('__PV__', ver.group(1)).replace('__WV__', ver.group(2))
-open(SITE + 'sprouts-preview.html', 'w', encoding='utf8').write(out)
+open(SITE + 'sprouts.html', 'w', encoding='utf8').write(out)

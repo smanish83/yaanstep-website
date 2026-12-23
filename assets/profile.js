@@ -203,19 +203,19 @@
     } catch (e) { /* nothing stored */ }
   }
 
-  /* ---------- the new look (preview, 22 Dec 2026) ----------
-     Switched on by visiting sprouts-preview.html, kept as "sprouts-look" = "new" on this device, switched off from that page.
-     While it is on: the Diya-style skin loads, the grown-up notes fold into one line, "Back" links go to the new home,
-     and the points show only on pages where a game is played. */
+  /* ---------- the new look (public since 22 Dec 2026) ----------
+     On for everyone unless this device chose the old look ("sprouts-look" = "old", set from the Grown-ups tab of sprouts.html).
+     While it is on: the Diya-style skin loads, the grown-up notes fold into one line, and the points show only on pages where
+     a game is played. With the old look, "Back" links go to the old home, sprouts-classic.html. */
   var LOOK_KEY = 'sprouts-look';
   var PAGE = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '');
   function newLook() {
-    if (PAGE === 'sprouts-preview') return true; // that page always shows its own look
-    try { return window.localStorage.getItem(LOOK_KEY) === 'new'; } catch (e) { return false; }
+    if (PAGE === 'sprouts' || PAGE === 'sprouts-preview') return true; // the home always shows its own look
+    try { return window.localStorage.getItem(LOOK_KEY) !== 'old'; } catch (e) { return true; }
   }
   // Pages with no puzzles: no points at all. Pages that mix reading or browsing with a small game: points appear after the first point this visit.
-  var NO_SCORE = ['sprouts-preview', 'drawing', 'calm', 'stories', 'watch', 'reading'];
-  var SCORE_LATER = ['sprouts', 'words', 'topics', 'library'];
+  var NO_SCORE = ['sprouts', 'sprouts-preview', 'drawing', 'calm', 'stories', 'watch', 'reading'];
+  var SCORE_LATER = ['sprouts-classic', 'words', 'topics', 'library'];
   var scoredHere = false;
   try { scoredHere = window.sessionStorage.getItem('ys-scored-' + PAGE) === '1'; } catch (e) {}
   function scoreHidden() {
@@ -224,15 +224,19 @@
     return SCORE_LATER.indexOf(PAGE) >= 0 && !scoredHere;
   }
   function applyLook() {
-    if (!newLook()) return;
+    if (!newLook()) {
+      // Old look chosen: "Back" goes to the old home.
+      Array.prototype.forEach.call(document.querySelectorAll('a[href="sprouts.html"]'), function (a) { if (!a.closest('.ys-keep-link')) a.href = 'sprouts-classic.html'; });
+      return;
+    }
     var root = document.documentElement;
-    if (PAGE === 'sprouts-preview') return; // that page carries its own look
+    if (PAGE === 'sprouts' || PAGE === 'sprouts-preview') return; // the home carries its own look
     if (!root.classList.contains('ys-new')) {
       root.classList.add('ys-new');
       var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'assets/sprouts-skin.css'; document.head.appendChild(l);
     }
-    Array.prototype.forEach.call(document.querySelectorAll('a[href="sprouts.html"], a[href="learning.html"]'), function (a) {
-      if (!a.closest('.ys-keep-link')) { a.href = 'sprouts-preview.html'; if (/Back to/.test(a.textContent)) a.textContent = '\u2190 Yaanstep Sprouts'; }
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="sprouts.html"], a[href="learning.html"], a[href="sprouts-classic.html"]'), function (a) {
+      if (!a.closest('.ys-keep-link')) { a.href = 'sprouts.html'; if (/Back to/.test(a.textContent)) a.textContent = '\u2190 Yaanstep Sprouts'; }
     });
     var main = document.querySelector('main');
     if (main && !document.getElementById('ys-about')) {
