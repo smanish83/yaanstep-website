@@ -210,13 +210,14 @@
   var LOOK_KEY = 'sprouts-look';
   var PAGE = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '');
   function newLook() {
-    if (PAGE === 'sprouts-preview') return true;
+    if (PAGE === 'sprouts-preview') return true; // that page always shows its own look
     try { return window.localStorage.getItem(LOOK_KEY) === 'new'; } catch (e) { return false; }
   }
   // Pages with no puzzles: no points at all. Pages that mix reading or browsing with a small game: points appear after the first point this visit.
-  var NO_SCORE = ['sprouts-preview', 'sprouts', 'drawing', 'calm', 'stories', 'watch', 'reading'];
-  var SCORE_LATER = ['words', 'topics', 'library'];
+  var NO_SCORE = ['sprouts-preview', 'drawing', 'calm', 'stories', 'watch', 'reading'];
+  var SCORE_LATER = ['sprouts', 'words', 'topics', 'library'];
   var scoredHere = false;
+  try { scoredHere = window.sessionStorage.getItem('ys-scored-' + PAGE) === '1'; } catch (e) {}
   function scoreHidden() {
     if (!newLook()) return false;
     if (NO_SCORE.indexOf(PAGE) >= 0) return true;
@@ -238,7 +239,8 @@
       var notes = [], n = main.firstElementChild;
       while (n) {
         var next = n.nextElementSibling;
-        if (n.matches && n.matches('p.note, p.notice') && n.id !== 'novoice' && n.id !== 'loaderr') notes.push(n);
+        // Fold only visible notes for grown-ups. Notes that say the page was made by AI stay in view (AI is always labelled).
+        if (n.matches && n.matches('p.note, p.notice') && n.id !== 'novoice' && n.id !== 'loaderr' && !n.hidden && getComputedStyle(n).display !== 'none' && !/\bAI\b/.test(n.textContent)) notes.push(n);
         else if (!(n.matches && n.matches('.back, h1, .lead, p.note, p.notice, details.ys-about'))) break;
         n = next;
       }
@@ -246,7 +248,7 @@
         var d = el('details', { id: 'ys-about', 'class': 'ys-about' });
         d.appendChild(el('summary', {}, 'For grown-ups: about this page'));
         notes[0].parentNode.insertBefore(d, notes[0]);
-        notes.forEach(function (x) { x.hidden = false; d.appendChild(x); });
+        notes.forEach(function (x) { d.appendChild(x); });
       }
     }
   }
@@ -288,6 +290,7 @@
     o[area] += n;
     try { window.localStorage.setItem(PTS_KEY, JSON.stringify(o)); } catch (e) { return false; }
     scoredHere = true;
+    try { window.sessionStorage.setItem('ys-scored-' + PAGE, '1'); } catch (e) {}
     showPoints();
     return true;
   }
@@ -750,7 +753,7 @@
   // Shared hook for the game pages: a point for each question answered right, by subject (maths, english, world).
   window.YSPoints = { add: addPoints, totals: totals };
   // The new look: on, off, and whether it is on.
-  window.YSLook = { on: newLook, set: function (on) { try { if (on) window.localStorage.setItem(LOOK_KEY, 'new'); else window.localStorage.removeItem(LOOK_KEY); } catch (e) {} } };
+  window.YSLook = { on: newLook, chosen: function () { try { return window.localStorage.getItem(LOOK_KEY); } catch (e) { return null; } }, set: function (on) { try { window.localStorage.setItem(LOOK_KEY, on ? 'new' : 'old'); } catch (e) {} } };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

@@ -23,6 +23,7 @@ for fr in re.finditer(r'<section class="frame ([^"]*)"[^>]*>(.*?)</ul>', src, re
         svg = re.search(r'(<svg class="card-icon".*?</svg>)', b, re.S).group(1)
         svg = re.sub(r'^<svg class="card-icon"([^>]*?) width="\d+" height="\d+"', r'<svg class="ic"\1', svg)
         ages = re.search(r'data-ages="([^"]*)"', a).group(1)
+        if link in ('calm.html', 'watch.html'): sec = 'make'
         games.append({'s': sec, 't': html.unescape(title), 'd': html.unescape(desc), 'h': link, 'a': ages, 'svg': svg})
 
 # Shorter lines for the tiles. The full description shows on the "Today" card.
@@ -57,7 +58,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 .mast h1{font:700 1.6rem/1.05 var(--disp)}
 @media (max-width:359px){.mast h1{font-size:1.35rem}.mast .home{font-size:.85rem}}
 .mast p{color:var(--muted);font-size:.9rem;font-weight:600}
-.mast .home{margin-left:auto;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap}
+.mast .home{margin-left:auto;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;padding:0 4px}
 .hello{color:var(--muted);margin:6px 0 12px;font-weight:600}
 /* today */
 .today{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;text-decoration:none;color:inherit;position:relative;overflow:hidden}
@@ -109,7 +110,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 /* the age question from profile.js, in this page's look */
 .ys-ask{background:#fff!important;border:1px solid var(--line)!important;border-radius:20px!important;margin-top:14px!important}
 .ys-ask h2{font-family:var(--disp)}
-.ys-badge.ys-noscore #ys-pts,.ys-badge.ys-noscore #ys-split{display:none!important}
+.ys-badge.ys-noscore #ys-pts,.ys-badge.ys-noscore #ys-split,.ys-badge.ys-noscore #ys-pts-sr{display:none!important}
 .ys-badge{bottom:84px!important;border-radius:20px!important;border:1px solid var(--line)!important;background:#fff!important;box-shadow:0 4px 14px rgba(23,49,45,.12)!important}
 @media (min-width:700px){.tile{width:164px}.today{grid-template-columns:160px 1fr}.today .art{width:160px;height:160px}.today .art svg{width:110px;height:110px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
@@ -125,6 +126,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 </header>
 
 <section id="v-home" aria-label="Home">
+<p class="preview-note" id="look-off-note" hidden>The new look is switched off on this device, so the game pages use the old look. <button type="button" class="chip" id="look-on">Switch it back on</button></p>
 <p class="hello lead" id="hello">What shall we play today?</p>
 <a class="today" id="today" href="#"><span class="art" id="t-art"></span><span><small>Today's game</small><h2 id="t-title"></h2><p id="t-desc"></p><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#17312D"/><path d="M10 8l6 4-6 4z" fill="#F2A93B"/></svg>Play</span></span></a>
 <div class="chips" role="group" aria-label="Show games about">
@@ -174,7 +176,9 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
   var $ = function (id) { return document.getElementById(id); };
   var filter = 'all', tab = 'all', showAll = false;
   // This page switches the new look on for this device; profile.js reads it on every Sprouts page.
-  if (window.YSLook) window.YSLook.set(true); else try { localStorage.setItem('sprouts-look', 'new'); } catch (e) {}
+  var chosen = null; try { chosen = localStorage.getItem('sprouts-look'); } catch (e) {}
+  if (chosen !== 'old') { try { localStorage.setItem('sprouts-look', 'new'); } catch (e) {} }
+  else { var bn = $('look-off-note'); if (bn) bn.hidden = false; }
 
   function age() { try { var p = JSON.parse(localStorage.getItem('ys-profile') || 'null'); return p && p.age ? +p.age : 0; } catch (e) { return 0; } }
   function fits(g, a) { if (!a) return true; var r = g.a.split('-'); return a >= +r[0] && a <= +r[1]; }
@@ -189,7 +193,6 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
     var g = pool[n % pool.length];
     $('today').href = g.h; $('t-art').className = 'art bg-' + g.s; $('t-art').innerHTML = g.svg;
     $('t-title').textContent = g.t; $('t-desc').textContent = g.d;
-    $('today').setAttribute('aria-label', "Today's game: " + g.t + '. ' + ages(g) + '. Play');
   }
   function tile(g) {
     return '<a class="tile" href="' + esc(g.h) + '"><span class="art bg-' + g.s + '">' + g.svg + '</span><h3>' + esc(g.t) + '</h3><span>' + ages(g) + '</span></a>';
@@ -208,9 +211,9 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
     var a = age();
     $('agenote').hidden = !a;
     $('agenote').innerHTML = showAll ? 'Showing games for every age. <button type="button" class="chip" id="fitonly">Only age ' + a + '</button>' : 'Showing games that fit age ' + a + '. <button type="button" class="chip" id="showall">Show every age</button>';
-    var b = $('showall') || $('fitonly'); if (b) b.onclick = function () { showAll = !showAll; draw(); };
+    var b = $('showall') || $('fitonly'); if (b) b.onclick = function () { showAll = !showAll; draw(); var nb = $('showall') || $('fitonly'); if (nb) nb.focus(); };
     Array.prototype.forEach.call(document.querySelectorAll('[data-open]'), function (b) {
-      b.onclick = function () { b.closest('.shelf').classList.add('open'); b.remove(); };
+      b.onclick = function () { var sh = b.closest('.shelf'); sh.classList.add('open'); b.remove(); var t = sh.querySelector('.tile'); if (t) t.focus(); };
     });
   }
   function draw() {
@@ -231,8 +234,9 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
       draw(); window.scrollTo(0, 0);
     };
   });
+  $('look-on').onclick = function () { try { localStorage.setItem('sprouts-look', 'new'); } catch (e) {} $('look-off-note').hidden = true; };
   $('look-off').onclick = function () {
-    if (window.YSLook) window.YSLook.set(false); else try { localStorage.removeItem('sprouts-look'); } catch (e) {}
+    try { localStorage.setItem('sprouts-look', 'old'); } catch (e) {}
     $('look-msg').textContent = 'The old look is back on this device. Opening the old Sprouts page…';
     setTimeout(function () { location.href = 'sprouts.html'; }, 700);
   };
