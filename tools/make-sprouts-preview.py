@@ -234,7 +234,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
       draw(); window.scrollTo(0, 0);
     };
   });
-  $('look-on').onclick = function () { try { localStorage.setItem('sprouts-look', 'new'); } catch (e) {} $('look-off-note').hidden = true; };
+  $('look-on').onclick = function () { try { localStorage.setItem('sprouts-look', 'new'); } catch (e) {} $('look-off-note').hidden = true; var h = $('hello'); h.setAttribute('tabindex', '-1'); h.textContent = 'The new look is back on. What shall we play today?'; h.focus(); };
   $('look-off').onclick = function () {
     try { localStorage.setItem('sprouts-look', 'old'); } catch (e) {}
     $('look-msg').textContent = 'The old look is back on this device. Opening the old Sprouts page…';
