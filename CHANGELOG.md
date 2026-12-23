@@ -41,6 +41,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
 ## Yaanstep Diya
+- **0.165.0** (22 Dec 2026): Diya: a new app icon (a glowing clay diya on teal), in the page header and as the browser and home-screen icon. The "← Yaanstep" link now sits on its own line at the top left, the same as in the other Yaanstep apps. On the Places page, the coloured name band now fills the whole card, with no white gap under short names.
 - **0.164.0** (22 Dec 2026): Diya: new Jain story, Paryushan and Michhami Dukkadam, in 2 chapters (English): Eight Days of Looking Inside and Michhami Dukkadam.
 - **0.163.0** (22 Dec 2026): Diya: new Jain story, Parshvanath and the Two Snakes, in 2 chapters (English): Prince Parshva Saves the Snakes and The Storm and the Hooded Shelter.
 - **0.162.0** (22 Dec 2026): Diya: new Islam story, Eid al-Adha: Sharing in Three, in 2 chapters (English): Ibrahim's Trust and Eid Day. No prophet is drawn.

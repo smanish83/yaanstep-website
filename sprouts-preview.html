@@ -21,12 +21,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #E8A33D;outline-offset:2p
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 main{max-width:980px;margin:0 auto;padding:0 16px}
-.mast{display:flex;align-items:center;gap:12px;padding:14px 0 6px}
+.mast{display:flex;align-items:center;gap:12px;padding:0 0 6px}
+.crumb{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600;font-size:.9rem;text-decoration:none;color:var(--teal)}
 .mast svg{width:40px;height:40px;flex:none}
 .mast h1{font:700 1.6rem/1.05 var(--disp)}
-@media (max-width:359px){.mast h1{font-size:1.35rem}.mast .home{font-size:.85rem}}
+@media (max-width:359px){.mast h1{font-size:1.35rem}}
 .mast p{color:var(--muted);font-size:.9rem;font-weight:600}
-.mast .home{margin-left:auto;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;padding:0 4px}
 .hello{color:var(--muted);margin:6px 0 12px;font-weight:600}
 /* today */
 .today{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;text-decoration:none;color:inherit;position:relative;overflow:hidden}
@@ -87,10 +87,10 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 <body data-ask-age>
 <a class="skip" href="#main">Skip to content</a>
 <main id="main">
+<a class="crumb" href="index.html">&larr; Yaanstep</a>
 <header class="mast">
 <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#DCEFE9"/><path d="M32 52V30" stroke="#1F7A6D" stroke-width="4" stroke-linecap="round"/><path d="M32 34c-10 0-15-7-15-15 9 0 15 5 15 15z" fill="#3E9B6B"/><path d="M32 30c0-9 6-15 16-15 0 9-6 15-16 15z" fill="#1F7A6D"/><path d="M20 52h24" stroke="#8A5A2B" stroke-width="4" stroke-linecap="round"/></svg>
 <div><h1>Yaanstep Sprouts</h1><p>Maths and reading, 3 to 12</p></div>
-<a class="home" href="index.html">&larr; Yaanstep</a>
 </header>
 
 <section id="v-home" aria-label="Home">
