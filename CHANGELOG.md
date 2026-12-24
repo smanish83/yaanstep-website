@@ -41,6 +41,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.
 
 ## Yaanstep Sprouts (preview)
+- **0.3.4** (24 Dec 2026): second round of review fixes: more kinds of wrong words in fill the gap, fewer loose word pairs, no same fraction twice in a row, and the keyboard stays in place in "Fill the gap" and maths.
 - **0.3.3** (24 Dec 2026): fixes from three independent AI reviews. Fill-the-gap questions have one right word. Loose opposites are gone. Maths levels mix their answers and get harder in the right order. A question comes back only after the others at that level. After 10 questions a clear "Stop here" button appears and is read aloud. The keyboard stays in place after Next and Back. The thermometer fits the screen. Long words are never broken in two.
 - **0.3.2** (24 Dec 2026): "See them all together" is now a photo for plants, animal homes and seasons too, and fits a phone screen without sliding sideways.
 - **0.3.1** (23 Dec 2026): "Learn about the world" now has photos for every topic except the flags and the days of the week: a whole child for My body, washing hands for Healthy habits, four friends for Family and friends, and about 120 more. "See them all together" for My body is a photo of a child. The round "?" button on topic pages is fixed, and each topic's card shows its own pictures.

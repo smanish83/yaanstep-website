@@ -13,7 +13,7 @@
   /* Preview: names of things have no opposite (the Opposites page teaches this), and a few loose pairs are left out. */
   if (L.on) {
     var LOOSE = { impossible: 'easy', sticky: 'smooth dry', readable: 'messy', round: 'square flat', portable: 'heavy', jealous: 'content', today: 'yesterday tomorrow', sunny: 'gray', 'new': 'used', bored: 'curious', short: '' };
-    var NOTSAME = { square: 'box', planet: 'world', hypothesis: 'guess theory', gravity: 'pull', tree: 'plant', paw: 'foot', paragraph: '', electricity: 'power', molecule: 'particle', today: 'now', early: 'soon', dictionary: 'glossary', thunder: '', appliance: '', tired: '', microscope: 'magnifier', soup: 'broth', parent: 'mom dad', steam: 'mist', fur: 'coat', structure: 'shape', subtract: 'minus', add: 'plus', audio: '', bored: 'restless', shy: 'quiet', patient: 'calm', script: 'lines text', nurse: 'caregiver', drop: '' };
+    var NOTSAME = { square: 'box', planet: 'world', earth: 'planet world', minute: 'moment', invention: 'discovery', precipitation: 'rainfall', darkness: 'shadow', lake: 'pond', river: 'stream creek', boat: 'ship', stream: 'creek', shadow: 'shade', puddle: 'pool', ocean: '', rain: 'drizzle', museum: 'gallery', bus: '', sunrise: '', hypothesis: 'guess theory', gravity: 'pull', tree: 'plant', paw: 'foot', paragraph: '', electricity: 'power', molecule: 'particle', today: 'now', early: 'soon', dictionary: 'glossary', thunder: '', appliance: '', tired: '', microscope: 'magnifier', soup: 'broth', parent: 'mom dad', steam: 'mist', fur: 'coat', structure: 'shape', subtract: 'minus', add: 'plus', audio: '', bored: 'restless', shy: 'quiet', patient: 'calm', script: 'lines text', nurse: 'caregiver', drop: '' };
     LIST = LIST.map(function (e) {
       var no = (LOOSE[e.w] || '').split(' '), ns = (NOTSAME[e.w] || '').split(' '), o = Object.assign({}, e);
       o.opp = e.pos === 'noun' ? [] : e.opp.filter(function (x) { return no.indexOf(x) < 0; }); o.syn = e.syn.filter(function (x) { return ns.indexOf(x) < 0; });
@@ -381,12 +381,13 @@
   }
   /* Fill the gap, preview: the other words are of another kind (a describing word where a naming word goes, and so on), so exactly
      one word fits. Words that can be two kinds ("dry", "open") are never offered as a wrong word. */
-  var TWO = 'dry clean open close slow warm cool empty calm quiet bright light dark round sharp smooth rough soft hard cold hot old new blue red green yellow purple kind fair patient fast short long nocturnal deciduous vegetarian surprised excited worried frustrated bored tired scared look walk run jump hop dance wave climb swim throw catch build paint read help share laugh smile wonder whisper shout push pull give show change bake stir bloom sprout count measure draw transport export import report hatch project practice find sing listen play'.split(' ');
+  var TWO = 'dry clean open close slow warm cool empty calm quiet bright light dark round sharp smooth rough soft hard cold hot old new blue red green yellow purple kind fair patient fast short long nocturnal deciduous vegetarian surprised excited worried frustrated bored tired scared look walk run jump hop dance wave swim build paint read help laugh smile wonder whisper shout pull show change bake stir bloom sprout count measure transport export import report hatch project practice play'.split(' ');
   function oddKind(e) { return e.pos === 'verb' || e.pos === 'noun' ? 'adjective' : 'verb'; }
   function blankable(e) {
     var re = new RegExp('\\b' + e.w + '\\b', 'i');
     var list = e.ex.filter(function (s) { return re.test(s); });
     if (!L.on) return list;
+    if (e.pos === 'verb') return list.filter(function (s) { return !/\b(make|makes|made|keep|keeps|kept|get|gets|feel|look|looks|seem|seems) (\w+ )?/i.test(s.split(re)[0]); });
     if (e.pos !== 'noun') return e.pos === 'adverb' ? list.filter(function (s) { return !new RegExp('\\b(go|come|help|let|to|went|can|will) ' + e.w, 'i').test(s); }) : list;
     // A describing word could stand before another naming word ("the ___ tree"), so the gap must end its phrase.
     return list.filter(function (s) { return new RegExp('\\b' + e.w + '\\b([.,!?;]|$| (is|was|are|were|and|in|on|at|to|for|with|has|had|have|of|from|by|under|over|into|near|because|when|while|until|that|who|can|will|before|after|as|so|but|across|along|around|behind|beside|between|through|during|every|out|up|down|off)\\b)', 'i').test(s) && !new RegExp('\\b(is|was|are|were|be|very|so|too|feel|feels|felt|looks|looked|stay|stayed|get|got|makes?|made|keeps?|kept|all) ' + e.w, 'i').test(s); });

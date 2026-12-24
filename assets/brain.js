@@ -59,7 +59,7 @@
   function cardFace(k) {
     return '<rect x="3" y="3" width="58" height="58" rx="9" fill="#fff" stroke="' + INK + '" stroke-width="2"/><svg x="8" y="8" width="48" height="48" viewBox="0 0 64 64">' + (PICS[k] || '') + '</svg>';
   }
-  function plural(k) { return k === 'fish' ? 'fish' : /(s|sh|ch)$/.test(k) ? k + 'es' : k + 's'; }
+  function plural(k) { return k === 'fish' ? 'fish' : /[^aeiou]y$/.test(k) ? k.slice(0, -1) + 'ies' : /(s|sh|ch)$/.test(k) ? k + 'es' : k + 's'; }
   function memoryMovie(a, b) {
     // Two cards turn over and do not match; then two that match get a green ring.
     var out = '', xs = [30, 100, 190, 260];

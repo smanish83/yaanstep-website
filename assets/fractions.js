@@ -189,7 +189,7 @@
   function show(id) { ['menu', 'game', 'alldone'].forEach(function (s) { $(s).hidden = s !== id; }); }
   function start(g) { game = g; idx = 0; $('title').textContent = TITLES[g]; show('game'); L.open({ key: g, max: { name: 4, equal: 2, shade: 4 }[g], start: g === 'equal' ? L.byAge([3, 7]) : L.byAge([3, 7, 8, 9]), change: function () { idx += 1; round(); } }); round(); }
   function round() {
-    r = L.on ? L.unseen('fractions:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.tiles || []).map(function (t) { return t.kind + t.parts; }).sort().join(); }) : MAKE[game](); solved = false; on = []; howHolder().innerHTML = '';
+    r = L.on ? L.unseen('fractions:' + game, MAKE[game], function (q) { return q.say + '|' + (q.tiles ? '' : q.ans) + '|' + (q.tiles || []).map(function (t) { return t.kind + t.parts; }).sort().join(); }) : MAKE[game](); solved = false; on = []; howHolder().innerHTML = '';
     if (!L.on) $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
     $('say').textContent = r.say;
     render();

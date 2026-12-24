@@ -610,6 +610,7 @@
       // Pages that hold progress in memory (maths) start fresh when the dialog closes.
       d.setAttribute('data-wiped', '');
     });
+    d.addEventListener('close', function () { var rm = $('ys-remove'); if (rm) { rm.removeAttribute('data-sure'); rm.textContent = 'Remove profile'; } });
     d.addEventListener('close', function () { if (d.hasAttribute('data-wiped') && document.getElementById('menu') && document.getElementById('pts')) location.reload(); });
     d.querySelector('#ys-remove').addEventListener('click', function () {
       if (window.YSLevels && window.YSLevels.on && !this.getAttribute('data-sure')) {

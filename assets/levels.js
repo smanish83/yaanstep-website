@@ -11,7 +11,7 @@
   var ask = (/[?&]next=([01])\b/.exec(window.location.search) || [])[1];
   try { if (ask === '1') window.localStorage.setItem('sprouts-next', 'on'); if (ask === '0') window.localStorage.removeItem('sprouts-next'); } catch (e) { /* this page only */ }
   var on = false; try { on = window.localStorage.getItem('sprouts-next') === 'on'; } catch (e) { on = ask === '1'; }
-  var PREVIEW = '0.3.3';
+  var PREVIEW = '0.3.4';
   var kept = {}, cur = null, box = null;
   function $(id) { return document.getElementById(id); }
   function age() { try { var p = JSON.parse(window.localStorage.getItem('ys-profile') || 'null'), a = p && +p.age; return a >= 3 && a <= 12 ? a : 0; } catch (e) { return 0; } }
@@ -126,9 +126,9 @@
   if (on) {
     var due = 0, fit = function () {
       due = 0;
-      Array.prototype.forEach.call(document.querySelectorAll('.tile .wordtile,.tile .word,.tile .w>span'), function (x) {
-        var t = x.closest('.tile'), room = t.clientWidth - 8, z = parseFloat(getComputedStyle(x).fontSize), i = 0, rg = document.createRange(); rg.selectNodeContents(x);
-        while (i++ < 14 && z > 11 && rg.getBoundingClientRect().width > room) { z *= .92; x.style.setProperty('font-size', z + 'px', 'important'); }
+      Array.prototype.forEach.call(document.querySelectorAll('.tile .wordtile,.tile .word,.tile .w>span,.tile .alt'), function (x) {
+        var t = x.closest('.tile'), room = t.clientWidth - 14, z = parseFloat(getComputedStyle(x).fontSize), i = 0, rg = document.createRange(); rg.selectNodeContents(x);
+        while (i++ < 14 && z > 12 && rg.getBoundingClientRect().width > room) { z *= .92; x.style.setProperty('font-size', z + 'px', 'important'); }
       });
     }, ask4 = function () { if (!due) due = requestAnimationFrame(fit); };
     document.addEventListener('DOMContentLoaded', function () { var m = document.querySelector('main'); if (m) new MutationObserver(ask4).observe(m, { childList: true, subtree: true }); });
@@ -136,7 +136,7 @@
     document.addEventListener('error', function (e) {
       var t = e.target && /^(image|img)$/i.test(e.target.tagName || '') && e.target.closest('.tile'); if (!t || t.classList.contains('noimg')) return;
       var sr = t.querySelector('.sr'), w = sr ? sr.textContent : t.getAttribute('aria-label') || t.getAttribute('data-v'); if (!w) return;
-      t.classList.add('noimg'); var a = document.createElement('span'); a.className = 'alt'; a.setAttribute('aria-hidden', 'true'); a.textContent = w; t.appendChild(a);
+      t.classList.add('noimg'); if (Array.prototype.some.call(t.querySelectorAll('span:not(.sr)'), function (x) { return x.textContent.trim().toLowerCase() === w.trim().toLowerCase(); })) return; var a = document.createElement('span'); a.className = 'alt'; a.setAttribute('aria-hidden', 'true'); a.textContent = w; t.appendChild(a);
     }, true);
     document.addEventListener('DOMContentLoaded', function () { // the version line names the preview, not the public version
       Array.prototype.forEach.call(document.querySelectorAll('.ys-version'), function (v) { var n = v.firstChild; if (n && n.nodeType === 3) n.textContent = n.textContent.replace(/version [\d.]+( preview)?/, 'version ' + PREVIEW + ' preview'); });
@@ -148,15 +148,16 @@
     document.addEventListener('click', function (e) {
       var b = e.target.closest && e.target.closest('button,a'); if (!b) return;
       if (b.closest('#menu')) opener = b;
-      var back = /^(exit|stop|other)$/.test(b.id), go = /^(more|go)$/.test(b.id); if (!back && !go) return;
+      var back = /^(exit|stop|other)$/.test(b.id), go = (/^(more|go|tn)$/.test(b.id) || (b.closest('#game') && /^Next/.test(b.textContent.trim()))); if (!back && !go) return;
       setTimeout(function () {
         var a = document.activeElement; if (a && a !== document.body && a.getClientRects().length) return;
-        var to = back ? opener : Array.prototype.filter.call(document.querySelectorAll('#prompt,#area .ask,#say,#panel .ask'), function (x) { return x.getClientRects().length; })[0];
+        var to = back ? opener : Array.prototype.filter.call(document.querySelectorAll('#prompt,#area .ask,#gapline,#say,#panel .ask,p#q,#q'), function (x) { return x.getClientRects().length; })[0];
         if (!to || !to.getClientRects().length) return;
         if (!back) to.setAttribute('tabindex', '-1');
         to.focus({ preventScroll: !back });
+        if (!back && to.getBoundingClientRect().top < 0) to.scrollIntoView({ block: 'start' });
       }, 60);
-    });
+    }, true);
   }
   if (on) {
     (/sprouts-next/.test(location.pathname) ? [] : /\/sprouts(\.html)?$/.test(location.pathname) ? ['sprouts-next.js'] : ['sprouts-next.js', 'game-cards.js']).forEach(function (f) { var x = document.createElement('script'); x.src = 'assets/' + f; x.async = false; document.head.appendChild(x); });
@@ -168,9 +169,9 @@
       'main .lv button.ready{background:#F2A93B;border-color:#17312D!important;color:#17312D}' +
       '#lv-now{min-width:4.6em;text-align:center;font:700 1.1rem/1 "Baloo 2",system-ui,sans-serif}#lv-note:not(:empty){flex-basis:100%;text-align:center;font-size:1.05rem;background:#FFF3D6;border-radius:14px;padding:8px 10px}.lv-star{font-size:1.6rem;vertical-align:middle}' +
       'main .lv-stop{min-height:48px;margin:4px 6px;padding:8px 18px;border-radius:999px;border:2px solid #17312D;background:#17604F;color:#fff;font:700 1.1rem/1 "Baloo 2",system-ui,sans-serif}' +
-      '.tile .wordtile,.tile .word,.tile .w>span,.barpick span{overflow-wrap:normal!important;word-break:normal!important}' +
+      '.tile .wordtile,.tile .word,.tile .w>span,.tile .alt,.barpick span{overflow-wrap:normal!important;word-break:normal!important}' +
       '#thermo svg{width:auto!important;height:min(36vh,300px)!important;min-height:210px}' +
-      '.tile.noimg svg{display:none}.tile .alt{font:700 1.2rem/1.2 "Baloo 2",system-ui,sans-serif;color:#17312D}' +
+      '.tile{padding-left:4px!important;padding-right:4px!important}#setlen,#setlen-p{display:none}.tile.noimg svg{display:none}.tile .alt{font:700 1.2rem/1.2 "Baloo 2",system-ui,sans-serif;color:#17312D}' +
       '@media (max-width:700px){body:has(#game:not([hidden])) .ys-badge{display:none}}' +
       '@media (max-width:599px){.top .count.lvbox{order:3;flex-basis:100%}}';
     document.head.appendChild(st);

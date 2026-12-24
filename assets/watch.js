@@ -300,7 +300,8 @@
     t = 0; frames = 0; running = true;
     s.draw(ctx, canvas.width, canvas.height, 0);
     if (keepStill) { // chosen in Settings: a still picture until a speed is picked
-      running = false; status.textContent = s.name + '. A still picture, because Settings says to keep pictures still. Pick a speed to make it move.';
+      running = false; var again = 0, redraw = function () { if (running || current < 0 || viewer.hidden || again++ > 20) return; SCENES[current].draw(ctx, canvas.width, canvas.height, 0); setTimeout(redraw, again < 8 ? 250 : 1500); }; setTimeout(redraw, 100); // the photo may still be loading
+      status.textContent = s.name + '. A still picture, because Settings says to keep pictures still. Pick a speed to make it move.';
       Array.prototype.forEach.call(document.querySelectorAll('[data-speed]'), function (x) { x.setAttribute('aria-pressed', 'false'); });
     } else {
       raf = window.requestAnimationFrame(frame);
