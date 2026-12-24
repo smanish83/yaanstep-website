@@ -1,9 +1,9 @@
 {
-  "site": "4.3.0",
+  "site": "4.3.1",
   "products": {
     "sprouts": {
       "name": "Yaanstep Sprouts",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "pages": [],
       "allWith": "assets/profile.js",
       "preview": {

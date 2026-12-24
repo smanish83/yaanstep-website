@@ -16,6 +16,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **4.3.1** (24 Dec 2026): The visit counter is off on all the children's learning pages, until we have a way to ask a parent first. The privacy page says so. The company pages still count visits, without any age group.
 - **4.3.0** (22 Dec 2026): The What's new page now shows every change, including the early website versions 1.x and 2.x, with links at the top to jump to the website or to each app. Yaanstep Diya and Yaanstep Akshar each link to their own section from the bottom of their page.
 - **4.2.0** (20 Dec 2026): New "What's new" page, linked from the footer: every improvement to the website and each app by version number, without dates. The home page now says how many Yaanstep Diya stories and picture books are published; the number is counted from the published stories and rounded down.
 - **4.1.2** (19 Dec 2026): The coming-soon "What if" product is now named Yaanstep Imagine If (name chosen by Manish); the "working name" note is removed.
@@ -33,6 +34,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **1.x** (Nov 2026): first site. Not tracked in detail.
 
 ## Yaanstep Sprouts
+- **0.2.5** (24 Dec 2026): The visit counter is off on all the children's learning pages, until we have a way to ask a parent first.
 - **0.2.4** (23 Dec 2026): behind-the-scenes work for the next version. Nothing changes on the pages you see today.
 - **0.2.3** (23 Dec 2026): every page now shows its version at the bottom, with a link to the change log, laid out the same way as in the other Yaanstep apps.
 - **0.2.2** (23 Dec 2026): the Sun, Moon, planets, rocket, astronaut and comet lessons now show photo-style pictures, made with AI. "Watch again" no longer appears where nothing moves. Drawing is quiet: buttons and colors are never read out, and a drawing step is read only when you tap "Hear it" or switch on "Read each step". Notes and credits moved to the bottom of every page, so there is less to scroll past on a phone.

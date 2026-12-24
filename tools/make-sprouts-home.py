@@ -44,7 +44,7 @@ PAGE = r'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yaanstep Sprouts: learning for ages 3 to 12 | Yaanstep</title>
-<meta name="description" content="Yaanstep Sprouts: free maths and reading games for children aged 3 to 12, to play with a grown-up. No sign-in. We count visits, never who you are.">
+<meta name="description" content="Yaanstep Sprouts: free maths and reading games for children aged 3 to 12, to play with a grown-up. No sign-in.">
 <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
 <meta name="theme-color" content="#F7F5F0">
 <style>
@@ -156,7 +156,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 <div class="panel">
 <h2 id="g-h">For grown-ups</h2>
 <p>Yaanstep Sprouts has short lessons and games in maths and reading for ages 3 to 12, best played with a grown-up. Every puzzle is made fresh when it is played, so no two rounds are the same.</p>
-<p class="muted">Made by Yaanstep's AI team and not yet tested with children. Not a replacement for school. No sign-in and no ads. We count visits and which games are used, never who you are. Points are kept only on this device, and only once you set a child profile (tap the picture in the corner).</p>
+<p class="muted">Made by Yaanstep's AI team and not yet tested with children. Not a replacement for school. No sign-in and no ads. Visits and games are not counted here. Points are kept only on this device, and only once you set a child profile (tap the picture in the corner).</p>
 <p><a class="pill" href="parents.html">Tips for parents</a><a class="pill" href="sprouts-classic.html#comfort">Comfort settings</a><a class="pill" href="whats-new.html#yaanstep-sprouts">What's new</a></p>
 </div>
 <div class="panel">
@@ -193,7 +193,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 <li>Questions are made as your child plays and keep coming until you leave. Your child, or you, picks the level with the minus and plus buttons. We do not ask the same question twice in one sitting until a game has run out of new ones.</li>
 <li>Words are read by your device's own voice. The slow letter sounds in Phonogram games come from a free computer voice.</li>
 <li>No microphone and no camera. Nothing your child says or types is recorded.</li>
-<li>No sign-in and no ads. We count visits and which games are used, never who you are. Points are kept only on this device, and only with a child profile.</li>
+<li>No sign-in and no ads. Visits and games are not counted here. Points are kept only on this device, and only with a child profile.</li>
 </ul>
 </div>
 </section>
@@ -302,7 +302,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
   draw();
 }());
 </script>
-<script src="assets/voices.js"></script><script src="assets/analytics-config.js" defer></script><script src="assets/analytics.js" defer></script>
+<script src="assets/voices.js"></script>
 <script src="assets/profile.js"></script>
 </body>
 </html>
