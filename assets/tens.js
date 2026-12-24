@@ -182,7 +182,7 @@
   function show(id) { ['menu', 'game', 'alldone'].forEach(function (s) { $(s).hidden = s !== id; }); }
   function start(g) { game = g; idx = 0; $('title').textContent = TITLES[g]; show('game'); L.open({ key: g, max: { read: 3, build: 3, compare: 3 }[g], start: L.byAge([3, 7, 8]), change: function () { idx += 1; round(); } }); round(); }
   function round() {
-    r = L.on ? L.unseen('tens:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.game === 'equal' ? idx : ''); }) : MAKE[game](); solved = false; have = { t: 0, o: 0 };
+    r = L.on ? L.unseen('tens:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.tiles || []).map(function (t) { return t.kind + t.parts; }).sort().join(); }) : MAKE[game](); solved = false; have = { t: 0, o: 0 };
     howHolder().innerHTML = '';
     if (!L.on) $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
     $('say').textContent = r.say;

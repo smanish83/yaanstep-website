@@ -30,7 +30,7 @@
     feelings: 'scared:surprised worried sad|sad:worried shy|worried:angry|calm:tired shy|happy:excited proud calm|excited:proud|tired:shy',
     plants: 'leaf:tree sunlight sprout roots air sunflower flower stem water|tree:air sunlight fruit|sprout:soil stem roots seed water|soil:roots water seed|sunlight:air fruit|roots:stem water|stem:water|flower:sunflower fruit',
     seasons: 'spring:afternoon morning|summer:afternoon morning|afternoon:morning|morning:evening|winter:night|fall:evening', jobs: 'doctor:nurse dentist vet|nurse:vet dentist', habitats: 'forest:jungle nest|grassland:farm|jungle:nest',
-    healthy: 'play-outside:sun-hat wear-helmet|sleep:stretch', opposites: 'big:heavy tall|small:light short|day:up night|up:light|happy:loud|quiet:night', vehicles: 'boat:ship', food: 'peas:beans|water:milk'
+    healthy: 'play-outside:sun-hat wear-helmet|sleep:stretch', opposites: 'big:heavy tall|small:light short slow|light:day|day:up night|up:light|happy:loud|quiet:night', vehicles: 'boat:ship', food: 'peas:beans|water:milk'
   };
   window.YS_TOPIC_NEAR = {};
   Object.keys(NEAR).forEach(function (k) {

@@ -231,7 +231,7 @@
   }
 
   function round() {
-    r = L.on ? L.unseen('bonds:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.game === 'equal' ? idx : ''); }) : MAKE[game](); solved = false; hopped = 0;
+    r = L.on ? L.unseen('bonds:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.tiles || []).map(function (t) { return t.kind + t.parts; }).sort().join(); }) : MAKE[game](); solved = false; hopped = 0;
     if (PLAY && r.game === 'take') { r.pop = idx % 2 === 1; r.say = 'Here are ' + r.t + ' balloons. ' + (r.pop ? 'Pop ' + r.k + '.' : 'Tap ' + r.k + ' to let ' + (r.k === 1 ? 'it' : 'them') + ' float away.'); }
     if (!L.on) $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
     $('say').textContent = r.say;

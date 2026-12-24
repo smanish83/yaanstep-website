@@ -7,10 +7,13 @@
       "pages": [],
       "allWith": "assets/profile.js",
       "preview": {
-        "version": "0.3.2",
+        "version": "0.3.3",
         "pages": [
           "sprouts-next.html"
-        ]
+        ],
+        "code": {
+          "assets/levels.js": "var PREVIEW = '"
+        }
       }
     },
     "akshar": {

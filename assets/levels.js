@@ -11,6 +11,7 @@
   var ask = (/[?&]next=([01])\b/.exec(window.location.search) || [])[1];
   try { if (ask === '1') window.localStorage.setItem('sprouts-next', 'on'); if (ask === '0') window.localStorage.removeItem('sprouts-next'); } catch (e) { /* this page only */ }
   var on = false; try { on = window.localStorage.getItem('sprouts-next') === 'on'; } catch (e) { on = ask === '1'; }
+  var PREVIEW = '0.3.3';
   var kept = {}, cur = null, box = null;
   function $(id) { return document.getElementById(id); }
   function age() { try { var p = JSON.parse(window.localStorage.getItem('ys-profile') || 'null'), a = p && +p.age; return a >= 3 && a <= 12 ? a : 0; } catch (e) { return 0; } }
@@ -22,7 +23,24 @@
     var ready = cur.streak >= 5 && l < cur.max;
     up.classList.toggle('ready', ready);
     up.setAttribute('aria-label', ready ? 'Harder. You got ' + cur.streak + ' right in a row, so you could try this' : 'Harder');
-    $('lv-note').textContent = cur.done && cur.done % 10 === 0 ? cur.done + ' done! Stop here, or keep going.' : '';
+    var rest = cur.done && cur.done % 10 === 0, n = $('lv-note'), out = $('exit');
+    if (rest) up.classList.remove('ready');
+    if (!rest) n.textContent = '';
+    else if (n.getAttribute('data-at') !== String(cur.done) || !n.firstChild) {
+      n.setAttribute('data-at', String(cur.done)); n.innerHTML = '<span class="lv-star" aria-hidden="true">\u2B50</span> <b>' + cur.done + ' done!</b> Stop here, or keep going. ';
+      if (out) { var sb = document.createElement('button'); sb.type = 'button'; sb.className = 'lv-stop'; sb.textContent = 'Stop here'; sb.addEventListener('click', function () { out.click(); }); n.appendChild(sb); }
+      speakAfter(cur.done + ' done! You can stop here, or keep going.');
+    }
+  }
+  /** Said after the "Yes!" of the last answer, with the same kind of voice the games use. */
+  function speakAfter(text) {
+    setTimeout(function () {
+      try {
+        var v = window.YSVoice && window.YSVoice.english(), want = window.localStorage.getItem('voice-name'); if (!v || !v.length) return;
+        var u = new SpeechSynthesisUtterance(text); u.voice = v.filter(function (x) { return x.name === want; })[0] || v.filter(function (x) { return x.lang === 'en-US'; })[0] || v[0]; u.lang = u.voice.lang; u.rate = .9;
+        window.speechSynthesis.speak(u);
+      } catch (e) { /* the words are on the page */ }
+    }, 50);
   }
   function move(by, id) {
     var l = kept[cur.key] + by; if (l < 1 || l > cur.max) return;
@@ -103,7 +121,43 @@
   /** True, and remembered, when this question is new here. last: take it anyway. */
   function newOne(key, id, last) { id = String(id); if (seen(key, id) > -1 && !last) return false; note(key, id); return true; }
 
-  window.YSLevels = { newOne: newOne, fresh: fresh, unseen: unseen, on: on, open: open, get: function () { return cur ? kept[cur.key] : 1; }, won: won, missed: missed, byAge: byAge, age: age };
+  window.YSLevels = { newOne: newOne, seen: function (key, id) { return seen(key, String(id)); }, fresh: fresh, unseen: unseen, on: on, open: open, get: function () { return cur ? kept[cur.key] : 1; }, won: won, missed: missed, byAge: byAge, age: age };
+  /* A long word on a small tile gets smaller, never broken in two. A picture that does not load shows its word. */
+  if (on) {
+    var due = 0, fit = function () {
+      due = 0;
+      Array.prototype.forEach.call(document.querySelectorAll('.tile .wordtile,.tile .word,.tile .w>span'), function (x) {
+        var t = x.closest('.tile'), room = t.clientWidth - 8, z = parseFloat(getComputedStyle(x).fontSize), i = 0, rg = document.createRange(); rg.selectNodeContents(x);
+        while (i++ < 14 && z > 11 && rg.getBoundingClientRect().width > room) { z *= .92; x.style.setProperty('font-size', z + 'px', 'important'); }
+      });
+    }, ask4 = function () { if (!due) due = requestAnimationFrame(fit); };
+    document.addEventListener('DOMContentLoaded', function () { var m = document.querySelector('main'); if (m) new MutationObserver(ask4).observe(m, { childList: true, subtree: true }); });
+    window.addEventListener('resize', ask4);
+    document.addEventListener('error', function (e) {
+      var t = e.target && /^(image|img)$/i.test(e.target.tagName || '') && e.target.closest('.tile'); if (!t || t.classList.contains('noimg')) return;
+      var sr = t.querySelector('.sr'), w = sr ? sr.textContent : t.getAttribute('aria-label') || t.getAttribute('data-v'); if (!w) return;
+      t.classList.add('noimg'); var a = document.createElement('span'); a.className = 'alt'; a.setAttribute('aria-hidden', 'true'); a.textContent = w; t.appendChild(a);
+    }, true);
+    document.addEventListener('DOMContentLoaded', function () { // the version line names the preview, not the public version
+      Array.prototype.forEach.call(document.querySelectorAll('.ys-version'), function (v) { var n = v.firstChild; if (n && n.nodeType === 3) n.textContent = n.textContent.replace(/version [\d.]+( preview)?/, 'version ' + PREVIEW + ' preview'); });
+    });
+  }
+  /* Keyboard and screen reader: after Next the question gets the focus (and is read out); after leaving a game its card does. */
+  if (on) {
+    var opener = null;
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('button,a'); if (!b) return;
+      if (b.closest('#menu')) opener = b;
+      var back = /^(exit|stop|other)$/.test(b.id), go = /^(more|go)$/.test(b.id); if (!back && !go) return;
+      setTimeout(function () {
+        var a = document.activeElement; if (a && a !== document.body && a.getClientRects().length) return;
+        var to = back ? opener : Array.prototype.filter.call(document.querySelectorAll('#prompt,#area .ask,#say,#panel .ask'), function (x) { return x.getClientRects().length; })[0];
+        if (!to || !to.getClientRects().length) return;
+        if (!back) to.setAttribute('tabindex', '-1');
+        to.focus({ preventScroll: !back });
+      }, 60);
+    });
+  }
   if (on) {
     (/sprouts-next/.test(location.pathname) ? [] : /\/sprouts(\.html)?$/.test(location.pathname) ? ['sprouts-next.js'] : ['sprouts-next.js', 'game-cards.js']).forEach(function (f) { var x = document.createElement('script'); x.src = 'assets/' + f; x.async = false; document.head.appendChild(x); });
     var st = document.createElement('style');
@@ -112,7 +166,12 @@
       'main .lv button{width:48px;height:48px;min-width:48px!important;min-height:48px!important;padding:0!important;border-radius:50%!important;border:2px solid #1F7A6D!important;background:#fff;color:#17604F;font:700 1.6rem/1 "Baloo 2",system-ui,sans-serif}' +
       'main .lv button[aria-disabled=true]{border-color:#c3cec9!important;color:#5f6f69;background:#EEF6F3;cursor:default}' +
       'main .lv button.ready{background:#F2A93B;border-color:#17312D!important;color:#17312D}' +
-      '#lv-now{min-width:4.6em;text-align:center;font:700 1.1rem/1 "Baloo 2",system-ui,sans-serif}#lv-note:not(:empty){flex-basis:100%;text-align:center;font-size:.9rem}' +
+      '#lv-now{min-width:4.6em;text-align:center;font:700 1.1rem/1 "Baloo 2",system-ui,sans-serif}#lv-note:not(:empty){flex-basis:100%;text-align:center;font-size:1.05rem;background:#FFF3D6;border-radius:14px;padding:8px 10px}.lv-star{font-size:1.6rem;vertical-align:middle}' +
+      'main .lv-stop{min-height:48px;margin:4px 6px;padding:8px 18px;border-radius:999px;border:2px solid #17312D;background:#17604F;color:#fff;font:700 1.1rem/1 "Baloo 2",system-ui,sans-serif}' +
+      '.tile .wordtile,.tile .word,.tile .w>span,.barpick span{overflow-wrap:normal!important;word-break:normal!important}' +
+      '#thermo svg{width:auto!important;height:min(36vh,300px)!important;min-height:210px}' +
+      '.tile.noimg svg{display:none}.tile .alt{font:700 1.2rem/1.2 "Baloo 2",system-ui,sans-serif;color:#17312D}' +
+      '@media (max-width:700px){body:has(#game:not([hidden])) .ys-badge{display:none}}' +
       '@media (max-width:599px){.top .count.lvbox{order:3;flex-basis:100%}}';
     document.head.appendChild(st);
   }

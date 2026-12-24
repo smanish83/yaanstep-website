@@ -10,6 +10,16 @@
   var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, shuffle = S.shuffle, cap = S.cap;
   var LIST = (window.YS_WORDS || []).slice().sort(function (a, b) { return a.w < b.w ? -1 : a.w > b.w ? 1 : 0; });
+  /* Preview: names of things have no opposite (the Opposites page teaches this), and a few loose pairs are left out. */
+  if (L.on) {
+    var LOOSE = { impossible: 'easy', sticky: 'smooth dry', readable: 'messy', round: 'square flat', portable: 'heavy', jealous: 'content', today: 'yesterday tomorrow', sunny: 'gray', 'new': 'used', bored: 'curious', short: '' };
+    var NOTSAME = { square: 'box', planet: 'world', hypothesis: 'guess theory', gravity: 'pull', tree: 'plant', paw: 'foot', paragraph: '', electricity: 'power', molecule: 'particle', today: 'now', early: 'soon', dictionary: 'glossary', thunder: '', appliance: '', tired: '', microscope: 'magnifier', soup: 'broth', parent: 'mom dad', steam: 'mist', fur: 'coat', structure: 'shape', subtract: 'minus', add: 'plus', audio: '', bored: 'restless', shy: 'quiet', patient: 'calm', script: 'lines text', nurse: 'caregiver', drop: '' };
+    LIST = LIST.map(function (e) {
+      var no = (LOOSE[e.w] || '').split(' '), ns = (NOTSAME[e.w] || '').split(' '), o = Object.assign({}, e);
+      o.opp = e.pos === 'noun' ? [] : e.opp.filter(function (x) { return no.indexOf(x) < 0; }); o.syn = e.syn.filter(function (x) { return ns.indexOf(x) < 0; });
+      return o;
+    });
+  }
   var BY = {};
   LIST.forEach(function (e) { BY[e.w] = e; });
 
@@ -369,9 +379,17 @@
     if (p.length < n) p = LIST.filter(function (o) { return o !== e && !related(o, e) && avoid.indexOf(o.w) < 0; });
     return shuffle(p).slice(0, n);
   }
+  /* Fill the gap, preview: the other words are of another kind (a describing word where a naming word goes, and so on), so exactly
+     one word fits. Words that can be two kinds ("dry", "open") are never offered as a wrong word. */
+  var TWO = 'dry clean open close slow warm cool empty calm quiet bright light dark round sharp smooth rough soft hard cold hot old new blue red green yellow purple kind fair patient fast short long nocturnal deciduous vegetarian surprised excited worried frustrated bored tired scared look walk run jump hop dance wave climb swim throw catch build paint read help share laugh smile wonder whisper shout push pull give show change bake stir bloom sprout count measure draw transport export import report hatch project practice find sing listen play'.split(' ');
+  function oddKind(e) { return e.pos === 'verb' || e.pos === 'noun' ? 'adjective' : 'verb'; }
   function blankable(e) {
     var re = new RegExp('\\b' + e.w + '\\b', 'i');
-    return e.ex.filter(function (s) { return re.test(s); });
+    var list = e.ex.filter(function (s) { return re.test(s); });
+    if (!L.on) return list;
+    if (e.pos !== 'noun') return e.pos === 'adverb' ? list.filter(function (s) { return !new RegExp('\\b(go|come|help|let|to|went|can|will) ' + e.w, 'i').test(s); }) : list;
+    // A describing word could stand before another naming word ("the ___ tree"), so the gap must end its phrase.
+    return list.filter(function (s) { return new RegExp('\\b' + e.w + '\\b([.,!?;]|$| (is|was|are|were|and|in|on|at|to|for|with|has|had|have|of|from|by|under|over|into|near|because|when|while|until|that|who|can|will|before|after|as|so|but|across|along|around|behind|beside|between|through|during|every|out|up|down|off)\\b)', 'i').test(s) && !new RegExp('\\b(is|was|are|were|be|very|so|too|feel|feels|felt|looks|looked|stay|stayed|get|got|makes?|made|keeps?|kept|all) ' + e.w, 'i').test(s); });
   }
   var KINDS = {
     picture: function (e) { return !!pic(e.w); },
@@ -477,7 +495,7 @@
     // fill: a sentence with a gap
     var sents = blankable(e), s = sents[rnd(sents.length)];
     var gap = s.replace(new RegExp('\\b' + e.w + '\\b', 'i'), '___');
-    var o4 = shuffle([e].concat(others(e, 2, function (o) { return o.pos === e.pos && o.cat !== e.cat; }))).map(function (o) { return o.w; });
+    var o4 = shuffle([e].concat(others(e, 2, L.on ? function (o) { return o.pos === oddKind(e) && TWO.indexOf(o.w) < 0; } : function (o) { return o.pos === e.pos && o.cat !== e.cat; }))).map(function (o) { return o.w; });
     ctx.set({ kind: 'fill', w: e.w, ans: e.w, level: level });
     ctx.ask(area, 'Which word fits?', 'Which word fits? ' + gap.replace('___', 'blank'));
     area.appendChild(el('p', { 'class': 'gap', id: 'gap' }, gap));

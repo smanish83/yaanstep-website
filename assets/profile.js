@@ -612,6 +612,9 @@
     });
     d.addEventListener('close', function () { if (d.hasAttribute('data-wiped') && document.getElementById('menu') && document.getElementById('pts')) location.reload(); });
     d.querySelector('#ys-remove').addEventListener('click', function () {
+      if (window.YSLevels && window.YSLevels.on && !this.getAttribute('data-sure')) {
+        this.setAttribute('data-sure', '1'); this.textContent = 'Tap again to remove the profile and its points'; return;
+      }
       forget();
       showAll = false; skipped = false;
       var dd = $('ys-profile'); if (dd) { if (dd.close) dd.close(); dd.remove(); }

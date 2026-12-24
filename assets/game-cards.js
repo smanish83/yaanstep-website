@@ -13,7 +13,7 @@
   /* ---------- drawing words: small helpers that return svg text. Times run from 0 to 1 over one play. ---------- */
   function n3(x) { return Math.round(x * 1000) / 1000; }
   function keys(pts, f) {
-    var p = pts.slice(); if (p[0][0] > 0) p.unshift([0].concat(p[0].slice(1))); if (p[p.length - 1][0] < 1) p.push([1].concat(p[p.length - 1].slice(1)));
+    var p = pts.filter(function (k) { return k[0] <= 1; }); if (!p.length) p = [[0].concat(pts[0].slice(1))]; if (p[0][0] > 0) p.unshift([0].concat(p[0].slice(1))); if (p[p.length - 1][0] < 1) p.push([1].concat(p[p.length - 1].slice(1)));
     return 'values="' + p.map(f).join(';') + '" keyTimes="' + p.map(function (k) { return n3(k[0]); }).join(';') + '" dur="' + D + 's" repeatCount="indefinite"';
   }
   function fade(s, pts) { return '<g opacity="' + pts[pts.length - 1][1] + '"><animate attributeName="opacity" ' + keys(pts, function (k) { return k[1]; }) + '/>' + s + '</g>'; }
@@ -336,6 +336,9 @@
   function start() {
     var l = el('link', { rel: 'stylesheet', href: 'assets/game-cards.css' }); document.head.appendChild(l);
     document.documentElement.classList.add('ys-cards');
+    Array.prototype.forEach.call(document.querySelectorAll('main small, main .gnote'), function (x) { // games no longer stop after 8 rounds
+      if (!x.children.length && /8 (short )?rounds/.test(x.textContent)) x.textContent = x.textContent.replace(/8 rounds: (.)/, function (m, c) { return c.toUpperCase(); }).replace(/8 (short )?rounds( in each)?\.\s*/, '').trim();
+    });
     scan();
     var due = 0; new MutationObserver(function () { if (!due) due = setTimeout(function () { due = 0; scan(); }, 60); }).observe(document.querySelector('main') || document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
     document.addEventListener('visibilitychange', function () { if (document.hidden) { clearTimeout(timer); timer = 0; cards.forEach(rest); } else wake(); });

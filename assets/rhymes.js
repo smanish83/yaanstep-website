@@ -88,7 +88,7 @@
   function groupOf(word) { return RHYMES.filter(function (g) { return g.indexOf(word) >= 0; })[0] || [word]; }
   function rhymeWrongs(word) {
     var g = groupOf(word);
-    return [].concat.apply([], RHYMES).concat(RHYME_EXTRA).filter(function (w) { return g.indexOf(w) < 0; });
+    return [].concat.apply([], RHYMES).concat(RHYME_EXTRA).filter(function (w) { return g.indexOf(w) < 0 && !(L.on && w === { sun: 'bread', bun: 'bread', bed: 'bun', bread: 'bun' }[word]); }); // the bun and bread photos look alike
   }
   function teamWrongs(team) {
     return Object.keys(HEARD).filter(function (w) {

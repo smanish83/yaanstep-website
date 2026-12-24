@@ -105,13 +105,16 @@
       if (!endless(game)) $('count').textContent = 'Round ' + (round + 1) + ' of ' + total();
       if (!endless(game)) { cfg.games[game]($('area'), ctx); return; }
       // The same question never comes twice in one sitting: it is made again, silently, until it is a new one.
-      var best = null; quiet = true;
-      for (var i = 0; i < 25; i++) {
+      // When nothing new is left, the one asked longest ago comes back.
+      var oldest = Infinity; quiet = true;
+      for (var i = 0; i < 120; i++) {
         $('area').innerHTML = ''; current = null; spoken = '';
         cfg.games[game]($('area'), ctx);
         if (!current || (current.ans == null && current.price == null) || (cfg.softMiss && cfg.softMiss[game]) || (cfg.anyway && cfg.anyway[game])) break;
         var pic = $('area').querySelector('svg[aria-label]'), sig = [spoken, String(current.ans != null ? current.ans : current.price), pic ? pic.getAttribute('aria-label') : ''].join('|');
-        if (L.newOne(PAGE + ':' + game, sig, i === 24)) break;
+        var at = L.seen(PAGE + ':' + game, sig);
+        if (i < 40) oldest = Math.min(oldest, at);
+        if (at < 0 || (i >= 40 && at <= oldest) || i === 119) { L.newOne(PAGE + ':' + game, sig, true); break; }
       }
       quiet = false; say(spoken);
     }

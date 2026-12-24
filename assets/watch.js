@@ -267,6 +267,8 @@
   if (!canvas || !picks) return;
   var current = -1, running = false, last = 0, t = 0, speed = still() ? 0.5 : 1, raf = 0, frames = 0, opener = null;
 
+  var keepStill = false; try { keepStill = window.localStorage.getItem('sprouts-next') === 'on' && window.localStorage.getItem('ys-motion') === 'off'; } catch (e) { keepStill = false; }
+
   function frame(now) {
     if (!running) return;
     if (last) t += Math.min(0.1, (now - last) / 1000) * speed;
@@ -297,8 +299,13 @@
     viewer.hidden = false;
     t = 0; frames = 0; running = true;
     s.draw(ctx, canvas.width, canvas.height, 0);
-    raf = window.requestAnimationFrame(frame);
-    status.textContent = s.name + ' is moving. Tap Stop to stop.';
+    if (keepStill) { // chosen in Settings: a still picture until a speed is picked
+      running = false; status.textContent = s.name + '. A still picture, because Settings says to keep pictures still. Pick a speed to make it move.';
+      Array.prototype.forEach.call(document.querySelectorAll('[data-speed]'), function (x) { x.setAttribute('aria-pressed', 'false'); });
+    } else {
+      raf = window.requestAnimationFrame(frame);
+      status.textContent = s.name + ' is moving. Tap Stop to stop.';
+    }
     title.focus();
     viewer.scrollIntoView({ block: 'nearest' });
   }
@@ -316,6 +323,7 @@
     b.setAttribute('aria-pressed', String(+b.getAttribute('data-speed') === speed));
     b.addEventListener('click', function () {
       speed = +b.getAttribute('data-speed');
+      if (!running && current > -1 && !viewer.hidden) { running = true; last = 0; raf = window.requestAnimationFrame(frame); status.textContent = SCENES[current].name + ' is moving. Tap Stop to stop.'; }
       Array.prototype.forEach.call(document.querySelectorAll('[data-speed]'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
     });
   });
