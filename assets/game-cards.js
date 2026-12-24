@@ -248,6 +248,7 @@
     var id = b.id || (b.hasAttribute('data-i') ? b.getAttribute('data-i') : '');
     if (PAGE === 'maths') return SCENES['maths:band-' + b.getAttribute('data-b')];
     if (PAGE === 'bar-models') return SCENES['bar-models:any'];
+    if (!id && b.getAttribute('href') === 'grammar.html') return SCENES['grammar:topic-nouns'];
     return SCENES[PAGE + ':' + id];
   }
   var LESSON = { 'play-learn': 1, 'play-lesson': 1 };
