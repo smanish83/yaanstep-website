@@ -1,6 +1,6 @@
 """Builds sprouts.html (the Yaanstep Sprouts home, Diya style) from the game cards in sprouts-classic.html (the old home),
 so the two pages always list the same games with the same icons."""
-import re, json, html, sys
+import re, json, html, sys, os
 
 import os
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
@@ -10,6 +10,13 @@ ver = re.search(r'Yaanstep Sprouts version ([0-9.]+) · Website version ([0-9.]+
 SECTION = {'frame-maths': 'maths', 'frame-english': 'reading', 'frame-puzzles': 'puzzles', 'frame-world': 'world', 'frame-drawing': 'make'}
 LINK_FOR_BUTTON = {'start-maths-auto': 'sprouts-classic.html#play-quick-maths', 'start-sorting': 'sprouts-classic.html#play-sorting'}
 
+# Photo-style pictures for each tile (AI-generated, 23 Dec 2026). A tile without one keeps its drawn icon.
+PHOTO = {'maths.html': 'maths', 'sprouts-classic.html#play-quick-maths': 'quick-maths', 'bar-models.html': 'bar-models', 'number-bonds.html': 'number-bonds',
+  'tens-and-ones.html': 'tens-and-ones', 'fractions.html': 'fractions', 'parts.html': 'parts', 'money.html': 'money', 'clocks.html': 'clocks', 'compare.html': 'compare',
+  'reading.html': 'reading', 'library.html': 'library', 'words.html': 'words', 'grammar.html': 'grammar', 'sounds.html': 'sounds', 'sentences.html': 'sentences',
+  'rhymes.html': 'rhymes', 'phonograms.html': 'phonograms', 'opposites.html': 'opposites', 'brain.html': 'brain', 'find-difference.html': 'find-difference',
+  'sprouts-classic.html#play-sorting': 'sorting', 'first-steps.html': 'first-steps', 'topics.html': 'topics', 'topics.html#space': 'space', 'weather.html': 'weather',
+  'watch.html': 'watch', 'calm.html': 'calm', 'drawing.html': 'drawing'}
 games = []
 for fr in re.finditer(r'<section class="frame ([^"]*)"[^>]*>(.*?)</ul>', src, re.S):
     sec = SECTION[fr.group(1)]
@@ -24,6 +31,8 @@ for fr in re.finditer(r'<section class="frame ([^"]*)"[^>]*>(.*?)</ul>', src, re
         svg = re.sub(r'^<svg class="card-icon"([^>]*?) width="\d+" height="\d+"', r'<svg class="ic"\1', svg)
         ages = re.search(r'data-ages="([^"]*)"', a).group(1)
         if link in ('calm.html', 'watch.html'): sec = 'make'
+        photo = PHOTO.get(link)
+        if photo and os.path.exists(SITE + 'assets/sprouts-photos/' + photo + '.webp'): svg = '<img src="assets/sprouts-photos/' + photo + '.webp" alt="" loading="lazy" width="360" height="360">'
         games.append({'s': sec, 't': html.unescape(title), 'd': html.unescape(desc), 'h': link, 'a': ages, 'svg': svg})
 
 # Shorter lines for the tiles. The full description shows on the "Today" card.
@@ -86,6 +95,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 .shelf.open .tile{width:auto}
 .tile .art{aspect-ratio:1/1;border-radius:20px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(23,49,45,.06)}
 .tile .art svg{width:58%;height:58%}
+.art{overflow:hidden}.art img{width:100%;height:100%;object-fit:cover;display:block}
 .tile h3{font:700 1rem/1.2 var(--disp);margin-top:8px}
 .tile span{display:block;color:var(--muted);font-size:.82rem;font-weight:600}
 .tile:hover .art{filter:brightness(.97)}
@@ -139,6 +149,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 </div>
 <div id="shelves"></div>
 <p class="empty" id="agenote" hidden></p>
+<p style="margin-top:18px;font-size:.82rem;color:var(--muted)">The pictures on this page were made with AI to look like photos.</p>
 </section>
 
 <section id="v-grown" aria-labelledby="g-h" hidden>
