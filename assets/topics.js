@@ -19,13 +19,10 @@
   function item(id) { return topic.items.filter(function (i) { return i.id === id; })[0]; }
   /* Photo-style pictures (AI-generated, 23 Dec 2026): assets/topic-photos/<topic>-<item>.webp replaces the drawing when listed here. */
   var PHOTOS = { space: ['sun', 'moon', 'earth', 'stars', 'mercury', 'venus', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune', 'rocket', 'astronaut', 'comet'] };
-  if (L.on) Object.keys(window.YS_TOPICS || {}).forEach(function (k) {
-    if (k !== 'flags' && k !== 'space') (window.YS_TOPICS[k].items || []).forEach(function (it) { if ((window.YS_WORD_PHOTOS || []).indexOf(it.name) > -1) { it.vb = '0 0 64 64'; it.art = '<image href="assets/word-photos/' + it.name + '.webp" width="64" height="64" style="mix-blend-mode:multiply"/>'; } });
-  });
-  function photoOf(it) { return topic && PHOTOS[topic.id] && PHOTOS[topic.id].indexOf(it.id) >= 0 ? 'assets/topic-photos/' + topic.id + '-' + it.id + '.webp' : null; }
+  function photoOf(it) { if (it.photo) return it.photo; return topic && PHOTOS[topic.id] && PHOTOS[topic.id].indexOf(it.id) >= 0 ? 'assets/topic-photos/' + topic.id + '-' + it.id + '.webp' : null; }
   function art(it, extra) {
     var ph = photoOf(it);
-    if (ph) return '<svg x="0" y="0" width="64" height="64" viewBox="0 0 64 64"' + (extra || '') + '><image href="' + ph + '" width="64" height="64" preserveAspectRatio="xMidYMid slice" style="clip-path:inset(.6px round 10px)"/></svg>';
+    if (ph && !it.photo) return '<svg x="0" y="0" width="64" height="64" viewBox="0 0 64 64"' + (extra || '') + '><image href="' + ph + '" width="64" height="64" preserveAspectRatio="xMidYMid slice" style="clip-path:inset(.6px round 10px)"/></svg>';
     return '<svg x="0" y="0" width="64" height="64" viewBox="' + (it.vb || '0 0 64 64') + '"' + (extra || '') + '>' + it.art + '</svg>';
   }
   function moveClass(it) { return it.move && !photoOf(it) ? ' class="mv-' + it.move + '"' : ''; }
@@ -74,7 +71,8 @@
       tries++;
     } while (asked.indexOf(q.q) >= 0 && tries < 30);
     asked.push(q.q); if (asked.length > 5) asked.shift();
-    var ans = q.ans[rnd(q.ans.length)], pool = (q.pool || topic.items.map(function (i) { return i.id; })).filter(function (id) { return q.ans.indexOf(id) < 0; });
+    var ans = q.ans[rnd(q.ans.length)], alike = ((window.YS_TOPIC_NEAR || {})[topic.id] || {})[ans] || [];
+    var pool = (q.pool || topic.items.map(function (i) { return i.id; })).filter(function (id) { return q.ans.indexOf(id) < 0 && alike.indexOf(id) < 0; });
     var opts = shuffle([ans].concat(shuffle(pool).slice(0, L.on ? [1, 2, 3, 5][L.get() - 1] : 2)));
     ctx.set({ topic: topic.id, q: q.q, ans: ans, right: q.ans, find: !!q.find });
     ctx.ask(area, q.q);
@@ -132,12 +130,13 @@
     $('scene-note').textContent = sc.note;
     sky.innerHTML = '';
     sky.style.width = W + 'px'; sky.style.height = H + 'px';
+    $('sky-box').style.background = sc.ground || '';
     var pic = (sc.back || '') + sc.objects.map(function (o) { return '<g data-obj="' + o.id + '">' + o.art + '</g>'; }).join('');
     sky.appendChild(svgEl(pic, sc.vb, sc.label));
     sc.objects.forEach(function (o) {
       var box = 'left:' + (100 * o.x / W).toFixed(3) + '%;width:' + (100 * o.w / W).toFixed(3) + '%' +
         (o.h ? ';top:' + (100 * (o.y || 0) / H).toFixed(3) + '%;height:' + (100 * o.h / H).toFixed(3) + '%;bottom:auto' : '');
-      var b = el('button', { type: 'button', 'class': 'sky-btn' + (o.h ? ' part' : ''), 'data-obj': o.id, style: box });
+      var b = el('button', { type: 'button', 'class': 'sky-btn' + (o.h ? ' part' : '') + (o.beside ? ' beside' : ''), 'data-obj': o.id, style: box });
       b.appendChild(el('span', { 'class': 'sky-name' }, sceneName(o)));
       b.addEventListener('click', function () { showObject(o, b); });
       /* Keyboard users: bring a part fully into view inside the picture's own scroll box. */
@@ -216,7 +215,8 @@
       var t = ALL[id], first = t.items[0];
       var b = el('button', { type: 'button', 'class': 'step topic', id: 'topic-' + id, 'data-range': t.ages });
       var head = el('span', { 'class': 'topic-head' });
-      head.appendChild(svgEl(art(first), '0 0 64 64'));
+      var cover = (window.YS_TOPIC_COVERS || {})[id];
+      head.appendChild(cover ? svgEl('<image href="' + cover + '" width="200" height="132"/>', '0 0 200 132') : svgEl(art(first), '0 0 64 64'));
       head.appendChild(el('span', {}, t.name));
       b.appendChild(head);
       b.appendChild(el('small', {}, 'Ages ' + t.ages.replace('-', ' to ') + '. ' + t.blurb));
@@ -226,7 +226,7 @@
     $('topic-count').textContent = IDS.length + ' topics';
   }
 
-  S.run({
+  S.run({ levels: { play: 4 }, startLevel: function () { return L.age && L.age() ? L.byAge([3, 5, 7, 9]) : 2; },
     area: 'world',
     names: names,
     learn: learn,
