@@ -202,6 +202,13 @@ svg.i.f{fill:currentColor;stroke:none}
 @media (max-width:380px){.tabbar .pill{width:46px}.tabbar button{font-size:.72rem}}
 /* festival info pop-up */
 .fbtns{display:flex;flex-wrap:wrap;gap:0 8px}
+.tfest{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center;margin:0 16px 16px;padding:12px;border-radius:24px;background:linear-gradient(135deg,#FFF4DC,#FFE9C2);border:1.5px solid #F2C46D}
+.tfest img{width:112px;height:112px;object-fit:cover;border-radius:18px;display:block}
+.tfest .k{display:inline-block;background:var(--teal);color:#fff;font-weight:700;font-size:.8rem;border-radius:999px;padding:2px 10px}
+.tfest .t{display:block;font:700 1.35rem/1.2 var(--disp);margin:4px 0 2px}
+.tfest .s{display:block;font-size:.92rem;color:var(--ink)}
+.tfest .btn{margin-top:8px;min-height:44px}
+@media (min-width:700px){.tfest{grid-template-columns:150px 1fr}.tfest img{width:150px;height:150px}}
 dialog.fdlg{padding:0;width:560px;max-width:94vw;max-height:88vh;overflow:hidden;display:none;flex-direction:column}
 dialog.fdlg[open]{display:flex}
 .fhead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:16px 18px;background:var(--fc,#1F7A6D);color:var(--ft,#fff)}

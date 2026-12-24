@@ -171,7 +171,24 @@
     var inn=el('span','in'), tx=el('span','tx'); tx.appendChild(el('span','k',lab)); tx.appendChild(el('span','t',title)); tx.appendChild(el('span','s',sub)); if(bar) tx.appendChild(bar);
     var pl=el('span','play'); pl.innerHTML=ic('play'); inn.appendChild(tx); inn.appendChild(pl); b.appendChild(inn);
     b.setAttribute('aria-label',lab+': '+title+', '+sub); b.onclick=function(){ todayPick=null; if(c===0) openStory(id,0,0); else openStory(id); }; box.appendChild(b); }
-  function hero(all){ var box=$('cont'); box.textContent='';
+  /* Today's festivals at the top of the home page (23 Dec 2026): one card for each festival whose date range covers today,
+     with the story's picture, a short line, "Learn about it" and "Read the story". */
+  var TODAY_L={en:'Today',mr:'\u0906\u091c',gu:'\u0a86\u0a9c\u0ac7',ne:'\u0906\u091c'};
+  function todayKey(){ var n=new Date(); return n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2); }
+  function coverOf(id){ var c=null; SHELVES.forEach(function(sh){ sh.stories.forEach(function(x){ if(x.id===id&&x.cover) c=x.cover; }); }); return c; }
+  function todayFests(box){
+    var t=todayKey(), u=U2[lang];
+    (window.YD_FESTIVALS||[]).filter(relOK).filter(function(f){ return f.d<=t&&t<=(f.d2||f.d); }).forEach(function(f){
+      var c=el('div','tfest'), img=f.story?coverOf(f.story):null;
+      if(img){ var im=el('img'); im.src=img; im.alt=''; im.loading='lazy'; c.appendChild(im); }
+      var tx=el('div','tx'); tx.appendChild(el('span','k',TODAY_L[lang]||TODAY_L.en)); tx.appendChild(el('span','t',tr(f.n))); tx.appendChild(el('span','s',tr(f.b)));
+      var row=el('div','fbtns');
+      if(f.info){ var ib=el('button','btn finfo',(window.YD_FESTUI[lang]||window.YD_FESTUI.en).learn); ib.type='button'; ib.onclick=function(){ festInfo(f,ib); }; row.appendChild(ib); }
+      if(f.story&&STS[f.story]){ var b=el('button','btn',u.openstory||UI[lang].read||'Read'); b.type='button'; b.onclick=function(){ openStory(f.story,f.ch||0,0); }; row.appendChild(b); }
+      if(row.childNodes.length) tx.appendChild(row);
+      c.appendChild(tx); box.appendChild(c); });
+  }
+  function hero(all){ var box=$('cont'); box.textContent=''; todayFests(box);
     var pick=pickNew(all); if(pick) heroCard(box,pick.id,pick.cover,X[lang].start,tr(pick.n),count(STS[pick.id]),0,0,null,false);
     var fresh=started&&!(prog(S.id).done&&ci===0&&pi===0);
     if(fresh){ var cs=cards(ci), bar=null;
