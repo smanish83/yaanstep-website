@@ -5,6 +5,7 @@
    the whole topic, where tapping a thing shows and says what it is (styles in assets/topics-scene.css). */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, shuffle = S.shuffle, cap = S.cap;
   var ALL = window.YS_TOPICS || {};
   var ORDER = ['food', 'body', 'feelings', 'family', 'vehicles', 'healthy', 'seasons', 'opposites', 'jobs', 'plants', 'habitats', 'flags', 'space'];
@@ -18,6 +19,9 @@
   function item(id) { return topic.items.filter(function (i) { return i.id === id; })[0]; }
   /* Photo-style pictures (AI-generated, 23 Dec 2026): assets/topic-photos/<topic>-<item>.webp replaces the drawing when listed here. */
   var PHOTOS = { space: ['sun', 'moon', 'earth', 'stars', 'mercury', 'venus', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune', 'rocket', 'astronaut', 'comet'] };
+  if (L.on) Object.keys(window.YS_TOPICS || {}).forEach(function (k) {
+    if (k !== 'flags' && k !== 'space') (window.YS_TOPICS[k].items || []).forEach(function (it) { if ((window.YS_WORD_PHOTOS || []).indexOf(it.name) > -1) { it.vb = '0 0 64 64'; it.art = '<image href="assets/word-photos/' + it.name + '.webp" width="64" height="64" style="mix-blend-mode:multiply"/>'; } });
+  });
   function photoOf(it) { return topic && PHOTOS[topic.id] && PHOTOS[topic.id].indexOf(it.id) >= 0 ? 'assets/topic-photos/' + topic.id + '-' + it.id + '.webp' : null; }
   function art(it, extra) {
     var ph = photoOf(it);
@@ -64,14 +68,14 @@
     var qs = questions(), custom = (topic.questions || []).length, q, tries = 0;
     do {
       // Every other round is one of the topic's own questions, when it has them.
-      var pickCustom = custom && (ctx.round() % 2 === 0);
+      var pickCustom = custom && (L.on ? L.get() > 1 && (L.get() > 3 || ctx.round() % 2 === 0) : ctx.round() % 2 === 0);
       var idx = pickCustom ? rnd(custom) : custom + rnd(qs.length - custom);
       q = qs[idx];
       tries++;
     } while (asked.indexOf(q.q) >= 0 && tries < 30);
     asked.push(q.q); if (asked.length > 5) asked.shift();
     var ans = q.ans[rnd(q.ans.length)], pool = (q.pool || topic.items.map(function (i) { return i.id; })).filter(function (id) { return q.ans.indexOf(id) < 0; });
-    var opts = shuffle([ans].concat(shuffle(pool).slice(0, 2)));
+    var opts = shuffle([ans].concat(shuffle(pool).slice(0, L.on ? [1, 2, 3, 5][L.get() - 1] : 2)));
     ctx.set({ topic: topic.id, q: q.q, ans: ans, right: q.ans, find: !!q.find });
     ctx.ask(area, q.q);
     area.appendChild(ctx.tiles(opts, function (id) {
@@ -89,7 +93,7 @@
         }));
         box.appendChild(el('p', { id: 'lesson-say' }, it.say + (q.hint ? ' ' + q.hint : '')));
       });
-    }, function (id) { var it = item(id); return topic.id === 'flags' ? cap(called(it)) : it.name; }));
+    }, function (id) { var it = item(id); return topic.id === 'flags' ? cap(called(it)) : it.name; }, opts.length === 2 || opts.length === 4 ? 'tiles two' : 'tiles'));
   }
 
   /* ---------- "See them all together": the whole topic in one picture (Manish, 23 Nov 2026) ----------

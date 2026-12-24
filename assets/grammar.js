@@ -10,6 +10,7 @@
    what a sentence means). */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, shuffle = S.shuffle;
   var ALL = (window.YS_GRAMMAR || []).slice();
   // Each fill-in-the-blank question names its topic (t); it is played in "Fill in the blanks" and in that topic's practice too.
@@ -27,7 +28,7 @@
     mark: 'mark', capital: 'capital', subject: 'who or what', predicate: 'what happens', piece: 'a piece', whole: 'whole', mixup: 'tricky word', blank: 'the gap' };
   var COLOR = { noun: '#2F6FBF', verb: '#C2410C', adjective: '#6D28D9', adverb: '#BE185D', pronoun: '#1F7A6D', joining: '#B7791F',
     mark: '#B7791F', capital: '#B7791F', subject: '#2F6FBF', predicate: '#C2410C', piece: '#B91C1C', whole: '#1b7a3d', mixup: '#0E7490', blank: '#475569' };
-  var topic = null, cfg = { rounds: { lesson: 1, play: 8 } }, ctxRef = null;
+  var topic = null, cfg = { rounds: { lesson: 1, play: 8 }, finite: { lesson: true }, levels: { play: function () { return maxAge(topic) - minAge(topic) + 1; } }, startLevel: function () { return startAt() - minAge(topic) + 1; } }, ctxRef = null;
   var level = 6, streak = 0, missed = false, asked = [];
 
   function $(id) { return document.getElementById(id); }
@@ -278,7 +279,8 @@
   };
   function practice(area, ctx) {
     missed = false;
-    if (ctx.round() === 0) { level = startAt(); streak = 0; }
+    if (L.on) level = minAge(topic) + L.get() - 1;
+    else if (ctx.round() === 0) { level = startAt(); streak = 0; }
     var q = choose();
     DRAW[q.k](area, ctx, q);
   }

@@ -12,6 +12,7 @@
    No question comes back in a visit. Nothing is stored or sent; points go to maths through the shell. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, between = S.between, shuffle = S.shuffle, cap = S.cap;
   var INK = '#17332c', TEAL = '#1F7A6D', DTEAL = '#0f5a4f', ORANGE = '#C2410C', DORANGE = '#9a3412', SHADE = '#8fd3c3';
 
@@ -128,10 +129,27 @@
     pie: { name: 'pie', unit: 'slices', one: 'slice', crust: '#c98a4b', fill: '#a33a5e', edge: '#6e3f1c', top: '#f3d9a8' },
     bar: { name: 'chocolate bar', unit: 'squares', one: 'square', fill: '#7b4a2a', edge: '#3f2414', top: '#9a6240' }
   };
+  /* Real-looking food (23 Dec 2026). One whole photo of each food; this page cuts it into as many equal parts as the question needs. */
+  var ROUND = ['pizza', 'pie'], cutNo = 0;
+  if (L.on) {
+    FOOD.cake = { name: 'cake', unit: 'slices', one: 'slice', crust: '#f3e3c3', fill: '#fff6e0', edge: '#a8977d', top: '#d9602b' };
+    FOOD.melon = { name: 'watermelon', unit: 'slices', one: 'slice', crust: '#5a9b4a', fill: '#ee5a5a', edge: '#3c6e30', top: '#222' };
+    ROUND = ['pizza', 'pie', 'cake', 'melon'];
+  }
   var FRIEND = ['#9fd8cb', '#f6b48b', '#c9b6ef', '#a9cdf2', '#f5b3cf', '#d6e89a'];
   /** A round pizza or pie cut into d equal slices. gone: slices eaten (drawn as an empty plate). tint: a fill for each slice. */
   function roundFood(kind, cx, cy, r, d, gone, tint) {
     var F = FOOD[kind], out = '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r + 6) + '" fill="#fff" stroke="#b9c7c2" stroke-width="2"/>';
+    if (L.on) {
+      var id = 'cut' + (++cutNo), shape = '', lines = '', marks = '';
+      for (var j = 0; j < d; j++) {
+        var w = wedge(cx, cy, r, j / d, (j + 1) / d), mid = ptA(cx, cy, r * 0.62, (j + 0.5) / d);
+        if (gone && gone.indexOf(j) > -1) { marks += '<path d="' + w + '" fill="#f4f1ea" stroke="#a8977d" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="' + mid[0] + '" cy="' + mid[1] + '" r="1.8" fill="#a8977d"/>'; continue; }
+        shape += '<path d="' + w + '"/>';
+        lines += '<path d="' + w + '" fill="' + (tint && tint[j] ? tint[j] : 'none') + '" fill-opacity=".62" stroke="#fff" stroke-width="' + (d > 8 ? 2 : 3) + '" stroke-linejoin="round"/>';
+      }
+      return out + marks + (shape ? '<clipPath id="' + id + '">' + shape + '</clipPath><image href="assets/food-photos/' + kind + '.webp" x="' + (cx - r) + '" y="' + (cy - r) + '" width="' + 2 * r + '" height="' + 2 * r + '" clip-path="url(#' + id + ')"/>' + lines : '');
+    }
     for (var i = 0; i < d; i++) {
       var a0 = i / d, a1 = (i + 1) / d, m = ptA(cx, cy, r * 0.55, (a0 + a1) / 2);
       if (gone && gone.indexOf(i) > -1) {
@@ -155,6 +173,10 @@
       var c = Math.floor(i / G.rows), r = i % G.rows, sx = f1(x + c * cw), sy = f1(y + r * ch);
       if (gone && gone.indexOf(i) > -1) {
         out += '<rect x="' + sx + '" y="' + sy + '" width="' + f1(cw) + '" height="' + f1(ch) + '" fill="#f4f1ea" stroke="#a8977d" stroke-width="1.5" stroke-dasharray="4 3"/>';
+        continue;
+      }
+      if (L.on) {
+        out += '<image href="assets/food-photos/choc.webp" x="' + sx + '" y="' + sy + '" width="' + f1(cw) + '" height="' + f1(ch) + '" preserveAspectRatio="none"/>' + (tint && tint[i] ? '<rect x="' + sx + '" y="' + sy + '" width="' + f1(cw) + '" height="' + f1(ch) + '" fill="' + tint[i] + '" fill-opacity=".62"/>' : '');
         continue;
       }
       out += '<rect x="' + sx + '" y="' + sy + '" width="' + f1(cw) + '" height="' + f1(ch) + '" fill="' + ((tint && tint[i]) || FOOD.bar.fill) + '" stroke="' + FOOD.bar.edge + '" stroke-width="1.5"/>';
@@ -335,6 +357,7 @@
     { pizza: [4, 6, 8], pie: [4, 6, 8], bar: [6, 8, 10] },
     { pizza: [6, 8, 10, 12], pie: [5, 6, 8, 10], bar: [8, 10, 12] }
   ];
+  if (L.on) PIZZA_D.forEach(function (T) { T.cake = T.pizza; T.melon = T.pie; });
   var MORE_FR = [
     ['1/2', '1/4', '3/4', '1/8', '3/8', '5/8', '7/8', '2/4', '4/8', '2/8', '6/8'],
     ['1/3', '2/3', '1/6', '5/6', '2/6', '4/6', '3/6'],
@@ -346,7 +369,7 @@
   function slicesOf(kind) { return FOOD[kind].unit; }
 
   function makePizza(kind, st, n) {
-    var T = PIZZA_D[Math.min(st, 2)], kindFood = pick(['pizza', 'pie', 'bar']), who = pick(NAMES);
+    var T = PIZZA_D[Math.min(st, 2)], kindFood = pick(ROUND.concat(['bar'])), who = pick(NAMES);
     if (kind === 'left' || kind === 'eaten') {
       var d = pick(T[kindFood]), e = between(1, d - 1), left = d - e, ans = fr(kind === 'left' ? left : e, d);
       var other = fr(kind === 'left' ? e : left, d), cn = Math.min(n, d - 1);
@@ -369,7 +392,7 @@
             label: 'The ' + F.name + ' again. Orange shading shows ' + fw(v) + ', your answer. A teal line goes round ' + fw(ans) + ', the part ' + (kind === 'left' ? 'left' : 'eaten') + '.' };
         },
         lesson: function () {
-          var k2 = pick(['pizza', 'pie']), d2 = pick([4, 6, 8].filter(function (x) { return x !== d; })), e2 = between(1, d2 - 1);
+          var k2 = pick(ROUND), d2 = pick([4, 6, 8].filter(function (x) { return x !== d; })), e2 = between(1, d2 - 1);
           return { movie: function () { return pizzaMovie(k2, d2, e2); },
             text: 'Count all the equal ' + FOOD[k2].unit + ': that is the bottom number. Count the ' + FOOD[k2].unit + ' you want: that is the top number. This ' + FOOD[k2].name + ' has ' + d2 + ' ' + FOOD[k2].unit + ' and ' + e2 + ' are eaten, so ' + (d2 - e2) + ' are left: ' + fracWords(d2 - e2, d2) + ' of the ' + FOOD[k2].name + ' is left.' };
         }
@@ -419,7 +442,7 @@
       var eq = Math.abs(fv(a) - fv(b)) < 1e-9;
     } while ((a === b || eq !== same || (st >= 3 && !same && Math.abs(fv(a) - fv(b)) > 0.2) || (same && (a.split('/')[1] === b.split('/')[1]))) && guard < 400);
     if (a === b || guard >= 400) { a = '3/8'; b = '1/2'; }
-    var va = fv(a), vb = fv(b), mAns = Math.abs(va - vb) < 1e-9 ? 'same' : va > vb ? a : b, mk = rnd(2) ? 'pizza' : 'pie';
+    var va = fv(a), vb = fv(b), mAns = Math.abs(va - vb) < 1e-9 ? 'same' : va > vb ? a : b, mk = pick(ROUND);
     var rel = function (x, y) { return Math.abs(fv(x) - fv(y)) < 1e-9 ? 'the same as' : fv(x) > fv(y) ? 'more than' : 'less than'; };
     function two(mine) {
       var da = +a.split('/')[1], db = +b.split('/')[1], na = +a.split('/')[0], nb = +b.split('/')[0];
@@ -987,10 +1010,11 @@
   /** Questions already asked in this visit (memory only): none comes back. */
   var SEEN = {}, PLAN = {};
   function fresh(g, st, n, round) {
-    if (round === 0 || !PLAN[g] || !PLAN[g].length) {
+    if (L.on && PLAN[g] && PLAN[g].st !== st) PLAN[g] = null;
+    if ((round === 0 && !L.on) || !PLAN[g] || !PLAN[g].length) {
       var ks = KINDS[g](st), list = [];
       while (list.length < 8) list = list.concat(shuffle(ks));
-      PLAN[g] = list;
+      PLAN[g] = list; list.st = st;
     }
     var kind = PLAN[g][round % PLAN[g].length], q = null;
     for (var i = 0; i < 80; i++) {
@@ -1029,12 +1053,12 @@
   function play(g) {
     return function (area, ctx) {
       missed = false;
-      var a = age(), st = stepFor(g, a), n = choiceCount(a), q = fresh(g, st, n, ctx.round());
+      var a = age(), st = L.on ? L.get() - 1 : stepFor(g, a), n = L.on ? (st ? 4 : 3) : choiceCount(a), q = fresh(g, st, n, ctx.round());
       var labels = {};
       q.choices.forEach(function (v) { labels[v] = labelOf(q, v); });
       var fill = q.fill || seenOf(q, q.ans);
       ctx.set({ game: g, kind: q.kind, step: st, key: q.key, data: q.data, ans: q.ans, right: [q.ans], choices: q.choices.slice(), labels: labels, line: q.line, fill: fill, text: q.text });
-      if (a && a < 7) area.appendChild(el('p', { 'class': 'muted', id: 'older-note' }, 'This page is made for ages 7 and up, so these are the easiest rounds. A grown-up can help.'));
+      if (a && a < 7 && !L.on) area.appendChild(el('p', { 'class': 'muted', id: 'older-note' }, 'This page is made for ages 7 and up, so these are the easiest rounds. A grown-up can help.'));
       ctx.ask(area, q.text, speakable(q.text));
       var scene = el('div', { 'class': 'scene', id: 'qpic' });
       function drawPic(done) { var p = q.pic(done); scene.innerHTML = ''; scene.appendChild(svgEl(p.svg, p.vb, p.label)); }
@@ -1098,6 +1122,7 @@
   }
 
   S.run({
+    levels: Object.keys(KINDS).reduce(function (o, g) { o[g] = 5; return o; }, {}), startLevel: function () { return base(age()) + 1; },
     area: 'maths',
     names: { learn: 'Learn fractions, decimals and percent', pizza: 'Pizza and pie portions', of: 'A fraction of a number', dec: 'Decimals', pct: 'Percent', match: 'Same amount, three ways', life: 'Real life: tips, sales and sharing' },
     learn: LEARN,

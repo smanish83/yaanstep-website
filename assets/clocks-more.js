@@ -10,6 +10,7 @@
    Pictures are our own drawings. Nothing is stored or sent. clocks.js adds these games to the page. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, shuffle = S.shuffle;
   var INK = '#17332c', TEAL = '#1F7A6D', ORANGE = '#C2410C', NIGHT = '#1f2a52';
 
@@ -212,7 +213,7 @@
   }
 
   function world(area, ctx) {
-    var lv = level(), q = makeWorld(lv, ctx.round(), new Date(), ctx.fresh), w = { zones: q.zones, here: q.here };
+    var lv = L.on ? L.get() - 1 : level(), q = makeWorld(lv, ctx.round(), new Date(), ctx.fresh), w = { zones: q.zones, here: q.here };
     var c = byId(w, q.city);
     ctx.set(q);
     ctx.ask(area, q.text);
@@ -418,7 +419,7 @@
   }
 
   function timer(area, ctx) {
-    var lv = level(), q = makeTimer(lv, ctx.fresh), t = TASKS.filter(function (x) { return x.key === q.task; })[0];
+    var lv = L.on ? L.get() - 1 : level(), q = makeTimer(lv, ctx.fresh), t = TASKS.filter(function (x) { return x.key === q.task; })[0];
     var s = 0, busy = false, max = q.max;
     q.now = function () { return s; };
     ctx.set(q);

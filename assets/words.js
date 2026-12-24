@@ -7,6 +7,7 @@
    child's age and moves up after two right answers in a row, down after a miss. Speech uses the device's own voice. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, shuffle = S.shuffle, cap = S.cap;
   var LIST = (window.YS_WORDS || []).slice().sort(function (a, b) { return a.w < b.w ? -1 : a.w > b.w ? 1 : 0; });
   var BY = {};
@@ -32,6 +33,7 @@
       if (!PICS[n]) PICS[n] = it;
     });
   });
+  if (L.on) (window.YS_WORD_PHOTOS || []).forEach(function (w) { PICS[w] = { name: w, vb: '0 0 64 64', art: '<image href="assets/word-photos/' + w + '.webp" width="64" height="64" style="mix-blend-mode:multiply"/>' }; });
   function pic(w) { return PICS[w] || PICS[w + 's'] || null; }
   function picSvg(w, label) {
     var it = pic(w);
@@ -400,7 +402,8 @@
   function wordTile(o) { return el('span', { 'class': 'wordtile small-word' }, o); }
   function play(area, ctx) {
     missed = false;
-    if (ctx.round() === 0) startLevel();
+    if (L.on) level = L.get() + 2;
+    else if (ctx.round() === 0) startLevel();
     var kinds = kindsForLevel(), kind, pool, tries = 0;
     do { kind = kinds[rnd(kinds.length)]; pool = poolFor(KINDS[kind]); tries++; } while (pool.length < 3 && tries < 20);
     var e = pool[rnd(pool.length)];
@@ -506,6 +509,6 @@
   }
 
   window.YS_WORDS_PAGE = { list: LIST, wordOfDay: function (key, age) { return wordOfDay(key, bandOf(age || 6)).w; }, search: function (q) { return search(q).map(function (e) { return e.w; }); }, level: function () { return level; } };
-  S.run({ names: { play: 'Play with words' }, learn: [], games: { play: play }, area: 'english', init: init });
+  S.run({ levels: { play: 10 }, startLevel: function () { return (childAge() || 6) - 2; }, names: { play: 'Play with words' }, learn: [], games: { play: play }, area: 'english', init: init });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', afterShell); else afterShell();
 })();

@@ -11,6 +11,7 @@
    Nothing is stored or sent; points go to English through the shell. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, shuffle = S.shuffle, cap = S.cap;
   var PICS = window.YS_PICTURES || {};
   var INK = '#17332c';
@@ -132,6 +133,23 @@
     top: 'vert', many: 'more full', same: 'same', left: 'left', stop: 'move', narrow: 'width size', float: 'vert' };
   /** Ages 3 and 4 start with the pairs that are easiest to see. */
   var EASY = ['big', 'hot', 'full', 'happy', 'up', 'open', 'wet', 'day', 'in', 'on', 'fast', 'awake', 'over', 'sweet', 'hard', 'stop', 'many'];
+  /* Photos for the picture words, and 10 more pairs, in the next version (23 Dec 2026). 41 pairs in all: 82 picture words. */
+  if (L.on) {
+    [['whole', 'broken', 'a whole cookie', 'a cookie broken into pieces', 'whole full'], ['tidy', 'messy', 'a tidy pile of books', 'a messy desk with paper and toys', 'clean'], ['raw', 'cooked', 'a raw egg in a bowl', 'a cooked fried egg', 'raw temp'],
+      ['near', 'far', 'a toy car very near', 'a toy car far away', 'near'], ['tied', 'untied', 'a shoe with its laces tied', 'a shoe with its laces untied', 'open'], ['smooth', 'rough', 'a smooth pebble', 'a rough rock', 'hard'],
+      ['frozen', 'melted', 'a frozen ice pop', 'a melted ice pop', 'temp'], ['fresh', 'rotten', 'a fresh apple', 'a rotten apple', 'age clean raw'], ['front', 'back', 'the front of a yellow car', 'the back of a yellow car', 'front'], ['ripe', 'unripe', 'a ripe yellow banana', 'an unripe green banana', 'raw age']]
+      .forEach(function (x) { W[x[0]] = { w: x[0], art: '', pic: x[2] }; W[x[1]] = { w: x[1], art: '', pic: x[3] }; PAIRS.push([x[0], x[1]]); PSENSE[x[0]] = x[4]; });
+    var SEE = { big: 'a big red ball next to a tiny toy car', small: 'a small red ball next to a hand', hot: 'a hot bowl of soup with steam', cold: 'a cold glass full of ice', 'short-l': 'a short pencil', fast: 'a fast cheetah running', slow: 'a slow snail on a leaf',
+      happy: 'a happy child', sad: 'a sad child', up: 'a balloon', wet: 'a wet dog', dry: 'a dry dog', day: 'a field in the day', night: 'a field at night', heavy: 'a heavy weight', light: 'a light feather', loud: 'a loud drum', quiet: 'a quiet sleeping kitten',
+      'in': 'a teddy bear in a box', out: 'a teddy bear out of the box', old: 'an old teddy bear', 'new': 'a new teddy bear', awake: 'an owl that is awake', asleep: 'an owl that is asleep', thick: 'a thick book', thin: 'a thin book', over: 'a ball over a table', under: 'a ball under a table',
+      sweet: 'a sweet cupcake', sour: 'a sour lemon', straight: 'a straight stick', curved: 'a curved rainbow', high: 'a balloon high in the sky', low: 'a balloon low on the grass', hard: 'a hard brick', soft: 'a soft pillow', many: 'many red marbles', few: 'a few red marbles',
+      same: 'two apples that are the same', different: 'an apple and a banana, which are different', left: 'a ball on the left of a table', right: 'a ball on the right of a table', narrow: 'a narrow path', wide: 'a wide road', 'float': 'a duck that floats on water', sink: 'a stone that sinks in water' };
+    Object.keys(W).forEach(function (id) {
+      if (id === 'up' || id === 'down') return; // these two need the arrow
+      W[id].art = '<image href="assets/opposite-photos/' + id + '.webp" width="64" height="64" style="clip-path:inset(0 round 7px)"/>'; if (SEE[id]) W[id].pic = SEE[id];
+    });
+    EASY = EASY.concat(['whole', 'tidy', 'near', 'front', 'float']);
+  }
   var OPP = {}, SENSES = {};
   PAIRS.forEach(function (p) {
     OPP[p[0]] = p[1]; OPP[p[1]] = p[0];
@@ -263,9 +281,10 @@
   var plan = [];
   function find(area, ctx) {
     var a = age(), lv = level(a), n = choiceCount(a), round = ctx.round();
-    if (round === 0) plan = planNone(ctx.rounds);
+    if (L.on) { lv = [0, 1, 1, 2][L.get() - 1]; n = [3, 3, 4, 4][L.get() - 1]; }
+    else if (round === 0) plan = planNone(ctx.rounds);
     var q;
-    if (plan.indexOf(round) > -1) {
+    if (L.on ? round > 0 && rnd(5) === 0 : plan.indexOf(round) > -1) {
       var nones = lv === 0 ? NONE_EASY : Object.keys(NONE);
       q = makeFind(lv, n, 'none', freshIn('find-none', nones));
     } else {
@@ -320,7 +339,7 @@
     return { game: 'pairs', a: sw ? b : a, b: sw ? a : b, la: label(sw ? b : a), lb: label(sw ? a : b), ans: yes ? 'yes' : 'no' };
   }
   function pairsGame(area, ctx) {
-    var lv = level(age()), ids = Object.keys(OPP).filter(function (id) { return lv > 0 || EASY.indexOf(id) > -1 || EASY.indexOf(OPP[id]) > -1; });
+    var lv = L.on ? L.get() - 1 : level(age()), ids = Object.keys(OPP).filter(function (id) { return lv > 0 || EASY.indexOf(id) > -1 || EASY.indexOf(OPP[id]) > -1; });
     var q = makePair(lv, rnd(2) === 1, freshIn('pairs', ids));
     ctx.set({ game: 'pairs', q: q, ans: q.ans, right: [q.ans], choices: ['yes', 'no'] });
     ctx.ask(area, 'Are ' + q.la + ' and ' + q.lb + ' opposites?');
@@ -446,9 +465,10 @@
   var wordPlan = [];
   function wordsGame(area, ctx) {
     var a = age(), max = wordMax(a), n = wordChoices(a), round = ctx.round();
-    if (round === 0) wordPlan = planNone(ctx.rounds);
+    if (L.on) { max = [4, 6, 8, 10, 13][L.get() - 1]; n = L.get() < 3 ? 3 : 4; }
+    else if (round === 0) wordPlan = planNone(ctx.rounds);
     var q;
-    if (wordPlan.indexOf(round) > -1) {
+    if (L.on ? round > 0 && rnd(5) === 0 : wordPlan.indexOf(round) > -1) {
       q = makeWord(max, n, 'none', freshIn('words-none', NW.map(function (x) { return x.w; })));
     } else {
       // A pair not asked yet in this visit, shown from a side whose word has not been asked yet either.
@@ -524,7 +544,7 @@
     return { svg: out, vb: '0 0 320 88', label: 'The beginning ' + pre + ' and the word ' + root + ' join to make ' + pre + root + '.' };
   }
   function prefixGame(area, ctx) {
-    var a = age(), max = prefixMax(a), n = prefixChoices(a);
+    var a = age(), max = L.on ? [7, 8, 10, 13][L.get() - 1] : prefixMax(a), n = L.on ? (L.get() < 2 ? 3 : 4) : prefixChoices(a);
     var roots = PRE.filter(function (x) { return x.age <= max; }).map(function (x) { return x.root; });
     var q = makePrefix(n, freshIn('prefix', roots)), it = PRE.filter(function (x) { return x.root === q.root; })[0];
     ctx.set({ game: 'prefix', q: q, word: q.root, label: q.root, built: q.word, ans: q.ans, right: [q.ans], choices: q.choices });
@@ -617,6 +637,8 @@
     games: { find: focusPrompt(find), pairs: focusPrompt(pairsGame), words: focusPrompt(wordsGame), prefix: focusPrompt(prefixGame) },
     // About 1 round in 5 of Word opposites has no opposite: 2 of 10.
     rounds: { words: 10 },
+    levels: { find: 4, pairs: 3, words: 5, prefix: 4 },
+    startLevel: function (g) { var a = age(); return g === 'pairs' ? level(a) + 1 : g === 'prefix' ? L.byAge([3, 8, 9, 11]) : !a ? 2 : g === 'find' ? L.byAge([3, 5, 6, 7]) : L.byAge([3, 5, 7, 9, 11]); },
     init: function () {
       showLevel();
       document.addEventListener('click', showLevel);

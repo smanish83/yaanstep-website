@@ -4,6 +4,7 @@
    Nothing is stored or sent. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, between = S.between, shuffle = S.shuffle;
   var PICS = window.YS_PICTURES || {};
   var INK = '#17332c';
@@ -158,9 +159,9 @@
     return ['dollar', 'quarter', 'dime', 'nickel', 'penny'];
   }
   function count(area, ctx) {
-    var round = ctx.round(), allowed = setFor(round, true), list, total;
+    var round = ctx.step([0, 3, 6, 9]), allowed = setFor(round, true), list, total;
     do {
-      var n = round < 3 ? between(2, 4) : between(3, 6);
+      var n = round < 3 ? between(2, 4) : L.on && round >= 9 ? between(6, 9) : between(3, 6);
       list = [];
       for (var i = 0; i < n; i++) list.push(allowed[rnd(allowed.length)]);
       if (round >= 6 && list.indexOf('dollar') < 0) list[0] = 'dollar';
@@ -182,8 +183,8 @@
   }
 
   function pay(area, ctx) {
-    var round = ctx.round(), allowed = setFor(round, false);
-    var price = round < 3 ? between(6, 30) : round < 6 ? between(31, 75) : between(76, 99);
+    var round = ctx.step([0, 1, 3, 6]), allowed = setFor(round, false);
+    var price = L.on && round === 0 ? between(2, 15) : round < 3 ? between(6, 30) : round < 6 ? between(31, 75) : between(76, 99);
     var thing = THINGS[rnd(THINGS.length)], tray = [];
     ctx.set({ game: 'pay', price: price, tray: tray });
     ctx.ask(area, 'The ' + thing + ' costs ' + fmt(price) + '. Put in the exact amount, then tap Pay.', 'The ' + thing + ' costs ' + words(price) + '. Put in the exact amount, then tap Pay.');
@@ -228,8 +229,8 @@
   }
 
   function change(area, ctx) {
-    var round = ctx.round(), paidWith = round < 4 ? 100 : 500;
-    var price = round < 4 ? between(1, 19) * 5 : between(21, 99) * 5;
+    var round = ctx.step([0, 1, 4, 5]), paidWith = round < 4 ? 100 : 500;
+    var price = L.on && round === 0 ? between(1, 9) * 10 : L.on && round === 4 ? between(5, 19) * 25 : round < 4 ? between(1, 19) * 5 : between(21, 99) * 5;
     var thing = THINGS[rnd(THINGS.length)], ans = paidWith - price;
     ctx.set({ game: 'change', price: price, paid: paidWith, ans: ans });
     ctx.ask(area, 'The ' + thing + ' costs ' + fmt(price) + '. You pay with a ' + fmt(paidWith) + ' bill. How much change do you get?',
@@ -248,6 +249,8 @@
   }
 
   S.run({
+    levels: { count: 4, pay: 4, change: 4 },
+    startLevel: function (g) { return g === 'change' ? L.byAge([3, 8, 9, 10]) : L.byAge([3, 7, 8, 9]); },
     area: 'maths',
     names: { learn: 'Learn about money', count: 'How much money?', pay: 'Pay the price', change: 'Change, please' },
     learn: LEARN,

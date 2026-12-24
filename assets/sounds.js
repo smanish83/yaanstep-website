@@ -3,6 +3,7 @@
    choice and speed that a parent set on the reading page (if any). No microphone. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
 
   var PICS = window.YS_PICTURES;
   var ROUNDS = 8; // rounds before the "All done for now" screen
@@ -22,7 +23,12 @@
     { l: 'f', anchor: 'fox', words: ['fish'] },
     { l: 'p', anchor: 'pen', words: ['pig'] }
   ];
-  var FIRST_POOL = ['cat', 'dog', 'sun', 'ball', 'moon', 'star', 'hat', 'bus', 'cup', 'pig', 'fish', 'frog',
+  if (L.on) FIRST = [['s', 'sock', 'sun soap spoon star spider sunflower'], ['c', 'cap', 'cat car cow cup candle carrot cookie crab crown'], ['d', 'door', 'dog duck drum dinosaur'],
+    ['b', 'bag', 'ball bus bed book bat bee boat box bread banana button butterfly'], ['h', 'hen', 'hat horse house horn hamburger helicopter harmonica'], ['m', 'map', 'moon milk moth monkey mango muffin motorcycle'],
+    ['f', 'fox', 'fish frog fork'], ['p', 'pen', 'pig peach panda penguin pumpkin potato pencil pineapple'], ['t', 'tent', 'turtle tomato teapot toad telephone television'], ['l', 'lamp', 'lemon leaf log ladder ladybug'],
+    ['r', 'red', 'ring rain rocket rabbit rhinoceros'], ['g', 'gate', 'goat grapes guitar gorilla'], ['w', 'wet', 'web watermelon'], ['v', 'vet', 'van violin'], ['k', 'king', 'key kite kangaroo'], ['z', 'zip', 'zebra'], ['j', 'jam', 'jug']]
+    .map(function (x) { return { l: x[0], anchor: x[1], words: x[2].split(' ') }; });
+  var FIRST_POOL = L.on ? [].concat.apply([], FIRST.map(function (x) { return x.words; })) : ['cat', 'dog', 'sun', 'ball', 'moon', 'star', 'hat', 'bus', 'cup', 'pig', 'fish', 'frog',
     'tree', 'book', 'bed', 'car', 'egg', 'cow', 'duck', 'milk'];
   var SAME_SOUND = { c: 'ck', k: 'ck' };
 
@@ -31,6 +37,13 @@
     1: ['cat', 'dog', 'sun', 'bus', 'cup', 'pig', 'hat', 'fish', 'ball', 'moon', 'book', 'bed', 'egg', 'duck', 'milk'],
     2: ['ap-ple', 'ig-loo', 'car-rot', 'rock-et', 'pen-cil', 'tea-pot'],
     3: ['ba-na-na', 'um-brel-la', 'oc-to-pus']
+  };
+
+  if (L.on) BEATS = {
+    1: BEATS[1].concat('box van web jug log bat chick brush clock moth sheep soap toad broom horn crown peach horse train house grapes bread whale shark shell crab key leaf kite drum bee boat goat truck spoon ship chair thumb ring fork star frog tree car cow'.split(' ')),
+    2: BEATS[2].concat('lem-on ze-bra rab-bit mon-key pan-da pen-guin tur-tle spi-der cook-ie muf-fin pump-kin man-go but-ton gui-tar can-dle lad-der'.split(' ')),
+    3: BEATS[3].concat('el-e-phant but-ter-fly kan-ga-roo straw-ber-ry pine-ap-ple to-ma-to po-ta-to tel-e-phone bi-cy-cle go-ril-la croc-o-dile broc-co-li vi-o-lin la-dy-bug sun-flow-er ham-burg-er di-no-saur'.split(' ')),
+    4: 'hel-i-cop-ter cat-er-pil-lar wa-ter-mel-on av-o-ca-do al-li-ga-tor mo-tor-cy-cle tel-e-vi-sion har-mon-i-ca rhi-noc-er-os'.split(' ')
   };
 
   /* ---------- helpers ---------- */
@@ -98,23 +111,25 @@
     $('title').textContent = name === 'first' ? 'First sounds' : 'Word beats';
     $('alldone').hidden = true;
     show('game');
+    L.open({ key: name, max: name === 'first' ? 4 : 3, start: name === 'first' ? (L.age() ? L.byAge([3, 5, 6, 7]) : 2) : L.age() ? L.byAge([3, 5, 6]) : 2, change: function () { next(); } });
     next();
     $('exit').focus();
   }
   function next() {
-    if (round >= ROUNDS) {
+    if (!L.on && round >= ROUNDS) {
       $('area').innerHTML = ''; $('sub').textContent = ''; $('again').hidden = true; $('more').hidden = true;
       $('alldone').hidden = false; $('keep').focus();
       return;
     }
     round += 1; firstTry = true; scored = false;
-    $('count').textContent = 'Round ' + round + ' of ' + ROUNDS;
+    if (!L.on) $('count').textContent = 'Round ' + round + ' of ' + ROUNDS;
     $('more').hidden = true; $('again').hidden = false;
     if (game === 'first') firstRound(); else beatsRound();
   }
   /** A right answer: one English point per round, kept only with a child profile (YSPoints, in profile.js). */
   var scored = false;
   function right(message, speech) {
+    if (!scored) L.won();
     if (!scored && window.YSPoints) window.YSPoints.add('english', 1);
     scored = true;
     $('sub').textContent = message;
@@ -124,7 +139,7 @@
     $('more').hidden = false; $('more').focus();
   }
   function notYet(button, message, speech) {
-    firstTry = false;
+    firstTry = false; L.missed();
     button.disabled = true; button.classList.add('wrong');
     $('sub').textContent = message;
     $('sub').className = 'sub try';
@@ -136,16 +151,17 @@
   /** Fewer choices (a comfort setting in the child's profile): keeps the right answer and one wrong one. */
   function fewer(list, right) { return window.YSComfort ? window.YSComfort.fewer(list, right) : list; }
   function firstRound() {
-    var item = pick(FIRST);
-    var answer = pick(item.words);
-    var others = shuffle(FIRST_POOL.filter(function (w) { return !sameSound(w[0], item.l); })).slice(0, 2);
+    var one = L.on ? L.fresh('first-sounds', [].concat.apply([], FIRST.map(function (x) { return x.words.map(function (w) { return { i: x, w: w }; }); })), function (q) { return q.w; }) : null;
+    var item = one ? one.i : pick(FIRST);
+    var answer = one ? one.w : pick(item.words);
+    var others = shuffle(FIRST_POOL.filter(function (w) { return !sameSound(w[0], item.l); })).slice(0, L.on ? [1, 2, 3, 5][L.get() - 1] : 2);
     var choices = fewer(shuffle([answer].concat(others)), answer);
     var ask = 'Which picture starts with ' + item.l + ', as in ' + item.anchor + '?';
     var area = $('area');
     area.innerHTML = '';
     area.appendChild(el('p', { 'class': 'letter', id: 'letter', 'aria-hidden': 'true' }, item.l));
     area.appendChild(el('p', { 'class': 'ask', id: 'ask' }, ask));
-    var row = el('div', { 'class': 'tiles', role: 'group', 'aria-label': 'Pictures' });
+    var row = el('div', { 'class': 'tiles' + (choices.length % 3 ? ' two' : ''), role: 'group', 'aria-label': 'Pictures' });
     choices.forEach(function (w) {
       var b = el('button', { type: 'button', 'class': 'tile choice', 'data-word': w, 'aria-label': w },
         picture(w) + '<span class="w" hidden>' + w + '</span>');
@@ -169,8 +185,9 @@
   /* ---------- Word beats ---------- */
 
   function beatsRound() {
-    var n = 1 + rnd(3);
-    var split = pick(BEATS[n]);
+    // Levels: 1 and 2 beats, then 1 to 3, then 1 to 4.
+    var most = L.on ? L.get() + 1 : 3, n = 1 + rnd(most);
+    var split = L.on ? L.fresh('beats', BEATS[n]) : pick(BEATS[n]);
     var parts = split.split('-');
     var word = parts.join('');
     var ask = 'How many beats in ' + word + '?';
@@ -178,8 +195,8 @@
     area.innerHTML = '';
     area.appendChild(el('div', { 'class': 'beatpic', id: 'beatpic', 'data-word': word }, picture(word) + '<span class="word">' + word + '</span>'));
     area.appendChild(el('p', { 'class': 'ask', id: 'ask' }, ask + ' Say it slowly and clap.'));
-    var row = el('div', { 'class': 'beatbtns', role: 'group', 'aria-label': 'Number of beats' });
-    [1, 2, 3].forEach(function (k) {
+    var row = el('div', { 'class': 'beatbtns' + (most % 2 ? '' : ' two'), role: 'group', 'aria-label': 'Number of beats' });
+    [1, 2, 3, 4].slice(0, most).forEach(function (k) {
       var b = el('button', { type: 'button', 'class': 'choice', 'data-beats': String(k) },
         '<span class="claps" aria-hidden="true">' + new Array(k + 1).join('&#x1F44F;') + '</span>' + k + (k === 1 ? ' beat' : ' beats'));
       b.addEventListener('click', function () {

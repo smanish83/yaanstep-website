@@ -7,6 +7,7 @@
    numbers are ever the same. Original drawings only. Nothing is stored or sent; points go to maths through the shell. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, between = S.between, shuffle = S.shuffle, cap = S.cap;
   var PICS = window.YS_PICTURES || {};
   var INK = '#17332c';
@@ -21,6 +22,10 @@
   var GROUP_MAX = [5, 10, 20], NUMBER_MAX = [10, 20, 100];
 
   /* ---------- a little harder after three right in a row, easier after a miss (memory only) ---------- */
+  /** The five levels: [size of the job, how close the choices are]. */
+  var STEPS = [[0, 0], [0, 2], [1, 1], [2, 0], [2, 2]];
+  function base() { return L.on ? STEPS[L.get() - 1][0] : level(age()); }
+  function close(g) { return L.on ? STEPS[L.get() - 1][1] : stretch[g]; }
   var stretch = { size: 0, real: 0, count: 0, number: 0 }, streak = { size: 0, real: 0, count: 0, number: 0 }, missed = false;
   function gotIt(g) {
     if (missed) return;
@@ -95,7 +100,7 @@
     return 'Put them side by side and look. The ' + w + ' one ' + (big ? 'takes up the most space: it is taller and wider.' : 'takes up the least space: it is shorter and thinner.');
   }
   function sizeGame(area, ctx) {
-    var lv = level(age()), q = makeSize(lv, stretch.size, ctx.fresh(SIZE_THINGS)), byId = {};
+    var lv = base(), q = makeSize(lv, close('size'), ctx.fresh(SIZE_THINGS)), byId = {};
     q.items.forEach(function (it) { byId[it.id] = it; });
     ctx.set({ game: 'size', q: q, ans: q.ans, right: [q.ans], choices: q.items.map(function (it) { return it.id; }) });
     var askText = q.items.length === 2 ? 'Which ' + q.thing + ' is ' + q.ask + '?' : 'Which ' + q.thing + ' is the ' + q.ask + '?';
@@ -162,7 +167,7 @@
     return 'Yes! In real life, the ' + (q.ask === 'smallest' ? o[0] + ' is the smallest.' : o[2] + ' is the biggest.') + ' From small to big: ' + list3(o.map(function (k) { return 'the ' + k; })) + '.';
   }
   function realGame(area, ctx) {
-    var lv = level(age()), q = makeReal(lv, stretch.real, lv < 2 ? ctx.fresh(REAL_KEYS) : null), byId = {};
+    var lv = base(), q = makeReal(lv, close('real'), lv < 2 ? ctx.fresh(REAL_KEYS) : null), byId = {};
     q.items.forEach(function (it) { byId[it.id] = it; });
     ctx.set({ game: 'real', q: q, ans: q.ans, right: [q.ans], choices: q.items.map(function (it) { return it.id; }) });
     var names = q.items.map(function (it) { return 'the ' + it.id; });
@@ -225,7 +230,7 @@
     return 'Match them up: one from this group with one from that group. The group with some left over has more. Here ' + big + ' is more than ' + small + ', and ' + small + ' is fewer than ' + big + '.';
   }
   function countGame(area, ctx) {
-    var lv = level(age()), q = makeCount(lv, stretch.count, ctx.fresh(COUNTERS)), byId = {};
+    var lv = base(), q = makeCount(lv, close('count'), ctx.fresh(COUNTERS)), byId = {};
     q.groups.forEach(function (x) { byId[x.id] = x; });
     ctx.set({ game: 'count', q: q, ans: q.ans, right: [q.ans], choices: ['g1', 'g2'] });
     ctx.ask(area, 'Which group has ' + q.ask + ' ' + PLURALS[q.thing] + '?');
@@ -295,8 +300,8 @@
   }
   var lastNumbers = '';
   function numberGame(area, ctx) {
-    var lv = level(age()), q, guard = 0;
-    do { q = makeNumber(lv, stretch.number); guard++; } while (q.values.slice().sort().join() === lastNumbers && guard < 20);
+    var lv = base(), q, guard = 0;
+    do { q = makeNumber(lv, close('number')); guard++; } while (q.values.slice().sort().join() === lastNumbers && guard < 20);
     lastNumbers = q.values.slice().sort().join();
     var ids = q.values.map(String);
     ctx.set({ game: 'number', q: q, ans: q.ans, right: [q.ans], choices: ids });
@@ -376,6 +381,8 @@
   }
 
   S.run({
+    levels: { size: 5, real: 5, count: 5, number: 5 },
+    startLevel: function () { return [1, 3, 4][level(age())]; },
     area: 'maths',
     names: { learn: 'Learn big and small', size: 'Big or small?', real: 'Which is smaller?', count: 'More or fewer?', number: 'Bigger number' },
     learn: LEARN,

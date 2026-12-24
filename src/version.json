@@ -3,9 +3,15 @@
   "products": {
     "sprouts": {
       "name": "Yaanstep Sprouts",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "pages": [],
-      "allWith": "assets/profile.js"
+      "allWith": "assets/profile.js",
+      "preview": {
+        "version": "0.3.0",
+        "pages": [
+          "sprouts-next.html"
+        ]
+      }
     },
     "akshar": {
       "name": "Yaanstep Akshar",

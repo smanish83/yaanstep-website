@@ -42,3 +42,9 @@ window.YS_PICTURES = {"cat":"<polygon points=\"14,26 18,8 28,20\" fill=\"#e8a24a
   "rain":"<g fill=\"#9fb3bd\"><circle cx=\"22\" cy=\"24\" r=\"10\"/><circle cx=\"36\" cy=\"20\" r=\"13\"/><circle cx=\"46\" cy=\"28\" r=\"9\"/><rect x=\"14\" y=\"24\" width=\"40\" height=\"12\" rx=\"6\"/></g><g fill=\"#3a8fd6\"><path d=\"M20 42q-3 5 0 7q3-2 0-7z\"/><path d=\"M32 44q-3 5 0 7q3-2 0-7z\"/><path d=\"M44 42q-3 5 0 7q3-2 0-7z\"/><path d=\"M26 52q-3 5 0 7q3-2 0-7z\"/><path d=\"M38 52q-3 5 0 7q3-2 0-7z\"/></g>",
   "fork":"<path d=\"M22 6v16M28 6v16M34 6v16M40 6v16\" stroke=\"#8a989c\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M20 20h22v4a11 8 0 0 1-22 0z\" fill=\"#8a989c\"/><rect x=\"28\" y=\"30\" width=\"6\" height=\"28\" rx=\"3\" fill=\"#8a989c\"/>"
 };
+
+/* Real-looking photos for the word games (made with AI, 23 Dec 2026). They take the place of the drawings when the next version of Sprouts is on. */
+window.YS_WORD_PHOTOS = "alligator apple avocado bag ball banana bat bed bee bicycle boat book box bread broccoli broom brush bun bus butterfly button camera candle car carrot cat caterpillar chair chick clock cookie cow crab crocodile crown cup dinosaur dog drum duck egg elephant fish fork fox frog goat gorilla grapes guitar hamburger harmonica hat helicopter horn horse house igloo jug kangaroo key kite ladder ladybug leaf lemon log mango milk monkey moon moth motorcycle muffin octopus panda peach pen pencil penguin pig pineapple potato pumpkin rabbit rain rhinoceros ring rocket shark sheep shell ship soap spider spoon star strawberry sun sunflower teapot telephone television thumb toad tomato train tree truck turtle umbrella van violin watermelon web whale zebra".split(' ');
+if (window.YSLevels && window.YSLevels.on) window.YS_WORD_PHOTOS.forEach(function (w) {
+  window.YS_PICTURES[w] = '<image href="assets/word-photos/' + w + '.webp" x="0" y="0" width="64" height="64" style="mix-blend-mode:multiply"/>';
+});

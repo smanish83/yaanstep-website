@@ -5,6 +5,7 @@
    Plain script, no build step. Nothing is stored or sent. No timers. Everything waits for a tap. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
 
   function $(id) { return document.getElementById(id); }
   function rnd(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
@@ -113,9 +114,13 @@
 
   /* ---------- the rounds: one maker per game ---------- */
 
+  /** The level now. A lesson never goes past level 2, so its pictures fit. */
+  var teaching = false;
+  function lv(top) { var l = L.on ? L.get() : 2; return teaching ? Math.min(l, top || 2) : l; }
   var MAKE = {
     bonds: function () {
-      var whole = rnd(3, 10), a = rnd(1, whole - 1), b = whole - a, hideWhole = Math.random() < 0.4;
+      var w = [[3, 5], [3, 10], [6, 10], [11, window.YSBondsPlay ? 15 : 11]][lv() - 1];
+      var whole = rnd(w[0], w[1]), a = rnd(1, whole - 1), b = whole - a, hideWhole = Math.random() < [0.7, 0.4, 0, 0.3][lv() - 1];
       return {
         game: 'bonds', whole: whole, a: a, b: b, hide: hideWhole ? 'whole' : 'b', ans: hideWhole ? whole : b,
         say: hideWhole ? 'We have ' + pl(a, 'teal counter') + ' and ' + pl(b, 'orange counter') + '. How many counters in all?'
@@ -124,7 +129,7 @@
       };
     },
     take: function () {
-      var t = rnd(4, 10), k = rnd(1, t - 1);
+      var w = [[3, 5], [4, 10], [8, 10], [11, window.YSBondsPlay ? 15 : 11]][lv() - 1], t = rnd(w[0], w[1]), k = rnd(1, t - 1);
       return {
         game: 'take', t: t, k: k, ans: t - k,
         say: 'There were ' + t + ' balloons. ' + k + ' floated away. How many are left?',
@@ -133,7 +138,7 @@
       };
     },
     track: function () {
-      var h = rnd(1, 3), add = Math.random() < 0.5, start = add ? rnd(0, 20 - h) : rnd(h, 20), end = add ? start + h : start - h;
+      var hs = [[1, 1], [1, 3], [4, 6], [7, 8]][lv(3) - 1], h = rnd(hs[0], hs[1]), add = Math.random() < 0.5, start = add ? rnd(0, 20 - h) : rnd(h, 20), end = add ? start + h : start - h;
       return {
         game: 'track', start: start, hops: h, op: add ? '+' : '−', end: end, ans: end,
         say: 'The frog starts on ' + start + '. It hops ' + pl(h, 'square') + (add ? ' on' : ' back') + '. Where does it land?',
@@ -196,7 +201,7 @@
   function lessonFor(game) {
     var ex, tries = 0;
     function shows(e, n) { return e.ans === n || (e.game === 'bonds' && (e.whole === n || e.a === n || e.b === n)); }
-    do { ex = MAKE[game](); tries++; } while (shows(ex, r.ans) && tries < 50);
+    teaching = true; do { ex = MAKE[game](); tries++; } while (shows(ex, r.ans) && tries < 50); teaching = false;
     var box = el('section', { 'class': 'how-panel', id: 'lesson', 'aria-labelledby': 'lesson-h' });
     box.appendChild(el('h3', { id: 'lesson-h', 'class': 'how-title', tabindex: '-1' }, 'Short lesson'));
     box.appendChild(el('p', {}, HOW[game]));
@@ -221,14 +226,14 @@
   function start(g) {
     game = g; idx = 0;
     $('title').textContent = TITLES[g];
-    show('game');
+    show('game'); L.open({ key: g, max: { bonds: 4, take: 4, track: 4 }[g], start: L.age() ? L.byAge([3, 6, 7, 8]) : 1, change: function () { idx += 1; round(); } });
     round();
   }
 
   function round() {
-    r = MAKE[game](); solved = false; hopped = 0;
+    r = L.on ? L.unseen('bonds:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.game === 'equal' ? idx : ''); }) : MAKE[game](); solved = false; hopped = 0;
     if (PLAY && r.game === 'take') { r.pop = idx % 2 === 1; r.say = 'Here are ' + r.t + ' balloons. ' + (r.pop ? 'Pop ' + r.k + '.' : 'Tap ' + r.k + ' to let ' + (r.k === 1 ? 'it' : 'them') + ' float away.'); }
-    $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
+    if (!L.on) $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
     $('say').textContent = r.say;
     render();
     var first = document.querySelector('#panel button');
@@ -238,7 +243,7 @@
   function render() {
     var art = $('art'), panel = $('panel'), tip = $('tip'), go = $('go');
     panel.innerHTML = ''; tip.textContent = ''; tip.className = 'tip';
-    go.hidden = !solved; go.textContent = idx < ROUNDS - 1 ? 'Next round' : 'Finish';
+    go.hidden = !solved; go.textContent = L.on ? 'Next' : idx < ROUNDS - 1 ? 'Next round' : 'Finish';
 
     if (PLAY && (r.game === 'take' || r.game === 'bonds')) { if (!renderPlay(art, panel, tip)) return; }
     else if (r.game === 'bonds') {
@@ -274,8 +279,8 @@
     choices(r.ans).forEach(function (v) {
       var b = el('button', { type: 'button', 'data-v': String(v) }, String(v));
       b.addEventListener('click', function () {
-        if (v === r.ans) { if (!solved) point('maths'); solved = true; render(); $('go').focus(); }
-        else { b.classList.add('wrong'); b.disabled = true; tip.className = 'tip try'; tip.textContent = TRY[r.game]; if (window.YSSum) window.YSSum.showWrong(panel, sumOf(r), v); offerHow(panel); }
+        if (v === r.ans) { if (!solved) { point('maths'); L.won(); } solved = true; render(); $('go').focus(); }
+        else { L.missed(); b.classList.add('wrong'); b.disabled = true; tip.className = 'tip try'; tip.textContent = TRY[r.game]; if (window.YSSum) window.YSSum.showWrong(panel, sumOf(r), v); offerHow(panel); }
       });
       row.appendChild(b);
     });
@@ -319,7 +324,7 @@
   }
 
   function next() {
-    if (idx < ROUNDS - 1) { idx += 1; round(); return; }
+    if (L.on || idx < ROUNDS - 1) { idx += 1; round(); return; }
     show('alldone');
     $('again').focus();
   }

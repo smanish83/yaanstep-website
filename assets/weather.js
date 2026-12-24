@@ -3,6 +3,7 @@
    Degrees in °F (used in the US) or °C, chosen on the menu for this visit only. Our own drawings. Nothing is stored or sent. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, between = S.between, shuffle = S.shuffle, cap = S.cap;
   var PICS = window.YS_PICTURES || {};
   var INK = '#17332c', RED = '#D7263D';
@@ -139,7 +140,8 @@
     var ans = ctx.fresh(KINDS);
     ctx.set({ game: 'find', ans: ans });
     ctx.ask(area, 'Find the ' + ans + ' day.');
-    var opts = shuffle([ans].concat(shuffle(KINDS.filter(function (k) { return k !== ans && !(ans === 'rainy' && k === 'stormy') && !(ans === 'stormy' && k === 'rainy'); })).slice(0, 2)));
+    var n = L.on ? L.get() : 2;
+    var opts = shuffle([ans].concat(shuffle(KINDS.filter(function (k) { return k !== ans && !(ans === 'rainy' && k === 'stormy') && !(ans === 'stormy' && k === 'rainy'); })).slice(0, n)));
     area.appendChild(ctx.tiles(opts, function (k) { var s = el('span', { 'class': 'w' }); s.appendChild(sceneEl(k, false)); return s; }, function (k, b) {
       if (k === ans) { b.classList.add('right'); ctx.win('Yes! ' + WEATHER[ans].say); }
       else ctx.miss(b, 'That day is ' + k + '. ' + WEATHER[k].say + ' Find the ' + ans + ' day.', function (box) {
@@ -147,12 +149,12 @@
         box.appendChild(ctx.moviePanel(function () { return { svg: scene(ans), vb: '0 0 120 90', label: cap(ans) + ' weather. ' + WEATHER[ans].say }; }));
         box.appendChild(el('p', { id: 'lesson-say' }, WEATHER[ans].say));
       });
-    }, function (k) { return k + ' day'; }));
+    }, function (k) { return k + ' day'; }, opts.length === 3 ? 'tiles' : 'tiles two'));
   }
 
   function dress(area, ctx) {
     var kind = ctx.fresh(['sunny', 'rainy', 'snowy']), right = Object.keys(WEAR).filter(function (w) { return WEAR[w].for === kind; });
-    var ans = right[rnd(2)], wrongs = shuffle(Object.keys(WEAR).filter(function (w) { return WEAR[w].for !== kind; })).slice(0, 2);
+    var ans = right[rnd(2)], wrongs = shuffle(Object.keys(WEAR).filter(function (w) { return WEAR[w].for !== kind; })).slice(0, L.on ? L.get() : 2);
     ctx.set({ game: 'dress', weather: kind, ans: ans, right: right });
     ctx.ask(area, 'It is ' + kind + '. What should you wear?');
     area.appendChild(el('div', { 'class': 'scene', id: 'weather' })).appendChild(sceneEl(kind));
@@ -170,16 +172,16 @@
         }));
         box.appendChild(el('p', { id: 'lesson-say' }, WEAR_SAY[other] + ' Now look at the weather in the picture above again.'));
       });
-    }, function (w) { return WEAR[w].name; }));
+    }, function (w) { return WEAR[w].name; }, wrongs.length === 2 ? 'tiles' : 'tiles two'));
   }
 
   function read(area, ctx) {
-    var round = ctx.round(), u = U(), v = pickTemp(round);
+    var round = ctx.step([0, 1, 5, 6]), u = U(), v = pickTemp(round), wrongN = L.on ? [1, 2, 2, 3][L.get() - 1] : 2;
     ctx.set({ game: 'read', ans: v, unit: unit });
     ctx.ask(area, 'How hot or cold is it? Read the thermometer.');
     area.appendChild(el('div', { 'class': 'scene', id: 'thermo' })).appendChild(thermoEl(v, 'A thermometer marked in ' + u.name + ', with big numbers every ' + u.label + ' and small marks every ' + u.tick + '. Read where the red line stops.'));
     var pool = [v + u.tick, v - u.tick, v + u.label, v - u.label].filter(function (t) { return t >= u.min && t <= u.max && t !== v; });
-    area.appendChild(ctx.tiles(shuffle([v].concat(shuffle(pool).slice(0, 2))), function (t) { return ctx.word(deg(t)); }, function (t, b) {
+    area.appendChild(ctx.tiles(shuffle([v].concat(shuffle(round < 4 ? pool.filter(function (x) { return !L.on || Math.abs(x - v) === u.label; }) : pool).slice(0, wrongN))), function (t) { return ctx.word(deg(t)); }, function (t, b) {
       if (t === v) { b.classList.add('right'); ctx.win('Yes! It is ' + deg(v) + '.', 'Yes! It is ' + degWords(v) + '.'); }
       else ctx.miss(b, 'Not ' + deg(t) + '. Find the top of the red line, then the big number just below it.', function (box) {
         var o; do { o = pickTemp(round); } while (o === v);
@@ -187,15 +189,15 @@
         box.appendChild(ctx.moviePanel(function () { return { svg: thermo(o, 0, true, 0.3), vb: '0 0 90 236', label: 'The red line rises to ' + degWords(o) + '.' }; }));
         box.appendChild(el('p', { id: 'lesson-say' }, readWords(o)));
       });
-    }, function (t) { return degWords(t); }));
+    }, function (t) { return degWords(t); }, wrongN === 2 ? 'tiles' : 'tiles two'));
   }
 
   function pickPos(level) { var t; do { t = pickTemp(level); } while (t < 0); return t; }
   var DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
   function compare(area, ctx) {
-    var round = ctx.round(), u = U(), i = rnd(6), d1 = DAYS[i], d2 = DAYS[i + 1];
+    var round = L.on ? [ctx.round() % 2, 2 + ctx.round() % 2, 4][L.get() - 1] : ctx.round(), u = U(), i = rnd(6), d1 = DAYS[i], d2 = DAYS[i + 1];
     var a = pickPos(round < 4 ? 0 : 4), b;
-    do { b = pickPos(round < 4 ? 0 : 4); } while (Math.abs(a - b) < (round < 4 ? 2 * u.label : u.tick * 2));
+    do { b = pickPos(round < 4 ? 0 : 4); } while (Math.abs(a - b) < (L.on && (round === 2 || round === 3) ? u.label : round < 4 ? 2 * u.label : u.tick * 2));
     var pic = svgEl(thermo(a, 10) + thermo(b, 140) + '<text x="55" y="236" text-anchor="middle" font-size="14" font-weight="700" fill="' + INK + '">' + d1 + '</text><text x="185" y="236" text-anchor="middle" font-size="14" font-weight="700" fill="' + INK + '">' + d2 + '</text>' +
       (round >= 4 ? '' : ''), '0 0 250 244', 'Two thermometers. ' + d1 + ': ' + degWords(a) + '. ' + d2 + ': ' + degWords(b) + '.');
     if (round < 4) {
@@ -235,6 +237,8 @@
   }
 
   S.run({
+    levels: { find: 3, dress: 3, read: 4, compare: 3 },
+    startLevel: function (g) { return g === 'read' ? L.byAge([3, 6, 7, 9]) : L.age && L.age() ? L.byAge([3, 5, 7]) : 2; },
     area: 'world',
     names: { learn: 'Learn about weather', find: 'Find the weather', dress: 'Dress for the weather', read: 'Read the thermometer', compare: 'Warmer or colder?' },
     learn: LEARN,

@@ -5,6 +5,7 @@
    All pictures are drawn here. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false };
 
   var PLAN_KEY = 'ys-first-then';
   var MAX_PLAN = 4;
@@ -282,7 +283,8 @@
     Array.prototype.forEach.call(document.querySelectorAll('.hear'), function (b) {
       b.addEventListener('click', function () { say($(b.getAttribute('data-say')).textContent); });
     });
-    drawBubbles();
+    var calmOn = false; try { calmOn = ((JSON.parse(window.localStorage.getItem('ys-profile') || '{}') || {}).comfort || []).indexOf('calm') > -1; } catch (e) { calmOn = false; }
+    if (L.on && window.YSPop && !still() && !calmOn) window.YSPop($('bubbles')); else drawBubbles();
     Array.prototype.forEach.call(document.querySelectorAll('#pace button'), function (b) { b.addEventListener('click', setPace); });
     $('breath-start').addEventListener('click', startBreath);
     $('breath-next').addEventListener('click', function () { advance(); if (breathing) $('breath-next').focus(); });

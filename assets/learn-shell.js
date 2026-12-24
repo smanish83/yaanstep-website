@@ -9,6 +9,7 @@
    (YSPoints, in profile.js); without one, nothing is stored. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var ROUNDS = 8;
 
   function $(id) { return document.getElementById(id); }
@@ -80,7 +81,10 @@
   function run(cfg) {
     var game = null, round = 0, part = 0, solved = false, lastAns = [], spoken = '', current = null;
     /** Rounds in the game on screen: a page may set its own per game with cfg.rounds. */
-    function total() { return (cfg.rounds && cfg.rounds[game]) || ROUNDS; }
+    function endless(g) { return L.on && g !== 'learn' && !(cfg.finite && cfg.finite[g]); }
+    function maxOf(g) { var m = cfg.levels && cfg.levels[g]; return !endless(g) ? 0 : typeof m === 'function' ? m() : m || 1; }
+    function total() { return endless(game) ? Infinity : (cfg.rounds && cfg.rounds[game]) || ROUNDS; }
+    var quiet = false, PAGE = location.pathname.split('/').pop();
     function show(id) { ['menu', 'game'].forEach(function (s) { $(s).hidden = s !== id; }); }
     function setSub(text, kind) { var s = $('sub'); s.className = 'sub' + (kind ? ' ' + kind : ''); s.textContent = text; }
     function start(g) {
@@ -89,6 +93,7 @@
       $('title').textContent = cfg.names[g];
       $('alldone').hidden = true; $('game').querySelector('.card').hidden = false;
       show('game');
+      L.open({ key: g, max: maxOf(g), start: cfg.startLevel ? cfg.startLevel(g) : 1, change: function () { hush(); round++; draw(); } });
       draw();
     }
     function draw() {
@@ -97,8 +102,18 @@
       $('more').hidden = true;
       if (game === 'learn') { drawLearn(); return; }
       $('again').hidden = false;
-      $('count').textContent = 'Round ' + (round + 1) + ' of ' + total();
-      cfg.games[game]($('area'), ctx);
+      if (!endless(game)) $('count').textContent = 'Round ' + (round + 1) + ' of ' + total();
+      if (!endless(game)) { cfg.games[game]($('area'), ctx); return; }
+      // The same question never comes twice in one sitting: it is made again, silently, until it is a new one.
+      var best = null; quiet = true;
+      for (var i = 0; i < 25; i++) {
+        $('area').innerHTML = ''; current = null; spoken = '';
+        cfg.games[game]($('area'), ctx);
+        if (!current || (current.ans == null && current.price == null) || (cfg.softMiss && cfg.softMiss[game]) || (cfg.anyway && cfg.anyway[game])) break;
+        var pic = $('area').querySelector('svg[aria-label]'), sig = [spoken, String(current.ans != null ? current.ans : current.price), pic ? pic.getAttribute('aria-label') : ''].join('|');
+        if (L.newOne(PAGE + ':' + game, sig, i === 24)) break;
+      }
+      quiet = false; say(spoken);
     }
     /* Learn: the lesson, one part at a time. */
     function drawLearn() {
@@ -135,6 +150,7 @@
     }
     function win(text, speak) {
       // One point per round: only the first win of a round counts.
+      if (!solved && endless(game)) { L.won(); if (round === 7 && window.YSAnalytics) window.YSAnalytics.track('game-finish', { game: cfg.names[game] }); }
       if (!solved && window.YSPoints) window.YSPoints.add(cfg.area || 'world', 1);
       solved = true;
       setSub(text, 'yes');
@@ -155,6 +171,7 @@
     }
     /** A miss: say what happened kindly, and offer a short lesson. lesson(box) fills the lesson panel. */
     function miss(btn, text, lesson) {
+      if (!(cfg.softMiss && cfg.softMiss[game])) L.missed();
       if (btn) { btn.classList.add('wrong'); btn.disabled = true; }
       setSub(text, 'try');
       say(text);
@@ -207,10 +224,12 @@
       lastAns.push(pick); if (lastAns.length > 3) lastAns.shift();
       return pick;
     }
-    function ask(area, text, speak) { area.appendChild(el('p', { 'class': 'ask', id: 'prompt' }, text)); spoken = speak || text; say(spoken); }
+    function ask(area, text, speak) { area.appendChild(el('p', { 'class': 'ask', id: 'prompt' }, text)); spoken = speak || text; if (!quiet) say(spoken); }
     var ctx = {
-      round: function () { return round; }, get rounds() { return total(); }, solved: function () { return solved; },
-      ask: ask, win: win, miss: miss, tiles: tiles, word: word, fresh: fresh, setSub: setSub, say: say,
+      round: function () { return round; }, level: function () { return L.get(); },
+      /** The stage of difficulty: from the level when games are endless (a list, one entry a level), else the round number. */
+      step: function (list) { return L.on ? list[Math.min(list.length, L.get()) - 1] : round; }, get rounds() { return total(); }, solved: function () { return solved; },
+      ask: ask, win: win, miss: miss, tiles: tiles, word: word, fresh: fresh, setSub: setSub, say: function (t) { if (!quiet) say(t); },
       moviePanel: moviePanel, el: el, svgEl: svgEl, set: function (r) { current = r; }
     };
     function init() {

@@ -1,0 +1,21 @@
+/* Yaanstep Sprouts: picture menus (game-cards.js) */
+.ys-cards .gc-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;margin:0}
+@media (min-width:600px){.ys-cards .gc-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.ys-cards main .gc-grid>button.gc{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;margin:0!important;padding:0!important;width:auto!important;max-width:none;min-height:0;border:1px solid #E4DFD3!important;border-radius:20px!important;background:#fff!important;overflow:hidden;text-align:center;box-shadow:0 2px 8px rgba(23,49,45,.08)}
+.ys-cards main .gc-grid>button.gc[hidden],.ys-cards main .gc-grid>button.gc.ys-hidden{display:none!important}
+.gc-art{display:block;background:var(--gc,#DDF0EA);line-height:0}.gc-art>svg{display:block;width:100%;height:auto;aspect-ratio:200/132}
+.gc-art svg text{font-family:"Baloo 2",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:700}
+.gc-name{display:flex;align-items:center;justify-content:center;flex:1;min-height:56px;padding:8px 8px 10px;font:700 1.08rem/1.15 "Baloo 2",system-ui,sans-serif;color:#17312D}
+.gc-old{display:none!important}
+.ys-cards main .gc-grid>button.gc:focus-visible{outline:4px solid #f0a500!important;outline-offset:2px}
+.ys-cards main .gc-grid>button.gc.gc-on{border-color:#1F7A6D!important;box-shadow:0 0 0 2px #1F7A6D}
+@media (hover:hover){.ys-cards main .gc-grid>button.gc:hover{border-color:#1F7A6D!important}}
+.gc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;margin:0 0 12px}
+.gc-title{font:700 1.3rem/1.2 "Baloo 2",system-ui,sans-serif}
+.ys-cards main .gc-help{flex:none;width:52px;height:52px;min-width:52px!important;min-height:52px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#F2A93B!important;color:#17312D;display:flex;align-items:center;justify-content:center;font-size:0!important;line-height:1}
+.gc-q{font:700 1.75rem/1 "Baloo 2",system-ui,sans-serif;transform:translateY(2px)}
+.ys-cards main .gc-help:focus-visible{outline:4px solid #17312D;outline-offset:2px}
+.ys-cards main .gc-stop{display:block;margin:14px auto 0;min-height:44px;padding:4px 16px;border:1px solid #aab9b3;border-radius:999px!important;background:#fff;font-size:.9rem;color:#17312D}
+.ys-cards main .gc-stop[hidden]{display:none}
+.ys-cards main .gc-grid>.gc-plain{grid-column:1/-1;border:0!important;background:none!important;color:#1F7A6D;font-weight:700;text-decoration:underline;align-items:center!important;min-height:48px;box-shadow:none}
+.ys-cards #level-note{display:none}

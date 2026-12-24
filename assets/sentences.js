@@ -5,6 +5,7 @@
    something cannot be, a colour the drawing does not have). Nothing is stored or sent. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
 
   var PICS = window.YS_PICTURES;
   var ROUNDS = 5;
@@ -19,9 +20,13 @@
   var THINGS = ['cup', 'bed', 'book', 'egg', 'hat', 'milk']; // no ball (a ball can bounce) and no tree (a tree has bark)
 
   // What is it doing: each animal and the sound or move only it makes in this list.
-  var DOING = { dog: 'barks', cow: 'moos', duck: 'quacks', pig: 'oinks', cat: 'meows' };
-  var MOVES = { frog: 'hops', fish: 'swims' };
-  var SOUNDS = ['barks', 'moos', 'quacks', 'oinks', 'meows'];
+  if (L.on) {
+    WHO = WHO.concat([{ word: 'sheep', rest: 'baas.' }, { word: 'horse', rest: 'neighs.' }, { word: 'bee', rest: 'buzzes.' }, { word: 'shark', rest: 'swims.' }, { word: 'whale', rest: 'swims.' }, { word: 'rabbit', rest: 'hops.' }, { word: 'kangaroo', rest: 'hops.' }, { word: 'butterfly', rest: 'flies.' }, { word: 'helicopter', rest: 'flies.' }, { word: 'monkey', rest: 'climbs.' }, { word: 'turtle', rest: 'crawls.' }, { word: 'cat', rest: 'meows.' }]);
+    THINGS = THINGS.concat(['spoon', 'fork', 'chair', 'box', 'lemon', 'shell', 'soap', 'key', 'button', 'broom', 'ladder']);
+  }
+  var DOING = L.on ? { dog: 'barks', cow: 'moos', duck: 'quacks', pig: 'oinks', cat: 'meows', sheep: 'baas', horse: 'neighs', bee: 'buzzes' } : { dog: 'barks', cow: 'moos', duck: 'quacks', pig: 'oinks', cat: 'meows' };
+  var MOVES = L.on ? { frog: 'hops', fish: 'swims', shark: 'swims', whale: 'swims', rabbit: 'hops', kangaroo: 'hops', butterfly: 'flies', bat: 'flies' } : { frog: 'hops', fish: 'swims' };
+  var SOUNDS = L.on ? ['barks', 'moos', 'quacks', 'oinks', 'meows', 'baas', 'neighs'] : ['barks', 'moos', 'quacks', 'oinks', 'meows'];
 
   // Where: the right place and places the thing cannot be.
   var WHERE = [
@@ -42,6 +47,18 @@
     { word: 'cup', colour: 'blue', also: [] }, { word: 'car', colour: 'red', also: ['blue'] },
     { word: 'sun', colour: 'yellow', also: ['orange'] }
   ];
+  if (L.on) {
+    WHERE = WHERE.concat([
+      { word: 'boat', sentence: ['The boat floats on the', 'water'], wrong: ['bed', 'hat', 'book'] }, { word: 'bus', sentence: ['The bus drives on the', 'road'], wrong: ['cup', 'egg', 'hat'] },
+      { word: 'truck', sentence: ['The truck drives on the', 'road'], wrong: ['cup', 'egg', 'spoon'] }, { word: 'kite', sentence: ['The kite flies in the', 'sky'], wrong: ['cup', 'egg', 'box'] },
+      { word: 'whale', sentence: ['The whale lives in the', 'sea'], wrong: ['bed', 'hat', 'tree'] }, { word: 'shark', sentence: ['The shark lives in the', 'sea'], wrong: ['bed', 'hat', 'tree'] },
+      { word: 'helicopter', sentence: ['The helicopter flies in the', 'sky'], wrong: ['cup', 'egg', 'box'] }, { word: 'sheep', sentence: ['The sheep eats grass in the', 'field'], wrong: ['cup', 'egg', 'hat'] },
+      { word: 'horse', sentence: ['The horse runs in the', 'field'], wrong: ['cup', 'egg', 'hat'] }, { word: 'train', sentence: ['The train runs on the', 'track'], wrong: ['cup', 'egg', 'bed'] },
+      { word: 'milk', sentence: ['The milk is in the', 'glass'], wrong: ['sun', 'moon', 'tree'] }, { word: 'spider', sentence: ['The spider sits in its', 'web'], wrong: ['sun', 'moon', 'cup'] }]);
+    COLOUR = [['frog', 'green'], ['fish', 'orange'], ['pig', 'pink'], ['car', 'red'], ['banana', 'yellow'], ['lemon', 'yellow'], ['apple', 'red'], ['leaf', 'green'], ['carrot', 'orange'], ['pumpkin', 'orange'], ['strawberry', 'red'],
+      ['tomato', 'red'], ['broccoli', 'green'], ['umbrella', 'red'], ['teapot', 'blue'], ['truck', 'blue'], ['button', 'blue'], ['chick', 'yellow'], ['soap', 'pink'], ['bus', 'yellow'], ['octopus', 'orange'], ['crab', 'red'], ['caterpillar', 'green']]
+      .map(function (c) { return { word: c[0], colour: c[1], also: c[0] === 'carrot' || c[0] === 'tomato' || c[0] === 'strawberry' || c[0] === 'apple' ? ['green'] : c[0] === 'crab' || c[0] === 'octopus' ? ['orange', 'red', 'pink'] : c[0] === 'chick' || c[0] === 'pumpkin' ? ['orange', 'yellow'] : c[0] === 'lemon' || c[0] === 'banana' ? ['green'] : [] }; });
+  }
   var COLOURS = ['red', 'blue', 'green', 'yellow', 'pink', 'orange'];
 
   var LESSON = [
@@ -152,11 +169,13 @@
   // Each maker returns { kind, pic, before, after, answer, choices, hint }.
   /** Fewer choices (a comfort setting in the child's profile): keeps the right answer and one wrong one. */
   function fewer(list, right) { return window.YSComfort ? window.YSComfort.fewer(list, right) : list; }
+  /** Wrong words beside the right one: 1, 2 or 3 by level. */
+  function wrongs() { return L.on ? L.get() : 2; }
   function whoRound() {
     var item = pick(WHO);
     return {
       kind: 'who', pic: item.word, before: 'The', after: item.rest, answer: item.word,
-      choices: shuffle([item.word].concat(shuffle(THINGS).slice(0, 2))),
+      choices: shuffle([item.word].concat(shuffle(THINGS.filter(function (t) { return t !== item.word; })).slice(0, wrongs()))),
       hint: 'Look at the picture. Who is it?'
     };
   }
@@ -164,7 +183,7 @@
     var animals = Object.keys(DOING).concat(Object.keys(MOVES)).filter(function (a) { return PICS[a]; });
     var who = pick(animals);
     var answer = DOING[who] || MOVES[who];
-    var wrong = shuffle(SOUNDS.filter(function (s) { return s !== answer; })).slice(0, 2);
+    var wrong = shuffle(SOUNDS.filter(function (s) { return s !== answer; })).slice(0, wrongs());
     return {
       kind: 'doing', pic: who, before: 'The ' + who, after: '.', answer: answer,
       choices: shuffle([answer].concat(wrong)),
@@ -175,13 +194,13 @@
     var item = pick(WHERE);
     return {
       kind: 'where', pic: item.word, before: item.sentence[0], after: '.', answer: item.sentence[1],
-      choices: shuffle([item.sentence[1]].concat(shuffle(item.wrong).slice(0, 2))),
+      choices: shuffle([item.sentence[1]].concat(shuffle(item.wrong).slice(0, wrongs()))),
       hint: 'Where is the ' + item.word + '?'
     };
   }
   function likeRound() {
     var item = pick(COLOUR);
-    var wrong = shuffle(COLOURS.filter(function (c) { return c !== item.colour && item.also.indexOf(c) < 0; })).slice(0, 2);
+    var wrong = shuffle(COLOURS.filter(function (c) { return c !== item.colour && item.also.indexOf(c) < 0; })).slice(0, wrongs());
     return {
       kind: 'like', pic: item.word, before: 'The ' + item.word + ' is', after: '.', answer: item.colour,
       choices: shuffle([item.colour].concat(wrong)),
@@ -200,7 +219,7 @@
   function show(id) { ['menu', 'game'].forEach(function (s) { $(s).hidden = s !== id; }); }
 
   function startLesson() {
-    lessonAt = 0;
+    lessonAt = 0; L.open(null);
     $('title').textContent = 'Parts of a sentence';
     $('alldone').hidden = true;
     show('game');
@@ -233,18 +252,20 @@
     $('title').textContent = 'Fill the gap';
     $('alldone').hidden = true;
     show('game');
+    L.open({ key: 'game', max: 3, start: L.age() ? L.byAge([3, 5, 7]) : 2, change: function () { nextRound(); } });
     nextRound();
   }
   function nextRound() {
-    if (round >= ROUNDS) {
+    if (L.on && round >= plan.length) { plan = shuffle(MAKERS); round = 0; }
+    if (!L.on && round >= ROUNDS) {
       $('area').innerHTML = ''; $('sub').textContent = ''; $('again').hidden = true; $('more').hidden = true;
       $('count').textContent = '';
       $('alldone').hidden = false; $('keep').focus();
       return;
     }
-    var r = plan[round]();
+    var r = L.on ? L.unseen('sentences', plan[round], function (q) { return q.before + '|' + q.answer; }) : plan[round]();
     round += 1; firstTry = true;
-    $('count').textContent = 'Round ' + round + ' of ' + ROUNDS;
+    if (!L.on) $('count').textContent = 'Round ' + round + ' of ' + ROUNDS;
     $('more').hidden = true; $('more').textContent = 'Next';
     var area = $('area');
     area.innerHTML = '';
@@ -263,6 +284,7 @@
       var b = el('button', { type: 'button', 'class': 'choice', 'data-word': w }, w);
       b.addEventListener('click', function () {
         if (w === r.answer) {
+          if (!scored) L.won();
           if (!scored && window.YSPoints) window.YSPoints.add('english', 1);
           scored = true;
           gap.textContent = w; gap.classList.add('filled');
@@ -276,7 +298,7 @@
           say(full, said);
           $('more').hidden = false; $('more').focus();
         } else {
-          firstTry = false;
+          firstTry = false; L.missed();
           b.disabled = true; b.classList.add('wrong');
           $('sub').textContent = 'Not yet. ' + r.hint;
           $('sub').className = 'sub try';

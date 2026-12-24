@@ -5,6 +5,7 @@
    (a grown-up says the sound with the child). All rhymes are our own words. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
 
   var PICS = window.YS_PICTURES;
   var ROUNDS = 8; // rounds before the "All done for now" screen
@@ -15,7 +16,8 @@
   var RHYMES = [['cat', 'hat'], ['dog', 'frog'], ['star', 'car'], ['sun', 'bun'],
     ['tree', 'bee'], ['boat', 'goat'], ['duck', 'truck'], ['moon', 'spoon']];
   // Other pictures that rhyme with none of the words above, used only as wrong choices.
-  var RHYME_EXTRA = ['ball', 'pig', 'fish', 'cup', 'bus', 'bed', 'egg'];
+  if (L.on) RHYMES = [['cat', 'hat', 'bat'], ['dog', 'frog', 'log'], ['star', 'car'], ['sun', 'bun'], ['tree', 'bee', 'key'], ['boat', 'goat'], ['duck', 'truck'], ['moon', 'spoon'], ['box', 'fox'], ['rain', 'train'], ['bread', 'bed'], ['drum', 'thumb']];
+  var RHYME_EXTRA = L.on ? ['ball', 'pig', 'fish', 'cup', 'bus', 'egg', 'web', 'crab', 'leaf', 'horse', 'house', 'kite', 'soap', 'shark', 'pen', 'ring', 'fork', 'clock', 'shell', 'milk', 'moth', 'brush'] : ['ball', 'pig', 'fish', 'cup', 'bus', 'bed', 'egg'];
 
   // Original rhymes for a grown-up to read with the child. *word* marks a rhyming word.
   var POEMS = [
@@ -41,6 +43,9 @@
     { t: 'or', anchor: 'corn', words: ['fork'] },
     { t: 'ow', anchor: 'owl', words: ['cow'] }
   ];
+  if (L.on) TEAMS = [['sh', 'shoe', 'ship fish shell sheep shark brush'], ['ch', 'cheese', 'chair chick peach'], ['th', 'three', 'thumb moth'], ['ck', 'sock', 'duck truck rocket clock chick'], ['ng', 'king', 'ring'], ['ai', 'snail', 'rain train'],
+    ['ee', 'feet', 'tree bee sheep'], ['ea', 'sea', 'leaf peach teapot'], ['oa', 'coat', 'boat goat soap toad'], ['oo', 'food', 'moon spoon igloo broom'], ['ar', 'farm', 'car star shark'], ['or', 'corn', 'fork horn horse'], ['ow', 'owl', 'cow crown']]
+    .map(function (x) { return { t: x[0], anchor: x[1], words: x[2].split(' ') }; });
   // The team sounds heard in each picture word (ck is the k sound). A word is never a wrong
   // choice for a team whose sound it has, or whose letters it contains. Accents differ, so a
   // sound some speakers would hear (dog and ball with "or", banana with "ar") counts too.
@@ -52,6 +57,13 @@
     boat: 'oa', goat: 'oa', truck: 'ck', spoon: 'oo', ship: 'sh', chair: 'ch', thumb: 'th',
     ring: 'ng', rain: 'ai', fork: 'ck or'
   };
+
+  if (L.on) {
+    ['tree', 'bee', 'teapot'].forEach(function (w) { HEARD[w] = 'ee ea'; }); // ee and ea write the same sound
+    [['shell', 'sh'], ['sheep', 'sh ee ea'], ['shark', 'sh ar ck'], ['brush', 'sh'], ['chick', 'ch ck'], ['peach', 'ch ee ea'], ['moth', 'th or'], ['clock', 'ck'], ['train', 'ai'], ['leaf', 'ee ea'], ['soap', 'oa'], ['toad', 'oa'], ['broom', 'oo'],
+      ['horn', 'or'], ['horse', 'or'], ['crown', 'ow ck'], ['key', 'ee ea ck'], ['lemon', ''], ['zebra', 'ee ea'], ['web', ''], ['van', ''], ['jug', ''], ['bat', ''], ['kite', 'ck'], ['drum', ''], ['crab', 'ck'], ['house', 'ow'], ['violin', ''], ['button', '']]
+      .forEach(function (x) { HEARD[x[0]] = x[1]; });
+  }
 
   /* ---------- helpers ---------- */
 
@@ -131,17 +143,19 @@
     $('title').textContent = NAMES[name];
     $('alldone').hidden = true;
     show('game');
+    L.open({ key: name, max: name === 'poems' ? 0 : 4, start: L.age() ? L.byAge([3, 5, 6, 7]) : 2, change: function () { next(); } });
     next();
     $('exit').focus();
   }
   function next() {
-    if (round >= total()) {
+    if (L.on && round >= total()) round = game === 'poems' ? 0 : round;
+    if (!L.on && round >= total()) {
       $('area').innerHTML = ''; $('sub').textContent = ''; $('again').hidden = true; $('more').hidden = true;
       $('alldone').hidden = false; $('keep').focus();
       return;
     }
     round += 1; firstTry = true; scored = false;
-    $('count').textContent = (game === 'poems' ? 'Rhyme ' : 'Round ') + round + ' of ' + total();
+    if (!L.on) $('count').textContent = (game === 'poems' ? 'Rhyme ' : 'Round ') + round + ' of ' + total();
     $('more').hidden = true; $('again').hidden = false;
     $('again').textContent = 'Hear it again';
     $('sub').textContent = ''; $('sub').className = 'sub';
@@ -150,6 +164,7 @@
   /** A right answer: one English point per round, kept only with a child profile (YSPoints, in profile.js). */
   var scored = false;
   function right(message) {
+    if (!scored) L.won();
     if (!scored && window.YSPoints) window.YSPoints.add('english', 1);
     scored = true;
     $('sub').textContent = message;
@@ -159,7 +174,7 @@
     $('more').hidden = false; $('more').focus();
   }
   function notYet(button, message) {
-    firstTry = false;
+    firstTry = false; L.missed();
     button.disabled = true; button.classList.add('wrong');
     $('sub').textContent = message;
     $('sub').className = 'sub try';
@@ -168,7 +183,7 @@
   /** Fewer choices (a comfort setting in the child's profile): keeps the right answer and one wrong one. */
   function fewer(list, right) { return window.YSComfort ? window.YSComfort.fewer(list, right) : list; }
   function tiles(choices, onTap) {
-    var row = el('div', { 'class': 'tiles', role: 'group', 'aria-label': 'Pictures' });
+    var row = el('div', { 'class': 'tiles' + (choices.length % 3 ? ' two' : ''), role: 'group', 'aria-label': 'Pictures' });
     choices.forEach(function (w) {
       var b = el('button', { type: 'button', 'class': 'tile choice', 'data-word': w, 'aria-label': w },
         picture(w) + '<span class="w" hidden>' + w + '</span>');
@@ -180,11 +195,13 @@
 
   /* ---------- Rhymes ---------- */
 
+  function wrongs() { return L.on ? [1, 2, 3, 5][L.get() - 1] : 2; }
   function rhymeRound() {
-    var group = pick(RHYMES);
-    var target = pick(group);
-    var answer = pick(group.filter(function (w) { return w !== target; }));
-    var choices = fewer(shuffle([answer].concat(shuffle(rhymeWrongs(target)).slice(0, 2))), answer);
+    var pair = L.on ? L.fresh('rhymes', [].concat.apply([], RHYMES.map(function (g) { return [].concat.apply([], g.map(function (a) { return g.filter(function (b) { return b !== a; }).map(function (b) { return [a, b]; }); })); }))) : null;
+    var group = pair ? groupOf(pair[0]) : pick(RHYMES);
+    var target = pair ? pair[0] : pick(group);
+    var answer = pair ? pair[1] : pick(group.filter(function (w) { return w !== target; }));
+    var choices = fewer(shuffle([answer].concat(shuffle(rhymeWrongs(target)).slice(0, wrongs()))), answer);
     var ask = 'Which picture rhymes with ' + target + '?';
     var area = $('area');
     area.innerHTML = '';
@@ -222,9 +239,10 @@
   /* ---------- Letter teams ---------- */
 
   function teamRound() {
-    var item = pick(TEAMS);
-    var answer = pick(item.words);
-    var choices = fewer(shuffle([answer].concat(shuffle(teamWrongs(item.t)).slice(0, 2))), answer);
+    var one = L.on ? L.fresh('teams', [].concat.apply([], TEAMS.map(function (x) { return x.words.map(function (w) { return { i: x, w: w }; }); })), function (q) { return q.i.t + q.w; }) : null;
+    var item = one ? one.i : pick(TEAMS);
+    var answer = one ? one.w : pick(item.words);
+    var choices = fewer(shuffle([answer].concat(shuffle(teamWrongs(item.t)).slice(0, wrongs()))), answer);
     var ask = 'Which picture has ' + item.t + ', as in ' + item.anchor + '?';
     var area = $('area');
     area.innerHTML = '';

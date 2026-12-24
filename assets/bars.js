@@ -5,6 +5,7 @@
    Plain script, no build step. Nothing is stored or sent. No timers. Everything waits for a tap. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
 
   /* ---------- small helpers ---------- */
 
@@ -210,7 +211,7 @@
 
   function makeSet(band) {
     var out = [], order = shuffle(band.make);
-    for (var i = 0; i < SET; i++) out.push(order[i % order.length]());
+    for (var i = 0; i < SET; i++) out.push(L.on ? L.unseen('bars', order[i % order.length], function (q) { return (q.sentences || []).join(' '); }) : order[i % order.length]());
     return out;
   }
 
@@ -299,6 +300,7 @@
     band = b; set = makeSet(b); idx = 0;
     $('title').textContent = b.label;
     show('game');
+    L.open({ key: 'bars', max: BANDS.length, set: BANDS.indexOf(b) + 1, change: function (l) { band = BANDS[l - 1]; set = makeSet(band); idx = 0; $('title').textContent = band.label; startProblem(); } });
     startProblem();
     $('go').focus();
   }
@@ -310,7 +312,7 @@
     for (var c = 0; c < p.calcs.length; c++) stages.push('calc' + c);
     stages.push('say');
     at = 0; st = { r: -1, q: false, c: 0 }; done = {};
-    $('count').textContent = 'Problem ' + (idx + 1) + ' of ' + set.length;
+    if (!L.on) $('count').textContent = 'Problem ' + (idx + 1) + ' of ' + set.length;
     var prob = $('problem');
     prob.innerHTML = '';
     p.sentences.forEach(function (s, i) { prob.appendChild(el('span', { 'class': 'sent', 'data-i': String(i) }, s)); prob.appendChild(document.createTextNode(' ')); });
@@ -382,7 +384,7 @@
     }
     if (kind === 'say') {
       go.hidden = !done.say;
-      go.textContent = idx < set.length - 1 ? 'Next problem' : 'Finish';
+      go.textContent = L.on || idx < set.length - 1 ? 'Next problem' : 'Finish';
       if (!done.say) {
         panel.appendChild(el('p', {}, 'Which sentence answers the question?'));
         var sb = el('div', { 'class': 'opts', id: 'sayopts' });
@@ -494,6 +496,7 @@
 
   function next() {
     if (at < stages.length - 1) { at += 1; render(); $('go').focus(); return; }
+    if (L.on) { L.won(); if (idx === set.length - 1) { set = makeSet(band); idx = -1; } }
     if (idx < set.length - 1) { idx += 1; startProblem(); $('go').focus(); return; }
     show('alldone');
     $('again').focus();

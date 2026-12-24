@@ -298,7 +298,7 @@
     t = 0; frames = 0; running = true;
     s.draw(ctx, canvas.width, canvas.height, 0);
     raf = window.requestAnimationFrame(frame);
-    status.textContent = s.name + ' is moving slowly. Tap Stop to stop.';
+    status.textContent = s.name + ' is moving. Tap Stop to stop.';
     title.focus();
     viewer.scrollIntoView({ block: 'nearest' });
   }

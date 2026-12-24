@@ -45,6 +45,10 @@
   }
   function glass(c) { c.beginPath(); c.moveTo(444, 159); c.lineTo(530, 159); c.quadraticCurveTo(546, 245, 560, 320); c.quadraticCurveTo(575, 392, 567, 418); c.lineTo(560, 445); c.lineTo(411, 445); c.lineTo(403, 418); c.quadraticCurveTo(397, 392, 413, 320); c.quadraticCurveTo(429, 245, 444, 159); c.closePath(); }
 
+  // Fish: picture, width, height in the tank, speed, direction, tail speed.
+  var FISH = [['yellowtang', 150, 150, 22, 1, 1.9], ['bluetang', 170, 285, 30, -1, 2.3], ['goldfish', 200, 395, 26, 1, 2.1], ['clownfish', 110, 225, 34, 1, 2.8], ['goldfish', 120, 105, 32, -1, 2.6], ['clownfish', 130, 440, 24, -1, 2.4]];
+  var SEA = 0.505; // where the water starts in the sea photo
+
   window.YS_REAL_SCENES = [
     { id: 'fan', name: 'Ceiling fan', label: 'A ceiling fan with five wooden blades turning slowly round on a cream ceiling.', icon: '<rect width="64" height="64" rx="10" fill="#ead9bd"/>' + '<image href="' + DIR + 'fan.webp" x="3" y="3" width="58" height="58"/>',
       draw: function (c, w, h, t) {
@@ -54,15 +58,17 @@
         // The metal cap in the middle keeps still light on it, so it reads as real metal.
         glow(c, w / 2 - 14, h / 2 - 16, 40, '255,255,255', 0.28);
       } },
-    { id: 'lights', name: 'Christmas lights', label: 'A Christmas tree in a dark room. Its small colored lights slowly glow brighter and dimmer.', icon: thumb('tree'),
+    { id: 'lights', name: 'Christmas lights', label: 'A Christmas tree in a dark room. Its small colored lights glow and dim in a slow wave that climbs the tree.', icon: thumb('tree'),
       draw: function (c, w, h, t) {
         back(c, w, h, 'tree', '#17130f');
-        c.fillStyle = 'rgba(8,8,14,.28)'; c.fillRect(0, 0, w, h);
+        // The photo's own bulbs are dimmed first, so the glow that climbs the tree can be seen.
+        c.fillStyle = 'rgba(6,6,12,.66)'; c.fillRect(0, 0, w, h);
         c.save(); c.globalCompositeOperation = 'lighter';
-        glow(c, 420, 300, 330, '255,190,110', 0.07 + 0.03 * Math.sin(t * 0.35));
+        glow(c, 420, 300, 330, '255,190,110', 0.06 + 0.04 * Math.sin(t * 0.5));
         LIGHTS.forEach(function (p, i) {
-          var b = 0.5 + 0.5 * Math.sin(t * (0.45 + (i % 5) * 0.06) + i * 2.4);
-          glow(c, p[0], p[1], 9 + 13 * b, HUES[i % 5], 0.2 + 0.72 * b);
+          var wave = 0.5 + 0.5 * Math.sin(t * 1.1 + p[1] / 62 + (i % 3) * 0.5), b = wave * wave * (3 - 2 * wave), hue = HUES[(i + (p[1] > 260 ? 2 : 0)) % 5];
+          glow(c, p[0], p[1], 8 + 20 * b, hue, 0.06 + 0.94 * b);
+          c.fillStyle = 'rgba(' + hue + ',' + (0.25 + 0.75 * b) + ')'; c.beginPath(); c.arc(p[0], p[1], 1.6 + 2 * b, 0, TAU); c.fill();
         });
         c.restore();
       } },
@@ -90,6 +96,58 @@
         c.fillStyle = g; c.beginPath(); c.moveTo(462, 165); c.lineTo(470, 165); c.lineTo(456, 418); c.lineTo(436, 418); c.fill();
         c.restore();
       } },
+    { id: 'fish', name: 'Fish tank', label: 'A fish tank with green plants and pebbles. A goldfish, a blue tang, a yellow tang and a clownfish swim slowly across and small bubbles rise.', icon: thumb('tank') + '<image href="' + DIR + 'fish-goldfish.webp" x="10" y="16" width="34" height="21"/><image href="' + DIR + 'fish-bluetang.webp" x="28" y="36" width="28" height="13"/>',
+      draw: function (c, w, h, t) {
+        back(c, w, h, 'tank', '#3c7f86');
+        FISH.forEach(function (f, i) {
+          var im = pic('fish-' + f[0]); if (!im) return;
+          var fw = f[1], fh = fw * im.naturalHeight / im.naturalWidth, span = w + fw * 2, d = f[4];
+          var go = (t * f[3] + i * 263) % span, x = d > 0 ? go - fw : w + fw - go, y = f[2] + Math.sin(t * 0.45 + i * 1.7) * 20;
+          c.save(); c.translate(x, y); c.rotate(Math.cos(t * 0.45 + i * 1.7) * 0.06 * d); c.scale(-d, 1);
+          // The body bends towards the tail: the picture is drawn in thin upright strips that swing a little more each time.
+          var n = 26, sw = im.naturalWidth / n, dw = fw / n;
+          for (var k = 0; k < n; k++) { var q = k / n, wag = Math.sin(t * f[5] - q * 2.6 + i) * fw * 0.05 * q * q; c.drawImage(im, k * sw, 0, sw, im.naturalHeight, -fw / 2 + k * dw, -fh / 2 + wag, dw + 0.7, fh); }
+          c.restore();
+        });
+        for (var b = 0; b < 16; b++) {
+          var by = h - 60 - ((t * (24 + (b % 4) * 7) + b * 61) % (h - 70)), bx = (b % 2 ? 330 : 640) + (b % 5) * 9 + Math.sin(t * 1.1 + b) * 7, r = 2.5 + (b % 3) * 1.8;
+          c.strokeStyle = 'rgba(255,255,255,.75)'; c.lineWidth = 1.3; c.fillStyle = 'rgba(255,255,255,.16)'; c.beginPath(); c.arc(bx, by, r, 0, TAU); c.fill(); c.stroke();
+          c.fillStyle = 'rgba(255,255,255,.85)'; c.beginPath(); c.arc(bx - r * .35, by - r * .35, r * .25, 0, TAU); c.fill();
+        }
+      } },
+    { id: 'snow', name: 'Falling snow', label: 'Snow falling slowly past a wooden cabin with warm windows, on a hill with snowy trees at dusk.', icon: thumb('snow') + '<g fill="#fff"><circle cx="12" cy="14" r="2"/><circle cx="27" cy="24" r="1.6"/><circle cx="50" cy="12" r="2"/><circle cx="18" cy="40" r="1.8"/><circle cx="55" cy="44" r="2"/></g>',
+      draw: function (c, w, h, t) {
+        back(c, w, h, 'snow', '#2c4058');
+        for (var i = 0; i < 170; i++) {
+          var near = i % 9 === 0 ? 1 : (i % 3) / 4, r = 1 + near * 4.2, fall = 18 + near * 44;
+          var y = ((i * 0.7548 % 1) * h + t * fall) % (h + 30) - 15, x = (((i * 0.5698 % 1) * w + Math.sin(t * 0.35 + i) * (14 + near * 30) + t * 5) % (w + 40) + w + 40) % (w + 40) - 20;
+          if (near === 1) glow(c, x, y, r * 1.7, '255,255,255', 0.75); else { c.fillStyle = 'rgba(255,255,255,' + (0.5 + near * 0.45) + ')'; c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); }
+        }
+      } },
+    { id: 'waves', name: 'Sea waves', label: 'Gentle sea waves at sunset, with a small wooden sailing boat rocking slowly.', icon: thumb('sea') + '<image href="' + DIR + 'boat.webp" x="10" y="16" width="26" height="29"/>',
+      draw: function (c, w, h, t) {
+        back(c, w, h, 'sea', '#c58a6a');
+        var im = pic('sea'), hy = Math.round(h * SEA); if (!im) return;
+        // The photo of the water is drawn again in thin flat strips. Each strip moves a little, more near the bottom, so the sea rolls.
+        for (var y = hy; y < h; y += 3) {
+          var q = (y - hy) / (h - hy), wob = Math.sin(t * 0.9 - 26 * Math.sqrt(q + .02)) , dx = Math.sin(t * 0.6 + 14 / (q + .16)) * (1 + 9 * q), dy = wob * (0.4 + 13 * q);
+          var sy = Math.max(hy, Math.min(h - 4, hy + (y - hy) * 0.95 + dy)); c.drawImage(im, 0, sy, w, 3, dx - 12, y, w + 24, 3.6);
+        }
+        var b = pic('boat'), bx = w * 0.27 + Math.sin(t * 0.09) * 90, by = h * SEA + 74 + Math.sin(t * 0.8) * 5;
+        if (b) {
+          var bw = 150, bh = bw * b.naturalHeight / b.naturalWidth;
+          c.save(); c.translate(bx, by + 2); c.scale(1, -0.32); c.globalAlpha = 0.2; c.drawImage(b, -bw / 2 + Math.sin(t * 1.1) * 3, -bh * 0.96, bw, bh); c.restore();
+          c.save(); c.beginPath(); c.rect(0, 0, w, by - 5); c.clip(); c.translate(bx, by); c.rotate(Math.sin(t * 0.7) * 0.045); c.drawImage(b, -bw / 2, -bh * 0.96, bw, bh); c.restore();
+          c.strokeStyle = 'rgba(255,226,196,.5)'; c.lineWidth = 2; for (var k = 0; k < 3; k++) { c.beginPath(); c.ellipse(bx, by - 3 + k * 5, 62 + k * 13 + Math.sin(t + k) * 5, 3 + k, 0, 0.1, Math.PI - 0.1); c.stroke(); }
+        }
+      } },
+    { id: 'pinwheel', name: 'Pinwheel', label: 'A shiny red, yellow, blue and green pinwheel turning slowly on a stick in a sunny garden.', icon: thumb('garden') + '<image href="' + DIR + 'pinwheel.webp" x="8" y="5" width="48" height="48"/>',
+      draw: function (c, w, h, t) {
+        back(c, w, h, 'garden', '#9dbb86');
+        var im = pic('pinwheel'), x = w / 2, y = h * 0.47, D = 430; if (!im) return;
+        c.save(); c.translate(x, y); c.rotate(t * 0.75); c.drawImage(im, -D / 2, -D / 2, D, D); c.restore();
+        glow(c, x - 3, y - 4, 10, '255,255,255', 0.6);
+      } },
     { id: 'balloons', name: 'Floating balloons', label: 'Shiny red, blue, yellow and green balloons floating slowly up into a pale sky.', icon: '<rect width="64" height="64" rx="10" fill="#cfe6f5"/><image href="' + DIR + 'balloon-red.webp" x="6" y="8" width="30" height="40"/><image href="' + DIR + 'balloon-blue.webp" x="29" y="18" width="28" height="37"/>',
       draw: function (c, w, h, t) {
         var g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#9cc9ea'); g.addColorStop(1, '#eef6fb'); c.fillStyle = g; c.fillRect(0, 0, w, h);
@@ -103,5 +161,5 @@
         }
       } }
   ];
-  ['ceiling', 'fan', 'fan-shadow', 'tree', 'meadow', 'lava', 'balloon-red', 'balloon-blue', 'balloon-yellow', 'balloon-green'].forEach(pic);
+  ['ceiling', 'fan', 'fan-shadow', 'tree', 'meadow', 'lava', 'balloon-red', 'balloon-blue', 'balloon-yellow', 'balloon-green', 'tank', 'fish-goldfish', 'fish-bluetang', 'fish-yellowtang', 'fish-clownfish', 'snow', 'sea', 'boat', 'garden', 'pinwheel'].forEach(pic);
 }());

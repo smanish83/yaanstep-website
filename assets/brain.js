@@ -4,6 +4,7 @@
    With no profile the games are set in the middle. No timers, no scores. Original drawings only. Nothing is stored or sent. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, between = S.between, shuffle = S.shuffle, cap = S.cap;
   var PICS = window.YS_PICTURES || {};
   var INK = '#17332c';
@@ -46,6 +47,7 @@
 
   /* ---------- 1. Find the pairs ---------- */
   var MEMO = ['cat', 'dog', 'sun', 'ball', 'moon', 'star', 'hat', 'bus', 'cup', 'pig', 'fish', 'frog', 'tree', 'book', 'car', 'cow', 'duck', 'apple', 'carrot', 'rocket', 'banana', 'umbrella', 'boat', 'bee'];
+  if (L.on) MEMO = (window.YS_WORD_PHOTOS || MEMO).filter(function (w) { return ['toad', 'crocodile', 'alligator', 'rain'].indexOf(w) < 0; }); // no two that look alike
   function makeMemory(n) {
     var ids = pick(MEMO.filter(function (k) { return PICS[k]; }), n);
     return { pairs: n, cards: shuffle(ids.concat(ids)) };
@@ -71,8 +73,9 @@
   }
   var MEMORY_WORDS = 'Turn over one card and say its name. Then think: where did I see one like it? If you are not sure, turn another card and remember where it is. A pair stays face up.';
 
+  function lvl() { return L.on ? L.get() - 1 : level(age()); }
   function memory(area, ctx) {
-    var q = makeMemory(pairs(age())), found = [], open = [], back = null;
+    var q = makeMemory(L.on ? [3, 4, 5, 6, 8][L.get() - 1] : pairs(age())), found = [], open = [], back = null;
     ctx.set({ game: 'memory', pairs: q.pairs, cards: q.cards, found: found });
     ctx.ask(area, 'Find the pairs. Tap a card to turn it over.');
     var board = area.appendChild(el('div', { 'class': 'board', id: 'board' }));
@@ -189,7 +192,7 @@
     return 'Say the pattern out loud. This part repeats: ' + part.join(', ') + '. Then it starts again. So next comes the ' + symName(q.ans) + '.';
   }
   function next(area, ctx) {
-    var q = makeNext(level(age()), ctx.round());
+    var q = makeNext(lvl(), ctx.round());
     ctx.set({ game: 'next', q: q, ans: q.ans, right: [q.ans], choices: q.choices });
     ctx.ask(area, q.kind === 'grow' ? 'The towers grow. Which tower comes next?' : 'What comes next in the pattern?');
     var sc = nextScene(q, false, false);
@@ -197,7 +200,7 @@
     area.appendChild(ctx.tiles(q.choices, function (id) { return svgEl(nextIcon(id), '0 0 64 64'); }, function (id, b) {
       if (id === q.ans) { b.classList.add('right'); ctx.win('Yes! ' + nextWords(q)); return; }
       ctx.miss(b, 'You tapped ' + the(nextName(id)) + '. ' + (q.kind === 'grow' ? 'Count the blocks in each tower.' : 'Say the pattern out loud, then try again.'), function (box) {
-        var o = makeNext(level(age()), ctx.round(), q.unit);
+        var o = makeNext(lvl(), ctx.round(), q.unit);
         box.appendChild(el('p', {}, 'You tapped ' + the(nextName(id)) + '. Here is another pattern like this one.'));
         box.appendChild(ctx.moviePanel(function () { return nextScene(o, true, true); }));
         box.appendChild(el('p', { id: 'lesson-say' }, nextWords(o)));
@@ -260,14 +263,14 @@
     return { svg: out, vb: '0 0 320 82', label: 'Four pictures: ' + q.items.map(function (it) { return it.name; }).join(', ') + '. A ring goes around the odd one out: ' + oddIt.name + '.' };
   }
   function odd(area, ctx) {
-    var q = makeOdd(level(age()), ctx.round());
+    var q = makeOdd(lvl(), ctx.round());
     var byId = {}; q.items.forEach(function (it) { byId[it.id] = it; });
     ctx.set({ game: 'odd', q: { mode: q.mode, items: q.items, ans: q.ans }, ans: q.ans, right: [q.ans], choices: q.items.map(function (it) { return it.id; }) });
     ctx.ask(area, 'Which one does not belong?');
     area.appendChild(ctx.tiles(q.items.map(function (it) { return it.id; }), function (id) { return svgEl(q.art[id], '0 0 64 64'); }, function (id, b) {
       if (id === q.ans) { b.classList.add('right'); ctx.win('Yes! ' + q.reason); return; }
       ctx.miss(b, 'You tapped ' + the(byId[id].name) + '. It goes with some of the others. Look for the one that is not like the rest.', function (box) {
-        var o = makeOdd(level(age()), ctx.round(), q.mode);
+        var o = makeOdd(lvl(), ctx.round(), q.mode);
         box.appendChild(el('p', {}, 'You tapped ' + the(byId[id].name) + '. Here is another one to look at.'));
         box.appendChild(ctx.moviePanel(function () { return oddMovie(o); }));
         box.appendChild(el('p', { id: 'lesson-say' }, 'Find what three of them share. ' + o.reason));
@@ -362,7 +365,7 @@
   }
   function shapesMovie(q) { return q.mode === 'hole' ? holeScene(q, true) : q.mode === 'turn' ? turnScene(q, true) : gapScene(q, true); }
   function shapes(area, ctx) {
-    var q = makeShapes(level(age()), ctx.round()), byId = {};
+    var q = makeShapes(lvl(), ctx.round()), byId = {};
     (q.mode === 'hole' ? [] : q.choices).forEach(function (c) { byId[c.id] = c; });
     ctx.set({ game: 'shapes', q: q, ans: q.ans, right: [q.ans], choices: q.mode === 'hole' ? q.choices : q.choices.map(function (c) { return c.id; }) });
     var ask = { hole: 'Which piece fits the hole?', gap: 'Which piece fills the gap?', gapturn: 'Which piece fills the gap? You may need to turn it.', turn: 'Which one is the same shape, just turned around?' }[q.mode];
@@ -385,7 +388,7 @@
         : q.mode === 'turn' ? 'You tapped piece ' + id.slice(1) + '. That one is flipped over, like in a mirror. Turning it will not make it match.'
         : 'You tapped piece ' + id.slice(1) + '. ' + (byId[id].cells.length !== q.gap.length ? 'It has ' + byId[id].cells.length + ' blocks, and the gap needs ' + q.gap.length + '.' : 'It has the right number of blocks, but a different shape.');
       ctx.miss(b, why + ' Try again.', function (box) {
-        var o = makeShapes(level(age()), ctx.round(), q.mode);
+        var o = makeShapes(lvl(), ctx.round(), q.mode);
         box.appendChild(el('p', {}, why));
         box.appendChild(ctx.moviePanel(function () { return shapesMovie(o); }));
         box.appendChild(el('p', { id: 'lesson-say' }, shapesWords(o)));
@@ -455,7 +458,7 @@
     return { svg: out, vb: '0 0 ' + (per * 62 + 8) + ' ' + (Math.ceil(q.items.length / per) * 62 + 8), label: q.items.length + ' pictures. ' + cap(q.odd) + ' is circled. The others are each a ' + q.same + '.' };
   }
   function look(area, ctx) {
-    var q = makeLook(level(age()), ctx.round());
+    var q = makeLook(lvl(), ctx.round());
     if (q.mode === 'stars') {
       ctx.set({ game: 'look', q: q, ans: q.ans, right: [q.ans], choices: q.choices });
       ctx.ask(area, 'How many stars can you find?', 'How many stars can you find? Only count the stars.');
@@ -464,7 +467,7 @@
       area.appendChild(ctx.tiles(q.choices, function (v) { return ctx.word(v); }, function (v, b) {
         if (v === q.ans) { b.classList.add('right'); ctx.win('Yes! There are ' + q.ans + ' stars.'); return; }
         ctx.miss(b, 'You tapped ' + v + '. Count again: touch each star as you count, and skip the other shapes.', function (box) {
-          var o = makeLook(level(age()), ctx.round(), 'stars');
+          var o = makeLook(lvl(), ctx.round(), 'stars');
           box.appendChild(el('p', {}, 'You tapped ' + v + '. Watch how to count the stars in this picture.'));
           box.appendChild(ctx.moviePanel(function () { return starScene(o, true); }));
           box.appendChild(el('p', { id: 'lesson-say' }, 'Go along each row, like reading. Count only the stars: 1, 2, 3 and on. Here there are ' + o.ans + ' stars.'));
@@ -480,7 +483,7 @@
     area.appendChild(ctx.tiles(q.items.map(function (it) { return it.id; }), function (id) { return svgEl(L.art(byId[id].v), '0 0 64 64'); }, function (id, b) {
       if (id === q.ans) { b.classList.add('right'); ctx.win('Yes! This one is a ' + q.odd + '. The others are each a ' + q.same + '.'); return; }
       ctx.miss(b, 'You tapped a ' + byId[id].name + ', like most of the others. Look again, one picture at a time.', function (box) {
-        var o = makeLook(level(age()), ctx.round(), 'diff');
+        var o = makeLook(lvl(), ctx.round(), 'diff');
         box.appendChild(el('p', {}, 'You tapped a ' + byId[id].name + '. Here is another set to look at.'));
         box.appendChild(ctx.moviePanel(function () { return diffScene(o, true); }));
         box.appendChild(el('p', { id: 'lesson-say' }, 'Look at the first picture closely. Then check each of the others against it. Here, one is a ' + o.odd + ', and the others are each a ' + o.same + '.'));
@@ -546,7 +549,9 @@
     area: 'world',
     names: { learn: 'Learn the puzzles', memory: 'Find the pairs', next: 'What comes next?', odd: 'Odd one out', shapes: 'Shape puzzles', look: 'Look closely' },
     // Rounds per game, for a shell that reads it: a memory board takes longer than one question.
-    rounds: { memory: 3 },
+    rounds: { memory: 3 }, softMiss: { memory: true },
+    levels: { memory: 5, next: 3, odd: 3, shapes: 3, look: 3 },
+    startLevel: function (g) { var a = age(); return g === 'memory' ? (!a || a === 6 ? 4 : a <= 4 ? 2 : a === 5 ? 3 : 5) : level(a) + 1; },
     // Every picture is needed to see which one is different, so Fewer choices leaves these two alone.
     allChoices: { odd: true, look: true },
     learn: LEARN,

@@ -5,6 +5,7 @@
    Nothing is stored or sent. No timers. Everything waits for a tap. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   function $(id) { return document.getElementById(id); }
   function rnd(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
   function pick(list) { return list[Math.floor(Math.random() * list.length)]; }
@@ -14,7 +15,7 @@
   function svg(w, h, label, body) { return '<svg viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + esc(label) + '">' + body + '</svg>'; }
   var ROUNDS = 8;
   var TEAL = '#1F7A6D';
-  var WORDS = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'] };
+  var WORDS = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'] };
   /** "1 quarter", "3 quarters". */
   function fw(k, d) { return k + ' ' + WORDS[d][k === 1 ? 0 : 1]; }
   function frac(k, d) { return k + '/' + d; }
@@ -64,9 +65,11 @@
   }
 
   /* ---------- the rounds: one maker per game ---------- */
+  /** Levels: how many equal parts. */
+  function cutsNow() { return L.on ? [[2, 3, 4], [3, 4, 6], [4, 6, 8], [8, 10, 12]][L.get() - 1] : [2, 3, 4, 6, 8]; }
   var MAKE = {
     name: function () {
-      var d = pick([2, 3, 4, 6, 8]), k = rnd(1, d - 1), shape = d === 2 || Math.random() < 0.5 ? 'bar' : 'pie';
+      var d = pick(cutsNow()), k = rnd(1, d - 1), shape = d === 2 || Math.random() < 0.5 ? 'bar' : 'pie';
       return { game: 'name', d: d, k: k, shape: shape, parts: someParts(k, d), ans: frac(k, d),
         say: 'The ' + (shape === 'bar' ? 'bar' : 'circle') + ' is cut into equal parts. What fraction is shaded?',
         right: k + ' of the ' + d + ' equal parts ' + (k === 1 ? 'is' : 'are') + ' shaded. That is ' + fw(k, d) + ', ' + frac(k, d) + '.' };
@@ -77,13 +80,13 @@
         { kind: 'right', parts: d, cuts: evenCuts(d) },
         { kind: 'uneven', parts: d, cuts: pick(UNEVEN[d]) },
         { kind: 'count', parts: other, cuts: evenCuts(other) }
-      ]);
+      ].slice(0, L.on && L.get() === 1 ? 2 : 3));
       return { game: 'equal', d: d, tiles: tiles, ans: tiles.map(function (t) { return t.kind; }).indexOf('right'),
         say: 'Which bar is cut into ' + WORDS[d][1] + '?',
         right: 'That bar has ' + d + ' equal parts, so each part is ' + fw(1, d) + '.' };
     },
     shade: function () {
-      var d = pick([2, 3, 4, 6, 8]), k = rnd(1, d - 1);
+      var d = pick(cutsNow()), k = rnd(1, d - 1);
       return { game: 'shade', d: d, k: k, ans: k,
         say: 'Shade ' + fw(k, d) + ' of the shape.',
         right: k + ' of the ' + d + ' equal parts ' + (k === 1 ? 'is' : 'are') + ' shaded. That is ' + fw(k, d) + ', ' + frac(k, d) + '.' };
@@ -184,10 +187,10 @@
   /* ---------- the game ---------- */
   var game = null, idx = 0, r = null, solved = false, on = [];
   function show(id) { ['menu', 'game', 'alldone'].forEach(function (s) { $(s).hidden = s !== id; }); }
-  function start(g) { game = g; idx = 0; $('title').textContent = TITLES[g]; show('game'); round(); }
+  function start(g) { game = g; idx = 0; $('title').textContent = TITLES[g]; show('game'); L.open({ key: g, max: { name: 4, equal: 2, shade: 4 }[g], start: g === 'equal' ? L.byAge([3, 7]) : L.byAge([3, 7, 8, 9]), change: function () { idx += 1; round(); } }); round(); }
   function round() {
-    r = MAKE[game](); solved = false; on = []; howHolder().innerHTML = '';
-    $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
+    r = L.on ? L.unseen('fractions:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.game === 'equal' ? idx : ''); }) : MAKE[game](); solved = false; on = []; howHolder().innerHTML = '';
+    if (!L.on) $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
     $('say').textContent = r.say;
     render();
     var first = document.querySelector('#panel button'); if (first) first.focus();
@@ -200,7 +203,7 @@
   function render(keepTip) {
     var art = $('art'), panel = $('panel'), go = $('go');
     panel.innerHTML = ''; art.innerHTML = ''; if (!keepTip) setTip('', false); if (solved) howHolder().innerHTML = '';
-    go.hidden = !solved; go.textContent = idx < ROUNDS - 1 ? 'Next round' : 'Finish';
+    go.hidden = !solved; go.textContent = L.on ? 'Next' : idx < ROUNDS - 1 ? 'Next round' : 'Finish';
     art.hidden = r.game !== 'name';
     if (r.game === 'name') art.innerHTML = namePic();
     if (r.game === 'equal') {
@@ -212,8 +215,8 @@
         if (solved && i === r.ans) b.classList.add('right');
         b.disabled = solved;
         b.addEventListener('click', function () {
-          if (i === r.ans) { if (!solved) point('maths'); solved = true; render(); $('go').focus(); }
-          else { b.classList.add('wrong'); b.disabled = true; setTip(TRY[t.kind], true); offerHow(); }
+          if (i === r.ans) { if (!solved) { point('maths'); L.won(); } solved = true; render(); $('go').focus(); }
+          else { L.missed(); b.classList.add('wrong'); b.disabled = true; setTip(TRY[t.kind], true); offerHow(); }
         });
         tiles.appendChild(b);
       });
@@ -241,8 +244,8 @@
       if (solved) { panel.appendChild(el('p', { id: 'right', 'class': 'ask' }, r.right)); setTip('Well done!', false); return; }
       var check = el('button', { type: 'button', id: 'check', 'class': 'primary' }, 'Check');
       check.addEventListener('click', function () {
-        if (on.length === r.k) { if (!solved) point('maths'); solved = true; render(); $('go').focus(); }
-        else { setTip(on.length < r.k ? TRY.more : TRY.less, true); offerHow(); }
+        if (on.length === r.k) { if (!solved) { point('maths'); L.won(); } solved = true; render(); $('go').focus(); }
+        else { L.missed(); setTip(on.length < r.k ? TRY.more : TRY.less, true); offerHow(); }
       });
       panel.appendChild(el('div', { 'class': 'row' })).appendChild(check);
       return;
@@ -256,14 +259,14 @@
       b.appendChild(el('span', { 'class': 'big' }, v));
       b.appendChild(el('span', { 'class': 'small2' }, fw(p[0], p[1])));
       b.addEventListener('click', function () {
-        if (v === r.ans) { if (!solved) point('maths'); solved = true; render(); $('go').focus(); }
-        else { b.classList.add('wrong'); b.disabled = true; setTip(TRY.name, true); offerHow(); }
+        if (v === r.ans) { if (!solved) { point('maths'); L.won(); } solved = true; render(); $('go').focus(); }
+        else { L.missed(); b.classList.add('wrong'); b.disabled = true; setTip(TRY.name, true); offerHow(); }
       });
       row.appendChild(b);
     });
     panel.appendChild(row);
   }
-  function next() { if (idx < ROUNDS - 1) { idx += 1; round(); return; } show('alldone'); $('again').focus(); }
+  function next() { if (L.on || idx < ROUNDS - 1) { idx += 1; round(); return; } show('alldone'); $('again').focus(); }
   function init() {
     Object.keys(MAKE).forEach(function (g) { $('play-' + g).addEventListener('click', function () { start(g); }); });
     $('go').addEventListener('click', next);

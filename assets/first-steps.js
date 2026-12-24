@@ -5,6 +5,7 @@
    no recordings are used. Nothing is stored or sent. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
 
   var PICS = window.YS_PICTURES || {};
   var ROUNDS = 8;
@@ -27,7 +28,8 @@
     purple: '#7B3FA0', pink: '#F48FB1', brown: '#8A5A33', black: '#222222', white: '#FFFFFF'
   };
   // Pictures that are mostly that color, to show in the color lesson.
-  var COLOR_THINGS = { red: ['ball', 'car'], blue: ['hat', 'cup'], yellow: ['sun', 'duck'], green: ['frog', 'tree'], orange: ['carrot', 'fish'], pink: ['pig'], brown: ['dog'], white: ['egg'], purple: [], black: [] };
+  var PH = window.YSLevels && window.YSLevels.on;
+  var COLOR_THINGS = PH ? { red: ['apple', 'tomato'], blue: ['teapot', 'button'], yellow: ['banana', 'lemon'], green: ['frog', 'leaf'], orange: ['carrot', 'pumpkin'], pink: ['pig', 'soap'], brown: ['horse', 'log'], white: ['rocket', 'cup'], purple: ['grapes'], black: ['camera', 'motorcycle'] } : { red: ['ball', 'car'], blue: ['hat', 'cup'], yellow: ['sun', 'duck'], green: ['frog', 'tree'], orange: ['carrot', 'fish'], pink: ['pig'], brown: ['dog'], white: ['egg'], purple: [], black: [] };
   var MIXES = [['yellow', 'blue', 'green'], ['red', 'yellow', 'orange'], ['red', 'blue', 'purple'], ['red', 'white', 'pink']];
   // Our own simple drawings for animals that are not in the shared pictures.
   var MORE = {
@@ -42,7 +44,7 @@
     { a: 'pig', s: 'oink' }, { a: 'sheep', s: 'baa' }, { a: 'hen', s: 'cluck' }, { a: 'frog', s: 'ribbit' },
     { a: 'bee', s: 'buzz' }, { a: 'lion', s: 'roar' }, { a: 'owl', s: 'hoot' }, { a: 'horse', s: 'neigh' }
   ];
-  var COUNT_THINGS = ['apple', 'star', 'ball', 'cup', 'duck', 'car', 'egg', 'moon'];
+  var COUNT_THINGS = PH ? ['apple', 'star', 'ball', 'cup', 'duck', 'car', 'egg', 'cookie', 'button', 'carrot', 'lemon', 'pumpkin', 'banana', 'frog'] : ['apple', 'star', 'ball', 'cup', 'duck', 'car', 'egg', 'moon'];
   var NUMBER_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
 
   /* ---------- helpers ---------- */
@@ -148,6 +150,7 @@
   function show(id) { ['menu', 'game'].forEach(function (s) { $(s).hidden = s !== id; }); }
   function setSub(text, kind) { var s = $('sub'); s.className = 'sub' + (kind ? ' ' + kind : ''); s.textContent = text; }
   function fresh(list) {
+    if (L.on) return L.fresh('first:' + game + (game === 'numbers' ? round % 2 : ''), list);
     var pool = list.filter(function (x) { return lastAns.indexOf(x) < 0; });
     var pick = (pool.length ? pool : list)[rnd((pool.length ? pool : list).length)];
     lastAns.push(pick); if (lastAns.length > 3) lastAns.shift();
@@ -158,37 +161,38 @@
     $('title').textContent = NAMES[g];
     $('alldone').hidden = true; $('game').querySelector('.card').hidden = false;
     show('game');
+    L.open({ key: g, max: { shapes: 3, colors: 3, numbers: 3, animals: 3 }[g] || 0, start: L.byAge([3, 4, 5]), change: function () { hush(); round++; draw(); } });
     draw();
   }
   function draw() {
     solved = false;
     $('area').innerHTML = ''; $('howbox').innerHTML = ''; setSub('');
     $('more').hidden = true;
-    $('count').textContent = game === 'listen' ? '' : 'Round ' + (round + 1) + ' of ' + ROUNDS;
+    if (!L.on) $('count').textContent = game === 'listen' ? '' : 'Round ' + (round + 1) + ' of ' + ROUNDS;
     $('again').hidden = game === 'listen';
     ({ shapes: drawShapes, colors: drawColors, numbers: drawNumbers, animals: drawAnimals, listen: drawListen })[game]($('area'));
   }
   function win(text, speak) {
-    if (!solved) point(game);
+    if (!solved) { point(game); L.won(); }
     solved = true;
     setSub(text, 'yes');
     $('howbox').innerHTML = '';
     var more = $('more');
-    more.textContent = round < ROUNDS - 1 ? 'Next' : 'Finish';
+    more.textContent = L.on || round < ROUNDS - 1 ? 'Next' : 'Finish';
     more.hidden = false;
     more.focus();
     say(speak || text);
   }
   function next() {
     hush();
-    if (round < ROUNDS - 1) { round++; draw(); return; }
+    if (L.on || round < ROUNDS - 1) { round++; draw(); return; }
     $('game').querySelector('.card').hidden = true;
     $('alldone').hidden = false;
     $('keep').focus();
   }
   // A miss names what was tapped, kindly, and offers a short moving lesson about what was asked for.
   function miss(btn, text, lesson) {
-    btn.classList.add('wrong'); btn.disabled = true;
+    btn.classList.add('wrong'); btn.disabled = true; L.missed();
     setSub(text, 'try');
     say(text);
     var h = $('howbox');
@@ -221,15 +225,18 @@
     });
     return row;
   }
+  /** The easy set of things first; the whole set from level 3. Wrong choices: 1 at level 1, then 2. */
+  function easy(n) { return L.on ? L.get() < 3 : round < n; }
+  function wrongs() { return L.on && L.get() === 1 ? 1 : 2; }
   function others(list, ans, n) { return shuffle(list.filter(function (x) { return x !== ans; })).slice(0, n); }
 
   /* ---------- Shapes ---------- */
 
   function drawShapes(area) {
-    var names = Object.keys(SHAPES), ans = fresh(round < 3 ? names.slice(0, 4) : names);
+    var names = Object.keys(SHAPES), ans = fresh(easy(3) ? names.slice(0, 4) : names);
     r = { ans: ans, prompt: 'Find the ' + ans + '.' };
     area.appendChild(el('p', { 'class': 'ask' }, r.prompt));
-    area.appendChild(tiles(shuffle([ans].concat(others(round < 3 ? names.slice(0, 4) : names, ans, 2))),
+    area.appendChild(tiles(shuffle([ans].concat(others(easy(3) ? names.slice(0, 4) : names, ans, wrongs()))),
       function (o) { return svgEl(shapeSvg(o)); },
       function (o, b) {
         if (o === ans) { b.classList.add('right'); win('Yes! That is ' + a(ans) + '. ' + SHAPES[ans].say); }
@@ -245,14 +252,14 @@
   /* ---------- Colors ---------- */
 
   function drawColors(area) {
-    var names = Object.keys(COLORS), basic = names.slice(0, 6), ans = fresh(round < 4 ? basic : names);
+    var names = Object.keys(COLORS), basic = names.slice(0, 6), ans = fresh(easy(4) ? basic : names);
     r = { ans: ans, prompt: 'Find ' + ans + '.' };
     area.appendChild(el('p', { 'class': 'ask' }, r.prompt));
     // Choices never put two colors side by side that are hard to tell apart for many children with color blindness.
     var clash = { red: ['green', 'brown'], green: ['red', 'brown'], brown: ['red', 'green'], pink: ['purple'], purple: ['pink', 'blue'], blue: ['purple'] };
-    var pool = (round < 4 ? basic : names).filter(function (c) { return c !== ans && (clash[ans] || []).indexOf(c) < 0; });
+    var pool = (easy(4) ? basic : names).filter(function (c) { return c !== ans && (clash[ans] || []).indexOf(c) < 0; });
     var picks = [];
-    shuffle(pool).forEach(function (c) { if (picks.length < 2 && picks.every(function (p) { return (clash[p] || []).indexOf(c) < 0; })) picks.push(c); });
+    shuffle(pool).forEach(function (c) { if (picks.length < wrongs() && picks.every(function (p) { return (clash[p] || []).indexOf(c) < 0; })) picks.push(c); });
     area.appendChild(tiles(shuffle([ans].concat(picks)), function (o) { return svgEl(blob(o)); },
       function (o, b) {
         if (o === ans) { b.classList.add('right'); win('Yes! That is ' + ans + '.'); }
@@ -282,13 +289,13 @@
     return svgEl(inner, '0 0 290 ' + (n > 5 ? 108 : 50), n + ' ' + thing + (n === 1 ? '' : 's'));
   }
   function drawNumbers(area) {
-    var max = round < 3 ? 5 : 10, ans = fresh(Array.apply(null, Array(max)).map(function (_, i) { return i + 1; })), thing = COUNT_THINGS[rnd(COUNT_THINGS.length)];
+    var max = L.on ? [3, 5, 10][L.get() - 1] : round < 3 ? 5 : 10, ans = fresh(Array.apply(null, Array(max)).map(function (_, i) { return i + 1; })), thing = COUNT_THINGS[rnd(COUNT_THINGS.length)];
     var howMany = round % 2 === 0;
     r = { ans: ans, thing: thing, prompt: howMany ? 'How many ' + thing + 's? Count them.' : 'Find the number ' + ans + '.' };
     area.appendChild(el('p', { 'class': 'ask' }, r.prompt));
     if (howMany) area.appendChild(el('div', { 'class': 'countpic', id: 'countpic' })).appendChild(rowOf(ans, thing));
     var near = [ans - 1, ans + 1, ans + 2, ans - 2].filter(function (v) { return v >= 1 && v <= 10; });
-    area.appendChild(tiles(shuffle([ans].concat(shuffle(near).slice(0, 2))), function (o) {
+    area.appendChild(tiles(shuffle([ans].concat(shuffle(near).slice(0, wrongs()))), function (o) {
       var s = el('span', { 'class': 'numtile' }); s.textContent = String(o); return s;
     }, function (o, b) {
       if (o === ans) { b.classList.add('right'); win('Yes! ' + cap(NUMBER_WORDS[ans]) + '.' + (howMany ? ' There are ' + ans + ' ' + thing + (ans === 1 ? '' : 's') + '.' : '')); }
@@ -317,7 +324,7 @@
     var ans = fresh(ANIMALS.map(function (x) { return x.a; })), an = ANIMALS.filter(function (x) { return x.a === ans; })[0];
     r = { ans: ans, prompt: 'Who says ' + an.s + '?' };
     area.appendChild(el('p', { 'class': 'ask' }, r.prompt));
-    var opts = shuffle([an].concat(others(ANIMALS, an, 2)));
+    var opts = shuffle([an].concat(others(ANIMALS, an, L.on ? [1, 2, 5][L.get() - 1] : 2)));
     area.appendChild(tiles(opts.map(function (x) { return x.a; }), function (o) { return animalTile(ANIMALS.filter(function (x) { return x.a === o; })[0]); },
       function (o, b) {
         if (o === ans) {

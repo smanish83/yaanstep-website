@@ -5,6 +5,7 @@
    Nothing is stored or sent. No timers. Everything waits for a tap. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   function $(id) { return document.getElementById(id); }
   function rnd(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
   function shuffle(list) { var a = list.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -68,22 +69,26 @@
 
   /* ---------- the rounds: one maker per game ---------- */
   function make(n) { return { n: n, t: Math.floor(n / 10), o: n % 10 }; }
+  /** Levels: 1 is 11 to 19, 2 is up to 50, 3 is up to 99. */
+  function num() { return !L.on ? rnd(11, 99) : L.get() === 1 ? rnd(11, 19) : L.get() === 2 ? rnd(20, 50) : rnd(51, 99); }
   var MAKE = {
     read: function () {
-      var r = make(rnd(11, 99));
+      var r = make(num());
       return { game: 'read', n: r.n, t: r.t, o: r.o, ans: r.n,
         say: 'Each rod is ten. Each cube is one. How many in all?',
         right: pl(r.t, 'ten') + ' and ' + pl(r.o, 'one') + ' make ' + r.n + '.' };
     },
     build: function () {
-      var r = make(rnd(11, 99));
+      var r = make(num());
       return { game: 'build', n: r.n, t: r.t, o: r.o, ans: r.n,
         say: 'Make ' + r.n + ' with rods and cubes.',
         right: pl(r.t, 'ten') + ' and ' + pl(r.o, 'one') + ' make ' + r.n + '.' };
     },
     compare: function () {
       var a = rnd(11, 99), b;
-      if (Math.random() < 0.4) { do { b = Math.floor(a / 10) * 10 + rnd(0, 9); } while (b === a || b < 11); }
+      var lv = L.on ? L.get() : 2, flip = (a % 10) * 10 + Math.floor(a / 10);
+      if (lv === 3 && flip > 10 && flip !== a && Math.random() < 0.5) b = flip; // 47 or 74
+      else if (lv === 3 || (lv === 2 && Math.random() < 0.4)) { do { b = Math.floor(a / 10) * 10 + rnd(0, 9); } while (b === a || b < 11); }
       else { do { b = rnd(11, 99); } while (Math.floor(b / 10) === Math.floor(a / 10)); }
       var more = Math.random() < 0.6, word = more ? 'more' : 'less';
       var x = more ? Math.max(a, b) : Math.min(a, b), y = x === a ? b : a;
@@ -175,11 +180,11 @@
   /* ---------- the game ---------- */
   var game = null, idx = 0, r = null, solved = false, have = { t: 0, o: 0 };
   function show(id) { ['menu', 'game', 'alldone'].forEach(function (s) { $(s).hidden = s !== id; }); }
-  function start(g) { game = g; idx = 0; $('title').textContent = TITLES[g]; show('game'); round(); }
+  function start(g) { game = g; idx = 0; $('title').textContent = TITLES[g]; show('game'); L.open({ key: g, max: { read: 3, build: 3, compare: 3 }[g], start: L.byAge([3, 7, 8]), change: function () { idx += 1; round(); } }); round(); }
   function round() {
-    r = MAKE[game](); solved = false; have = { t: 0, o: 0 };
+    r = L.on ? L.unseen('tens:' + game, MAKE[game], function (q) { return q.say + '|' + q.ans + '|' + (q.game === 'equal' ? idx : ''); }) : MAKE[game](); solved = false; have = { t: 0, o: 0 };
     howHolder().innerHTML = '';
-    $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
+    if (!L.on) $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
     $('say').textContent = r.say;
     render();
     var first = document.querySelector('#panel button'); if (first) first.focus();
@@ -188,7 +193,7 @@
   function render(keepTip) {
     var art = $('art'), panel = $('panel'), go = $('go');
     panel.innerHTML = ''; if (!keepTip) setTip('', false);
-    go.hidden = !solved; go.textContent = idx < ROUNDS - 1 ? 'Next round' : 'Finish';
+    go.hidden = !solved; go.textContent = L.on ? 'Next' : idx < ROUNDS - 1 ? 'Next round' : 'Finish';
     if (r.game === 'read') art.innerHTML = onePic(r.t, r.o);
     if (r.game === 'compare') art.innerHTML = twoPics(r.a, r.b);
     if (r.game === 'build') {
@@ -209,8 +214,8 @@
         panel.appendChild(row);
         var check = el('button', { type: 'button', id: 'check', 'class': 'primary' }, 'Check');
         check.addEventListener('click', function () {
-          if (have.t * 10 + have.o === r.n) { if (!solved) point('maths'); solved = true; howHolder().innerHTML = ''; render(); $('go').focus(); }
-          else { setTip(TRY.build, true); offerHow(); }
+          if (have.t * 10 + have.o === r.n) { if (!solved) { point('maths'); L.won(); } solved = true; howHolder().innerHTML = ''; render(); $('go').focus(); }
+          else { L.missed(); setTip(TRY.build, true); offerHow(); }
         });
         panel.appendChild(el('div', { 'class': 'row' })).appendChild(check);
         return;
@@ -227,14 +232,14 @@
     opts.forEach(function (v) {
       var b = el('button', { type: 'button', 'data-v': String(v) }, String(v));
       b.addEventListener('click', function () {
-        if (v === r.ans) { if (!solved) point('maths'); solved = true; howHolder().innerHTML = ''; render(); $('go').focus(); }
-        else { b.classList.add('wrong'); b.disabled = true; setTip(TRY[r.game], true); offerHow(); }
+        if (v === r.ans) { if (!solved) { point('maths'); L.won(); } solved = true; howHolder().innerHTML = ''; render(); $('go').focus(); }
+        else { L.missed(); b.classList.add('wrong'); b.disabled = true; setTip(TRY[r.game], true); offerHow(); }
       });
       row2.appendChild(b);
     });
     panel.appendChild(row2);
   }
-  function next() { if (idx < ROUNDS - 1) { idx += 1; round(); return; } show('alldone'); $('again').focus(); }
+  function next() { if (L.on || idx < ROUNDS - 1) { idx += 1; round(); return; } show('alldone'); $('again').focus(); }
   function init() {
     Object.keys(MAKE).forEach(function (g) { $('play-' + g).addEventListener('click', function () { start(g); }); });
     $('go').addEventListener('click', next);

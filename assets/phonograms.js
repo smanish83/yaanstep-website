@@ -7,6 +7,7 @@
    that is never the word on screen ("sh, as in shoe"), the same way as Letter teams. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
 
   var PICS = window.YS_PICTURES || {};
   var ROUNDS = 8;
@@ -34,6 +35,12 @@
     { w: 'fork', p: ['f', 'or', 'k'], lv: 3 }, { w: 'cow', p: ['c', 'ow'], lv: 3 }, { w: 'chair', p: ['ch', 'air'], lv: 3 },
     { w: 'teapot', p: ['t', 'ea', 'p', 'o', 't'], lv: 3 }
   ];
+  if (L.on) {
+    'b.a.g v.a.n w.e.b j.u.g l.o.g p.e.n b.a.t d.r.u.m c.r.a.b'.split(' ').forEach(function (x) { WORDS.push({ w: x.replace(/\./g, ''), p: x.split('.'), lv: 1 }); });
+    'sh.e.ll ch.i.ck b.r.u.sh c.l.o.ck m.o.th'.split(' ').forEach(function (x) { WORDS.push({ w: x.replace(/\./g, ''), p: x.split('.'), lv: 2 }); });
+    't.r.ai.n sh.ee.p l.ea.f p.ea.ch s.oa.p t.oa.d b.r.oo.m sh.ar.k h.or.n c.r.ow.n'.split(' ').forEach(function (x) { WORDS.push({ w: x.replace(/\./g, ''), p: x.split('.'), lv: 3 }); });
+    AS.ll = 'bell'; AS.v = 'vet'; AS.w = 'wet'; AS.j = 'jam';
+  }
   // Teams that look or sound alike, used as the wrong tiles in Build the word.
   var NEAR = {
     sh: ['ch', 'th', 's'], ch: ['sh', 'th', 'c'], th: ['sh', 'ch', 't'], ck: ['c', 'k', 'ch'], ng: ['n', 'g', 'nk'],
@@ -98,7 +105,39 @@
       window.speechSynthesis.speak(u);
     } catch (e) { /* silent fallback */ }
   }
-  function hush() { try { window.speechSynthesis.cancel(); } catch (e) { /* nothing */ } }
+  function hush() { if (tape) { clearTimeout(stopAt); tape.pause(); } try { window.speechSynthesis.cancel(); } catch (e) { /* nothing */ } }
+
+  /* ---------- hearing the real sounds (next version, 23 Dec 2026) ----------
+     A device voice reads "f" as the letter name "eff". So each word has its own short recording, made with a free computer voice
+     (Piper with the public-domain LJ Speech voice): the word said slowly, then at normal speed. The page knows when each sound
+     starts and ends in the slow word, so a box lights up exactly while its own sound is heard, and tapping a box plays that sound alone. */
+  var TIMES = window.YS_PHON || {}, tape = null, stopAt = 0;
+  function has(w) { return !!(L.on && TIMES[w]); }
+  function quietTape() { clearTimeout(stopAt); if (tape) { tape.pause(); tape.ontimeupdate = null; } }
+  function part(w, from, to, then) {
+    quietTape(); hush();
+    var a = tape && tape.word === w ? tape : new Audio('assets/phon-sounds/' + w + '.mp3'); a.word = w; tape = a; a.preload = 'auto';
+    function go() { a.currentTime = from; var p = a.play(); if (p && p.catch) p.catch(function () { /* the browser said no */ }); (function look() { if (tape !== a) return; if (a.currentTime >= to || a.ended) { a.pause(); if (then) stopAt = setTimeout(then, 260); return; } stopAt = setTimeout(look, 12); }()); }
+    if (a.readyState >= 1) go(); else { a.onloadedmetadata = go; a.load(); }
+  }
+  function lit(row, i) { if (row) Array.prototype.forEach.call(row.children, function (b, k) { b.classList.toggle('on', i === 'all' || k === i); }); }
+  function playPart(w, i, row) { lit(row, i); part(w, TIMES[w].s[i][0], TIMES[w].s[i][1], function () { lit(row, -1); }); }
+  function playWord(w, row) { lit(row, 'all'); part(w, TIMES[w].w[0], TIMES[w].w[1], function () { lit(row, -1); }); }
+  function playSounds(w, row) { var i = 0; (function step() { if (row && !row.isConnected) return; if (i >= TIMES[w].s.length) { playWord(w, row); return; } lit(row, i); part(w, TIMES[w].s[i][0], TIMES[w].s[i][1], function () { i++; step(); }); }()); }
+  function sayWord(w) { if (has(w)) { var row = document.querySelector('.soundrow[data-w="' + w + '"]'); playSounds(w, row); } else say(w); }
+  function soundPanel(item) {
+    var wrap = el('div', { 'class': 'soundbox' }), row = el('div', { 'class': 'soundrow', 'data-w': item.w, role: 'group', 'aria-label': 'The sounds in ' + item.w });
+    item.p.forEach(function (ph, i) {
+      var b = el('button', { type: 'button', 'class': 'snd' + (ph.length > 1 ? ' team' : ''), 'aria-label': 'Hear the sound of ' + ph.split('').join(' ') + ' in ' + item.w }, ph);
+      b.addEventListener('click', function () { playPart(item.w, i, row); }); row.appendChild(b);
+    });
+    var pic = el('span', { 'class': 'sndpic' }); pic.appendChild(picture(item.w));
+    var again = el('button', { type: 'button', 'class': 'small watch-again' }, '\u25B6 Hear each sound'), whole = el('button', { type: 'button', 'class': 'small' }, 'Hear the word');
+    again.addEventListener('click', function () { playSounds(item.w, row); }); whole.addEventListener('click', function () { playWord(item.w, row); });
+    var btns = el('div', { 'class': 'row center' }); btns.appendChild(again); btns.appendChild(whole);
+    wrap.appendChild(pic); wrap.appendChild(row); wrap.appendChild(el('p', { 'class': 'hint' }, 'Tap a box to hear its sound.')); wrap.appendChild(btns);
+    return wrap;
+  }
 
   /* ---------- the moving picture ----------
      The letters arrive one at a time. Letters in a team slide together. A box closes round each phonogram,
@@ -130,6 +169,7 @@
     return '<svg class="phmovie" viewBox="0 0 340 108" role="img" aria-label="' + label + '"><style>.lt{font:800 32px system-ui,Segoe UI,Arial,sans-serif;fill:#17332c}</style>' + out.join('') + '</svg>';
   }
   function moviePanel(item, opts) {
+    if (has(item.w)) return soundPanel(item);
     var box = el('div', { 'class': 'moving' });
     box.innerHTML = movie(item, opts);
     var again = el('button', { type: 'button', 'class': 'small watch-again' }, 'Watch again');
@@ -159,9 +199,10 @@
   function show(id) { ['menu', 'game'].forEach(function (s) { $(s).hidden = s !== id; }); }
   function setSub(text, kind) { var s = $('sub'); s.className = 'sub' + (kind ? ' ' + kind : ''); s.textContent = text; }
   // Rounds 1 to 2 easy, 3 to 5 letter teams, 6 to 8 vowel teams. Split the word starts with teams.
-  function levelFor(i) { return game === 'split' ? (i < 4 ? 2 : 3) : (i < 2 ? 1 : i < 5 ? 2 : 3); }
+  function levelFor(i) { if (L.on) return game === 'split' ? L.get() + 1 : Math.min(3, L.get()); return game === 'split' ? (i < 4 ? 2 : 3) : (i < 2 ? 1 : i < 5 ? 2 : 3); }
   var used = [];
   function pickWord(level, avoid) {
+    if (L.on) return L.fresh('phon:' + game, WORDS.filter(function (x) { return x.lv === level && avoid.indexOf(x.w) < 0; }), function (x) { return x.w; });
     var pool = WORDS.filter(function (x) { return x.lv === level && used.indexOf(x.w) < 0 && avoid.indexOf(x.w) < 0; });
     if (!pool.length) { used = []; pool = WORDS.filter(function (x) { return x.lv === level && avoid.indexOf(x.w) < 0; }); }
     var it = pool[rnd(pool.length)];
@@ -174,6 +215,7 @@
     $('title').textContent = NAMES[g];
     $('alldone').hidden = true;
     show('game');
+    L.open({ key: g, max: { split: 2, build: 4, read: 4 }[g] || 0, start: g === 'split' ? L.byAge([3, 7]) : L.byAge([3, 6, 7, 8]), change: function () { hush(); round++; draw(); } });
     draw();
   }
   function draw() {
@@ -183,30 +225,32 @@
     $('more').hidden = true;
     $('howbox').innerHTML = '';
     if (game === 'learn') return drawLesson(area);
-    $('count').textContent = 'Round ' + (round + 1) + ' of ' + ROUNDS;
+    if (!L.on) $('count').textContent = 'Round ' + (round + 1) + ' of ' + ROUNDS;
     r = pickWord(levelFor(round), []);
     ({ split: drawSplit, build: drawBuild, read: drawRead })[game](area);
   }
   /** A point for each word answered right, kept only with a child profile (YSPoints, in profile.js). */
   function win(text) {
+    if (!solved && game !== 'learn') L.won();
     if (!solved && game !== 'learn' && window.YSPoints) window.YSPoints.add('english', 1);
     solved = true;
     setSub(text, 'yes');
     $('howbox').innerHTML = '';
     var more = $('more');
-    more.textContent = game === 'learn' ? 'Next' : (round < ROUNDS - 1 ? 'Next word' : 'Finish');
+    more.textContent = game === 'learn' ? 'Next' : (L.on || round < ROUNDS - 1 ? 'Next word' : 'Finish');
     more.hidden = false;
     more.focus();
   }
   function next() {
     hush();
     if (game === 'learn') { round++; draw(); return; }
-    if (round < ROUNDS - 1) { round++; draw(); return; }
+    if (L.on || round < ROUNDS - 1) { round++; draw(); return; }
     $('game').querySelector('.card').hidden = true;
     $('alldone').hidden = false;
     $('keep').focus();
   }
   function miss(hint) {
+    L.missed();
     setSub(hint, 'try');
     offerHow();
   }
@@ -300,7 +344,7 @@
           b.classList.add('right');
           area.appendChild(moviePanel(r));
           win('Yes! ' + explain(r));
-          say(r.w);
+          sayWord(r.w);
         } else {
           b.classList.add('wrong'); b.disabled = true;
           miss('Not yet. Look for letters that team up to write one sound, like sh, ck, ee or ar.');
@@ -319,8 +363,9 @@
     item.p.forEach(function (ph) { (NEAR[ph] || []).forEach(function (n) { if (item.p.indexOf(n) < 0 && wrong.indexOf(n) < 0) wrong.push(n); }); });
     wrong = shuffle(wrong);
     var singles = shuffle(SINGLE.filter(function (s) { return item.p.indexOf(s) < 0; }));
-    while (wrong.length < 2) wrong.push(singles.pop());
-    return shuffle(item.p.concat(wrong.slice(0, 2)));
+    var extra = L.on ? [1, 2, 2, 4][L.get() - 1] : 2;
+    while (wrong.length < extra) wrong.push(singles.pop());
+    return shuffle(item.p.concat(wrong.slice(0, extra)));
   }
   function drawBuild(area) {
     r.prompt = 'Spell ' + r.w + '. Tap the phonograms in order.';
@@ -328,7 +373,7 @@
     var top = el('div', { 'class': 'bigpic' });
     top.appendChild(picture(r.w));
     var hear = el('button', { type: 'button', 'class': 'small', id: 'hearword' }, 'Hear the word');
-    hear.addEventListener('click', function () { say(r.w); });
+    hear.addEventListener('click', function () { if (has(r.w)) playWord(r.w); else say(r.w); });
     top.appendChild(hear);
     area.appendChild(top);
     area.appendChild(el('p', { 'class': 'ask' }, 'Spell the word. Tap the phonograms in order.'));
@@ -346,8 +391,8 @@
           b.disabled = true; b.classList.add('used');
           r.at++;
           slots.setAttribute('aria-label', 'Your word so far: ' + r.p.slice(0, r.at).join(', '));
-          say(sayPh(t));
-          if (r.at === r.p.length) { area.appendChild(moviePanel(r)); win('Yes! ' + r.w + ': ' + r.p.join(', ') + '.'); say(r.w); }
+          if (has(r.w)) { if (r.at < r.p.length) playPart(r.w, r.at - 1); } else say(sayPh(t));
+          if (r.at === r.p.length) { area.appendChild(moviePanel(r)); win('Yes! ' + r.w + ': ' + r.p.join(', ') + '.'); sayWord(r.w); }
           else setSub('');
         } else {
           b.classList.add('shake');
@@ -369,7 +414,7 @@
     var row = el('div', { 'class': 'pboxes readrow', id: 'readrow' });
     r.p.forEach(function (ph, i) {
       var b = el('button', { type: 'button', 'class': 'pbox' + (ph.length > 1 ? ' team' : ''), 'data-i': String(i), 'aria-label': 'phonogram ' + ph }, ph);
-      b.addEventListener('click', function () { b.classList.add('heard'); say(sayPh(ph)); });
+      b.addEventListener('click', function () { b.classList.add('heard'); if (has(r.w)) playPart(r.w, i); else say(sayPh(ph)); });
       row.appendChild(b);
     });
     area.appendChild(row);
@@ -377,18 +422,21 @@
     blend.addEventListener('click', function () {
       Array.prototype.forEach.call(row.children, function (b) { b.classList.add('heard'); });
       row.classList.add('swept');
-      say(r.w);
+      if (has(r.w)) playSounds(r.w, null); else say(r.w);
     });
     area.appendChild(el('p', { 'class': 'row center' })).appendChild(blend);
     area.appendChild(el('p', { 'class': 'ask' }, 'Which picture is it?'));
-    var others = shuffle(WORDS.filter(function (x) { return x.w !== r.w; })).slice(0, 2);
-    var tiles = el('div', { 'class': 'tiles', id: 'pics' });
+    var others = shuffle(WORDS.filter(function (x) { return x.w !== r.w; }));
+    // Level 4: the wrong pictures share a sound with the word, so every phonogram has to be read.
+    if (L.on && L.get() === 4) others.sort(function (a, b) { function same(o) { return o.p.filter(function (q) { return r.p.indexOf(q) > -1; }).length; } return same(b) - same(a); });
+    others = others.slice(0, L.on ? [1, 2, 2, 3][L.get() - 1] : 2);
+    var tiles = el('div', { 'class': 'tiles' + (others.length === 2 ? '' : ' two'), id: 'pics' });
     shuffle([r].concat(others)).forEach(function (o) {
       var b = el('button', { type: 'button', 'class': 'tile', 'data-w': o.w, 'aria-label': o.w });
       b.appendChild(picture(o.w));
       b.addEventListener('click', function () {
         if (solved) return;
-        if (o.w === r.w) { b.classList.add('right'); area.appendChild(moviePanel(r)); win('Yes! ' + r.p.join(', ') + ' makes ' + r.w + '.'); say(r.w); }
+        if (o.w === r.w) { b.classList.add('right'); area.appendChild(moviePanel(r)); win('Yes! ' + r.p.join(', ') + ' makes ' + r.w + '.'); sayWord(r.w); }
         else { b.classList.add('wrong'); b.disabled = true; miss('Not yet. Say each phonogram, then blend them together.'); }
       });
       tiles.appendChild(b);

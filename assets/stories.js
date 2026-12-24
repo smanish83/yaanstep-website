@@ -13,7 +13,7 @@
     {
       id: 'ball', title: 'Where is the ball?', band: 'Ages 3 to 4',
       pages: [
-        { pic: 'ball', text: 'Dog has a red ball.', ask: 'Can you point to the ball?' },
+        { pic: 'ball', text: window.YSLevels && window.YSLevels.on ? 'Dog has a big ball.' : 'Dog has a red ball.', ask: 'Can you point to the ball?' },
         { pic: 'bed', text: 'The ball rolls under the bed.', ask: 'Where did the ball go?' },
         { pic: 'cat', text: 'Cat looks under the chair. No ball!', ask: 'Where else could the ball be?' },
         { pic: 'dog', text: 'Dog looks under the bed. There it is!', ask: 'How do you think Dog feels now?' }

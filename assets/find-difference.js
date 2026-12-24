@@ -8,6 +8,7 @@
    Original drawings only. Nothing is stored or sent. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, between = S.between, shuffle = S.shuffle;
   var INK = '#17332c', RING = '#c4302b';
   var ST = ' stroke="' + INK + '" stroke-width="2" stroke-linejoin="round"';
@@ -22,9 +23,10 @@
 
   /* ---------- the level: per game, in memory only ---------- */
   var levels = { odd: null, spot: null };
-  function getLevel(g) { if (levels[g] == null) levels[g] = startLevel(age()); return levels[g]; }
+  function getLevel(g) { if (L.on) return L.get(); if (levels[g] == null) levels[g] = startLevel(age()); return levels[g]; }
   /** After a won round: no missed taps and no clue, one step trickier; 3 or more missed taps, or a clue, one step easier. */
   function adjust(g, r) {
+    if (L.on) return '';
     var before = getLevel(g);
     if (r.hinted || r.wrong >= 3) levels[g] = Math.max(1, before - 1);
     else if (r.wrong === 0) levels[g] = Math.min(MAX, before + 1);
@@ -536,7 +538,7 @@
   S.run({
     area: 'world',
     names: { learn: 'Learn to look closely', odd: 'Odd one out', spot: 'Spot the differences' },
-    rounds: { spot: 6 },
+    anyway: { odd: true, spot: true }, rounds: { spot: 6 }, levels: { odd: MAX, spot: MAX }, startLevel: function () { return startLevel(age()); },
     // Every drawing is needed to see which one is different; this page keeps groups to 3 itself with Fewer choices.
     allChoices: { odd: true },
     learn: LEARN,

@@ -4,6 +4,7 @@
    The clock face is our own drawing. Nothing is stored or sent. */
 (function () {
   'use strict';
+  var L = window.YSLevels || { on: false, open: function () {}, get: function () { return 1; }, won: function () {}, missed: function () {}, byAge: function () { return 1; } };
   var S = window.YSShell, el = S.el, svgEl = S.svgEl, rnd = S.rnd, between = S.between, shuffle = S.shuffle;
   var INK = '#17332c', TEAL = '#1F7A6D', ORANGE = '#C2410C';
 
@@ -158,7 +159,7 @@
     return { h: h, m: between(1, 11) * 5 };
   }
   function read(area, ctx) {
-    var round = ctx.round(), t = levelTime(round), ans = fmt(t.h, t.m);
+    var round = ctx.step([0, 3, 5, 7]), t = levelTime(round), ans = fmt(t.h, t.m);
     ctx.set({ game: 'read', h: t.h, m: t.m, ans: ans });
     ctx.ask(area, 'What time does the clock show?');
     area.appendChild(el('div', { 'class': 'scene', id: 'clock' })).appendChild(clockEl(t.h, t.m));
@@ -177,7 +178,7 @@
   }
 
   function set(area, ctx) {
-    var round = ctx.round(), t = levelTime(round), step = round < 2 ? 0 : round < 4 ? 30 : round < 6 ? 15 : 5, now = 0;
+    var round = ctx.step([0, 3, 5, 7]), t = levelTime(round), step = round < 2 ? 0 : round < 4 ? 30 : round < 6 ? 15 : 5, now = 0;
     if (t.h === 12 && t.m === 0) t.h = between(1, 11);
     var target = fmt(t.h, t.m), n = named(t.h, t.m);
     var r = { game: 'set', h: t.h, m: t.m, ans: target, now: function () { return now; } };
@@ -211,8 +212,8 @@
   }
 
   function howlong(area, ctx) {
-    var round = ctx.round(), sh = between(1, 8), sm = round < 4 ? 0 : [0, 30][rnd(2)];
-    var d = round < 4 ? between(1, 4) * 60 : between(0, 3) * 60 + [15, 30, 45][rnd(3)];
+    var round = ctx.step([0, 4, 5]), half = L.on && round === 4, sh = between(1, 8), sm = round < 4 || half ? 0 : [0, 30][rnd(2)];
+    var d = round < 4 ? between(1, 4) * 60 : half ? between(0, 3) * 60 + 30 : between(0, 3) * 60 + [15, 30, 45][rnd(3)];
     var end = sh * 60 + sm + d, eh = Math.floor(end / 60), em = end % 60, ans = dur(d);
     ctx.set({ game: 'howlong', start: fmt(sh, sm), end: fmt(eh, em), ans: ans, minutes: d });
     ctx.ask(area, 'A game starts at ' + fmt(sh, sm) + ' and ends at ' + fmt(eh, em) + '. How long is it?');
@@ -237,6 +238,8 @@
   var games = { read: read, set: set, howlong: howlong }, more = window.YS_CLOCKS_MORE;
   if (more) Object.keys(more.games).forEach(function (g) { names[g] = more.names[g]; games[g] = more.games[g]; });
   S.run({
+    levels: { read: 4, set: 4, howlong: 3, world: 3, timer: 3 },
+    startLevel: function (g) { return g === 'world' || g === 'timer' ? (L.age && L.age() ? L.byAge([3, 6, 8]) : 2) : g === 'howlong' ? L.byAge([3, 8, 9]) : L.byAge([3, 6, 7, 8]); },
     area: 'maths',
     names: names,
     learn: LEARN,
