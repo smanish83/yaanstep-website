@@ -4,7 +4,7 @@
    Favourites, settings and a session log are kept in this browser only. Nothing is sent anywhere. Free for everyone. */
 (function () {
   'use strict';
-  var VERSION = '0.1.1';
+  var VERSION = '0.2.0';
   var $ = function (id) { return document.getElementById(id); };
   var SOUNDS = window.DH_SOUNDS, MANTRAS = window.DH_MANTRAS, MEDS = window.DH_MEDITATIONS;
   function load(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
@@ -226,7 +226,6 @@
     try { window.scrollTo(0, 0); } catch (e) {}
   }
   Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { b.onclick = function () { var t = b.dataset.tab; ({ mantras: renderMantras, meditate: renderMeditate, sounds: function () { renderSounds(run && run.kind === 'sound' ? null : null); }, saved: renderSaved })[t](); show(t); }; });
-  $('ver').textContent = 'Yaanstep Dhyan version ' + VERSION;
   renderMantras(); renderMeditate(); renderSounds(); renderSaved(); show('mantras'); loadVoices();
   try { speechSynthesis.onvoiceschanged = loadVoices; } catch (e) {}
   if ('serviceWorker' in navigator) { try { navigator.serviceWorker.register('dhyan-sw.js'); } catch (e) {} }

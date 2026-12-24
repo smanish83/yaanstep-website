@@ -1,8 +1,11 @@
 # Versions
 
-Two numbers are kept in `src/version.json` and shown in page footers by `node build.mjs`:
-- **Website version**: shown in the footer of every site page.
-- **Product version** (Yaanstep Sprouts): shown in the footer of the product's page.
+Every app has the same two things, and `node build.mjs` stops if they do not match:
+- **A version** in `src/version.json`. The build writes it into the app's version line (the `APPVER` block at the bottom of its pages) and into its code.
+- **A section here**, newest first. The build turns it into `whats-new.html`. Sections marked (preview) go to `whats-new-previews.html`, which is hidden.
+
+To add an app: add it to `src/version.json`, add its section here, and put `<!--APPVER--><!--/APPVER-->` at the bottom of its pages.
+The website has its own version, shown in the footer of every site page.
 
 How the numbers change (major.minor.patch):
 - **Major**: pages or a product removed, or the site restructured.
@@ -30,12 +33,14 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **1.x** (Nov 2026): first site. Not tracked in detail.
 
 ## Yaanstep Sprouts
+- **0.2.3** (23 Dec 2026): every page now shows its version at the bottom, with a link to the change log, laid out the same way as in the other Yaanstep apps.
 - **0.2.2** (23 Dec 2026): the Sun, Moon, planets, rocket, astronaut and comet lessons now show photo-style pictures, made with AI. "Watch again" no longer appears where nothing moves. Drawing is quiet: buttons and colors are never read out, and a drawing step is read only when you tap "Hear it" or switch on "Read each step". Notes and credits moved to the bottom of every page, so there is less to scroll past on a phone.
 - **0.2.1** (23 Dec 2026): every game on the Sprouts home now has a photo-style picture in place of the drawn icon, for example an abacus for Maths, Saturn for the planets, goldfish for slow things to watch and stacked stones for the calm corner. The pictures were made with AI, and the page says so.
 - **0.2.0** (22 Dec 2026): Sprouts has a new look, the same as Yaanstep Diya. The home page has a "Today's game", subject filters, rows of games that fit your child's age, and a tab bar. Every game page uses the new colours and type. Points show only on pages with a game, so not on drawing, calm, stories or the read-aloud page. The old look is one tap away under Grown-ups, and the old home is kept at sprouts-classic.html.
 - **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.
 
 ## Yaanstep Akshar
+- **0.4.1** (23 Dec 2026): the version line at the bottom now has the same layout in every Yaanstep app.
 - **0.4.0** (21 Dec 2026): 25 more words now have a picture (for example door, lamp, rice, roti, mango, elephant, brother, sister, grandmother, eye and foot), so 66 of 73 words have one and the hear-and-tap game can use them. The new pictures are free Twemoji drawings (CC BY 4.0), credited at the bottom of the page.
 - **0.3.1** (21 Dec 2026): Meet the letters: the chosen letter and its word now show above the letter tiles, and the tiles are shorter, so a phone needs less scrolling.
 - **0.3.0** (21 Dec 2026): new "Meet the letters" section: the 11 vowels of each language (Devanagari for Marathi, Hindi and Nepali; Gujarati script for Gujarati), each shown at the start of a simple word with its sound in English letters and a Hear it button. Reading only. Letters and example words are drafts, not yet checked by a speaker.
@@ -43,7 +48,13 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.1** (18 Dec 2026): now a public early preview at `akshar.html` (the old draft link forwards to it).
 - **0.1.0** (18 Dec 2026): hidden draft page `akshar-draft.html` (not linked, not indexed): 26 first words in Marathi, Gujarati, Hindi and Nepali with pictures, pronunciation in English letters, and a hear-and-tap game. Words not yet checked by a speaker. The version number is also written in `assets/akshar.js`.
 
+## Yaanstep Akshar (preview)
+- **0.7.0** (22 Dec 2026): 46 more everyday words, 230 in all, in five languages, with a new Weather and sky group. The games also use the clothes, toys and weather words.
+- **0.6.0** (22 Dec 2026): 184 words, games that are made fresh each time, your progress on this device, and a new look.
+- **0.5.0** (22 Dec 2026): Spanish joins, and all five languages start with listening and speaking.
+
 ## Yaanstep Diya
+- **0.166.1** (23 Dec 2026): the version shown at the bottom is right again (it still said 0.164.0), and the version line now has the same layout in every Yaanstep app.
 - **0.166.0** (23 Dec 2026): on a festival day, the Diya home page opens with a "Today" card for it: the picture from its story, a short line, "Learn about it" and "Open the story". When more than one festival falls on the same day, each gets its own card. Today it shows Datta Jayanti. It uses the date on your own device.
 - **0.165.0** (22 Dec 2026): Diya: a new app icon (a glowing clay diya on teal), in the page header and as the browser and home-screen icon. The "← Yaanstep" link now sits on its own line at the top left, the same as in the other Yaanstep apps. On the Places page, the coloured name band now fills the whole card, with no white gap under short names.
 - **0.164.0** (22 Dec 2026): Diya: new Jain story, Paryushan and Michhami Dukkadam, in 2 chapters (English): Eight Days of Looking Inside and Michhami Dukkadam.
@@ -216,3 +227,9 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.2.1** (18 Dec 2026): fix: the language box could show empty when a browser kept the older script; scripts now load fresh with each version.
 - **0.2.0** (18 Dec 2026): the draft can be read in Marathi as well as English (language choice is remembered); read-aloud now picks a softer voice where the device has one and reads a little slower. Marathi text not yet checked by a Marathi reader.
 - **0.1.0** (18 Dec 2026): first hidden draft, `diya-draft.html` (not linked, not indexed): chapter 1 of the Datta story, five AI-generated pictures, read-aloud in English, back and next, remembers the last page, with "What we learn" and "The living wonder" pages. Not source-checked, not reviewed, not tested with children.
+
+## Yaanstep Dhyan (preview)
+- **0.2.0** (22 Dec 2026): read each mantra's meaning in English, Hindi, Marathi, Gujarati, Nepali or Spanish. The translations were made with AI.
+- **0.1.2** (22 Dec 2026): a Credits and sources page.
+- **0.1.1** (22 Dec 2026): real recordings of Om and Mahamrityunjaya from Wikimedia Commons, and a new look.
+- **0.1.0** (22 Dec 2026): first preview: 14 mantras and prayers, 5 meditations, and music and nature sounds.

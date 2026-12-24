@@ -489,7 +489,6 @@
   sel.innerHTML = LANGS.map(function (l) { return '<option value="' + l.id + '">' + l.name + ' (' + l.own + ')</option>'; }).join('');
   sel.value = lang;
   sel.onchange = function () { lang = sel.value; saveLang(); grp = 0; renderAll(); go('today'); };
-  $('ver').textContent = 'Yaanstep Akshar version ' + VERSION;
   renderAll(); go('today'); loadVoices();
   try { speechSynthesis.onvoiceschanged = loadVoices; } catch (e) {}
 })();

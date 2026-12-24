@@ -341,7 +341,6 @@
     if(e.key==='ArrowRight'){ if(!(pi===cards(ci).length-1&&ci===S.chapters.length-1)) $('next').click(); } else if(e.key==='ArrowLeft'&&!$('back').disabled) $('back').click(); });
   if(window.speechSynthesis){ speechSynthesis.getVoices(); if('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged=function(){ if(lang) readUI(); if($('settings').open&&lang) fillSettings(); }; }
   Array.prototype.forEach.call(document.querySelectorAll('.ainote'),function(n){ n.hidden=!CFG.aiNote; });
-  $('ver').textContent='Yaanstep Diya version '+window.YD_VERSION;
   /* A shared link looks like diya.html?story=krishna or diya.html?story=krishna&ch=3 and opens that story. */
   var qp=null; try{ var sp=new URLSearchParams(location.search), qs=sp.get('story'); if(qs&&STS[qs]){ var qc=parseInt(sp.get('ch'),10); qp={id:qs,c:(qc>=1&&qc<=STS[qs].chapters.length)?qc-1:null}; } }catch(e){}
   if(inStory()||location.search){ try{ history.replaceState(null,'',location.pathname); }catch(e){ try{ history.replaceState(null,''); }catch(e2){} } }

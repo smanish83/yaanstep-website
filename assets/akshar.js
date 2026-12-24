@@ -1,13 +1,12 @@
 /* Yaanstep Akshar draft: word cards and a hear-and-tap game. Nothing is sent anywhere; only the chosen language is kept in this browser. */
 (function () {
   'use strict';
-  var VERSION='0.4.0';
+  var VERSION='0.4.1';
   var $ = function (id) { return document.getElementById(id); };
   var LANGS = window.YA_LANGS, WORDS = window.YA_WORDS, GROUPS = window.YA_GROUPS;
   var PICS = Object.assign({}, window.YS_PICTURES || {}, window.YA_PICTURES || {});
   var lang = 'mr', cur = 0, voices = [], grp = 0;
   try { var s = localStorage.getItem('akshar-lang'); if (s && LANGS.some(function (l) { return l.id === s; })) lang = s; } catch (e) {}
-  $('ver').textContent = 'Yaanstep Akshar version ' + VERSION;
 
   function pic(w) { return w.pic && PICS[w.pic] ? '<svg viewBox="0 0 64 64" role="img" aria-label="' + w.en + '">' + PICS[w.pic] + '</svg>' : '<div class="nopic" aria-hidden="true">' + w.en + '</div>'; }
   function L() { return LANGS.filter(function (l) { return l.id === lang; })[0]; }

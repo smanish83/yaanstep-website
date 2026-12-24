@@ -5,7 +5,6 @@ import re, json, html, sys, os
 import os
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
 src = open(SITE + 'sprouts-classic.html', encoding='utf8').read()
-ver = re.search(r'Yaanstep Sprouts version ([0-9.]+) · Website version ([0-9.]+)', src)
 
 SECTION = {'frame-maths': 'maths', 'frame-english': 'reading', 'frame-puzzles': 'puzzles', 'frame-world': 'world', 'frame-drawing': 'make'}
 LINK_FOR_BUTTON = {'start-maths-auto': 'sprouts-classic.html#play-quick-maths', 'start-sorting': 'sprouts-classic.html#play-sorting'}
@@ -165,8 +164,9 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 <p><button type="button" class="pill" id="look-off">Go back to the old look</button></p>
 <p class="muted" id="look-msg" role="status"></p>
 </div>
-<p class="muted" style="margin-top:14px;font-size:.85rem">Yaanstep Sprouts version __PV__ &middot; Website version __WV__ &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="accessibility.html">Accessibility</a></p>
+<p class="muted" style="margin-top:14px;font-size:.85rem"><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="accessibility.html">Accessibility</a></p>
 </section>
+<!--APPVER--><!--/APPVER-->
 </main>
 
 <nav class="tabs" aria-label="Sprouts"><div>
@@ -263,5 +263,5 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 </body>
 </html>
 '''
-out = PAGE.replace('__GAMES__', json.dumps(games, ensure_ascii=False)).replace('__PV__', ver.group(1)).replace('__WV__', ver.group(2))
+out = PAGE.replace('__GAMES__', json.dumps(games, ensure_ascii=False))
 open(SITE + 'sprouts.html', 'w', encoding='utf8').write(out)
