@@ -129,14 +129,15 @@
     $('scene-hint').textContent = sc.hint;
     $('scene-note').textContent = sc.note;
     sky.innerHTML = '';
-    sky.style.width = W + 'px'; sky.style.height = H + 'px';
+    if (sc.fit) { sky.style.width = '100%'; sky.style.maxWidth = W + 'px'; sky.style.height = 'auto'; sky.style.aspectRatio = W + ' / ' + H; } // photo pictures shrink to the screen: no sideways sliding
+    else { sky.style.maxWidth = ''; sky.style.aspectRatio = ''; sky.style.width = W + 'px'; sky.style.height = H + 'px'; }
     $('sky-box').style.background = sc.ground || '';
     var pic = (sc.back || '') + sc.objects.map(function (o) { return '<g data-obj="' + o.id + '">' + o.art + '</g>'; }).join('');
     sky.appendChild(svgEl(pic, sc.vb, sc.label));
     sc.objects.forEach(function (o) {
       var box = 'left:' + (100 * o.x / W).toFixed(3) + '%;width:' + (100 * o.w / W).toFixed(3) + '%' +
         (o.h ? ';top:' + (100 * (o.y || 0) / H).toFixed(3) + '%;height:' + (100 * o.h / H).toFixed(3) + '%;bottom:auto' : '');
-      var b = el('button', { type: 'button', 'class': 'sky-btn' + (o.h ? ' part' : '') + (o.beside ? ' beside' : ''), 'data-obj': o.id, style: box });
+      var b = el('button', { type: 'button', 'class': 'sky-btn' + (o.h ? ' part' : '') + (o.beside ? ' beside' : '') + (o.low ? ' low' : ''), 'data-obj': o.id, style: box });
       b.appendChild(el('span', { 'class': 'sky-name' }, sceneName(o)));
       b.addEventListener('click', function () { showObject(o, b); });
       /* Keyboard users: bring a part fully into view inside the picture's own scroll box. */

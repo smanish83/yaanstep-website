@@ -7,7 +7,10 @@
    PREVIEW: on only when this browser has sprouts-next = on (set by sprouts-next.html). Off: every game works as before. */
 (function () {
   'use strict';
-  var on = false; try { on = window.localStorage.getItem('sprouts-next') === 'on'; } catch (e) { on = false; }
+  // A link that ends in ?next=1 switches the preview on in this browser; ?next=0 switches it off.
+  var ask = (/[?&]next=([01])\b/.exec(window.location.search) || [])[1];
+  try { if (ask === '1') window.localStorage.setItem('sprouts-next', 'on'); if (ask === '0') window.localStorage.removeItem('sprouts-next'); } catch (e) { /* this page only */ }
+  var on = false; try { on = window.localStorage.getItem('sprouts-next') === 'on'; } catch (e) { on = ask === '1'; }
   var kept = {}, cur = null, box = null;
   function $(id) { return document.getElementById(id); }
   function age() { try { var p = JSON.parse(window.localStorage.getItem('ys-profile') || 'null'), a = p && +p.age; return a >= 3 && a <= 12 ? a : 0; } catch (e) { return 0; } }
