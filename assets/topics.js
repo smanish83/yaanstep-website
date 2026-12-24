@@ -181,6 +181,11 @@
 
   /* ---------- picking a topic ---------- */
   function $(id) { return document.getElementById(id); }
+  /** Writes a menu button's words. A picture card (game-cards.js) has its own parts, so it is asked to change itself. */
+  function relabel(b, text, small) {
+    if (window.YSCards && window.YSCards.rename(b, text, small)) return;
+    b.firstChild.textContent = text; if (small) b.lastChild.textContent = small;
+  }
   function choose(id, focus) {
     topic = ALL[id]; asked = [];
     if (!topic) return;
@@ -188,10 +193,13 @@
     names.learn = 'Learn: ' + topic.name; names.play = 'Play: ' + topic.name;
     $('topic-name').textContent = topic.name;
     $('topic-ages').textContent = 'Ages ' + topic.ages.replace('-', ' to ') + '. ' + topic.blurb;
-    $('play-learn').firstChild.textContent = 'Learn about ' + topic.name.toLowerCase().replace(/^the /, '');
+    // What the picture cards show: three things from this topic.
+    window.YS_TOPIC_NOW = { id: topic.id, things: topic.items.slice(0, 6).map(function (it) { return { name: topic.id === 'flags' ? country(it) : it.name, art: art(it) }; }) };
+    relabel($('play-learn'), 'Learn about ' + topic.name.toLowerCase().replace(/^the /, ''));
+    if (window.YSCards) window.YSCards.rename($('play-play'));
     var go = $('play-scene'), sc = topic.scene;
     go.hidden = !sc; go.style.display = sc ? '' : 'none';
-    if (sc) { go.firstChild.textContent = sc.button; go.lastChild.textContent = sc.small; }
+    if (sc) relabel(go, sc.button, sc.small);
     $('scene-view').hidden = true;
     $('picker').hidden = true; $('menu').hidden = false; $('game').hidden = true;
     try { history.replaceState(null, '', '#' + id); } catch (e) { /* file pages */ }

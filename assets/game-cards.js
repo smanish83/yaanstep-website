@@ -114,6 +114,8 @@
   function sumCount(a, b) { var s = '', i; for (i = 0; i < a; i++) s += ph('compare', [60, 70, 180, 210], 14 + i * 20, 18, 19, 20, 9); for (i = 0; i < b; i++) s += on(ph('compare', [60, 70, 180, 210], 24 + (a + i) * 20, 18, 19, 20, 9), .16 + i * .08); return quiz(s + t(100, 68, a + ' + ' + b + ' = ?', 24), [a + b - 1, a + b, a + b + 2], 1); }
   function barModel(a, b) { return t(8, 40, 'Sam', 14, INK, 'start') + r(44, 22, 70, 28, TEAL, 4, INK) + t(79, 42, a, 18, '#fff') + t(8, 78, 'Mia', 14, INK, 'start') + r(44, 60, 70, 28, TEAL, 4, INK) + t(79, 80, a, 18, '#fff') + drag(r(0, 0, 42, 28, ORANGE, 4, INK) + t(21, 20, b, 18, '#fff'), .22, 150, 96, .44, 114, 60) + on(p('M44 96v6h112v-6', null, INK, 2.4) + t(100, 124, a + b, 22, GREEN), .6) + hand([[.12, 170, 112, 1], [.44, 134, 76], [.7, 168, 116]]); }
 
+  /** One thing from the topic on screen, drawn by topics.js. */
+  function thing(q, x, y, w) { return '<svg x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" viewBox="0 0 64 64">' + q.art + '</svg>'; }
   var SCENES = {
     'brain:play-memory': memory,
     'brain:play-next': function () { return quiz(c(28, 42, 14, TEAL) + tri(64, 40, 14, ORANGE) + c(100, 42, 14, TEAL) + tri(136, 40, 14, ORANGE) + off(r(156, 26, 32, 32, '#FFF1C9', 8, AMBER) + t(172, 50, '?', 22), .5) + on(c(172, 42, 14, TEAL), .54), [function (x, y) { return tri(x, y - 2, 12, ORANGE); }, function (x, y) { return c(x, y, 12, TEAL); }, function (x, y) { return r(x - 11, y - 11, 22, 22, BLUE, 3); }], 1); },
@@ -183,8 +185,14 @@
     'tens-and-ones:play-build': function () { return t(38, 72, '23', 40) + r(74, 16, 112, 88, '#F3EEE3', 12) + drag(rod(0, 0), .14, 90, 140, .28, 90, 24) + drag(rod(0, 0), .3, 108, 140, .44, 108, 24) + [0, 1, 2].map(function (i) { return drag(cube(0, 0), .46 + i * .07, 140 + i * 13, 140, .54 + i * .07, 134 + i * 14, 84); }).join('') + tick(184, 18, .76); },
     'tens-and-ones:play-compare': function () { return rod(26, 20) + rod(40, 20) + cube(56, 81) + rod(130, 20) + rod(144, 20) + rod(158, 20) + t(44, 118, 21, 22) + t(150, 118, 30, 22) + off(t(98, 66, '?', 30), .46) + on(t(98, 68, '<', 40, GREEN), .5); },
 
-    'topics:play-play': function () { return quiz(speaker(24, 40, .12) + t(116, 48, 'Find Earth', 24), [pic('space-moon'), pic('space-saturn'), pic('space-earth')], 2); },
-    'topics:play-scene': function () { return [['sun', 24, 60, 46], ['mercury', 66, 40, 16], ['venus', 86, 66, 22], ['earth', 112, 38, 24], ['mars', 138, 72, 18], ['jupiter', 166, 46, 42]].map(function (q, i) { return i === 0 ? ph('space-sun', [30, 30, 420, 420], q[1] - 23, q[2] - 23, 46, 46, 23) : on(ph('space-' + q[0], [18, 18, 324, 324], q[1] - q[3] / 2, q[2] - q[3] / 2, q[3], q[3], q[3] / 2), .08 + i * .1); }).join(''); },
+    'topics:play-play': function () {
+      var T = window.YS_TOPIC_NOW; if (!T || T.things.length < 3) return quiz(speaker(24, 40, .12) + t(116, 48, 'Find Earth', 24), [pic('space-moon'), pic('space-saturn'), pic('space-earth')], 2);
+      var say = 'Find ' + T.things[2].name;
+      return quiz(speaker(12, 40, .12) + t(118, 48, say, Math.min(24, Math.floor(300 / say.length))), T.things.slice(0, 3).map(function (q) { return function (x, y) { return thing(q, x - 19, y - 19, 38); }; }), 2);
+    },
+    'topics:play-scene': function () {
+      var T = window.YS_TOPIC_NOW; if (T && T.id !== 'space') return T.things.map(function (q, i) { return on(thing(q, 14 + (i % 3) * 60, 10 + Math.floor(i / 3) * 58, 52), .06 + i * .1); }).join('');
+      return [['sun', 24, 60, 46], ['mercury', 66, 40, 16], ['venus', 86, 66, 22], ['earth', 112, 38, 24], ['mars', 138, 72, 18], ['jupiter', 166, 46, 42]].map(function (q, i) { return i === 0 ? ph('space-sun', [30, 30, 420, 420], q[1] - 23, q[2] - 23, 46, 46, 23) : on(ph('space-' + q[0], [18, 18, 324, 324], q[1] - q[3] / 2, q[2] - q[3] / 2, q[3], q[3], q[3] / 2), .08 + i * .1); }).join(''); },
 
     'weather:play-find': function () { return quiz(t(100, 48, 'Rainy', 28, BLUE), [function (x, y) { return sun(x, y, 9); }, function (x, y) { return flake(x, y, 13); }, rain], 2); },
     'weather:play-dress': function () { return flake(36, 30, 12) + flake(66, 62, 9) + flake(28, 88, 10) + p('M118 34l-24 16 8 14 8-5v46h48V59l8 5 8-14-24-16q-16 12-32 0z', '#e4ebef', GREY, 2.5) + on(p('M118 34l-24 16 8 14 8-5v46h48V59l8 5 8-14-24-16q-16 12-32 0z', RED, INK, 2.5) + p('M134 44v60', null, '#fff', 3) + p('M112 34q22 18 44 0v-9q-22 12-44 0z', AMBER, INK, 2.4), .5) + hand([[.12, 176, 118], [.46, 136, 78, 1], [.72, 164, 116]]); },
@@ -332,6 +340,19 @@
     document.addEventListener('visibilitychange', function () { if (document.hidden) { clearTimeout(timer); timer = 0; cards.forEach(rest); } else wake(); });
     window.addEventListener('scroll', wake, { passive: true });
   }
-  window.YSCards = { scenes: SCENES, playing: function () { return document.querySelectorAll('.gc-on').length; }, D: D };
+  /** A page gives a card or the "?" button new words (for example a new topic). Says false when this button is not one of ours yet. */
+  function rename(b, text, small) {
+    var help = b.classList.contains('gc-help'); if (!help && !b.classList.contains('gc')) return false;
+    if (text) {
+      var said = text + (small ? '. ' + small : ''), sm = b.querySelector('small'); if (small && sm) sm.textContent = small;
+      b.setAttribute('aria-label', said);
+      if (help) { b.setAttribute('title', text); Array.prototype.forEach.call(b.childNodes, function (n) { if (n.nodeType === 3 && n.textContent.trim()) n.textContent = text; }); }
+      else b.querySelector('.gc-name').textContent = text;
+    }
+    var make = !help && sceneFor(b), k = cards.filter(function (o) { return o.b === b; })[0];
+    if (make && k) { k.svg.innerHTML = make(); k.left = 2; rest(k); clearTimeout(timer); timer = 0; setTimeout(wake, 80); }
+    return true;
+  }
+  window.YSCards = { rename: rename, scenes: SCENES, playing: function () { return document.querySelectorAll('.gc-on').length; }, D: D };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 }());
