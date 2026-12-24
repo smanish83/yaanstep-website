@@ -30,6 +30,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **1.x** (Nov 2026): first site. Not tracked in detail.
 
 ## Yaanstep Sprouts
+- **0.2.2** (23 Dec 2026): the Sun, Moon, planets, rocket, astronaut and comet lessons now show photo-style pictures, made with AI. "Watch again" no longer appears where nothing moves. Drawing is quiet: buttons and colors are never read out, and a drawing step is read only when you tap "Hear it" or switch on "Read each step". Notes and credits moved to the bottom of every page, so there is less to scroll past on a phone.
 - **0.2.1** (23 Dec 2026): every game on the Sprouts home now has a photo-style picture in place of the drawn icon, for example an abacus for Maths, Saturn for the planets, goldfish for slow things to watch and stacked stones for the calm corner. The pictures were made with AI, and the page says so.
 - **0.2.0** (22 Dec 2026): Sprouts has a new look, the same as Yaanstep Diya. The home page has a "Today's game", subject filters, rows of games that fit your child's age, and a tab bar. Every game page uses the new colours and type. Points show only on pages with a game, so not on drawing, calm, stories or the read-aloud page. The old look is one tap away under Grown-ups, and the old home is kept at sprouts-classic.html.
 - **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.

@@ -64,13 +64,16 @@
   /** A picture that plays again on "Watch again". make() returns { svg, vb, label }. */
   function moviePanel(make) {
     var box = el('div', { 'class': 'moving' });
-    function put() { var m = make(); box.innerHTML = ''; box.appendChild(svgEl(m.svg, m.vb, m.label)); }
+    var last = null;
+    function put() { var m = last = make(); box.innerHTML = ''; box.appendChild(svgEl(m.svg, m.vb, m.label)); }
     put();
     var wrap = el('div');
     wrap.appendChild(box);
     var again = el('button', { type: 'button', 'class': 'small watch-again' }, 'Watch again');
     again.addEventListener('click', put);
-    wrap.appendChild(again);
+    // The button replays a moving picture. A photo does not move, and with motion switched off (on the device or in Comfort settings) nothing moves, so it is left out.
+    var still = (last && last.still) || comfortOn('calm') || comfortOn('still') || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (!still) wrap.appendChild(again);
     return wrap;
   }
 

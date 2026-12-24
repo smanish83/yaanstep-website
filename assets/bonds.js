@@ -58,6 +58,11 @@
       '<line x1="170" y1="30" x2="230" y2="96" stroke="#17332c" stroke-width="2"/>' +
       circ(170, 30, whole, 'whole') + circ(110, 98, a, 'a') + circ(230, 98, b, 'b'));
   }
+  /** Motion switched off, on the device or with calm mode in Comfort settings. */
+  function calm() {
+    if (document.documentElement.classList.contains('ys-calm')) return true;
+    try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; }
+  }
   /** "1 square", "3 squares". */
   function pl(n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); }
   function say(v) { return v === '?' ? 'a question mark' : String(v); }
@@ -201,7 +206,7 @@
     box.appendChild(el('p', { id: 'lesson-say' }, ex.right));
     var again = el('button', { type: 'button', id: 'watch-again' }, 'Watch again');
     again.addEventListener('click', function () { pic.innerHTML = lessonArt(ex); });
-    box.appendChild(again);
+    if (!calm()) box.appendChild(again); // with motion switched off there is nothing to watch again
     box.appendChild(el('p', { 'class': 'muted' }, 'Now try the question above again.'));
     return box;
   }
@@ -209,6 +214,7 @@
   /* ---------- the game ---------- */
 
   var game = null, idx = 0, r = null, solved = false, hopped = 0;
+  var PLAY = window.YSBondsPlay || null; // tappable balloons and counters (bonds-play.js), when the page loads them
 
   function show(id) { ['menu', 'game', 'alldone'].forEach(function (s) { $(s).hidden = s !== id; }); }
 
@@ -221,6 +227,7 @@
 
   function round() {
     r = MAKE[game](); solved = false; hopped = 0;
+    if (PLAY && r.game === 'take') { r.pop = idx % 2 === 1; r.say = 'Here are ' + r.t + ' balloons. ' + (r.pop ? 'Pop ' + r.k + '.' : 'Tap ' + r.k + ' to let ' + (r.k === 1 ? 'it' : 'them') + ' float away.'); }
     $('count').textContent = 'Round ' + (idx + 1) + ' of ' + ROUNDS;
     $('say').textContent = r.say;
     render();
@@ -233,11 +240,12 @@
     panel.innerHTML = ''; tip.textContent = ''; tip.className = 'tip';
     go.hidden = !solved; go.textContent = idx < ROUNDS - 1 ? 'Next round' : 'Finish';
 
-    if (r.game === 'bonds') {
+    if (PLAY && (r.game === 'take' || r.game === 'bonds')) { if (!renderPlay(art, panel, tip)) return; }
+    else if (r.game === 'bonds') {
       art.innerHTML = counters(r.a, r.b) +
         (solved ? bond(r.whole, r.a, r.b) : bond(r.hide === 'whole' ? '?' : r.whole, r.a, r.hide === 'b' ? '?' : r.b));
     }
-    if (r.game === 'take') {
+    else if (r.game === 'take') {
       art.innerHTML = balloons(r.t, r.k) + bond(r.t, r.k, solved ? r.ans : '?');
       panel.appendChild(el('p', { id: 'sum', 'class': 'sentence' }, solved ? r.right.split('. ')[0] : r.sum));
     }
@@ -272,6 +280,25 @@
       row.appendChild(b);
     });
     panel.appendChild(row);
+  }
+
+  /* The tappable version. Returns false while there are still balloons to send off (no question yet). */
+  function renderPlay(art, panel, tip) {
+    if (!r.node) {
+      r.node = r.game === 'take' ? PLAY.sky(r, function (counting) {
+        if (counting) { tip.className = 'tip'; tip.textContent = 'You counted ' + r.counted + '.'; return; }
+        if (r.gone === r.k) { r.say = (r.k === 1 ? '1 balloon ' : r.k + ' balloons ') + (r.pop ? 'popped' : 'floated away') + '. How many are left?'; $('say').textContent = r.say; }
+        render();
+        if (r.gone === r.k) { var f = r.node.querySelector('.bln:not([disabled])'); if (f) f.focus(); }
+      }) : PLAY.counters(r, function (n) { tip.className = 'tip'; tip.textContent = 'You counted ' + n + '.'; });
+      art.innerHTML = ''; art.appendChild(r.node); art.appendChild(el('div', { id: 'bondpic' }));
+    }
+    var take = r.game === 'take';
+    $('bondpic').innerHTML = take ? bond(r.t, r.gone, solved ? r.ans : '?') : solved ? bond(r.whole, r.a, r.b) : bond(r.hide === 'whole' ? '?' : r.whole, r.a, r.hide === 'b' ? '?' : r.b);
+    if (take) panel.appendChild(el('p', { id: 'sum', 'class': 'sentence' }, solved ? r.right.split('. ')[0] : r.t + ' \u2212 ' + r.gone + ' = ?'));
+    if (take && r.gone < r.k) { tip.textContent = (r.pop ? 'Popped: ' : 'Floated away: ') + r.gone + ' of ' + r.k + '. Tap ' + (r.gone ? 'another' : 'a') + ' balloon.'; return false; }
+    if (!solved) tip.textContent = take ? 'Not sure? Tap each balloon to count it.' : 'Not sure? Tap each counter to count it.';
+    return true;
   }
 
   /* The round as a sum with a "?", for the picture of a wrong try (sum-picture.js). */

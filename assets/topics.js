@@ -16,8 +16,15 @@
   var topic = null, learn = [], names = { learn: 'Learn', play: 'Play' }, shell = null;
 
   function item(id) { return topic.items.filter(function (i) { return i.id === id; })[0]; }
-  function art(it, extra) { return '<svg x="0" y="0" width="64" height="64" viewBox="' + (it.vb || '0 0 64 64') + '"' + (extra || '') + '>' + it.art + '</svg>'; }
-  function moveClass(it) { return it.move ? ' class="mv-' + it.move + '"' : ''; }
+  /* Photo-style pictures (AI-generated, 23 Dec 2026): assets/topic-photos/<topic>-<item>.webp replaces the drawing when listed here. */
+  var PHOTOS = { space: ['sun', 'moon', 'earth', 'stars', 'mercury', 'venus', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune', 'rocket', 'astronaut', 'comet'] };
+  function photoOf(it) { return topic && PHOTOS[topic.id] && PHOTOS[topic.id].indexOf(it.id) >= 0 ? 'assets/topic-photos/' + topic.id + '-' + it.id + '.webp' : null; }
+  function art(it, extra) {
+    var ph = photoOf(it);
+    if (ph) return '<svg x="0" y="0" width="64" height="64" viewBox="0 0 64 64"' + (extra || '') + '><image href="' + ph + '" width="64" height="64" preserveAspectRatio="xMidYMid slice" style="clip-path:inset(.6px round 10px)"/></svg>';
+    return '<svg x="0" y="0" width="64" height="64" viewBox="' + (it.vb || '0 0 64 64') + '"' + (extra || '') + '>' + it.art + '</svg>';
+  }
+  function moveClass(it) { return it.move && !photoOf(it) ? ' class="mv-' + it.move + '"' : ''; }
   function itemEl(it, label) { return svgEl(art(it), '0 0 64 64', label); }
   // "the flag of the United States", "the flag of Japan".
   function country(it) { return (/^(United |Netherlands|Philippines|Czech Republic|Dominican Republic|Bahamas|Gambia)/.test(it.name) ? 'the ' : '') + it.name; }
@@ -36,7 +43,7 @@
     } });
     topic.items.forEach(function (it) {
       learn.push({ title: cap(it.name), text: it.say, movie: function () {
-        return { svg: '<g class="mv-in"><g' + moveClass(it) + ' style="animation-delay:.5s"><svg x="40" y="4" width="120" height="120" viewBox="0 0 64 64">' + art(it) + '</svg></g></g>', vb: '0 0 200 128', label: cap(it.name) + '. ' + it.say };
+        return { svg: '<g class="mv-in"><g' + moveClass(it) + ' style="animation-delay:.5s"><svg x="40" y="4" width="120" height="120" viewBox="0 0 64 64">' + art(it) + '</svg></g></g>', vb: '0 0 200 128', label: cap(it.name) + '. ' + it.say, still: !!photoOf(it) };
       } });
     });
   }

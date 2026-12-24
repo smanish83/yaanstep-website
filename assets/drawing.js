@@ -41,6 +41,11 @@
     } catch (e) { voice = null; }
     $('novoice').hidden = !!voice;
   }
+  /* Quiet by default (Manish, 23 Dec 2026): buttons, colors and pictures are never read out. Only a drawing step is read,
+     when "Hear it" is tapped, or by itself if "Read each step" is switched on here (kept on this device). */
+  var auto = false;
+  try { auto = window.localStorage.getItem('drawing-read') === 'on'; } catch (e) { /* stays off */ }
+  function showAuto() { var b = $('autoread'); b.setAttribute('aria-pressed', String(auto)); b.textContent = 'Read each step: ' + (auto ? 'on' : 'off'); }
   function say(text) {
     if (!voice || !text) return;
     try {
@@ -96,7 +101,6 @@
           syncBars();
           userNav = false;
           route();
-          say(v ? name : 'Everything');
         });
         bar.appendChild(b);
       });
@@ -144,7 +148,6 @@
         box.appendChild(tile('#color/' + c.id, 'coloring/' + c.id + '/' + c.icon, c.name, level ? n + ' ' + LV_NAMES[level].toLowerCase() : pagesWord(n)));
       });
       $('total').textContent = level ? shown + ' ' + LV_NAMES[level].toLowerCase() + ' coloring pages, out of ' + ix.total + ' in all.' : ix.total + ' coloring pages in all, drawn by Yaanstep.';
-      if (userNav) say('Pick a picture.');
     }, function () { failed(box); });
   }
   function viewSubs(catId) {
@@ -161,7 +164,6 @@
         box.appendChild(tile('#color/' + cat.id + '/' + s.id, pageUrl(cat.id, s.id, ns[0]), s.name, level ? ns.length + ' ' + LV_NAMES[level].toLowerCase() : pagesWord(s.n)));
       });
       if (!box.childNodes.length) noneHere(box, 'pages');
-      if (userNav) say(cat.name);
     }, function () { failed(box); });
   }
   function viewVars(catId, subId) {
@@ -180,7 +182,6 @@
         box.appendChild(t);
       });
       if (!box.childNodes.length) noneHere(box, 'pages');
-      if (userNav) say(sub.name + '. Pick a page.');
     }, function () { failed(box); });
   }
 
@@ -201,7 +202,6 @@
       b.addEventListener('click', function () {
         pen = c[1];
         Array.prototype.forEach.call(box.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        say(c[0] === 'White' ? 'Rub out' : c[0]);
       });
       box.appendChild(b);
     });
@@ -254,7 +254,6 @@
       var live = sheet.querySelector('svg');
       live.setAttribute('aria-label', cur.sub.name + ' coloring page from Yaanstep Sprouts. Pick a color, then tap a space to color it.');
       cur.fillable = markFillable(live);
-      if (userNav) say(cur.sub.name);
     });
   }
   function paint(e) {
@@ -382,7 +381,6 @@
       });
       box.appendChild(grid);
     });
-    if (userNav) say('What shall we draw?');
   }
   function viewStep(id) {
     var d = STEPS.filter(function (x) { return x.id === id; })[0];
@@ -403,7 +401,7 @@
     $('snext').textContent = at === last ? 'Draw something else' : 'Next step →';
     $('ghost').textContent = '';
     $('ghost').appendChild(svgEl(pathsUpTo(d, at, false), '0 0 400 400'));
-    if (speak) say(s.say);
+    if (speak && auto) say(s.say); else hush();
   }
 
   /* the drawing box */
@@ -496,6 +494,12 @@
     $('print').addEventListener('click', function () { window.print(); });
     $('png').addEventListener('click', downloadPng);
     $('pdf').addEventListener('click', downloadPdf);
+    showAuto();
+    $('autoread').addEventListener('click', function () {
+      auto = !auto; showAuto();
+      try { window.localStorage.setItem('drawing-read', auto ? 'on' : 'off'); } catch (e) { /* this visit only */ }
+      if (!auto) hush(); else if (drawing) say(drawing.steps[at].say);
+    });
     $('hear').addEventListener('click', function () { if (drawing) say(drawing.steps[at].say); });
     $('sback').addEventListener('click', function () { if (at > 0) { at--; renderStep(true); } });
     $('snext').addEventListener('click', function () {

@@ -255,6 +255,12 @@
     }
   ];
 
+  // Photo-style scenes (watch-real.js), when the page loads them: same id replaces, a new id goes in after "after".
+  (window.YS_REAL_SCENES || []).forEach(function (r) {
+    var at = SCENES.map(function (x) { return x.id; }), i = at.indexOf(r.id);
+    if (i > -1) SCENES[i] = r; else SCENES.splice(at.indexOf(r.after) + 1, 0, r);
+  });
+
   /* ---------- the page ---------- */
   var canvas = $('scene'), ctx = canvas && canvas.getContext && canvas.getContext('2d');
   var picks = $('picks'), viewer = $('viewer'), title = $('scene-h'), status = $('scene-status');
