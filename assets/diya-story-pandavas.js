@@ -12,10 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "Five Brothers and One Teacher",
-    "mr": "पाच भाऊ आणि एक गुरू",
-    "gu": "પાંચ ભાઈઓ અને એક ગુરુ",
-    "ne": "पाँच दाजुभाइ र एक गुरु"
+    "en": "The Five Brothers",
+    "mr": "पाच भाऊ",
+    "gu": "પાંચ ભાઈઓ",
+    "ne": "पाँच दाजुभाइ"
    },
    "pages": [
     {
@@ -117,29 +117,7 @@
       "gu": "તેમની માતા કુંતીએ તેમને સૌથી મહત્ત્વનો પાઠ શીખવ્યો. તેમણે કહ્યું, 'તમને જે કંઈ મળે, તે સૌ વહેંચીને લેજો.' અને તેમણે જીવનભર એમ જ કર્યું.",
       "ne": "उनीहरूकी आमा कुन्तीले सबैभन्दा महत्त्वपूर्ण पाठ सिकाइन्। उनले भनिन्, 'तिमीहरूले जे पाउँछौ, सबै मिलेर बाँड।' र उनीहरूले जीवनभर त्यसै गरे।"
      }
-    }
-   ],
-   "learn": {
-    "en": "Everyone is good at something different. Give your whole mind to what you are doing, and share what you have.",
-    "mr": "प्रत्येकजण वेगळ्या गोष्टीत चांगला असतो. जे करशील ते पूर्ण मन लावून कर, आणि तुझ्याकडे जे आहे ते वाटून घे.",
-    "gu": "દરેક જણ જુદી બાબતમાં સારું હોય છે. જે કરે તે પૂરું મન દઈને કર, અને તારી પાસે જે છે તે વહેંચ.",
-    "ne": "हरेक जना फरक कुरामा राम्रो हुन्छ। जे गर्छौ पूरा मन लगाएर गर, र आफूसँग भएको कुरा बाँड।"
-   },
-   "wonder": {
-    "en": "What are you good at? And what is your brother, sister or friend good at?",
-    "mr": "तुला काय चांगलं जमतं? आणि तुझ्या भावाला, बहिणीला किंवा मित्राला काय चांगलं जमतं?",
-    "gu": "તને શું સારું આવડે છે? અને તારા ભાઈ, બહેન કે મિત્રને શું સારું આવડે છે?",
-    "ne": "तिमीलाई के राम्रो आउँछ? र तिम्रो दाजुभाइ, दिदीबहिनी वा साथीलाई के राम्रो आउँछ?"
-   }
-  },
-  {
-   "title": {
-    "en": "Staying Together",
-    "mr": "एकत्र राहणं",
-    "gu": "સાથે રહેવું",
-    "ne": "सँगै रहनु"
-   },
-   "pages": [
+    },
     {
      "img": "c2-p1.jpg",
      "alt": "The five grown brothers and Draupadi walk away from the city gate in plain clothes toward a distant forest, as townspeople watch.",
@@ -255,7 +233,19 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   10
+  ],
+  [
+   0,
+   10,
+   10
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.pandavas = s; })();

@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama stayed humble even when great honour came to him. Jealous whispers can slowly change a good heart, so it is wise not to listen to them, and to be glad when good things happen to others."
-   },
    "wonder": {
     "en": "What can you do when someone whispers something unkind to you?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama kept his father's promise calmly and without anger, even when it was hard for him. Keeping your word, and staying kind when things do not go your way, shows real strength."
-   },
    "wonder": {
     "en": "Can you remember a time when you kept a promise even though it was hard?"
    }
@@ -252,9 +246,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Sita and Lakshmana chose to stay by Rama's side when times were hard, and all three gave their fine things to people who needed them. Love and sharing matter more than comfort and riches."
-   },
    "wonder": {
     "en": "Who in your family would you stand by, even when things are difficult?"
    }
@@ -335,9 +326,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama, a prince, and Guha, a boatman, were true friends. Real friendship sees the heart, not money, jobs or titles, and true friends help each other in hard times."
-   },
    "wonder": {
     "en": "Who is someone that helps you every day whom you could thank?"
    }
@@ -418,9 +406,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "The king loved Rama so much that missing him filled his heart with sorrow. It is all right to feel sad when we miss someone, and it helps to share those feelings with people who love us."
-   },
    "wonder": {
     "en": "Who do you talk to when you feel sad?"
    }
@@ -501,9 +486,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Bharata could have become king, but he chose to stay loyal to his brother. He looked after the kingdom humbly in Rama's name. Real love means doing what is right, not what is easy or what gives us power."
-   },
    "wonder": {
     "en": "What is something you could look after carefully for someone else?"
    }

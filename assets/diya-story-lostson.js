@@ -12,10 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "Chapter 1: The Son Who Went Away",
-    "mr": "अध्याय १: दूर गेलेला मुलगा",
-    "gu": "અધ્યાય ૧: દૂર ગયેલો દીકરો",
-    "ne": "अध्याय १: टाढा गएको छोरो"
+    "en": "The Son Who Came Home",
+    "mr": "घरी परतलेला मुलगा",
+    "gu": "ઘરે પાછો આવેલો દીકરો",
+    "ne": "घर फर्केको छोरो"
    },
    "pages": [
     {
@@ -109,38 +109,6 @@
      }
     },
     {
-     "img": "c1-p10.jpg",
-     "alt": "Today at a modern Indian home at dusk, a muddy boy who stayed out too late stands at the door looking sorry, as his worried mother reaches out to hug him.",
-     "text": {
-      "en": "Today, Kabir played outside much later than he promised. When it got dark, he felt bad. He walked home slowly, thinking of what to say. Saying sorry can feel hard, but it is the first step home.",
-      "mr": "आज कबीर ठरल्यापेक्षा खूप उशिरापर्यंत बाहेर खेळला. अंधार पडल्यावर त्याला वाईट वाटलं. काय बोलायचं याचा विचार करत तो हळूहळू घरी आला. माफी मागणं कठीण वाटू शकतं, पण तेच घरी परतण्याचं पहिलं पाऊल असतं.",
-      "gu": "આજે કબીર વચન આપ્યા કરતાં ઘણું મોડે સુધી બહાર રમ્યો. અંધારું થયું ત્યારે તેને ખરાબ લાગ્યું. શું કહેવું તે વિચારતો તે ધીમે ધીમે ઘરે આવ્યો. માફી માગવી અઘરી લાગી શકે, પણ એ જ ઘરે પાછા ફરવાનું પહેલું પગલું છે.",
-      "ne": "आज कबीर वाचा गरेभन्दा धेरै ढिलोसम्म बाहिर खेल्यो। अँध्यारो भएपछि उसलाई नराम्रो लाग्यो। के भन्ने भनेर सोच्दै ऊ बिस्तारै घर आयो। माफी माग्न गाह्रो लाग्न सक्छ, तर त्यही घर फर्कने पहिलो पाइला हो।"
-     }
-    }
-   ],
-   "learn": {
-    "en": "Choosing selfishly can leave us lonely. Seeing our mistake and deciding to say sorry is brave, and it is the first step home.",
-    "mr": "स्वार्थीपणे निवड केली तर आपण एकटे पडू शकतो. आपली चूक ओळखून माफी मागायचं ठरवणं हे धैर्याचं आहे, आणि तेच घरी परतण्याचं पहिलं पाऊल आहे.",
-    "gu": "સ્વાર્થથી પસંદગી કરીએ તો આપણે એકલા પડી શકીએ. આપણી ભૂલ ઓળખીને માફી માગવાનું નક્કી કરવું હિંમતભર્યું છે, અને એ જ ઘરે પાછા ફરવાનું પહેલું પગલું છે.",
-    "ne": "स्वार्थी भएर रोज्दा हामी एक्लिन सक्छौँ। आफ्नो गल्ती चिनेर माफी माग्ने निर्णय गर्नु साहसको काम हो, र त्यही घर फर्कने पहिलो पाइला हो।"
-   },
-   "wonder": {
-    "en": "Why do you think the son's new friends left when his money was gone?",
-    "mr": "पैसे संपल्यावर त्या मुलाचे नवे मित्र का निघून गेले असतील, असं तुला वाटतं?",
-    "gu": "પૈસા પૂરા થયા પછી દીકરાના નવા મિત્રો કેમ ચાલ્યા ગયા હશે, એવું તને લાગે છે?",
-    "ne": "पैसा सकिएपछि छोराका नयाँ साथीहरू किन गए होलान् जस्तो तिमीलाई लाग्छ?"
-   }
-  },
-  {
-   "title": {
-    "en": "Chapter 2: Father's Open Arms",
-    "mr": "अध्याय २: वडिलांचे उघडे बाहू",
-    "gu": "અધ્યાય ૨: પિતાના ખુલ્લા હાથ",
-    "ne": "अध्याय २: बुबाका खुला हात"
-   },
-   "pages": [
-    {
      "img": "c2-p1.jpg",
      "alt": "The thin young man in a torn tunic walks barefoot and tired along a long dusty road through hills toward home, head down.",
      "text": {
@@ -231,6 +199,16 @@
      }
     },
     {
+     "img": "c1-p10.jpg",
+     "alt": "Today at a modern Indian home at dusk, a muddy boy who stayed out too late stands at the door looking sorry, as his worried mother reaches out to hug him.",
+     "text": {
+      "en": "Today, Kabir played outside much later than he promised. When it got dark, he felt bad. He walked home slowly, thinking of what to say. Saying sorry can feel hard, but it is the first step home.",
+      "mr": "आज कबीर ठरल्यापेक्षा खूप उशिरापर्यंत बाहेर खेळला. अंधार पडल्यावर त्याला वाईट वाटलं. काय बोलायचं याचा विचार करत तो हळूहळू घरी आला. माफी मागणं कठीण वाटू शकतं, पण तेच घरी परतण्याचं पहिलं पाऊल असतं.",
+      "gu": "આજે કબીર વચન આપ્યા કરતાં ઘણું મોડે સુધી બહાર રમ્યો. અંધારું થયું ત્યારે તેને ખરાબ લાગ્યું. શું કહેવું તે વિચારતો તે ધીમે ધીમે ઘરે આવ્યો. માફી માગવી અઘરી લાગી શકે, પણ એ જ ઘરે પાછા ફરવાનું પહેલું પગલું છે.",
+      "ne": "आज कबीर वाचा गरेभन्दा धेरै ढिलोसम्म बाहिर खेल्यो। अँध्यारो भएपछि उसलाई नराम्रो लाग्यो। के भन्ने भनेर सोच्दै ऊ बिस्तारै घर आयो। माफी माग्न गाह्रो लाग्न सक्छ, तर त्यही घर फर्कने पहिलो पाइला हो।"
+     }
+    },
+    {
      "img": "c2-p10.jpg",
      "alt": "Today in a modern Indian living room, a boy offers his younger sister half of his chocolate after a quarrel, and she smiles and hugs his arm while their grandmother watches.",
      "text": {
@@ -241,12 +219,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Real love forgives and welcomes us back. When someone says sorry, we can open our arms too, instead of staying cross.",
-    "mr": "खरं प्रेम क्षमा करतं आणि आपलं पुन्हा स्वागत करतं. कोणी माफी मागितली, तर आपणही रुसून न बसता आपले बाहू उघडू शकतो.",
-    "gu": "સાચો પ્રેમ માફ કરે છે અને આપણું ફરી સ્વાગત કરે છે. કોઈ માફી માગે, તો આપણે પણ રિસાઈને બેસી રહેવાને બદલે આપણા હાથ ખોલી શકીએ.",
-    "ne": "साँचो मायाले माफ गर्छ र हामीलाई फेरि स्वागत गर्छ। कसैले माफी माग्दा हामी पनि रिसाएर बस्नुको सट्टा आफ्ना हात खोल्न सक्छौँ।"
-   },
    "wonder": {
     "en": "How do you think the older brother felt in the end? What would you do?",
     "mr": "शेवटी मोठ्या भावाला कसं वाटलं असेल? तू असतास तर काय केलं असतंस?",
@@ -255,7 +227,19 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   10
+  ],
+  [
+   0,
+   9,
+   10
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.lostson = s; })();

@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Ibrahim and Ismail trusted God even when it was very hard, and they were cared for. Trust, patience and courage can carry us through difficult days."
-   },
    "wonder": {
     "en": "When was a time you had to be brave and patient? Who or what helped you?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "On Eid al-Adha, Muslims remember Ibrahim's trust and share what they have in three parts: with family, with friends and neighbours, and with people in need. Sharing makes a happy day happier for everyone."
-   },
    "wonder": {
     "en": "If you shared something of yours in three parts, who would get each part?"
    }

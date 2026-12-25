@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama and his brothers loved and looked after one another, and they respected their parents and teachers. Kindness made Rama strong in a way that arrows never could."
-   },
    "wonder": {
     "en": "How can you look after a brother, sister or friend this week?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "When someone needs our help, we can be brave and do our part, even if we feel small or young. Rama trusted his teacher, kept watch without giving up, and protected others."
-   },
    "wonder": {
     "en": "When have you been brave to help someone?"
    }
@@ -252,9 +246,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Big things often need patience. Bhagiratha kept trying for years, and Rama's respect and kindness brought Ahalya a new beginning."
-   },
    "wonder": {
     "en": "What is something you are learning that needs patience?"
    }
@@ -335,9 +326,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama was the strongest of all, but he was also humble: he bowed to the bow before lifting it. True strength comes with respect, and Sita's kindness to every creature made her strong too."
-   },
    "wonder": {
     "en": "How can you be kind when you win at something?"
    }
@@ -418,9 +406,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama met anger with calm and respect, and the anger melted away without a fight. Families grow stronger when they welcome each other with love."
-   },
    "wonder": {
     "en": "What helps you stay calm when someone is angry with you?"
    }

@@ -12,10 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "The Prince Who Kept a Promise",
-    "mr": "वचन पाळणारा राजकुमार",
-    "gu": "વચન પાળનાર રાજકુમાર",
-    "ne": "वचन पुर्‍याउने राजकुमार"
+    "en": "The Journey of Rama",
+    "mr": "रामाचा प्रवास",
+    "gu": "રામની યાત્રા",
+    "ne": "रामको यात्रा"
    },
    "pages": [
     {
@@ -117,29 +117,7 @@
       "gu": "રામ, સીતા અને લક્ષ્મણે વનમાં પાંદડાંની એક નાની ઝૂંપડી બનાવી. તેઓ સાદાઈથી રહ્યાં, પંખીઓ અને હરણાં તેમનાં પડોશી હતાં. વર્ષો શાંતિથી વીતતાં ગયાં.",
       "ne": "राम, सीता र लक्ष्मणले वनमा पातको एउटा सानो कुटी बनाए। उनीहरू सादा जीवन बाँचे, चरा र मृग उनीहरूका छिमेकी थिए। वर्षहरू शान्तसँग बित्दै गए।"
      }
-    }
-   ],
-   "learn": {
-    "en": "Keep your promises, even when it is hard. And be glad for others, as Bharata was for his brother.",
-    "mr": "दिलेलं वचन पाळ, ते कठीण असलं तरी. आणि भरतासारखं, दुसऱ्याच्या चांगल्यात आनंद मान.",
-    "gu": "આપેલું વચન પાળ, ભલે તે અઘરું હોય. અને ભરતની જેમ, બીજાના ભલામાં રાજી થા.",
-    "ne": "दिएको वचन पुर्‍याऊ, गाह्रो भए पनि। र भरतले जस्तै, अरूको भलोमा खुसी होऊ।"
-   },
-   "wonder": {
-    "en": "Have you ever kept a promise when it was hard to keep? What happened?",
-    "mr": "पाळायला कठीण असलेलं वचन तू कधी पाळलं आहेस का? तेव्हा काय झालं?",
-    "gu": "પાળવું અઘરું હોય એવું વચન તેં ક્યારેય પાળ્યું છે? ત્યારે શું થયું?",
-    "ne": "पुर्‍याउन गाह्रो वचन तिमीले कहिल्यै पुर्‍याएका छौ? त्यति बेला के भयो?"
-   }
-  },
-  {
-   "title": {
-    "en": "Friends Who Built a Bridge",
-    "mr": "पूल बांधणारे मित्र",
-    "gu": "પુલ બાંધનારા મિત્રો",
-    "ne": "पुल बनाउने साथीहरू"
-   },
-   "pages": [
+    },
     {
      "img": "c2-p1.jpg",
      "alt": "Near the leaf hut a glowing golden deer stands among the trees; Sita points at it while Rama and Lakshmana look on.",
@@ -255,7 +233,19 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   10
+  ],
+  [
+   0,
+   10,
+   10
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.rama = s; })();

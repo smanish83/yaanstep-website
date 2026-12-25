@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Hanuman's kind and wise words made Rama trust him at once. The way we speak to others matters: gentle, polite words help people feel safe and can turn strangers into friends."
-   },
    "wonder": {
     "en": "What kind words could you say to someone new?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama and Sugriva promised to help each other and became true friends. A real friend stands by you, and a promise between friends is something precious to keep."
-   },
    "wonder": {
     "en": "What promise have you made to a friend?"
    }
@@ -252,9 +246,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Sugriva forgot his promise, but when he was reminded, he said sorry and made things right. Everyone forgets sometimes; a good friend apologises and keeps their word."
-   },
    "wonder": {
     "en": "How do you make things right after a mistake?"
    }
@@ -335,9 +326,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Hanuman had great strength inside him, but he needed a friend to remind him. We often can do more than we think, and helping a friend believe in themselves is a wonderful gift."
-   },
    "wonder": {
     "en": "Who reminds you that you can do hard things?"
    }

@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama, Sita and Lakshmana learned from wise sages and listened to each other's good advice. Being strong is good, but being humble and willing to listen makes us wise."
-   },
    "wonder": {
     "en": "Which older person in your life teaches you something special?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama said no politely, and Lakshmana protected Sita without being cruel. We can say no firmly and stand up for others, while still choosing not to hurt anyone."
-   },
    "wonder": {
     "en": "When might you need to say no firmly but kindly?"
    }
@@ -252,9 +246,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Ravana used tricks and disguises to fool Sita. Things that look beautiful or kind are not always what they seem, so it is wise to stay with the people who care for us and listen to their warnings."
-   },
    "wonder": {
     "en": "What would you do if a stranger asked you to go somewhere with them?"
    }
@@ -335,9 +326,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Old Jatayu knew Ravana was stronger, but he still tried to protect Sita. Courage means doing the right thing to help others, even when it is hard and even when we are afraid."
-   },
    "wonder": {
     "en": "Who is the bravest helper you know, and what did they do?"
    }
@@ -418,9 +406,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Shabari had no riches, only simple berries and a loving heart, and that is what Rama cared about. What we give with love matters far more than how grand or perfect it is."
-   },
    "wonder": {
     "en": "What is a simple thing you could make or do for someone with love?"
    }

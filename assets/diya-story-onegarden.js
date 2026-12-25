@@ -119,12 +119,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Bahá'u'lláh taught that all people are one human family, like many flowers in one garden. Our differences make the garden more beautiful, not less.",
-    "mr": "बहाउल्लाहनी शिकवलं की सगळी माणसं एकच मानवी कुटुंब आहेत, एकाच बागेतल्या अनेक फुलांसारखी. आपल्यातले फरक बाग कमी सुंदर नाही, तर अधिक सुंदर करतात.",
-    "gu": "બહાઉલ્લાહે શીખવ્યું કે બધા માણસો એક જ માનવ પરિવાર છે, એક જ બાગનાં અનેક ફૂલોની જેમ. આપણા તફાવતો બાગને ઓછો નહીં, વધુ સુંદર બનાવે છે.",
-    "ne": "बहाउल्लाहले सिकाउनुभयो कि सबै मानिस एउटै मानव परिवार हुन्, एउटै बगैँचाका धेरै फूलजस्तै। हाम्रा भिन्नताले बगैँचालाई कम होइन, अझ सुन्दर बनाउँछन्।"
-   },
    "wonder": {
     "en": "What makes you different, and how does it make your class or family more beautiful?",
     "mr": "तुला वेगळं काय बनवतं, आणि त्यामुळे तुझा वर्ग किंवा कुटुंब अधिक सुंदर कसं होतं?",
@@ -241,12 +235,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Being one family does not mean everyone is the same. It means caring for one another and for the place we share, like gardeners working together.",
-    "mr": "एक कुटुंब असणं म्हणजे सगळे सारखे असणं नव्हे. त्याचा अर्थ एकमेकांची आणि आपल्या सगळ्यांच्या जागेची काळजी घेणं, एकत्र काम करणाऱ्या माळ्यांसारखं.",
-    "gu": "એક પરિવાર હોવું એટલે બધા સરખા હોવા એવું નથી. તેનો અર્થ એકબીજાની અને આપણી સહિયારી જગ્યાની સંભાળ લેવી, સાથે કામ કરતા માળીઓની જેમ.",
-    "ne": "एउटै परिवार हुनु भनेको सबै उस्तै हुनु होइन। यसको अर्थ एकअर्काको र हामीले बाँडेको ठाउँको हेरचाह गर्नु हो, सँगै काम गर्ने मालीजस्तै।"
-   },
    "wonder": {
     "en": "What could you and your friends do together to make your street or school more beautiful?",
     "mr": "तुझा रस्ता किंवा शाळा अधिक सुंदर करण्यासाठी तू आणि तुझे मित्र मिळून काय करू शकता?",

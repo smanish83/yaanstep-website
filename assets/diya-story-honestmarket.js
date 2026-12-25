@@ -241,12 +241,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Honesty brings trust, and trust lasts much longer than a quick profit. Telling the truth when no one is watching takes real courage.",
-    "mr": "प्रामाणिकपणामुळे विश्वास मिळतो, आणि तो झटपट नफ्यापेक्षा खूप जास्त टिकतो. कोणी पाहत नसताना खरं बोलायला खरं धैर्य लागतं.",
-    "gu": "પ્રામાણિકતાથી ભરોસો મળે છે, અને તે ઝટપટ નફા કરતાં ઘણો વધુ ટકે છે. કોઈ જોતું ન હોય ત્યારે સાચું બોલવા સાચી હિંમત જોઈએ.",
-    "ne": "इमानदारीले विश्वास ल्याउँछ, र त्यो छिटो नाफाभन्दा धेरै लामो टिक्छ। कसैले नहेर्दा पनि साँचो बोल्न साँचो साहस चाहिन्छ।"
-   },
    "wonder": {
     "en": "Have you ever told the truth when it was hard? How did you feel afterwards?",
     "mr": "कठीण असताना तू कधी खरं बोलला आहेस का? नंतर तुला कसं वाटलं?",

@@ -17,18 +17,22 @@
   function ic(n,cls){ if(n==='play') return '<svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.200v13.600a1 1 0 0 0 1.500.86l11-6.800a1 1 0 0 0 0-1.720l-11-6.800A1 1 0 0 0 8 5.200z"/></svg>';
     return '<svg class="i'+(cls?' '+cls:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+ICON[n]+'</svg>'; }
   function cards(c,st){ st=st||S; var ch=st.chapters[c], a=ch.pages.map(function(p){return {img:st.dir+p.img,alt:p.alt,text:p.text};});
-    a.push({title:st.learnTitle,text:ch.learn}); a.push({title:st.wonderTitle,text:ch.wonder});
+    /* both closing cards are optional: a story may simply end */
+    if(ch.learn) a.push({title:st.learnTitle,text:ch.learn}); if(ch.wonder) a.push({title:st.wonderTitle,text:ch.wonder,wonder:true});
     /* title page, like the cover of a comic in a series: the app draws the words over one picture from the chapter */
     var cp=ch.pages[ch.cover!=null?ch.cover:Math.floor(ch.pages.length/2)]||ch.pages[0];
     a.unshift({cover:true,img:st.dir+cp.img,alt:'',text:ch.title}); return a; }
   function key(){ return 'diya-last-'+S.id; }
   function get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
   function put(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
-  function load(id){ S=STS[id]; ci=0; pi=0; try{ var s=JSON.parse(get(key())||'null'); if(s&&S.chapters[s.c]&&s.p>=0&&s.p<cards(s.c).length){ci=s.c;pi=s.p;} }catch(e){} }
-  function prog(id){ var st=STS[id], o=null, done=get('diya-done-'+id)==='1'; try{ o=JSON.parse(get('diya-last-'+id)||'null'); }catch(e){}
+  /* From 0.167.0 a chapter is a whole story, so some chapters were joined. `was` says where each old chapter now starts: [chapter, first page, pages]. */
+  function place(id){ var st=STS[id], o=null; try{ o=JSON.parse(get('diya-last-'+id)||'null'); }catch(e){}
+    if(o&&!o.v&&st.was){ var w=st.was[o.c]; o=w?{c:w[0],p:!o.p&&!w[1]?0:w[1]+Math.min(Math.max(o.p,1),w[2])}:null; } return o; }
+  function load(id){ S=STS[id]; ci=0; pi=0; try{ var s=place(id); if(s&&S.chapters[s.c]&&s.p>=0){ci=s.c;pi=Math.min(s.p,cards(s.c).length-1);} }catch(e){} }
+  function prog(id){ var st=STS[id], o=place(id), done=get('diya-done-'+id)==='1';
     if(!o||!st.chapters[o.c]) return {frac:0,done:done,any:false};
-    var n=st.chapters[o.c].pages.length+2; return {frac:Math.min(1,(o.c+(o.p+1)/n)/st.chapters.length),done:done,any:o.c>0||o.p>0}; }
-  function count(st){ var n=st.chapters.length; return lang==='en'?n+' chapters':n+' '+UI[lang].chapter; }
+    var n=cards(o.c,st).length; return {frac:Math.min(1,(o.c+(o.p+1)/n)/st.chapters.length),done:done,any:o.c>0||o.p>0}; }
+  function count(st){ var n=st.chapters.length; return lang==='en'?n+(n===1?' chapter':' chapters'):n+' '+UI[lang].chapter; }
   try{ var sid=get(SK); if(sid&&STS[sid]){ load(sid); started=true; } else if(get('diya-last-datta')){ load('datta'); started=true; }
        var l=get(LK); if(l&&L[l]) lang=l; var r=get(RK); if(r&&(r==='all'||REL[r])) rel=r; }catch(e){}
 
@@ -94,7 +98,7 @@
     var c=cards(ci)[pi], text=c.cover?(S.title[lang]+'. '+UI[lang].chapter+' '+(ci+1)+'. '+c.text[lang]+'.'):((c.title?c.title[lang]+'. ':'')+c.text[lang]);
     if(!wasBusy){ say(text,v,null); return; }
     var run=speakRun; setTimeout(function(){ if(run!==speakRun||!reading) return; say(text,v,null); },90); }
-  function surl(){ return '?story='+encodeURIComponent(S.id)+(ci>0?'&ch='+(ci+1):''); }
+  function surl(){ return '?story='+encodeURIComponent(S.id)+(ci>0?'&part='+(ci+1):''); }
   function setUrl(push){ var st={diya:'story'}, u=location.pathname+surl();
     try{ if(push) history.pushState(st,'',u); else history.replaceState(st,'',u); }
     catch(e){ try{ if(push) history.pushState(st,''); }catch(e2){} } }
@@ -117,18 +121,19 @@
     var busy=quiet(); document.documentElement.lang=lang;
     $('tohome').setAttribute('aria-label',U2[lang].home); $('share').setAttribute('aria-label',X[lang].share); $('openchs').setAttribute('aria-label',U2[lang].timeline);
     $('stitle').textContent=S.title[lang];
-    $('ctitle').textContent=S.title[lang]+' \u00b7 '+u.chapter+' '+(ci+1)+' \u00b7 '+S.chapters[ci].title[lang];
+    var one=S.chapters.length===1; /* a story told in one chapter needs no chapter number */
+    $('ctitle').textContent=one?S.title[lang]:S.title[lang]+' \u00b7 '+u.chapter+' '+(ci+1)+' \u00b7 '+S.chapters[ci].title[lang];
     var pic=$('pic'), st=$('stage'); pic.hidden=!c.img; $('lcard').hidden=!!c.img;
     if(c.img){ pic.src=c.img; pic.alt=lang==='en'?c.alt:''; st.style.setProperty('--pic','url("'+c.img+'")'); st.classList.remove('plain'); }
-    else { var w=last; $('lcard').className='lcard'+(w?' wonder':''); $('licon').innerHTML=ic(w?'spark':'lamp','f'); $('ptitle').textContent=c.title[lang]; st.classList.add('plain'); }
+    else { var w=!!c.wonder; $('lcard').className='lcard'+(w?' wonder':''); $('licon').innerHTML=ic(w?'spark':'lamp','f'); $('ptitle').textContent=c.title[lang]; st.classList.add('plain'); }
     var sg=$('segs'); sg.textContent=''; cs.forEach(function(_,k){ var i=el('i'); if(k<=pi) i.className='d'; sg.appendChild(i); });
     var cv=$('cover'); cv.hidden=!c.cover; $('app').classList.toggle('oncover',!!c.cover);
-    if(c.cover){ $('cvs').textContent=S.title[lang]; $('cvn').textContent=u.chapter+' '+(ci+1); $('cvt').textContent=c.text[lang]; }
+    if(c.cover){ $('cvs').textContent=one?'':S.title[lang]; $('cvn').textContent=one?'':u.chapter+' '+(ci+1); $('cvs').hidden=$('cvn').hidden=one; $('cvt').textContent=c.text[lang]; }
     $('text').textContent=c.cover?'':c.text[lang]; $('count').textContent=u.page.replace('{n}',pi+1).replace('{t}',cs.length);
     $('back').setAttribute('aria-label',u.back); $('back').disabled=pi===0&&ci===0;
     var nx=$('next'); nx.setAttribute('aria-label',end?U2[lang].home:(last?u.nextch:u.next)); nx.innerHTML=ic(end?'check':'right'); nx.className='nav go'+(end?' fin':'');
     $('msg').textContent=end&&!S.complete?U2[lang].morech:''; $('sheet').scrollTop=0;
-    put(key(),JSON.stringify({c:ci,p:pi})); if(end&&S.complete) put('diya-done-'+S.id,'1');
+    put(key(),JSON.stringify({c:ci,p:pi,v:2})); if(end&&S.complete) put('diya-done-'+S.id,'1');
     var nxt=cs[pi+1]||(more?cards(ci+1)[0]:null); if(nxt&&nxt.img){ var pre=new Image(); pre.src=nxt.img; }
     if(inStory()) setUrl(false); readUI(); if(reading) speak(busy);
   }
@@ -270,14 +275,14 @@
     $('valtitle').textContent=u.values; $('valintro').textContent=u.valuesIntro; var vl=$('vals'); vl.textContent='';
     window.YD_VALUES.forEach(function(v){ var li=el('li',null,tr(v.n));
       var lk=v.links||(v.story?[{s:v.story,c:v.ch||0}]:[]), box=el('span','vlinks');
-      lk.forEach(function(q){ if(!STS[q.s]||!STS[q.s].chapters[q.c]) return; var b=el('button','btn',STS[q.s].title[lang]+' \u00b7 '+UI[lang].chapter+' '+(q.c+1)); b.type='button'; b.onclick=function(){openStory(q.s,q.c,0);}; box.appendChild(b); });
+      lk.forEach(function(q){ if(!STS[q.s]||!STS[q.s].chapters[q.c]) return; var b=el('button','btn',STS[q.s].title[lang]+(STS[q.s].chapters.length>1?' \u00b7 '+UI[lang].chapter+' '+(q.c+1):'')); b.type='button'; b.onclick=function(){openStory(q.s,q.c,0);}; box.appendChild(b); });
       if(box.childNodes.length) li.appendChild(box);
       vl.appendChild(li); });
   }
   function refresh(){ if(!$('home').hidden) home(); else if(!$('app').hidden) show(); }
 
   /* ---------- language and settings ---------- */
-  function setLang(k){ var first=!lang; lang=k; put(LK,k); if(first){ view('home'); if(pend){ var q=pend; pend=null; openStory(q.id,q.c,0); } } else refresh(); }
+  function setLang(k){ var first=!lang; lang=k; put(LK,k); if(first){ view('home'); if(pend){ var q=pend; pend=null; openStory(q.id,q.c,q.p); } } else refresh(); }
   function langButtons(box,after){ box.textContent=''; Object.keys(L).forEach(function(k){ var b=el('button','btn',L[k].name); b.type='button'; b.lang=k;
       b.setAttribute('aria-pressed',k===lang?'true':'false'); b.onclick=function(){setLang(k); if(after) after();}; box.appendChild(b); }); }
   function fillSettings(){ var u=UI[lang], v=U2[lang];
@@ -310,7 +315,7 @@
   $('tohome').onclick=goHome;
   $('back').onclick=function(){ if(pi>0){pi--;} else if(ci>0){ci--;pi=cards(ci).length-1;} show(); };
   $('next').onclick=function(){ var n=cards(ci).length; if(pi<n-1){pi++;} else if(ci<S.chapters.length-1){ci++;pi=0;}
-    else { if(S.complete){ ci=0; pi=0; put(key(),JSON.stringify({c:0,p:0})); } goHome(); return; } show(); };
+    else { if(S.complete){ ci=0; pi=0; put(key(),JSON.stringify({c:0,p:0,v:2})); } goHome(); return; } show(); };
   $('openchs').onclick=function(){ stop(); fillChs(); openDlg('chsdlg'); };
   $('chsdone').onclick=function(){ closeDlg('chsdlg'); };
   $('first').onclick=function(){ ci=0; pi=0; closeDlg('chsdlg'); show(); };
@@ -341,8 +346,11 @@
     if(e.key==='ArrowRight'){ if(!(pi===cards(ci).length-1&&ci===S.chapters.length-1)) $('next').click(); } else if(e.key==='ArrowLeft'&&!$('back').disabled) $('back').click(); });
   if(window.speechSynthesis){ speechSynthesis.getVoices(); if('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged=function(){ if(lang) readUI(); if($('settings').open&&lang) fillSettings(); }; }
   Array.prototype.forEach.call(document.querySelectorAll('.ainote'),function(n){ n.hidden=!CFG.aiNote; });
-  /* A shared link looks like diya.html?story=krishna or diya.html?story=krishna&ch=3 and opens that story. */
-  var qp=null; try{ var sp=new URLSearchParams(location.search), qs=sp.get('story'); if(qs&&STS[qs]){ var qc=parseInt(sp.get('ch'),10); qp={id:qs,c:(qc>=1&&qc<=STS[qs].chapters.length)?qc-1:null}; } }catch(e){}
+  /* A shared link looks like diya.html?story=krishna or diya.html?story=krishna&part=3 and opens that story.
+     Links shared before 0.167.0 say ch= and count the old, shorter chapters. */
+  var qp=null; try{ var sp=new URLSearchParams(location.search), qs=sp.get('story'); if(qs&&STS[qs]){ var qc=parseInt(sp.get('part'),10), qo=parseInt(sp.get('ch'),10), qw=STS[qs].was, qg=0;
+    if(!qc&&qo>=1){ if(qw&&qw[qo-1]){ qc=qw[qo-1][0]+1; qg=qw[qo-1][1]?qw[qo-1][1]+1:0; } else qc=qo; }
+    qp={id:qs,c:(qc>=1&&qc<=STS[qs].chapters.length)?qc-1:null,p:qg}; } }catch(e){}
   if(inStory()||location.search){ try{ history.replaceState(null,'',location.pathname); }catch(e){ try{ history.replaceState(null,''); }catch(e2){} } }
-  if(lang){ view('home'); if(qp) openStory(qp.id,qp.c,0); } else { pend=qp; $('choose').hidden=false; langButtons($('chooselangs')); }
+  if(lang){ view('home'); if(qp) openStory(qp.id,qp.c,qp.p); } else { pend=qp; $('choose').hidden=false; langButtons($('chooselangs')); }
 })();

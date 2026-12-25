@@ -66,6 +66,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.5.0** (22 Dec 2026): Spanish joins, and all five languages start with listening and speaking.
 
 ## Yaanstep Diya
+- **0.167.0** (24 Dec 2026): Stories are complete now. A chapter used to stop halfway and go on in the next one; in 38 stories those chapters are joined, so one chapter tells one whole story (Ganesha's first chapter is now the little guard and the elephant head together). Lines such as "in the next chapter" and "that story comes another day" are gone from the joined stories. "What we learn" is left out where the last page already says it. Your saved place and links you shared before still open the right page.
 - **0.166.1** (23 Dec 2026): the version shown at the bottom is right again (it still said 0.164.0), and the version line now has the same layout in every Yaanstep app.
 - **0.166.0** (23 Dec 2026): on a festival day, the Diya home page opens with a "Today" card for it: the picture from its story, a short line, "Learn about it" and "Open the story". When more than one festival falls on the same day, each gets its own card. Today it shows Datta Jayanti. It uses the date on your own device.
 - **0.165.0** (22 Dec 2026): Diya: a new app icon (a glowing clay diya on teal), in the page header and as the browser and home-screen icon. The "← Yaanstep" link now sits on its own line at the top left, the same as in the other Yaanstep apps. On the Places page, the coloured name band now fills the whole card, with no white gap under short names.

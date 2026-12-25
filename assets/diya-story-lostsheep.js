@@ -12,10 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "One Hundred Sheep",
-    "mr": "शंभर मेंढरं",
-    "gu": "સો ઘેટાં",
-    "ne": "एक सय भेडा"
+    "en": "The Lost Sheep",
+    "mr": "हरवलेलं मेंढरू",
+    "gu": "ખોવાયેલું ઘેટું",
+    "ne": "हराएको भेडा"
    },
    "pages": [
     {
@@ -67,29 +67,7 @@
       "gu": "તે સાંજે ભરવાડે ઘેટાં ગણતાં ગણતાં વાડામાં લીધાં. સત્તાણું, અઠ્ઠાણું, નવ્વાણું... તેણે ફરી ગણ્યાં. એક ઓછું હતું.",
       "ne": "त्यो साँझ गोठालोले भेडा गन्दै खोरमा हुल्यो। सन्तानब्बे, अन्ठानब्बे, उनान्सय... उसले फेरि गन्यो। एउटा कम थियो।"
      }
-    }
-   ],
-   "learn": {
-    "en": "To someone who loves you, you are not just one of many. You are known.",
-    "mr": "तुझ्यावर प्रेम करणाऱ्यासाठी तू फक्त अनेकांपैकी एक नाहीस. ते तुला ओळखतात.",
-    "gu": "તને પ્રેમ કરનાર માટે તું ફક્ત ઘણામાંનું એક નથી. તેઓ તને ઓળખે છે.",
-    "ne": "तिमीलाई माया गर्नेका लागि तिमी धेरैमध्ये एक मात्र होइनौ। उनीहरूले तिमीलाई चिन्छन्।"
-   },
-   "wonder": {
-    "en": "Who knows you so well that they would notice at once if you were missing?",
-    "mr": "तू हजर नसताना लगेच लक्षात येईल, इतकं तुला कोण चांगलं ओळखतं?",
-    "gu": "તું ન હોય તો તરત ખ્યાલ આવે, એટલું તને કોણ સારી રીતે ઓળખે છે?",
-    "ne": "तिमी नभए तुरुन्तै थाहा पाउने गरी तिमीलाई कसले राम्ररी चिन्छ?"
-   }
-  },
-  {
-   "title": {
-    "en": "The Search",
-    "mr": "शोध",
-    "gu": "શોધ",
-    "ne": "खोजी"
-   },
-   "pages": [
+    },
     {
      "img": "c2-p1.jpg",
      "alt": "At dusk the shepherd walks away up the path with a small lamp and his crook, leaving the flock safe in the fold with the dog on guard.",
@@ -139,29 +117,7 @@
       "gu": "તેણે એ નાના ઘેટાને બહાર કાઢ્યું અને છાતીસરસું ચાંપ્યું. તેણે તેને ઠપકો ન આપ્યો. તેનું દિલ ફક્ત આનંદથી ભરાઈ ગયું હતું.",
       "ne": "उसले त्यो सानो भेडालाई निकाल्यो र छातीमा टाँस्यो। उसले गाली गरेन। ऊ खुसीले मात्र भरिएको थियो।"
      }
-    }
-   ],
-   "learn": {
-    "en": "Every single one matters. When someone is left out or lost, it is worth the effort to go and find them.",
-    "mr": "प्रत्येकजण महत्त्वाचा आहे. कोणी मागे राहिलं किंवा हरवलं, तर त्याला शोधायला जाण्याचे कष्ट नक्कीच मोलाचे असतात.",
-    "gu": "દરેકેદરેક મહત્ત્વનું છે. કોઈ બાકી રહી જાય કે ખોવાઈ જાય, તો તેને શોધવા જવાની મહેનત જરૂર કીમતી છે.",
-    "ne": "हरेक एक जना महत्त्वपूर्ण छ। कोही छुट्यो वा हरायो भने, उसलाई खोज्न जाने मेहनत गर्न लायक हुन्छ।"
-   },
-   "wonder": {
-    "en": "How do you think the little sheep felt when it heard the shepherd's voice?",
-    "mr": "मेंढपाळाचा आवाज ऐकल्यावर त्या छोट्या मेंढराला कसं वाटलं असेल?",
-    "gu": "ભરવાડનો અવાજ સાંભળીને એ નાના ઘેટાને કેવું લાગ્યું હશે?",
-    "ne": "गोठालोको आवाज सुन्दा त्यो सानो भेडालाई कस्तो लाग्यो होला?"
-   }
-  },
-  {
-   "title": {
-    "en": "Home on His Shoulders",
-    "mr": "खांद्यावरून घरी",
-    "gu": "ખભે બેસાડીને ઘેર",
-    "ne": "काँधमा बोकेर घर"
-   },
-   "pages": [
+    },
     {
      "img": "c3-p1.jpg",
      "alt": "At sunrise the shepherd walks down a green hill carrying the lamb across his shoulders.",
@@ -227,7 +183,24 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   5
+  ],
+  [
+   0,
+   5,
+   5
+  ],
+  [
+   0,
+   10,
+   5
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.lostsheep = s; })();

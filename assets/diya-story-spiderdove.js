@@ -12,7 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "Chapter 1: Leaving Makkah at Night"
+    "en": "The Spider and the Dove",
+    "mr": "कोळी आणि कबुतर",
+    "gu": "કરોળિયો અને કબૂતર",
+    "ne": "माकुरो र परेवा"
    },
    "pages": [
     {
@@ -79,26 +82,6 @@
      }
     },
     {
-     "img": "c1-p10.jpg",
-     "alt": "Today, in a school corridor, a girl in a headscarf walks beside a shy new boy with a big backpack, smiling and showing him the way.",
-     "text": {
-      "en": "Today, Hiba saw a new boy standing alone in the corridor, looking worried. She walked with him to class and sat with him at lunch. A true friend stays close when things are hard."
-     }
-    }
-   ],
-   "learn": {
-    "en": "Abu Bakr was a loyal friend, Ali gave everything back to its owners, and Asma found a clever way to help. Being honest, loyal and helpful makes us people others can trust."
-   },
-   "wonder": {
-    "en": "Who is a friend you can always trust? How do you show them that they can trust you too?"
-   }
-  },
-  {
-   "title": {
-    "en": "Chapter 2: The Cave of Thawr"
-   },
-   "pages": [
-    {
      "img": "c2-p1.jpg",
      "alt": "View from inside a small rocky cave looking out at the night sky, with a bag of dates and a water skin on the floor near the entrance.",
      "text": {
@@ -162,6 +145,13 @@
      }
     },
     {
+     "img": "c1-p10.jpg",
+     "alt": "Today, in a school corridor, a girl in a headscarf walks beside a shy new boy with a big backpack, smiling and showing him the way.",
+     "text": {
+      "en": "Today, Hiba saw a new boy standing alone in the corridor, looking worried. She walked with him to class and sat with him at lunch. A true friend stays close when things are hard."
+     }
+    },
+    {
      "img": "c2-p10.jpg",
      "alt": "Today, on a city balcony with potted plants, a boy and his mother kneel quietly, smiling, watching a dove sitting on a nest in a flower pot.",
      "text": {
@@ -169,15 +159,24 @@
      }
     }
    ],
-   "learn": {
-    "en": "Muslims tell that even a spider and a pair of doves helped keep the travellers safe. Kindness, patience and trust can be found in big and small things."
-   },
    "wonder": {
     "en": "What small creature have you seen doing something clever or brave?"
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   10
+  ],
+  [
+   0,
+   9,
+   10
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES["spiderdove"] = s; })();

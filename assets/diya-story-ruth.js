@@ -12,10 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "Chapter 1: Where You Go, I Will Go",
-    "mr": "अध्याय १: जिथे तुम्ही जाल, तिथे मी येईन",
-    "gu": "અધ્યાય ૧: જ્યાં તમે જશો, ત્યાં હું આવીશ",
-    "ne": "अध्याय १: जहाँ तपाईं जानुहुन्छ, त्यहीँ म जान्छु"
+    "en": "Ruth and Naomi",
+    "mr": "रूथ आणि नाओमी",
+    "gu": "રૂથ અને નાઓમી",
+    "ne": "रूथ र नाओमी"
    },
    "pages": [
     {
@@ -109,38 +109,6 @@
      }
     },
     {
-     "img": "c1-p10.jpg",
-     "alt": "Today in an apartment hallway, a boy in a green hoodie holds the hand of his elderly grandmother, who carries a potted plant beside her suitcase, newly moved in.",
-     "text": {
-      "en": "Today, Sam's grandmother has come from far away to live with his family. Everything here is new for her. Sam carries her plant, holds her hand and says, You can stay right next to my room, Grandma.",
-      "mr": "आज सॅमची आजी दूर देशातून त्याच्या कुटुंबासोबत राहायला आली आहे. इथे तिच्यासाठी सगळंच नवीन आहे. सॅम तिचं रोप उचलतो, तिचा हात धरतो आणि म्हणतो, तू माझ्या खोलीशेजारीच राहू शकतेस, आजी.",
-      "gu": "આજે સેમનાં દાદી દૂરથી તેના પરિવાર સાથે રહેવા આવ્યાં છે. અહીં તેમના માટે બધું જ નવું છે. સેમ તેમનો છોડ ઊંચકે છે, તેમનો હાથ પકડે છે અને કહે છે, તમે મારા રૂમની બાજુમાં જ રહી શકો છો, દાદી.",
-      "ne": "आज स्यामकी हजुरआमा टाढाबाट उसको परिवारसँग बस्न आउनुभएको छ। यहाँ उहाँका लागि सबै कुरा नयाँ छ। स्यामले उहाँको बिरुवा बोक्छ, हात समात्छ र भन्छ, तपाईं मेरो कोठाको छेउमै बस्न सक्नुहुन्छ, हजुरआमा।"
-     }
-    }
-   ],
-   "learn": {
-    "en": "Ruth stayed with Naomi when it would have been easier to leave. Real friendship and family love mean staying close in hard times, not only in happy ones.",
-    "mr": "सोडून जाणं सोपं असताना रूथ नाओमीसोबत राहिली. खरी मैत्री आणि कुटुंबाचं प्रेम म्हणजे फक्त आनंदात नव्हे, तर कठीण काळातही जवळ राहणं.",
-    "gu": "છોડી જવું સહેલું હતું ત્યારે પણ રૂથ નાઓમી સાથે રહી. સાચી મિત્રતા અને પરિવારનો પ્રેમ એટલે ફક્ત સુખમાં નહીં, પણ મુશ્કેલ સમયમાં પણ પાસે રહેવું.",
-    "ne": "छोडेर जान सजिलो हुँदा पनि रूथ नाओमीसँगै रहिन्। साँचो मित्रता र परिवारको माया भनेको खुसीमा मात्र होइन, कठिन समयमा पनि नजिक रहनु हो।"
-   },
-   "wonder": {
-    "en": "Who is someone you could stay close to and help when they feel sad or new?",
-    "mr": "कोणी दुःखी असेल किंवा नवीन असेल तेव्हा तू कोणाच्या जवळ राहून मदत करू शकतोस?",
-    "gu": "કોઈ દુઃખી હોય કે નવું હોય ત્યારે તું કોની પાસે રહીને મદદ કરી શકે?",
-    "ne": "कोही दुःखी वा नयाँ हुँदा तिमी कसको नजिक रहेर सघाउन सक्छौ?"
-   }
-  },
-  {
-   "title": {
-    "en": "Chapter 2: Kindness in the Barley Fields",
-    "mr": "अध्याय २: जवाच्या शेतातील दया",
-    "gu": "અધ્યાય ૨: જવના ખેતરમાં દયા",
-    "ne": "अध्याय २: जौको खेतमा दया"
-   },
-   "pages": [
-    {
      "img": "c2-p1.jpg",
      "alt": "At the stone gate of Bethlehem, townswomen with water jars rush to greet Naomi with surprise and hugs while children point at Ruth; golden barley fields beyond.",
      "text": {
@@ -231,6 +199,16 @@
      }
     },
     {
+     "img": "c1-p10.jpg",
+     "alt": "Today in an apartment hallway, a boy in a green hoodie holds the hand of his elderly grandmother, who carries a potted plant beside her suitcase, newly moved in.",
+     "text": {
+      "en": "Today, Sam's grandmother has come from far away to live with his family. Everything here is new for her. Sam carries her plant, holds her hand and says, You can stay right next to my room, Grandma.",
+      "mr": "आज सॅमची आजी दूर देशातून त्याच्या कुटुंबासोबत राहायला आली आहे. इथे तिच्यासाठी सगळंच नवीन आहे. सॅम तिचं रोप उचलतो, तिचा हात धरतो आणि म्हणतो, तू माझ्या खोलीशेजारीच राहू शकतेस, आजी.",
+      "gu": "આજે સેમનાં દાદી દૂરથી તેના પરિવાર સાથે રહેવા આવ્યાં છે. અહીં તેમના માટે બધું જ નવું છે. સેમ તેમનો છોડ ઊંચકે છે, તેમનો હાથ પકડે છે અને કહે છે, તમે મારા રૂમની બાજુમાં જ રહી શકો છો, દાદી.",
+      "ne": "आज स्यामकी हजुरआमा टाढाबाट उसको परिवारसँग बस्न आउनुभएको छ। यहाँ उहाँका लागि सबै कुरा नयाँ छ। स्यामले उहाँको बिरुवा बोक्छ, हात समात्छ र भन्छ, तपाईं मेरो कोठाको छेउमै बस्न सक्नुहुन्छ, हजुरआमा।"
+     }
+    },
+    {
      "img": "c2-p10.jpg",
      "alt": "Today in a school lunchroom, a shy new girl sits alone with her lunch box, and a boy in a green hoodie walks over smiling to share his orange and invite her to his table.",
      "text": {
@@ -241,12 +219,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Boaz was kind to a stranger, and he did it in a gentle way so she would not feel ashamed. Welcoming newcomers is one of the most important kinds of kindness.",
-    "mr": "बोआज एका परक्या व्यक्तीशी दयाळूपणे वागला, आणि तेही हळुवारपणे, म्हणजे तिला लाज वाटू नये. नव्याने आलेल्यांचं स्वागत करणं हा दयेचा एक खूप महत्त्वाचा प्रकार आहे.",
-    "gu": "બોઆઝ એક પરદેશી સાથે દયાળુ રહ્યા, અને તે પણ કોમળ રીતે, જેથી તેને શરમ ન લાગે. નવા આવનારનું સ્વાગત કરવું એ દયાનો એક ખૂબ મહત્ત્વનો પ્રકાર છે.",
-    "ne": "बोआज एक परदेशीप्रति दयालु भए, र त्यो पनि कोमल तरिकाले, ताकि उनलाई लाज नलागोस्। नयाँ आउनेलाई स्वागत गर्नु दयाको एउटा धेरै महत्त्वपूर्ण रूप हो।"
-   },
    "wonder": {
     "en": "Who is new in your class, street or family, and how could you make them feel at home?",
     "mr": "तुझ्या वर्गात, गल्लीत किंवा कुटुंबात नवीन कोण आहे, आणि त्यांना आपलंसं कसं वाटायला लावू शकतोस?",
@@ -255,7 +227,19 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   10
+  ],
+  [
+   0,
+   9,
+   10
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.ruth = s; })();

@@ -84,7 +84,7 @@ ${body}</main>
   const w = {}; const ctx = vm.createContext({ window: w, document: {}, navigator: { userAgent: '' } });
   vm.runInContext(readFileSync('assets/diya-stories.js', 'utf8'), ctx);
   const d = readFileSync('diya.html', 'utf8');
-  for (const m of d.matchAll(/assets\/(diya-story-[a-z0-9]+\.js)/g)) vm.runInContext(readFileSync('assets/' + m[1], 'utf8'), ctx);
+  for (const m of d.matchAll(/assets\/(diya-story-[a-z0-9-]+\.js)/g)) vm.runInContext(readFileSync('assets/' + m[1], 'utf8'), ctx);
   const all = Object.values(w.YD_STORIES || {}).filter(s => s.chapters && s.chapters.length);
   const stories = all.length, books = all.reduce((n, s) => n + s.chapters.length, 0);
   const down = (n, step) => Math.floor(n / step) * step;

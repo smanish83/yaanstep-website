@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama ruled by listening to everyone, rich or poor, and by working together with others. A good leader is fair, kind and a good listener."
-   },
    "wonder": {
     "en": "If you were in charge of your class for a day, how would you make it fair for everyone?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Lava and Kusha learned from their mother and their teacher to be strong, kind and patient, and they learned a beautiful song by heart. Good teachers and steady practice help us grow."
-   },
    "wonder": {
     "en": "What is something you have learned by heart, and who taught it to you?"
    }
@@ -252,9 +246,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Lava and Kusha shared a beautiful story with everyone, and it brought their family together. Stories we share can carry love and wisdom for a very long time."
-   },
    "wonder": {
     "en": "Which story would you love to pass on to someone younger one day?"
    }

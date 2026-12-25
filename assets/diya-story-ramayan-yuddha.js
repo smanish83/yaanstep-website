@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Vibhishana left his own brother to stand on the side of what was right, and Rama welcomed him even though others doubted him. Doing right can be hard, and giving people a fair chance is part of being good."
-   },
    "wonder": {
     "en": "When have you chosen what was right, even when others did not?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "The bridge was built because everyone helped, from mighty Hanuman to a tiny squirrel. Each of us can help in our own way, and no kind effort is too small."
-   },
    "wonder": {
     "en": "What small way could you help your family or class today?"
    }
@@ -252,9 +246,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama sent Angada to try for peace before any fighting, and Angada spoke bravely and politely. Trying peace first is wise, while pride, like Ravana's, makes people refuse good advice."
-   },
    "wonder": {
     "en": "How do you try to make peace when friends argue?"
    }
@@ -335,9 +326,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Hanuman did not give up even when he could not find the right herb; he found another way. When someone needs help, love makes us brave, quick and clever."
-   },
    "wonder": {
     "en": "How do you take care of someone in your family when they are not well?"
    }
@@ -418,9 +406,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Rama won because he stood for what was right, and even then he did not boast; he honoured his enemy's courage. Goodness, patience and respect are stronger than pride."
-   },
    "wonder": {
     "en": "How can you be kind when you win?"
    }
@@ -501,9 +486,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "After a long journey, Rama came home, and the whole city lit lamps to welcome him. Diwali reminds us that light wins over darkness, and that love, patience and doing right bring us home in the end."
-   },
    "wonder": {
     "en": "What does Diwali, or another festival of light, mean to your family?"
    }

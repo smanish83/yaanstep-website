@@ -84,10 +84,10 @@
   },
   {
    "title": {
-    "en": "The Girl Who Moved the Bow",
-    "mr": "धनुष्य हलवणारी मुलगी",
-    "gu": "ધનુષ ખસેડનારી દીકરી",
-    "ne": "धनु सार्ने केटी"
+    "en": "The Wedding at Janakpur",
+    "mr": "जनकपूरचा विवाह",
+    "gu": "જનકપુરનો વિવાહ",
+    "ne": "जनकपुरको विवाह"
    },
    "pages": [
     {
@@ -139,29 +139,7 @@
       "gu": "સીતા મોટી થઈ, બળવાન અને કોમળ બંને. જે હાથે એ મહાન ધનુષ ખસેડ્યું હતું, એ જ હાથે તે ઘાયલ પંખીની પાંખને પાટો બાંધતી. તેના પિતાને થયું, મારી દીકરીનાં લગ્ન તેના જેટલા જ બળવાન અને સારા માણસ સાથે થવાં જોઈએ. જે આ ધનુષ ઉપાડીને તેની પણછ ચડાવશે, તે જ તેનું માગું કરી શકશે.",
       "ne": "सीता ठूली भइन्, बलियो र कोमल दुवै। जुन हातले त्यो महान धनु सारेका थिए, तिनै हातले उनी घाइते चराको पखेटामा पट्टी बाँध्थिन्। उनका बुबाले सोच्नुभयो, मेरी छोरीको बिहे उनी जत्तिकै बलियो र असल मानिससँग हुनुपर्छ। जसले यो धनु उठाएर ताँदो चढाउँछ, उसैले उनलाई माग्न सक्छ।"
      }
-    }
-   ],
-   "learn": {
-    "en": "Real strength does not show off. Sita was strong and gentle at the same time.",
-    "mr": "खरी ताकद दिखावा करत नाही. सीता एकाच वेळी बलवान आणि कोमल होती.",
-    "gu": "ખરું બળ દેખાડો કરતું નથી. સીતા એકસાથે બળવાન અને કોમળ હતી.",
-    "ne": "साँचो बलले धाक लगाउँदैन। सीता एकैसाथ बलियो र कोमल थिइन्।"
-   },
-   "wonder": {
-    "en": "What can you do that surprises grown-ups? How can you be strong and gentle on the same day?",
-    "mr": "तू असे काय करू शकतोस ज्याने मोठ्यांना आश्चर्य वाटते? एकाच दिवशी तू बलवान आणि कोमल कसा होऊ शकशील?",
-    "gu": "તું એવું શું કરી શકે છે જેનાથી મોટાંને નવાઈ લાગે? એક જ દિવસે તું બળવાન અને કોમળ કેવી રીતે બની શકે?",
-    "ne": "तिमी यस्तो के गर्न सक्छौ जसले ठूलालाई छक्क पार्छ? एकै दिनमा तिमी कसरी बलियो र कोमल हुन सक्छौ?"
-   }
-  },
-  {
-   "title": {
-    "en": "The Wedding at Janakpur",
-    "mr": "जनकपूरचा विवाह",
-    "gu": "જનકપુરનો વિવાહ",
-    "ne": "जनकपुरको विवाह"
-   },
-   "pages": [
+    },
     {
      "img": "c3-p1.jpg",
      "alt": "In a garlanded hall a big proud king strains red-faced to lift one end of the great bow while other kings wait nervously; the royal family watches from a balcony.",
@@ -278,10 +256,10 @@
      "img": "c4-p5.jpg",
      "alt": "At sunrise the prince, the princess in a plain sari and the prince's brother walk along a path into a green forest, a city small behind them.",
      "text": {
-      "en": "So three people walked out of Ayodhya towards the forest: Rama, his brother Lakshmana and Sita. She walked with a light, sure step and greeted the birds and the deer like old friends. What happened to them in the forest is another story, The Journey of Rama, and it is coming later.",
-      "mr": "आणि अशा रीतीने तीन जण अयोध्येतून वनाकडे निघाले, राम, त्याचा भाऊ लक्ष्मण आणि सीता. ती हलक्या, ठाम पावलांनी चालत होती आणि पक्ष्यांना व हरणांना जुन्या मित्रांसारखी भेटत होती. वनात त्यांचे पुढे काय झाले ती वेगळी गोष्ट आहे, रामायण, आणि ती नंतर येणार आहे.",
-      "gu": "અને આમ ત્રણ જણ અયોધ્યાથી વન તરફ ચાલી નીકળ્યાં, રામ, તેમના ભાઈ લક્ષ્મણ અને સીતા. તે હળવાં, મક્કમ પગલે ચાલતી હતી અને પંખીઓ અને હરણાંને જૂના મિત્રોની જેમ મળતી હતી. વનમાં તેમનું આગળ શું થયું એ બીજી વાર્તા છે, રામાયણ, અને તે પછી આવવાની છે.",
-      "ne": "यसरी तीन जना अयोध्याबाट वनतिर हिँडे, राम, उनका भाइ लक्ष्मण र सीता। उनी हलुका, दृढ पाइलाले हिँड्थिन् र चरा र मृगलाई पुराना साथीलाई जस्तै भेट्थिन्। वनमा उनीहरूलाई के भयो त्यो अर्कै कथा हो, रामायण, र त्यो पछि आउनेछ।"
+      "en": "So three people walked out of Ayodhya towards the forest: Rama, his brother Lakshmana and Sita. She walked with a light, sure step and greeted the birds and the deer like old friends. What happened to them in the forest is another story, The Journey of Rama.",
+      "mr": "आणि अशा रीतीने तीन जण अयोध्येतून वनाकडे निघाले, राम, त्याचा भाऊ लक्ष्मण आणि सीता. ती हलक्या, ठाम पावलांनी चालत होती आणि पक्ष्यांना व हरणांना जुन्या मित्रांसारखी भेटत होती. वनात त्यांचे पुढे काय झाले ती वेगळी गोष्ट आहे, रामायण.",
+      "gu": "અને આમ ત્રણ જણ અયોધ્યાથી વન તરફ ચાલી નીકળ્યાં, રામ, તેમના ભાઈ લક્ષ્મણ અને સીતા. તે હળવાં, મક્કમ પગલે ચાલતી હતી અને પંખીઓ અને હરણાંને જૂના મિત્રોની જેમ મળતી હતી. વનમાં તેમનું આગળ શું થયું એ બીજી વાર્તા છે, રામાયણ.",
+      "ne": "यसरी तीन जना अयोध्याबाट वनतिर हिँडे, राम, उनका भाइ लक्ष्मण र सीता। उनी हलुका, दृढ पाइलाले हिँड्थिन् र चरा र मृगलाई पुराना साथीलाई जस्तै भेट्थिन्। वनमा उनीहरूलाई के भयो त्यो अर्कै कथा हो, रामायण।"
      }
     }
    ],
@@ -299,7 +277,29 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   5
+  ],
+  [
+   1,
+   0,
+   5
+  ],
+  [
+   1,
+   5,
+   5
+  ],
+  [
+   2,
+   0,
+   5
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.sita = s; })();

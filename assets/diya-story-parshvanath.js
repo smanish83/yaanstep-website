@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Prince Parshva saw that even hidden, tiny lives matter, and he spoke up to protect them. Jains call this ahimsa: not hurting any living being."
-   },
    "wonder": {
     "en": "What small creatures live near your home? How can you be careful not to hurt them?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Parshvanath stayed calm and forgave even when someone tried to harm him, and the kindness he once showed came back to protect him. Patience and forgiveness are stronger than anger."
-   },
    "wonder": {
     "en": "What helps you stay calm when someone makes you cross?"
    }

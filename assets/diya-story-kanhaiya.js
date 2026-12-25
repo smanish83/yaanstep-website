@@ -12,10 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "Water for Everyone",
-    "mr": "सगळ्यांसाठी पाणी",
-    "gu": "સૌને માટે પાણી",
-    "ne": "सबैका लागि पानी"
+    "en": "Bhai Kanhaiya, Who Gave Water to All",
+    "mr": "सगळ्यांना पाणी देणारे भाई कन्हैया",
+    "gu": "સૌને પાણી પાનાર ભાઈ કન્હૈયા",
+    "ne": "सबैलाई पानी दिने भाइ कन्हैया"
    },
    "pages": [
     {
@@ -117,29 +117,7 @@
       "gu": "ભાઈ કન્હૈયા આવ્યા, તેમની ખાલી મશક હજી ખભે જ હતી. તેઓ શાંતિથી, ડર્યા વગર દરબારમાં ચાલતા આવ્યા, કારણ કે પોતે કંઈ ખોટું નથી કર્યું તે તેમના મનને ખબર હતી.",
       "ne": "भाइ कन्हैया आए, उनको खाली मशक अझै काँधमै थियो। उनी शान्तसँग, नडराई दरबारभित्र हिँडेर आए, किनकि आफूले केही गलत नगरेको उनको मनलाई थाहा थियो।"
      }
-    }
-   ],
-   "learn": {
-    "en": "Seva means helping people without asking who they are or what you will get back. Bhai Kanhaiya did not stop to ask which side a thirsty man was on. He only saw that someone needed water.",
-    "mr": "सेवा म्हणजे ते कोण आहेत किंवा आपल्याला काय मिळेल हे न विचारता लोकांची मदत करणे. तहानलेला माणूस कोणत्या बाजूचा आहे, हे विचारायला भाई कन्हैया थांबले नाहीत. त्यांना फक्त दिसले की कुणाला तरी पाण्याची गरज आहे.",
-    "gu": "સેવા એટલે તેઓ કોણ છે કે આપણને શું મળશે તે પૂછ્યા વગર લોકોની મદદ કરવી. તરસ્યો માણસ કઈ બાજુનો છે, તે પૂછવા ભાઈ કન્હૈયા અટક્યા નહીં. તેમણે બસ એટલું જોયું કે કોઈને પાણીની જરૂર છે.",
-    "ne": "सेवा भनेको मानिस को हो वा हामीलाई के मिल्छ भनेर नसोधी सघाउनु हो। तिर्खाएको मानिस कुन पक्षको हो भनेर सोध्न भाइ कन्हैया रोकिएनन्। उनले केवल देखे, कसैलाई पानी चाहिएको छ।"
-   },
-   "wonder": {
-    "en": "Why do you think the soldiers on the wall were upset? What would you have said to them?",
-    "mr": "तटबंदीवरचे सैनिक नाराज का झाले असतील, असे तुला वाटते? तू त्यांना काय सांगितले असतेस?",
-    "gu": "કોટ પરના સૈનિકો નારાજ કેમ થયા હશે, એવું તને લાગે છે? તેં તેમને શું કહ્યું હોત?",
-    "ne": "पर्खालमाथिका सैनिकहरू किन चिढिए होलान् जस्तो तिमीलाई लाग्छ? तिमीले उनीहरूलाई के भन्थ्यौ?"
-   }
-  },
-  {
-   "title": {
-    "en": "I See Only You",
-    "mr": "मला फक्त तुम्हीच दिसता",
-    "gu": "મને ફક્ત તમે જ દેખાઓ છો",
-    "ne": "मलाई तपाईं मात्र देखिनुहुन्छ"
-   },
-   "pages": [
+    },
     {
      "img": "c2-p1.jpg",
      "alt": "In the lamp-lit hall, the man in white stands with palms joined before a figure seen only from behind in a white turban and saffron robe, while three Sikhs in blue turbans stand to one side.",
@@ -255,7 +233,19 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   10
+  ],
+  [
+   0,
+   10,
+   10
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.kanhaiya = s; })();

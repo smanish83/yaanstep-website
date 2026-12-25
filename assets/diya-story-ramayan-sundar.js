@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Hanuman did not give up when things blocked his way. He was polite to the mountain, clever with Surasa and brave at the gate. Strength works best together with good manners and good thinking."
-   },
    "wonder": {
     "en": "What problem did you solve by thinking of a new way to try?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Hanuman felt like giving up, but he remembered Rama's trust and kept searching. When something is hard, taking a breath and trying again is how great things get done."
-   },
    "wonder": {
     "en": "When did you keep trying even though you wanted to give up?"
    }
@@ -252,9 +246,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Sita stayed brave and true even when she was alone and far from home, and Hanuman brought her hope with Rama's ring. Courage can be quiet, and a message of love can light up someone's darkest day."
-   },
    "wonder": {
     "en": "How can you bring hope to someone who feels alone?"
    }
@@ -335,9 +326,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Hanuman spoke the truth bravely to a powerful king, and Vibhishana stood up for what was fair. Being brave means saying what is right, politely and clearly, even when it is not easy."
-   },
    "wonder": {
     "en": "When have you spoken up for what was fair?"
    }
@@ -418,9 +406,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Hanuman worked hard and never gave up, and he brought hope back to Rama. Good news, shared with love, can fill a whole group with new strength and joy."
-   },
    "wonder": {
     "en": "Who is the first person you like to tell your good news to?"
    }

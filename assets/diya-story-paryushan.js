@@ -86,9 +86,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Paryushan is a time to slow down, make small promises and look inside our hearts, so that we can become kinder to every living being."
-   },
    "wonder": {
     "en": "If you made one small promise for a week, what would it be?"
    }
@@ -169,9 +166,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "On Samvatsari, Jains ask everyone, Michhami Dukkadam: please forgive me if I have hurt you. Saying sorry and forgiving others lets us start fresh."
-   },
    "wonder": {
     "en": "Is there someone you would like to say sorry to, or someone you are ready to forgive?"
    }

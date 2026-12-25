@@ -12,10 +12,10 @@
  "chapters": [
   {
    "title": {
-    "en": "Chapter 1: The Prince Who Wanted to Go Home",
-    "mr": "अध्याय १: घरी परत जायचं असलेला राजकुमार",
-    "gu": "અધ્યાય ૧: ઘરે પાછો જવા માગતો રાજકુમાર",
-    "ne": "अध्याय १: घर फर्कन चाहने राजकुमार"
+    "en": "The Elephant Who Sheltered a Rabbit",
+    "mr": "सशाला आसरा देणारा हत्ती",
+    "gu": "સસલાને આશરો આપનાર હાથી",
+    "ne": "खरायोलाई ओत दिने हात्ती"
    },
    "pages": [
     {
@@ -109,38 +109,6 @@
      }
     },
     {
-     "img": "c1-p10.jpg",
-     "alt": "Today at a swimming pool, a boy wrapped in a towel sulks on the edge after a hard first lesson while a kind coach crouches beside him, encouraging him.",
-     "text": {
-      "en": "Today, Arjun had his first swimming lesson. Water went up his nose and he wanted to quit. His coach crouched beside him. Everyone finds the first day hard, she said. Let's see how you feel next week.",
-      "mr": "आज अर्जुनचा पोहण्याचा पहिला वर्ग होता. नाकात पाणी गेलं आणि त्याला सोडून द्यावंसं वाटलं. त्याच्या प्रशिक्षिका त्याच्या शेजारी बसल्या. पहिला दिवस सगळ्यांनाच कठीण जातो, त्या म्हणाल्या. पुढच्या आठवड्यात कसं वाटतं ते पाहू.",
-      "gu": "આજે અર્જુનનો તરવાનો પહેલો વર્ગ હતો. નાકમાં પાણી ગયું અને તેને છોડી દેવાનું મન થયું. તેની કોચ તેની બાજુમાં બેઠી. પહેલો દિવસ બધાને અઘરો લાગે છે, તેમણે કહ્યું. આવતા અઠવાડિયે કેવું લાગે છે તે જોઈએ.",
-      "ne": "आज अर्जुनको पौडीको पहिलो कक्षा थियो। नाकमा पानी पस्यो र उसलाई छोड्न मन लाग्यो। उसकी प्रशिक्षिका उसको छेउमा बसिन्। पहिलो दिन सबैलाई गाह्रो हुन्छ, उनले भनिन्। अर्को हप्ता कस्तो लाग्छ, हेरौँ।"
-     }
-    }
-   ],
-   "learn": {
-    "en": "New things often feel hard at first. Before giving up, it helps to listen to someone wise and remember how strong we really are.",
-    "mr": "नवीन गोष्टी सुरुवातीला अनेकदा कठीण वाटतात. सोडून देण्याआधी एखाद्या शहाण्या व्यक्तीचं ऐकणं आणि आपण खरंच किती बलवान आहोत हे आठवणं उपयोगी पडतं.",
-    "gu": "નવી વસ્તુઓ શરૂઆતમાં ઘણી વાર અઘરી લાગે છે. છોડી દેતાં પહેલાં કોઈ સમજદાર વ્યક્તિનું સાંભળવું અને આપણે ખરેખર કેટલા બળવાન છીએ તે યાદ કરવું મદદરૂપ થાય છે.",
-    "ne": "नयाँ कुरा सुरुमा प्रायः गाह्रो लाग्छन्। छोड्नुअघि कुनै बुद्धिमान व्यक्तिको कुरा सुन्नु र हामी साँच्चै कति बलियो छौँ भनेर सम्झनु उपयोगी हुन्छ।"
-   },
-   "wonder": {
-    "en": "Have you ever wanted to give up on something new? What helped you keep going?",
-    "mr": "तुला कधी एखादी नवीन गोष्ट सोडून द्यावीशी वाटली आहे का? कशामुळे तू पुढे चालू ठेवलंस?",
-    "gu": "તને ક્યારેય કોઈ નવી વસ્તુ છોડી દેવાનું મન થયું છે? શાના કારણે તેં ચાલુ રાખ્યું?",
-    "ne": "तिमीलाई कहिल्यै कुनै नयाँ कुरा छोड्न मन लागेको छ? केले तिमीलाई अघि बढिरहन सघायो?"
-   }
-  },
-  {
-   "title": {
-    "en": "Chapter 2: Three Days on Three Legs",
-    "mr": "अध्याय २: तीन दिवस तीन पायांवर",
-    "gu": "અધ્યાય ૨: ત્રણ દિવસ ત્રણ પગ પર",
-    "ne": "अध्याय २: तीन दिन तीन खुट्टामा"
-   },
-   "pages": [
-    {
      "img": "c2-p1.jpg",
      "alt": "The white elephant and his herd pull up bushes and dry grass with their trunks, clearing a wide open circle of bare ground among the forest trees.",
      "text": {
@@ -231,6 +199,16 @@
      }
     },
     {
+     "img": "c1-p10.jpg",
+     "alt": "Today at a swimming pool, a boy wrapped in a towel sulks on the edge after a hard first lesson while a kind coach crouches beside him, encouraging him.",
+     "text": {
+      "en": "Today, Arjun had his first swimming lesson. Water went up his nose and he wanted to quit. His coach crouched beside him. Everyone finds the first day hard, she said. Let's see how you feel next week.",
+      "mr": "आज अर्जुनचा पोहण्याचा पहिला वर्ग होता. नाकात पाणी गेलं आणि त्याला सोडून द्यावंसं वाटलं. त्याच्या प्रशिक्षिका त्याच्या शेजारी बसल्या. पहिला दिवस सगळ्यांनाच कठीण जातो, त्या म्हणाल्या. पुढच्या आठवड्यात कसं वाटतं ते पाहू.",
+      "gu": "આજે અર્જુનનો તરવાનો પહેલો વર્ગ હતો. નાકમાં પાણી ગયું અને તેને છોડી દેવાનું મન થયું. તેની કોચ તેની બાજુમાં બેઠી. પહેલો દિવસ બધાને અઘરો લાગે છે, તેમણે કહ્યું. આવતા અઠવાડિયે કેવું લાગે છે તે જોઈએ.",
+      "ne": "आज अर्जुनको पौडीको पहिलो कक्षा थियो। नाकमा पानी पस्यो र उसलाई छोड्न मन लाग्यो। उसकी प्रशिक्षिका उसको छेउमा बसिन्। पहिलो दिन सबैलाई गाह्रो हुन्छ, उनले भनिन्। अर्को हप्ता कस्तो लाग्छ, हेरौँ।"
+     }
+    },
+    {
      "img": "c2-p10.jpg",
      "alt": "Today at a crowded bus shelter in the rain, a boy slides along the bench to make room for a small girl with an umbrella and her grandmother, and the girl smiles at him.",
      "text": {
@@ -241,12 +219,6 @@
      }
     }
    ],
-   "learn": {
-    "en": "Kindness to even the smallest creature is never small. Jains call this ahimsa: never harming any living being, and making room for others.",
-    "mr": "अगदी लहानशा जीवावर केलेली दयाही कधीच लहान नसते. जैन धर्म याला अहिंसा म्हणतो: कोणत्याही जीवाला कधीच इजा न करणं, आणि इतरांसाठी जागा करणं.",
-    "gu": "નાનામાં નાના જીવ પર કરેલી દયા પણ ક્યારેય નાની નથી હોતી. જૈન ધર્મ તેને અહિંસા કહે છે: કોઈ પણ જીવને ક્યારેય હાનિ ન પહોંચાડવી, અને બીજા માટે જગ્યા કરવી.",
-    "ne": "सानोभन्दा सानो जीवप्रतिको दया पनि कहिल्यै सानो हुँदैन। जैन धर्मले यसलाई अहिंसा भन्छ: कुनै पनि प्राणीलाई कहिल्यै हानि नगर्नु, र अरूका लागि ठाउँ बनाउनु।"
-   },
    "wonder": {
     "en": "How can you make room for someone smaller or newer than you this week?",
     "mr": "या आठवड्यात तुझ्यापेक्षा लहान किंवा नवीन असलेल्या कोणासाठी तू जागा कशी करू शकतोस?",
@@ -255,7 +227,19 @@
    }
   }
  ],
- "complete": true
+ "complete": true,
+ "was": [
+  [
+   0,
+   0,
+   10
+  ],
+  [
+   0,
+   9,
+   10
+  ]
+ ]
 };
   s.learnTitle = window.YD_STORY.learnTitle; s.wonderTitle = window.YD_STORY.wonderTitle;
   window.YD_STORIES.elephantrabbit = s; })();
