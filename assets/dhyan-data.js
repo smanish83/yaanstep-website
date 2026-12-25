@@ -1,8 +1,9 @@
 /* Yaanstep Dhyan: mantras, meditations and calm sounds. 
    Mantra texts are traditional and public domain. Meanings are written by AI agents in plain words and have not yet been checked by a teacher of each tradition.
-   Music and nature sounds are made by Yaanstep from scratch. Mantra recordings come from Wikimedia Commons under free licences, credited on each mantra. */
+   The tanpura is a real recording from Freesound (CC0); the other music and nature sounds are made by Yaanstep from scratch. Mantra recordings come from Wikimedia Commons under free licences, credited on each mantra. */
 window.DH_SOUNDS = {
   music: [
+    { id: 'tanpura-real', name: 'Tanpura', icon: '🪕', note: 'A real tanpura, recorded live.' },
     { id: 'bowls', name: 'Singing bowls', icon: '🥣', note: 'A soft bowl rings every 12 seconds.' },
     { id: 'pad', name: 'Soft pad', icon: '🎹', note: 'Warm, slow chords at about 60 beats a minute.' }
   ],

@@ -4,7 +4,7 @@
    Favourites, settings and a session log are kept in this browser only. Nothing is sent anywhere. Free for everyone. */
 (function () {
   'use strict';
-  var VERSION = '0.4.0';
+  var VERSION = '0.5.0';
   var $ = function (id) { return document.getElementById(id); };
   var SOUNDS = window.DH_SOUNDS, MANTRAS = window.DH_MANTRAS, MEDS = window.DH_MEDITATIONS;
   function load(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null || typeof v !== typeof d || Array.isArray(v) !== Array.isArray(d) ? d : v; } catch (e) { return d; } }
@@ -213,11 +213,11 @@
       '<h3>Recent sessions</h3>' + (LOG.length ? '<ul class="list">' + LOG.slice(0, 20).map(function (l) { return '<li>' + esc(l.d) + ': ' + esc(l.n) + (l.c ? ', ' + l.c + ' times' : '') + ', ' + l.m + ' min</li>'; }).join('') + '</ul>' : '<p class="soft">Your sessions will appear here. No streaks, no pressure.</p>') +
       '<div class="card"><h3>Settings</h3><div class="row">' + langSelect('st-lang') + '</div><div class="row"><button type="button" id="st-gentle" aria-pressed="' + !!S.gentle + '">🤍 Gentle volume (on iPhone and iPad, use the volume buttons)</button></div><div class="row"><button type="button" id="st-keep" aria-pressed="' + !!S.keepOn + '">💡 Keep the screen on while a spoken mantra plays</button></div>' +
       '<div class="row"><button type="button" id="st-offline">⬇️ Save everything for offline use</button><span class="soft" id="st-off-msg"></span></div></div>' +
-      '<div class="card"><h3>About Yaanstep Dhyan</h3><p>Free for everyone. No sign-in, no ads, no streaks. Favourites and history stay on this device.</p><p class="soft">All music and nature sounds were made by Yaanstep from scratch. The Om, Gayatri and Mahamrityunjaya recordings come from Wikimedia Commons under free licences (credited on each mantra). Other mantras use your device\'s own voice for now. Mantra meanings were written by AI agents and have not yet been checked by a teacher of each tradition.</p></div>' +
+      '<div class="card"><h3>About Yaanstep Dhyan</h3><p>Free for everyone. No sign-in, no ads, no streaks. Favourites and history stay on this device.</p><p class="soft">The tanpura is a real recording from Freesound; the other music and nature sounds were made by Yaanstep from scratch. The Om, Gayatri and Mahamrityunjaya recordings come from Wikimedia Commons under free licences (credited on each mantra). Other mantras use your device\'s own voice for now. Mantra meanings were written by AI agents and have not yet been checked by a teacher of each tradition.</p></div>' +
       '<div class="card" id="credits"><h3>Credits and sources</h3>' +
       '<p><strong>Mantra recordings</strong></p><ul>' + MANTRAS.filter(function (m) { return m.credit; }).map(function (m) { return '<li>' + esc(m.name) + ': ' + esc(m.credit) + ' <a href="' + m.creditUrl + '" target="_blank" rel="noopener">Source</a></li>'; }).join('') + '</ul>' +
       '<p><strong>Mantra words</strong></p><p class="soft">The mantra texts are traditional prayers from Hindu, Jain, Buddhist, Sikh, Muslim and Christian practice, shared freely for centuries. Where a mantra comes from a known scripture, its source is named on the mantra (for example Rig Veda 7.59.12).</p>' +
-      '<p><strong>Music, nature and gentle sounds</strong></p><p class="soft">Singing bowls, soft pad, rain, ocean, forest, thunder, fan, steady hum and heartbeat were all made from scratch by Yaanstep with computer code. No outside recordings were used.</p>' +
+      '<p><strong>Music, nature and gentle sounds</strong></p><p class="soft">Tanpura: played by a real instrument, recorded by sankalp, from Freesound, CC0 (free to use). Cut and looped by Yaanstep. <a href="https://freesound.org/people/sankalp/sounds/153262/" target="_blank" rel="noopener">Source</a></p><p class="soft">Singing bowls, soft pad, rain, ocean, forest, thunder, fan, steady hum and heartbeat were made from scratch by Yaanstep with computer code.</p>' +
       '<p><strong>Other mantras</strong></p><p class="soft">Mantras without a recording are read aloud by your own device\'s voice.</p>' +
       '<p><strong>Meanings in Hindi, Marathi, Gujarati, Nepali and Spanish</strong></p><p class="soft">AI translations of the English meanings, made by Yaanstep\'s AI agents and not yet checked by a native speaker.</p>' +
       '<p><strong>Meditation scripts and meanings</strong></p><p class="soft">Written by Yaanstep\'s AI agents and not yet checked by a teacher of each tradition. This app is for calm and practice; it is not therapy.</p>' +
