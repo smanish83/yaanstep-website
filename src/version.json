@@ -3,7 +3,7 @@
   "products": {
     "sprouts": {
       "name": "Yaanstep Sprouts",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "pages": [],
       "allWith": "assets/profile.js",
       "preview": {
@@ -18,7 +18,7 @@
     },
     "akshar": {
       "name": "Yaanstep Akshar",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "pages": [
         "akshar.html"
       ],
@@ -28,7 +28,7 @@
     },
     "diya": {
       "name": "Yaanstep Diya",
-      "version": "0.167.0",
+      "version": "0.167.1",
       "pages": [
         "diya.html"
       ],
@@ -41,7 +41,7 @@
       "pages": [
         "dhyan.html"
       ],
-      "version": "0.3.0",
+      "version": "0.4.0",
       "code": {
         "assets/dhyan-app.js": "var VERSION = '"
       }

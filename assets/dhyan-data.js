@@ -3,7 +3,6 @@
    Music and nature sounds are made by Yaanstep from scratch. Mantra recordings come from Wikimedia Commons under free licences, credited on each mantra. */
 window.DH_SOUNDS = {
   music: [
-    { id: 'tanpura', name: 'Tanpura drone', icon: '🪕', note: 'A steady plucked drone, as used under Indian chanting.' },
     { id: 'bowls', name: 'Singing bowls', icon: '🥣', note: 'A soft bowl rings every 12 seconds.' },
     { id: 'pad', name: 'Soft pad', icon: '🎹', note: 'Warm, slow chords at about 60 beats a minute.' }
   ],
@@ -22,7 +21,7 @@ window.DH_SOUNDS = {
 
 /* Mantras. lines: [script, transliteration, meaning]; words: [word, meaning]. voice: the device voice used to say it. */
 window.DH_MANTRAS = [
-  { id: 'om', name: 'Om', faith: 'Hindu, Jain and Buddhist', icon: '🕉️', voice: 'hi', audio: 'om-voice', reps: 108, credit: 'Voice recording by Tito Dutta, from Wikimedia Commons, CC0 (free to use).', creditUrl: 'https://commons.wikimedia.org/wiki/File:Om.ogg',
+  { id: 'om', name: 'Om', faith: 'Hindu, Jain and Buddhist', icon: '🕉️', voice: 'hi', audio: 'om-voice', reps: 108, credit: 'Sung by Rameshvar, from Wikimedia Commons, CC0 (free to use). Cut from his Gayatri recording and slowed down by Yaanstep.', creditUrl: 'https://commons.wikimedia.org/wiki/File:Gayatri_Mantra_as_it_is_2021_02_13_05_48_%2B.wav',
     lines: [['ॐ', 'Om (A-U-M)', 'The sacred sound. Many traditions say it holds the sound of the whole universe.']],
     words: [['A-U-M', 'Said as three sounds that melt together: a, u, then a hum on m.']],
     tip: 'Let the m hum through your lips and nose for as long as is comfortable. Breathe normally if you feel dizzy.' },
@@ -34,7 +33,7 @@ window.DH_MANTRAS = [
     lines: [['ॐ गं गणपतये नमः', 'Om gaṃ gaṇapataye namaḥ', 'I bow to Ganesha, who clears the way.']],
     words: [['gaṃ', 'the seed sound of Ganesha'], ['gaṇapataye', 'to Ganapati, Ganesha'], ['namaḥ', 'I bow']],
     tip: 'Often said before starting something new.' },
-  { id: 'gayatri', name: 'Gayatri Mantra', faith: 'Hindu (Rig Veda 3.62.10)', icon: '☀️', voice: 'hi', speak: 'ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं। भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥', reps: 108,
+  { id: 'gayatri', name: 'Gayatri Mantra', faith: 'Hindu (Rig Veda 3.62.10)', icon: '☀️', voice: 'hi', audio: 'gayatri-voice', credit: 'Chanted by Rameshvar, from Wikimedia Commons, CC0 (free to use). Converted to MP3 by Yaanstep.', creditUrl: 'https://commons.wikimedia.org/wiki/File:Gayatri_Mantra_as_it_is_2021_02_13_05_48_%2B.wav', speak: 'ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं। भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥', reps: 108,
     lines: [['ॐ भूर्भुवः स्वः', 'Om bhūr bhuvaḥ svaḥ', 'Om. Earth, sky and heaven.'],
       ['तत्सवितुर्वरेण्यं', 'tat savitur vareṇyaṃ', 'That wonderful light of the sun,'],
       ['भर्गो देवस्य धीमहि', 'bhargo devasya dhīmahi', 'the bright light of the divine, we think of it deeply.'],
@@ -83,7 +82,7 @@ window.DH_MANTRAS = [
 
 /* Guided meditations: steps of [seconds, words said and shown]. The device voice reads them; a chime marks each step. */
 window.DH_MEDITATIONS = [
-  { id: 'five', name: 'Mantra meditation in 5 steps', icon: '🧘', mins: 8, music: 'tanpura', mantraStep: true,
+  { id: 'five', name: 'Mantra meditation in 5 steps', icon: '🧘', mins: 8, music: 'bowls', mantraStep: true,
     steps: [[45, 'Settle. Sit comfortably with your back tall. Let your jaw and shoulders soften. Take three slow breaths out.'],
       [60, 'Anchor. Notice the air moving at your nose, or the weight of your body on the seat.'],
       [30, 'Introduce. Listen to your mantra once, and read its meaning.'],

@@ -35,6 +35,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **1.x** (Nov 2026): first site. Not tracked in detail.
 
 ## Yaanstep Sprouts
+- **0.2.6** (24 Dec 2026): The phone's back button now goes one screen back inside the app: from a game, a book or a topic to its list, instead of leaving the page.
 - **0.2.5** (24 Dec 2026): The visit counter is off on all the children's learning pages, until we have a way to ask a parent first.
 - **0.2.4** (23 Dec 2026): behind-the-scenes work for the next version. Nothing changes on the pages you see today.
 - **0.2.3** (23 Dec 2026): every page now shows its version at the bottom, with a link to the change log, laid out the same way as in the other Yaanstep apps.
@@ -53,6 +54,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.3.0** (23 Dec 2026): the next version, on one page to try: sprouts-next.html. Game menus are picture cards that show the game by playing it, and the lesson is a round "?" button. Games no longer stop after 8 rounds: they go on until your child leaves, with a level your child can turn up or down, and no question twice in one sitting. Word games use photos (117 words) in place of drawings. Opposites has 41 picture pairs, and pizza, pie, cake, watermelon and chocolate are photos that the page cuts into parts. Phonogram games play the real sound of each letter box. The calm corner has balloons and bubbles to pop, with a sound. Slow things to watch are all photos with three speeds. Settings are in the bottom bar, notes are in one place, and a device set to less motion now says so and lets you choose.
 
 ## Yaanstep Akshar
+- **0.8.1** (24 Dec 2026): The phone's back button now goes one screen back inside the app, for example from a practice session to Today, instead of leaving Akshar.
 - **0.8.0** (24 Dec 2026): The new look is here for everyone. Akshar now starts with listening and speaking: a 10-minute session made fresh each day, greetings, sound clues, 230 words, numbers 0 to 20, little sentences, action games, and your progress kept on this device. Spanish joins Marathi, Gujarati, Hindi and Nepali. The "Meet the letters" section is gone, because letters are now used only as sound clues.
 - **0.4.1** (23 Dec 2026): the version line at the bottom now has the same layout in every Yaanstep app.
 - **0.4.0** (21 Dec 2026): 25 more words now have a picture (for example door, lamp, rice, roti, mango, elephant, brother, sister, grandmother, eye and foot), so 66 of 73 words have one and the hear-and-tap game can use them. The new pictures are free Twemoji drawings (CC BY 4.0), credited at the bottom of the page.
@@ -68,6 +70,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.5.0** (22 Dec 2026): Spanish joins, and all five languages start with listening and speaking.
 
 ## Yaanstep Diya
+- **0.167.1** (24 Dec 2026): The phone's back button now goes one screen back inside the app: it closes an open window, such as Settings or the chapter list, before it leaves the page.
 - **0.167.0** (24 Dec 2026): Stories are complete now. A chapter used to stop halfway and go on in the next one; in 38 stories those chapters are joined, so one chapter tells one whole story (Ganesha's first chapter is now the little guard and the elephant head together). Lines such as "in the next chapter" and "that story comes another day" are gone from the joined stories. "What we learn" is left out where the last page already says it. Your saved place and links you shared before still open the right page.
 - **0.166.1** (23 Dec 2026): the version shown at the bottom is right again (it still said 0.164.0), and the version line now has the same layout in every Yaanstep app.
 - **0.166.0** (23 Dec 2026): on a festival day, the Diya home page opens with a "Today" card for it: the picture from its story, a short line, "Learn about it" and "Open the story". When more than one festival falls on the same day, each gets its own card. Today it shows Datta Jayanti. It uses the date on your own device.
@@ -244,6 +247,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): first hidden draft, `diya-draft.html` (not linked, not indexed): chapter 1 of the Datta story, five AI-generated pictures, read-aloud in English, back and next, remembers the last page, with "What we learn" and "The living wonder" pages. Not source-checked, not reviewed, not tested with children.
 
 ## Yaanstep Dhyan
+- **0.4.0** (24 Dec 2026): A new Om: one clear voice with almost no background noise. The Gayatri mantra is now a real recorded voice too. The computer-made tanpura is gone until we have a real one, and no music starts by itself under a mantra. The phone's back button now goes one screen back inside the app, instead of leaving Dhyan.
 - **0.3.0** (24 Dec 2026): Open to everyone. 14 mantras and prayers from several faiths with their words and meanings, five short meditations, and calm music and nature sounds. The list of recent sessions now shows your local time.
 
 ## Yaanstep Dhyan (preview)

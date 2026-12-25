@@ -4,7 +4,7 @@
    Favourites, settings and a session log are kept in this browser only. Nothing is sent anywhere. Free for everyone. */
 (function () {
   'use strict';
-  var VERSION = '0.3.0';
+  var VERSION = '0.4.0';
   var $ = function (id) { return document.getElementById(id); };
   var SOUNDS = window.DH_SOUNDS, MANTRAS = window.DH_MANTRAS, MEDS = window.DH_MEDITATIONS;
   function load(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null || typeof v !== typeof d || Array.isArray(v) !== Array.isArray(d) ? d : v; } catch (e) { return d; } }
@@ -79,7 +79,7 @@
   function linesHtml(m) {
     return m.lines.map(function (l, i) { var mn = meanOf(m, i, l); return '<div class="line" data-i="' + i + '"><div class="scr" dir="auto">' + esc(l[0]) + '</div>' + (l[1] ? '<div class="tr">' + esc(l[1]) + '</div>' : '') + (mn ? '<div class="mean" dir="auto">' + esc(mn) + '</div>' : '') + '</div>'; }).join('');
   }
-  var NO_DRONE = ['tasbih', 'jesus', 'waheguru', 'navkar', 'metta', 'calm'];
+  var NO_MUSIC = ['tasbih', 'jesus', 'waheguru', 'navkar', 'metta', 'calm'];
   function openMantra(m) {
     stopAll(true);
     var isFav = FAV.indexOf(m.id) >= 0, voiceOk = m.audio || voiceFor(m.voice) || (m.fallback && voiceFor(m.fallback));
@@ -92,14 +92,14 @@
       '<div class="card"><h3>How long</h3><div class="row"><label>Repeat <select id="p-mode"><option value="once">Once</option><option value="count" selected>Count</option><option value="time">For a time</option><option value="both">Count or time, whichever first</option></select></label>' +
       '<label id="p-cl">Times <input type="number" id="p-n" min="1" max="1008" value="' + m.reps + '"></label><label id="p-tl" hidden>Minutes <input type="number" id="p-min" min="1" max="120" value="10"></label></div>' +
       '<div class="row"><button type="button" class="seg" id="p-voice" aria-pressed="true">🗣️ With voice</button><button type="button" class="seg" id="p-self" aria-pressed="false">📿 I will chant (tap to count)</button></div>' +
-      /* a drone suits some traditions and not others, so it starts only where it is usual */ mixerHtml(NO_DRONE.indexOf(m.id) >= 0 ? '' : 'tanpura') +
+      /* the voice comes first: music is there to add, never on by itself */ mixerHtml('') +
       (voiceOk ? '' : '<p class="note">This device has no voice for this language. Choose "I will chant", or listen to the music while you chant.</p>') +
       (m.audio ? '' : '<p class="soft">On the web, the spoken voice may stop if the screen locks; the music keeps going. "Keep the screen on" is turned on while playing. We hope to add that in a phone app later.</p>') + '</div>' +
       '<div class="row center"><button type="button" class="primary big" id="p-go">▶ Start</button><button type="button" class="big" id="p-stop" hidden>■ Stop</button></div>' +
       '<div class="row center"><button type="button" class="bead" id="p-bead" hidden>Tap each time</button></div>';
     show('player'); setRing(0, m.reps);
     $('p-lang').onchange = function () { S.mlang = this.value; save('dhyan-settings', S); $('p-lines').innerHTML = linesHtml(m); $('p-ai').innerHTML = aiNote(); };
-    $('p-back').onclick = function () { stopAll(); show(lastTab); };
+    $('p-back').onclick = leavePlayer;
     $('p-fav').onclick = function () { var i = FAV.indexOf(m.id); if (i >= 0) FAV.splice(i, 1); else FAV.push(m.id); save('dhyan-fav', FAV); var on = FAV.indexOf(m.id) >= 0; this.setAttribute('aria-pressed', on); this.textContent = on ? '★ Saved' : '☆ Save'; };
     $('p-mode').onchange = function () { $('p-cl').hidden = this.value === 'time' || this.value === 'once'; $('p-tl').hidden = this.value === 'count' || this.value === 'once'; };
     var self = false;
@@ -151,8 +151,8 @@
       (md.mantraStep ? '<label class="row">Mantra for step 4 <select id="m-mantra">' + MANTRAS.map(function (m) { return '<option value="' + m.id + '">' + esc(m.name) + '</option>'; }).join('') + '</select></label>' : '') + '</div>' +
       '<div class="row center"><button type="button" class="primary big" id="m-go">▶ Start</button><button type="button" class="big" id="m-stop" hidden>■ Stop</button></div>';
     show('player'); wireMixer();
-    if (md.mantraStep) $('m-mantra').onchange = function () { if (NO_DRONE.indexOf(this.value) >= 0) { $('mx-music').value = ''; $('mx-music').onchange(); } };
-    $('p-back').onclick = function () { stopAll(); show(lastTab); };
+    if (md.mantraStep) $('m-mantra').onchange = function () { if (NO_MUSIC.indexOf(this.value) >= 0) { $('mx-music').value = ''; $('mx-music').onchange(); } };
+    $('p-back').onclick = leavePlayer;
     $('m-stop').onclick = function () { stopAll(); };
     $('m-go').onclick = function () {
       var me = run = { kind: 'med', item: md, started: Date.now() }; setLayer(music, $('mx-music').value, S.musicVol); setLayer(nature, $('mx-nature').value, S.natureVol);
@@ -213,11 +213,11 @@
       '<h3>Recent sessions</h3>' + (LOG.length ? '<ul class="list">' + LOG.slice(0, 20).map(function (l) { return '<li>' + esc(l.d) + ': ' + esc(l.n) + (l.c ? ', ' + l.c + ' times' : '') + ', ' + l.m + ' min</li>'; }).join('') + '</ul>' : '<p class="soft">Your sessions will appear here. No streaks, no pressure.</p>') +
       '<div class="card"><h3>Settings</h3><div class="row">' + langSelect('st-lang') + '</div><div class="row"><button type="button" id="st-gentle" aria-pressed="' + !!S.gentle + '">🤍 Gentle volume (on iPhone and iPad, use the volume buttons)</button></div><div class="row"><button type="button" id="st-keep" aria-pressed="' + !!S.keepOn + '">💡 Keep the screen on while a spoken mantra plays</button></div>' +
       '<div class="row"><button type="button" id="st-offline">⬇️ Save everything for offline use</button><span class="soft" id="st-off-msg"></span></div></div>' +
-      '<div class="card"><h3>About Yaanstep Dhyan</h3><p>Free for everyone. No sign-in, no ads, no streaks. Favourites and history stay on this device.</p><p class="soft">All music and nature sounds were made by Yaanstep from scratch. The Om and Mahamrityunjaya recordings come from Wikimedia Commons under free licences (credited on each mantra). Other mantras use your device\'s own voice for now. Mantra meanings were written by AI agents and have not yet been checked by a teacher of each tradition.</p></div>' +
+      '<div class="card"><h3>About Yaanstep Dhyan</h3><p>Free for everyone. No sign-in, no ads, no streaks. Favourites and history stay on this device.</p><p class="soft">All music and nature sounds were made by Yaanstep from scratch. The Om, Gayatri and Mahamrityunjaya recordings come from Wikimedia Commons under free licences (credited on each mantra). Other mantras use your device\'s own voice for now. Mantra meanings were written by AI agents and have not yet been checked by a teacher of each tradition.</p></div>' +
       '<div class="card" id="credits"><h3>Credits and sources</h3>' +
       '<p><strong>Mantra recordings</strong></p><ul>' + MANTRAS.filter(function (m) { return m.credit; }).map(function (m) { return '<li>' + esc(m.name) + ': ' + esc(m.credit) + ' <a href="' + m.creditUrl + '" target="_blank" rel="noopener">Source</a></li>'; }).join('') + '</ul>' +
       '<p><strong>Mantra words</strong></p><p class="soft">The mantra texts are traditional prayers from Hindu, Jain, Buddhist, Sikh, Muslim and Christian practice, shared freely for centuries. Where a mantra comes from a known scripture, its source is named on the mantra (for example Rig Veda 7.59.12).</p>' +
-      '<p><strong>Music, nature and gentle sounds</strong></p><p class="soft">Tanpura, singing bowls, soft pad, rain, ocean, forest, thunder, fan, steady hum and heartbeat were all made from scratch by Yaanstep with computer code. No outside recordings were used.</p>' +
+      '<p><strong>Music, nature and gentle sounds</strong></p><p class="soft">Singing bowls, soft pad, rain, ocean, forest, thunder, fan, steady hum and heartbeat were all made from scratch by Yaanstep with computer code. No outside recordings were used.</p>' +
       '<p><strong>Other mantras</strong></p><p class="soft">Mantras without a recording are read aloud by your own device\'s voice.</p>' +
       '<p><strong>Meanings in Hindi, Marathi, Gujarati, Nepali and Spanish</strong></p><p class="soft">AI translations of the English meanings, made by Yaanstep\'s AI agents and not yet checked by a native speaker.</p>' +
       '<p><strong>Meditation scripts and meanings</strong></p><p class="soft">Written by Yaanstep\'s AI agents and not yet checked by a teacher of each tradition. This app is for calm and practice; it is not therapy.</p>' +
@@ -234,13 +234,18 @@
     };
   }
   var TABS = ['mantras', 'meditate', 'sounds', 'saved'];
+  var nav = null, DRAW = { mantras: renderMantras, meditate: renderMeditate, sounds: function () { renderSounds(run && run.id); }, saved: renderSaved };
+  /* the phone's back button: leaving the player stops it, like the Back button on the page */
+  function restore(t) { if (lastView === 'player') stopAll(); if (DRAW[t]) DRAW[t](); show(t); }
+  function leavePlayer() { if (nav && nav.is('player')) { history.back(); return; } stopAll(); show(lastTab); }
   function show(t) {
+    if (nav) nav.visit(t);
     TABS.concat(['player']).forEach(function (x) { $('v-' + x).hidden = x !== t; });
     if (t !== 'player') lastTab = t; lastView = t; nowBar();
     Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { if (b.dataset.tab === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
     try { window.scrollTo(0, 0); } catch (e) {}
   }
-  Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { b.onclick = function () { var t = b.dataset.tab; ({ mantras: renderMantras, meditate: renderMeditate, sounds: function () { renderSounds(run && run.id); }, saved: renderSaved })[t](); show(t); }; });
+  Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { b.onclick = function () { var t = b.dataset.tab; DRAW[t](); show(t); }; });
   /* When a view is redrawn, keep the keyboard focus on the same button, or move it to the new screen's first button. */
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('button'); if (!b || (document.body.contains(b) && b.offsetParent) || (document.activeElement !== document.body && document.activeElement.offsetParent)) return;
@@ -248,6 +253,7 @@
     var n = (sel && document.querySelector(sel)); if (!n || !n.offsetParent) n = document.querySelector('main section:not([hidden]) button'); if (n) n.focus({ preventScroll: true });
   });
   renderMantras(); renderMeditate(); renderSounds(); renderSaved(); show('mantras'); loadVoices();
+  if (window.YSBack) nav = window.YSBack.screens('mantras', restore);
   try { speechSynthesis.onvoiceschanged = loadVoices; } catch (e) {}
   if ('serviceWorker' in navigator) { try {
     /* for this page only; an older preview registered it for the whole site, which got in the way of Diya's offline copy */

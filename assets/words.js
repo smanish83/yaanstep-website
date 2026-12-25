@@ -296,7 +296,7 @@
     box.innerHTML = '';
     box.appendChild(wordCard(e));
     view('entry');
-    try { history.replaceState(null, '', '#' + encodeURIComponent(w)); } catch (err) { /* file pages */ }
+    try { history.replaceState(history.state, '', '#' + encodeURIComponent(w)); } catch (err) { /* file pages */ }
     if (focus) $('word-card-h').focus();
   }
   function listOf(words, label) {
@@ -514,7 +514,7 @@
     $('browse-back').addEventListener('click', function () { view('menu'); $('go-browse').focus(); });
     $('entry-back').addEventListener('click', function () {
       view(backTo);
-      try { history.replaceState(null, '', location.pathname); } catch (err) { /* nothing */ }
+      try { history.replaceState(history.state, '', location.pathname); } catch (err) { /* nothing */ }
       var f = backTo === 'browse' ? $('results-head') : $('go-browse'); if (f) f.focus();
     });
     $('play-play').addEventListener('click', function () { VIEWS.forEach(function (v) { if (v !== 'game' && v !== 'menu' && $(v)) $(v).hidden = true; }); });

@@ -273,12 +273,14 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
   });
   Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (b) {
     b.onclick = function () {
-      tab = b.getAttribute('data-tab'); filter = 'all';
+      tab = b.getAttribute('data-tab'); filter = 'all'; if (nav) nav.visit(tab);
       Array.prototype.forEach.call(document.querySelectorAll('.chip[data-f]'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-f') === 'all')); });
       Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (x) { if (x === b) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
       draw(); window.scrollTo(0, 0);
     };
   });
+  /* the phone's back button returns to the tab before */
+  var nav = null; document.addEventListener('DOMContentLoaded', function () { if (window.YSBack) nav = window.YSBack.screens(tab, pressTab); });
   function pressTab(name) { document.querySelector('.tabs button[data-tab="' + name + '"]').click(); }
   if (NEXT) {
     $('tab-settings').hidden = false; document.querySelector('.tabs').classList.add('six');
@@ -303,7 +305,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 }());
 </script>
 <script src="assets/voices.js"></script>
-<script src="assets/profile.js"></script>
+<script src="assets/profile.js"></script><script src="assets/back.js?v=1" defer></script>
 </body>
 </html>
 '''

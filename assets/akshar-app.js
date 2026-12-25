@@ -4,7 +4,7 @@
    The microphone (off unless a grown-up turns it on) records 5 seconds, plays it back once, and throws it away. */
 (function () {
   'use strict';
-  var VERSION = '0.8.0';
+  var VERSION = '0.8.1';
   var $ = function (id) { return document.getElementById(id); };
   var LANGS = window.YA_LANGS, WORDS = window.YA_WORDS, GROUPS = window.YA_GROUPS;
   var PICS = Object.assign({}, window.YS_PICTURES || {}, window.YA_PICTURES || {});
@@ -366,8 +366,10 @@
       '<div class="row center"><button type="button" class="primary big" id="t-go">Start</button></div><p class="soft">Each day mixes different games, picked fresh.</p></div><div id="t-stage"></div><div id="t-prog">' + progress(false) + '</div>';
     $('t-go').onclick = function () { runSession(); };
   }
+  /* Stop, Back to Today and the phone's back button all do the same thing. */
+  function leaveSession() { if (nav && nav.is('session')) { history.back(); return; } begin(null); viewToday(); $('t-go').focus({ preventScroll: true }); }
   function runSession() {
-    begin($('t-stage'));
+    begin($('t-stage')); if (nav) nav.visit('session');
     var p = phase(), stage = $('t-stage'), steps = [], m = M();
     var gIdx = m.sessions % GREET.length;
     steps.push({ t: 'Warm-up', run: function (el, next) { var c = warmCard(); el.innerHTML = c.html + nextBtn(); c.wire(); wireNext(next); } });
@@ -407,11 +409,11 @@
       if (i >= steps.length) {
         m.sessions++; touchDay();
         stage.innerHTML = '<div class="card hero"><div style="font-size:2.6rem">🌟</div><h2>All done for today!</h2><p>Same time tomorrow. Use today\'s greeting for real, at least once, before bedtime.</p><div class="row center"><button type="button" class="primary" id="t-again">Back to Today</button></div></div>';
-        $('t-again').onclick = viewToday; return;
+        $('t-again').onclick = leaveSession; return;
       }
       var dots = steps.map(function (s, k) { return '<span class="' + (k < i ? 'done' : k === i ? 'on' : '') + '" title="' + esc(s.t) + '"></span>'; }).join('');
       stage.innerHTML = '<div class="dots" aria-label="Step ' + (i + 1) + ' of ' + steps.length + '">' + dots + '</div><h2 style="text-align:center">' + esc(steps[i].t) + '</h2><div id="t-step"></div><div class="row between"><button type="button" id="t-stop">Stop for today</button></div>';
-      $('t-stop').onclick = function () { begin(null); viewToday(); $('t-go').focus({ preventScroll: true }); };
+      $('t-stop').onclick = leaveSession;
       endAll(); steps[i].run($('t-step'), function () { i++; show(); try { $('t-stage').scrollIntoView({ block: 'start', behavior: 'smooth' }); } catch (e) {} });
     }
     $('t-go').closest('.card').hidden = true; $('t-prog').hidden = true; show();
@@ -524,13 +526,15 @@
 
   /* ---------- tabs ---------- */
   var TABS = ['today', 'hello', 'things', 'talk', 'grown'];
+  var nav = null;
   function go(t) {
-    begin(null);
+    begin(null); if (nav) nav.visit(t);
     TABS.forEach(function (x) { $('v-' + x).hidden = x !== t; });
     Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { if (b.dataset.tab === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
     try { window.scrollTo(0, 0); } catch (e) {}
   }
-  Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { b.onclick = function () { ({ today: viewToday, hello: viewHello, things: viewThings, talk: viewTalk, grown: viewGrown })[b.dataset.tab](); go(b.dataset.tab); }; });
+  Array.prototype.forEach.call(document.querySelectorAll('.tabbar button'), function (b) { b.onclick = function () { open(b.dataset.tab); }; });
+  function open(t) { if (t === 'session') t = 'today'; ({ today: viewToday, hello: viewHello, things: viewThings, talk: viewTalk, grown: viewGrown })[t](); go(t); if (t === 'today' && document.activeElement === document.body) $('t-go').focus({ preventScroll: true }); }
   function renderAll() { viewToday(); viewHello(); viewThings(); viewTalk(); viewGrown(); voiceNote(); }
 
   $('fix').onclick = function () { $('fixbox').hidden = !$('fixbox').hidden; };
@@ -538,6 +542,7 @@
   sel.innerHTML = LANGS.map(function (l) { return '<option value="' + l.id + '">' + l.name + ' (' + l.own + ')</option>'; }).join('');
   sel.value = lang;
   sel.onchange = function () { lang = sel.value; saveLang(); grp = 0; renderAll(); go('today'); };
-  renderAll(); go('today'); loadVoices(); setTimeout(function () { waited = true; voiceNote(); }, 2000);
+  renderAll(); go('today'); loadVoices();
+  if (window.YSBack) nav = window.YSBack.screens('today', open); setTimeout(function () { waited = true; voiceNote(); }, 2000);
   try { speechSynthesis.onvoiceschanged = loadVoices; } catch (e) {}
 })();

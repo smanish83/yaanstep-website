@@ -202,12 +202,12 @@
     if (sc) relabel(go, sc.button, sc.small);
     $('scene-view').hidden = true;
     $('picker').hidden = true; $('menu').hidden = false; $('game').hidden = true;
-    try { history.replaceState(null, '', '#' + id); } catch (e) { /* file pages */ }
+    try { history.replaceState(history.state, '', '#' + id); } catch (e) { /* file pages */ }
     if (focus) $('topic-name').focus();
   }
   function showPicker() {
     $('picker').hidden = false; $('menu').hidden = true; $('game').hidden = true; $('scene-view').hidden = true;
-    try { history.replaceState(null, '', location.pathname); } catch (e) { /* nothing */ }
+    try { history.replaceState(history.state, '', location.pathname); } catch (e) { /* nothing */ }
     var b = topic && $('topic-' + topic.id); if (b) b.focus();
   }
   function buildPicker() {
