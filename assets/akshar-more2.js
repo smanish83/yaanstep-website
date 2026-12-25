@@ -20,8 +20,8 @@
     /* Animals (2) */
     'whale|🐋|2|ballena/bah-YEH-nah/la|देवमासा/devmaasa|વ્હેલ/vhel|व्हेल/vhel|ह्वेल/hvel',
     'dolphin|🐬|2|delfín/dehl-FEEN/el|डॉल्फिन/dolphin|ડોલ્ફિન/dolphin|डॉल्फ़िन/dolphin|डल्फिन/dalphin',
-    'zebra|🦓|2|cebra/SEH-brah/la|झेब्रा/jhebra|ઝીબ્રા/jhibra|ज़ेबरा/zebra|जेब्रा/jebra',
-    'fox|🦊|2|zorro/SOH-rroh/el|कोल्हा/kolha|શિયાળ/shiyaal|लोमड़ी/lomdi|फ्याउरो/phyauro',
+    'zebra|🦓|2|cebra/SEH-brah/la|झेब्रा/jhebra|ઝીબ્રા/zeebra|ज़ेबरा/zebra|जेब्रा/jebra',
+    'fox|🦊|2|zorro/SOH-rroh/el|कोल्हा/kolha|લોંકડી/lonkdi|लोमड़ी/lomdi|फ्याउरो/phyauro',
     'wolf|🐺|2|lobo/LOH-boh/el|लांडगा/laandga|વરુ/varu|भेड़िया/bhediya|ब्वाँसो/bwaanso',
     'deer|🦌|2|venado/beh-NAH-doh/el|हरीण/harin|હરણ/haran|हिरण/hiran|मृग/mrig',
     'crab|🦀|2|cangrejo/kahn-GREH-hoh/el|खेकडा/khekda|કરચલો/karchalo|केकड़ा/kekda|गंगटो/gangato',
@@ -54,7 +54,7 @@
     'guitar|🎸|9|guitarra/gee-TAH-rrah/la|गिटार/gitaar|ગિટાર/gitaar|गिटार/gitaar|गितार/gitaar',
     'bell|🔔|9|campana/kahm-PAH-nah/la|घंटा/ghanta|ઘંટડી/ghantadi|घंटी/ghanti|घण्टी/ghanti',
     /* Weather and sky (10) */
-    'snow|❄️|10|nieve/NYEH-beh/la/m|बर्फ/barf|બરફ/baraf|बर्फ़/barf|हिउँ/hiun',
+    'snow|❄️|10|nieve/NYEH-beh/la/m|बर्फ/barph|બરફ/baraf|बर्फ़/barph|हिउँ/hiun',
     'wind|🌬️|10|viento/BYEHN-toh/el|वारा/vaara|પવન/pavan|हवा/hava|हावा/haawa',
     'rainbow|🌈|10|arcoíris/ahr-koh-EE-rees/el|इंद्रधनुष्य/indradhanushya|મેઘધનુષ્ય/meghdhanushya|इंद्रधनुष/indradhanush|इन्द्रेणी/indreni',
     'lightning|⚡|10|rayo/RAH-yoh/el|वीज/veej|વીજળી/veejli|बिजली/bijli|चट्याङ/chatyaang',
@@ -75,6 +75,6 @@
     var w = { en: p[0], emo: p[1], g: +p[2], es: [es[0], es[1]], esArt: es[2] || '', esMass: es[3] === 'm' };
     ['mr', 'gu', 'hi', 'ne'].forEach(function (k, i) { var x = p[4 + i].split('/'); w[k] = [x[0], x[1]]; });
     W.YA_WORDS.push(w);
-    if (!ACTS[w.en]) ACTS[w.en] = w.g === 2 ? 'Move or make a sound like this animal.' : w.g === 5 ? 'Point to your ' + w.en + '.' : w.g === 8 ? 'Pretend to put it on.' : w.g === 1 ? 'Pretend to eat or drink it.' : w.g === 10 ? 'Show it with your hands and face.' : 'Find one near you, or pretend to use it.';
+    if (!ACTS[w.en]) ACTS[w.en] = w.g === 2 ? 'Move or make a sound like this animal.' : w.g === 5 ? 'Point to your ' + w.en + '.' : w.g === 8 ? 'Pretend to put it on.' : w.g === 1 ? 'Pretend to eat or drink it.' : w.g === 10 ? 'Show it with your hands and face.' : 'Draw its shape in the air with your finger.';
   });
 }());

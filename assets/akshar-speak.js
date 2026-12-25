@@ -74,7 +74,7 @@
     { en: 'Good morning', icon: '🌅', when: 'The first thing after waking up.',
       es: ['Buenos días', 'BWEH-nohs DEE-ahs'], mr: ['शुभ सकाळ', 'shubh sakaal'], gu: ['સુપ્રભાત', 'suprabhaat'], hi: ['सुप्रभात', 'suprabhaat'], ne: ['शुभ प्रभात', 'shubha prabhaat'] },
     { en: 'Good night', icon: '🌙', when: 'At bedtime, every night.',
-      es: ['Buenas noches', 'BWEH-nahs NOH-chehs'], mr: ['शुभ रात्री', 'shubh raatri'], gu: ['શુભ રાત્રિ', 'shubh raatri'], hi: ['शुभ रात्रि', 'shubh raatri'], ne: ['शुभ रात्री', 'shubha raatri'] },
+      es: ['Buenas noches', 'BWEH-nahs NOH-chehs'], mr: ['शुभ रात्री', 'shubh raatri'], gu: ['શુભ રાત્રિ', 'shubh raatri'], hi: ['शुभ रात्रि', 'shubh raatri'], ne: ['शुभ रात्रि', 'shubha raatri'] },
     { en: 'Please', icon: '🤲', when: 'When asking for a snack or a toy.',
       es: ['Por favor', 'pohr fah-BOHR'], mr: ['कृपया', 'krupaya'], gu: ['મહેરબાની કરીને', 'meherbaani karine'], hi: ['कृपया', 'kripya'], ne: ['कृपया', 'kripaya'] },
     { en: 'Thank you', icon: '🙏', when: 'When someone hands you something.',
@@ -94,21 +94,21 @@
     hi: N('शून्य/shoonya|एक/ek|दो/do|तीन/teen|चार/chaar|पाँच/paanch|छह/chhah|सात/saat|आठ/aath|नौ/nau|दस/das|ग्यारह/gyaarah|बारह/baarah|तेरह/terah|चौदह/chaudah|पंद्रह/pandrah|सोलह/solah|सत्रह/satrah|अठारह/athaarah|उन्नीस/unnees|बीस/bees'),
     ne: N('शून्य/shunya|एक/ek|दुई/dui|तीन/teen|चार/chaar|पाँच/paanch|छ/chha|सात/saat|आठ/aath|नौ/nau|दश/das|एघार/eghaar|बाह्र/baahra|तेह्र/tehra|चौध/chaudha|पन्ध्र/pandhra|सोह्र/sohra|सत्र/satra|अठार/athaara|उन्नाइस/unnaais|बीस/bees')
   };
-  W.YA_HOWMANY = { es: ['¿Cuántos hay?', 'KWAHN-tohs eye?'], mr: ['किती आहेत?', 'kiti aahet?'], gu: ['કેટલા છે?', 'ketlaa chhe?'], hi: ['कितने हैं?', 'kitne hain?'], ne: ['कति छन्?', 'kati chhan?'] };
+  W.YA_HOWMANY = { es: ['¿Cuántos hay?', 'KWAHN-tohs eye?'], mr: ['किती आहेत?', 'kiti aahet?'], gu: ['ગણ!', 'gan!'], hi: ['गिनो!', 'gino!'], ne: ['कति छन्?', 'kati chhan?'] };
 
   /* Sentence frames: ready-made chunks. Each returns [sentence, say, English] for a word (or two words). */
   function esDef(w) { return w.esArt ? w.esArt + ' ' : ''; }
   function esDefSay(w) { return w.esArt ? (w.esArt === 'el' ? 'ehl ' : 'lah ') : ''; }
   function esIndef(w) { return w.esMass || !w.esArt ? '' : (w.esArt === 'el' ? 'un ' : 'una '); }
   function esIndefSay(w) { return w.esMass || !w.esArt ? '' : (w.esArt === 'el' ? 'oon ' : 'OO-nah '); }
-  function a(w) { return w.esMass ? '' : (/^[aeiou]/i.test(w.en) ? 'an ' : 'a '); }
+  function a(w) { return w.esMass || ['soap', 'corn', 'sweets', 'rice', 'chocolate'].indexOf(w.en) >= 0 ? '' : (/^[aeiou]/i.test(w.en) ? 'an ' : 'a '); }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   W.YA_FRAMES = [
     { id: 'this', en: 'This is ___', groups: [0, 1, 2],
       es: function (w) { return ['Esto es ' + esIndef(w) + w.es[0] + '.', 'EHS-toh ehs ' + esIndefSay(w) + w.es[1], 'This is ' + a(w) + w.en + '.']; },
       mr: function (w) { return ['हे बघ, ' + w.mr[0] + '!', 'he bagh, ' + w.mr[1] + '!', 'Look, ' + a(w) + w.en + '!']; },
       gu: function (w) { return ['આ ' + w.gu[0] + ' છે.', 'aa ' + w.gu[1] + ' chhe', 'This is ' + a(w) + w.en + '.']; },
-      hi: function (w) { return ['यह ' + w.hi[0] + ' है।', 'yah ' + w.hi[1] + ' hai', 'This is ' + a(w) + w.en + '.']; },
+      hi: function (w) { return ['यह ' + w.hi[0] + ' है।', 'yeh ' + w.hi[1] + ' hai', 'This is ' + a(w) + w.en + '.']; },
       ne: function (w) { return ['यो ' + w.ne[0] + ' हो।', 'yo ' + w.ne[1] + ' ho', 'This is ' + a(w) + w.en + '.']; } },
     { id: 'give', en: 'Give me ___', groups: [0, 1],
       es: function (w) { return ['Dame ' + (w.esMass ? '' : esDef(w)) + w.es[0] + ', por favor.', 'DAH-meh ' + (w.esMass ? '' : esDefSay(w)) + w.es[1] + ', pohr fah-BOHR', 'Give me the ' + w.en + ', please.']; },

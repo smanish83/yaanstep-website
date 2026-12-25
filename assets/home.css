@@ -13,7 +13,7 @@
 .tiles span:nth-child(2n){color:#C2552D}.tiles span:nth-child(3n){color:#7A4FC2}
 .tiles.ak{background:linear-gradient(150deg,#E3E8FA,#BFC9F0)}.tiles.ak span{font-family:system-ui,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif;color:#2F4A9A}
 .h-h2{font-size:1.9rem;margin:2.2rem 0 .9rem}
-.pcards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.pcards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
 .pcards li{background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 6px 18px rgba(23,49,45,.1);display:flex;flex-direction:column;position:relative}
 .pcards .im{height:190px;background:#ddd center 30%/cover}
 .pcards .im.tiles{grid-template-columns:repeat(6,1fr);padding:22px}

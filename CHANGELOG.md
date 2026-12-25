@@ -16,6 +16,7 @@ A product version below 1.0.0 means early: designed by AI agents and not yet tes
 Every change to main that visitors can see raises one of the numbers and adds a line here, newest first.
 
 ## Website
+- **4.4.0** (24 Dec 2026): Yaanstep Dhyan is open to everyone, from the home page and the menu. The home page and the For parents page describe the new Yaanstep Akshar. The privacy page explains what both apps keep in your browser, and the microphone setting in Akshar.
 - **4.3.1** (24 Dec 2026): The visit counter is off on all the children's learning pages, until we have a way to ask a parent first. The privacy page says so. The company pages still count visits, without any age group.
 - **4.3.0** (22 Dec 2026): The What's new page now shows every change, including the early website versions 1.x and 2.x, with links at the top to jump to the website or to each app. Yaanstep Diya and Yaanstep Akshar each link to their own section from the bottom of their page.
 - **4.2.0** (20 Dec 2026): New "What's new" page, linked from the footer: every improvement to the website and each app by version number, without dates. The home page now says how many Yaanstep Diya stories and picture books are published; the number is counted from the published stories and rounded down.
@@ -52,6 +53,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.3.0** (23 Dec 2026): the next version, on one page to try: sprouts-next.html. Game menus are picture cards that show the game by playing it, and the lesson is a round "?" button. Games no longer stop after 8 rounds: they go on until your child leaves, with a level your child can turn up or down, and no question twice in one sitting. Word games use photos (117 words) in place of drawings. Opposites has 41 picture pairs, and pizza, pie, cake, watermelon and chocolate are photos that the page cuts into parts. Phonogram games play the real sound of each letter box. The calm corner has balloons and bubbles to pop, with a sound. Slow things to watch are all photos with three speeds. Settings are in the bottom bar, notes are in one place, and a device set to less motion now says so and lets you choose.
 
 ## Yaanstep Akshar
+- **0.8.0** (24 Dec 2026): The new look is here for everyone. Akshar now starts with listening and speaking: a 10-minute session made fresh each day, greetings, sound clues, 230 words, numbers 0 to 20, little sentences, action games, and your progress kept on this device. Spanish joins Marathi, Gujarati, Hindi and Nepali. The "Meet the letters" section is gone, because letters are now used only as sound clues.
 - **0.4.1** (23 Dec 2026): the version line at the bottom now has the same layout in every Yaanstep app.
 - **0.4.0** (21 Dec 2026): 25 more words now have a picture (for example door, lamp, rice, roti, mango, elephant, brother, sister, grandmother, eye and foot), so 66 of 73 words have one and the hear-and-tap game can use them. The new pictures are free Twemoji drawings (CC BY 4.0), credited at the bottom of the page.
 - **0.3.1** (21 Dec 2026): Meet the letters: the chosen letter and its word now show above the letter tiles, and the tiles are shorter, so a phone needs less scrolling.
@@ -240,6 +242,9 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.2.1** (18 Dec 2026): fix: the language box could show empty when a browser kept the older script; scripts now load fresh with each version.
 - **0.2.0** (18 Dec 2026): the draft can be read in Marathi as well as English (language choice is remembered); read-aloud now picks a softer voice where the device has one and reads a little slower. Marathi text not yet checked by a Marathi reader.
 - **0.1.0** (18 Dec 2026): first hidden draft, `diya-draft.html` (not linked, not indexed): chapter 1 of the Datta story, five AI-generated pictures, read-aloud in English, back and next, remembers the last page, with "What we learn" and "The living wonder" pages. Not source-checked, not reviewed, not tested with children.
+
+## Yaanstep Dhyan
+- **0.3.0** (24 Dec 2026): Open to everyone. 14 mantras and prayers from several faiths with their words and meanings, five short meditations, and calm music and nature sounds. The list of recent sessions now shows your local time.
 
 ## Yaanstep Dhyan (preview)
 - **0.2.0** (22 Dec 2026): read each mantra's meaning in English, Hindi, Marathi, Gujarati, Nepali or Spanish. The translations were made with AI.

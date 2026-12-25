@@ -1,5 +1,5 @@
 {
-  "site": "4.3.1",
+  "site": "4.4.0",
   "products": {
     "sprouts": {
       "name": "Yaanstep Sprouts",
@@ -18,21 +18,12 @@
     },
     "akshar": {
       "name": "Yaanstep Akshar",
-      "version": "0.4.1",
+      "version": "0.8.0",
       "pages": [
         "akshar.html"
       ],
       "code": {
-        "assets/akshar.js": "var VERSION='"
-      },
-      "preview": {
-        "version": "0.7.0",
-        "pages": [
-          "akshar-preview.html"
-        ],
-        "code": {
-          "assets/akshar-app.js": "var VERSION = '"
-        }
+        "assets/akshar-app.js": "var VERSION = '"
       }
     },
     "diya": {
@@ -47,15 +38,12 @@
     },
     "dhyan": {
       "name": "Yaanstep Dhyan",
-      "pages": [],
-      "preview": {
-        "version": "0.2.0",
-        "pages": [
-          "dhyan-preview.html"
-        ],
-        "code": {
-          "assets/dhyan-app.js": "var VERSION = '"
-        }
+      "pages": [
+        "dhyan.html"
+      ],
+      "version": "0.3.0",
+      "code": {
+        "assets/dhyan-app.js": "var VERSION = '"
       }
     }
   }

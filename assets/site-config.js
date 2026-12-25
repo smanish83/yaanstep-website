@@ -5,5 +5,6 @@ window.YS_CONFIG = {
   site:    { aiTeamPage: false, aiPortraitLabels: false, aiNotes: false },
   diya:    { aiNote: false },
   akshar:  { aiNote: false },
+  dhyan:   { aiNote: false },
   sprouts: { aiNote: false }
 };

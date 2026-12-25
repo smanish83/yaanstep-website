@@ -1,4 +1,4 @@
-/* Yaanstep Dhyan: mantras, meditations and calm sounds. Version 0.1.0 (preview).
+/* Yaanstep Dhyan: mantras, meditations and calm sounds. 
    Mantra texts are traditional and public domain. Meanings are written by AI agents in plain words and have not yet been checked by a teacher of each tradition.
    Music and nature sounds are made by Yaanstep from scratch. Mantra recordings come from Wikimedia Commons under free licences, credited on each mantra. */
 window.DH_SOUNDS = {
@@ -25,7 +25,7 @@ window.DH_MANTRAS = [
   { id: 'om', name: 'Om', faith: 'Hindu, Jain and Buddhist', icon: '🕉️', voice: 'hi', audio: 'om-voice', reps: 108, credit: 'Voice recording by Tito Dutta, from Wikimedia Commons, CC0 (free to use).', creditUrl: 'https://commons.wikimedia.org/wiki/File:Om.ogg',
     lines: [['ॐ', 'Om (A-U-M)', 'The sacred sound. Many traditions say it holds the sound of the whole universe.']],
     words: [['A-U-M', 'Said as three sounds that melt together: a, u, then a hum on m.']],
-    tip: 'Let the m hum through your lips and nose until your breath is nearly out.' },
+    tip: 'Let the m hum through your lips and nose for as long as is comfortable. Breathe normally if you feel dizzy.' },
   { id: 'shivaya', name: 'Om Namah Shivaya', faith: 'Hindu', icon: '🔱', voice: 'hi', speak: 'ॐ नमः शिवाय', reps: 108,
     lines: [['ॐ नमः शिवाय', 'Om namaḥ śivāya', 'I bow to Shiva.']],
     words: [['Om', 'the sacred sound'], ['namaḥ', 'I bow, I honour'], ['śivāya', 'to Shiva, the kind and auspicious one']],
@@ -47,7 +47,7 @@ window.DH_MANTRAS = [
       ['उर्वारुकमिव बन्धनान्', 'urvārukam iva bandhanān', 'Like a ripe cucumber that comes free from its vine,'],
       ['मृत्योर्मुक्षीय मामृतात्', 'mṛtyor mukṣīya mā\'mṛtāt', 'may we be freed from death, and not from what lasts forever.']],
     words: [['tryambakaṃ', 'the three-eyed one'], ['sugandhiṃ', 'fragrant'], ['puṣṭi-vardhanam', 'who makes life grow'], ['urvārukam', 'a cucumber or melon'], ['bandhanāt', 'from its stem, from what holds it'], ['amṛtāt', 'from the deathless']],
-    tip: 'Said for health and courage. The meaning speaks of death, so a grown-up may want to explain it to children.' },
+    tip: 'Traditionally a prayer for well-being and courage; it is not medical care. The meaning speaks of death, so a grown-up may want to explain it to children.' },
   { id: 'shanti', name: 'Om Shanti', faith: 'Hindu', icon: '🕊️', voice: 'hi', speak: 'ॐ शान्तिः शान्तिः शान्तिः', reps: 27,
     lines: [['ॐ शान्तिः शान्तिः शान्तिः', 'Om śāntiḥ śāntiḥ śāntiḥ', 'Om. Peace, peace, peace.']],
     words: [['śāntiḥ', 'peace; said three times for peace in the body, in the mind and all around us']],
@@ -62,7 +62,7 @@ window.DH_MANTRAS = [
       ['णमो आयरियाणं', 'Ṇamo āyariyāṇaṃ', 'I bow to the Acharyas, the spiritual leaders.'],
       ['णमो उवज्झायाणं', 'Ṇamo uvajjhāyāṇaṃ', 'I bow to the Upadhyayas, the teachers.'],
       ['णमो लोए सव्व साहूणं', 'Ṇamo loe savva sāhūṇaṃ', 'I bow to all the monks and nuns in the world.']],
-    words: [['ṇamo', 'I bow']], tip: 'The most important Jain prayer. It honours good qualities, not any one person.' },
+    words: [['ṇamo', 'I bow']], tip: 'The most important Jain prayer. It honours good qualities, not any one person. These are the first five lines; many families also say four more.' },
   { id: 'mani', name: 'Om Mani Padme Hum', faith: 'Buddhist', icon: '🪷', voice: 'hi', speak: 'ॐ मणि पद्मे हूँ', reps: 108,
     lines: [['ॐ मणि पद्मे हूँ', 'Om maṇi padme hūṃ', 'The mantra of compassion, often explained as "the jewel in the lotus".']],
     words: [['maṇi', 'jewel'], ['padme', 'in the lotus'], ['hūṃ', 'a sacred closing sound']], tip: 'Loved in Tibetan Buddhism; often turned on prayer wheels.' },
@@ -72,7 +72,7 @@ window.DH_MANTRAS = [
   { id: 'waheguru', name: 'Waheguru Simran', faith: 'Sikh', icon: '🙏', voice: 'pa', fallback: 'hi', speak: 'ਵਾਹਿਗੁਰੂ', speakHi: 'वाहेगुरु', reps: 108,
     lines: [['ਵਾਹਿਗੁਰੂ', 'Vāhigurū', 'Wonderful Lord, the wonderful Guru who brings light.']],
     words: [['Vāh', 'wonderful'], ['Guru', 'the one who brings light and wisdom']], tip: 'Repeating the Name with each breath is called simran.' },
-  { id: 'tasbih', name: 'Tasbih', faith: 'Muslim', icon: '📿', voice: 'ar', speak: 'سُبْحَانَ ٱللَّٰهِ', reps: 33,
+  { id: 'tasbih', name: 'Tasbih', faith: 'Muslim', icon: '📿', voice: 'ar', speak: 'سُبْحَانَ ٱللَّٰهِ', reps: 100,
     lines: [['سُبْحَانَ ٱللَّٰهِ', 'Subḥān Allāh', 'Glory be to God. (33 times)'], ['ٱلْحَمْدُ لِلَّٰهِ', 'Al-ḥamdu lillāh', 'All praise is for God. (33 times)'], ['ٱللَّٰهُ أَكْبَرُ', 'Allāhu akbar', 'God is greatest. (34 times)']],
     words: [], tip: 'Often said after prayer, counting on the fingers or on prayer beads.', seq: ['سُبْحَانَ ٱللَّٰهِ', 'ٱلْحَمْدُ لِلَّٰهِ', 'ٱللَّٰهُ أَكْبَرُ'], seqReps: [33, 33, 34] },
   { id: 'jesus', name: 'The Jesus Prayer', faith: 'Christian', icon: '✝️', voice: 'en', speak: 'Lord Jesus Christ, have mercy on me.', reps: 33,
