@@ -407,7 +407,70 @@
   }
 
   /* ---------- 2. Spot the differences ---------- */
+  /* Preview: a whole photo with small changes. Takes turns with the scene of separate things below. */
+  var turn = 0;
+  function spotWhole(area, ctx) {
+    var lv = getLevel('spot'), q = PH.makeWhole(lv, SPOT_DIFFS[lv - 1]), total = q.diffs.length, found = [], btns = {};
+    var r = { game: 'spot', whole: true, level: lv, photo: q.photo, q: q, diffs: q.diffs, ans: q.diffs.map(function (d) { return d.at.id; }), found: found, wrong: 0, hinted: false };
+    ctx.set(r);
+    ctx.ask(area, total === 1 ? 'One thing changed in the second picture. Can you find it?' : total + ' things changed in the second picture. Can you find them?');
+    var wrap = area.appendChild(el('div', { 'class': 'spot-wrap whole' }));
+    function fig(id, cap, side, label) {
+      var f = wrap.appendChild(el('figure', { 'class': 'pic-fig' })); f.appendChild(el('figcaption', {}, cap));
+      var b = f.appendChild(el('div', label ? { 'class': 'pic', id: id } : { 'class': 'pic', id: id, role: 'group', 'aria-label': 'Second picture' }));
+      b.appendChild(svgEl(PH.wholeSvg(q, side), '0 0 1024 1024', label)); return b;
+    }
+    var says = 'First picture, ' + q.name + '. ' + q.all.filter(function (x) { return PH.wholeState(x, x.left) !== 'nothing here'; }).map(function (x) { return PH.wholePlace(x) + ': ' + PH.wholeState(x, x.left); }).join('. ') + '.';
+    var left = fig('spot-left', 'First picture', 'left', says), right = fig('spot-right', 'Second picture: tap what changed', 'right');
+    left.addEventListener('click', function () { if (!ctx.solved()) ctx.setSub('Tap the changes on the second picture.'); });
+    var counter = area.appendChild(el('p', { 'class': 'found-count', id: 'found-count' }, 'Found 0 of ' + total));
+    // Bigger places first, so a small one on top of a big one can still be tapped.
+    q.all.slice().sort(function (a, b) { return b.r[2] * b.r[3] - a.r[2] * a.r[3]; }).forEach(function (x) {
+      var b = el('button', { type: 'button', 'class': 'spot', 'data-id': x.id, style: 'left:' + f1(x.r[0] / 10.24) + '%;top:' + f1(x.r[1] / 10.24) + '%;width:' + f1(x.r[2] / 10.24) + '%;height:' + f1(x.r[3] / 10.24) + '%' });
+      b.appendChild(el('span', { 'class': 'sr' }, PH.wholePlace(x) + ': ' + PH.wholeState(x, x.right)));
+      b.addEventListener('click', function (e) { e.stopPropagation(); tap(x, b); });
+      right.appendChild(b); btns[x.id] = b;
+    });
+    right.addEventListener('click', function () { tap(null, null); });
+    function tap(x, b) {
+      if (ctx.solved()) return;
+      clearGlow();
+      var d = x && q.diffs.filter(function (y) { return y.at === x; })[0];
+      if (d && found.indexOf(d.id) > -1) { ctx.setSub('You found that one already. Look for another.'); armHint(hint, right); return; }
+      if (d) {
+        found.push(d.id);
+        [left, right].forEach(function (p) { var g = p.querySelector('.rings'); g.insertAdjacentHTML('beforeend', PH.wholeRing(x)); });
+        b.classList.add('found'); b.classList.remove('missed'); b.querySelector('.sr').textContent += ', found';
+        counter.textContent = 'Found ' + found.length + ' of ' + total;
+        if (found.length === total) {
+          stopHint();
+          var head = total === 1 ? 'Yes! You found it. ' : total === 2 ? 'Yes! You found both. ' : 'Yes! You found all ' + total + '. ';
+          ctx.win(head + d.text + adjust('spot', r), head + d.text); return;
+        }
+        ctx.setSub('Yes! ' + d.text + ' Found ' + found.length + ' of ' + total + '.', 'yes'); ctx.say('Yes! ' + d.text); armHint(hint, right); return;
+      }
+      r.wrong++;
+      if (b) b.classList.add('missed');
+      ctx.miss(null, 'That place looks the same in both pictures. Look at one thing in the first picture, then find it in the second.', function (box) {
+        var o = PH.makeWhole(1, 1), n = o.diffs[0];
+        box.appendChild(el('p', {}, 'Here are two more pictures with one change.'));
+        box.appendChild(ctx.moviePanel(function () {
+          return { svg: '<svg x="0" y="0" width="156" height="156" viewBox="0 0 1024 1024">' + PH.wholeSvg(o, 'left') + '</svg><svg x="164" y="0" width="156" height="156" viewBox="0 0 1024 1024">' + PH.wholeSvg(o, 'right') + '<g' + at(1.2) + '>' + PH.wholeRing(n.at) + '</g></svg>',
+            vb: '0 0 320 156', label: 'Two pictures of ' + o.name + '. A ring in the second picture shows the change: ' + n.text };
+        }));
+        box.appendChild(el('p', { id: 'lesson-say' }, 'Look at one thing in the first picture. Then find it in the second picture. Is it the same color? Is it there at all? Here, ' + n.text.charAt(0).toLowerCase() + n.text.slice(1)));
+      });
+      armHint(hint, right);
+    }
+    function hint() {
+      if (ctx.solved()) return;
+      var d = q.diffs.filter(function (x) { return found.indexOf(x.id) < 0; })[0]; if (!d) return;
+      r.hinted = true; glow(btns[d.at.id]); ctx.setSub('Here is a little clue. Look at the place with the outline.');
+    }
+    armHint(hint, right);
+  }
   function spot(area, ctx) {
+    if (PH && PH.WHOLE && turn++ % 2 === 0) { spotWhole(area, ctx); return; }
     var lv = getLevel('spot'), q = makeSpot(lv), total = q.diffs.length, found = [];
     var r = { game: 'spot', level: lv, theme: q.theme, left: q.left, right: q.right, diffs: q.diffs, ans: q.diffs.map(function (d) { return d.slots[0]; }), found: found, wrong: 0, hinted: false };
     ctx.set(r);
@@ -573,6 +636,6 @@
     hintNow: function () { if (hintFn) hintFn(); },
     sizes: ODD_N, changes: SPOT_DIFFS, parts: SPOT_PARTS,
     make: { odd: makeOdd, spot: makeSpot },
-    art: { odd: oddArt, slot: slotArt }
+    art: { odd: oddArt, slot: slotArt }, whole: PH ? { make: PH.makeWhole, svg: PH.wholeSvg } : null
   };
 })();

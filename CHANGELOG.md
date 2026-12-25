@@ -43,6 +43,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **0.1.0** (18 Dec 2026): first tracked version: maths games, reading steps, stories and sample lessons as on the site today.
 
 ## Yaanstep Sprouts (preview)
+- **0.3.6** (24 Dec 2026): Spot the differences now also uses ten whole photos with small changes in them, taking turns with the photo scenes. The page makes many versions of each photo, with more and smaller changes at higher levels.
 - **0.3.5** (24 Dec 2026): Find the difference uses photo pictures: four photo scenes to compare, and photo cards in Odd one out. The page makes up each puzzle as you play. Every page says which pictures were made with AI.
 - **0.3.4** (24 Dec 2026): second round of review fixes: more kinds of wrong words in fill the gap, fewer loose word pairs, no same fraction twice in a row, and the keyboard stays in place in "Fill the gap" and maths.
 - **0.3.3** (24 Dec 2026): fixes from three independent AI reviews. Fill-the-gap questions have one right word. Loose opposites are gone. Maths levels mix their answers and get harder in the right order. A question comes back only after the others at that level. After 10 questions a clear "Stop here" button appears and is read aloud. The keyboard stays in place after Next and Back. The thermometer fits the screen. Long words are never broken in two.

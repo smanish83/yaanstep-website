@@ -12,6 +12,9 @@
 .pic .spot.found{border-color:transparent}
 .found-count{text-align:center;font-weight:700;margin:4px 0}
 #prompt:focus{outline:3px solid #0B4F46;outline-offset:2px}
+/* A whole photo is square: small enough that both fit on a phone screen. */
+.spot-wrap.whole .pic{width:min(100%,38vh);min-width:min(100%,250px);margin:0 auto}
+@media (min-width:561px){.spot-wrap.whole .pic{width:100%}}
 .ys-photos #choices .tile svg{width:min(100%,104px);height:auto}.ys-photos .tiles.many .tile svg{width:min(100%,84px)}
 .tiles.many .tile{min-height:80px}.tiles.many .tile svg{width:60px;height:60px}
 /* The clue: a still dashed outline; a soft glow only when moving pictures are allowed. */
