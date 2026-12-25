@@ -305,7 +305,7 @@ main{max-width:980px;margin:0 auto;padding:0 16px}
 }());
 </script>
 <script src="assets/voices.js"></script>
-<script src="assets/profile.js"></script><script src="assets/back.js?v=1" defer></script>
+<script src="assets/profile.js"></script><script src="assets/back.js?v=1" defer></script><script src="assets/hearts.js?v=1" defer></script>
 </body>
 </html>
 '''

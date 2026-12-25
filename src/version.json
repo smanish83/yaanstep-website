@@ -3,7 +3,7 @@
   "products": {
     "sprouts": {
       "name": "Yaanstep Sprouts",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "pages": [],
       "allWith": "assets/profile.js",
       "preview": {

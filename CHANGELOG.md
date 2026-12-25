@@ -35,6 +35,7 @@ Every change to main that visitors can see raises one of the numbers and adds a 
 - **1.x** (Nov 2026): first site. Not tracked in detail.
 
 ## Yaanstep Sprouts
+- **0.2.7** (24 Dec 2026): A small hidden surprise on the Sprouts home page.
 - **0.2.6** (24 Dec 2026): The phone's back button now goes one screen back inside the app: from a game, a book or a topic to its list, instead of leaving the page.
 - **0.2.5** (24 Dec 2026): The visit counter is off on all the children's learning pages, until we have a way to ask a parent first.
 - **0.2.4** (23 Dec 2026): behind-the-scenes work for the next version. Nothing changes on the pages you see today.
