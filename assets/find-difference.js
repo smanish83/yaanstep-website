@@ -92,6 +92,8 @@
     lamp: { colors: ['yellow', 'orange', 'blue'], draw: function (c) { return '<path d="M32 2v12" stroke="' + INK + '" stroke-width="2"/><circle cx="32" cy="38" r="5" fill="#fff3b0"' + ST + '/><path d="M18 34l6-20h16l6 20z" fill="' + c + '"' + ST + '/>'; } },
     window: { colors: ['blue', 'red', 'yellow'], draw: function (c) { return '<rect x="12" y="10" width="40" height="44" fill="#cfe8f5"' + ST + '/><path d="M32 10v44M12 32h40" stroke="' + INK + '" stroke-width="2"/><path d="M8 8h14q-4 22 0 48H8z" fill="' + c + '"' + ST + '/><path d="M56 8H42q4 22 0 48h14z" fill="' + c + '"' + ST + '/>'; } }
   };
+  var PH = window.YS_FIND_PHOTOS || null; // preview: photos instead of drawings (find-photos.js)
+  if (PH) KINDS = PH.KINDS;
   function kindName(k) { return KINDS[k].name || k; }
 
   /* ---------- the scenes: 15 places, 5 across and 3 down; the top row is the sky (or the wall) ---------- */
@@ -100,6 +102,7 @@
     park: { name: 'a park', top: ['sun', 'cloud', 'bird', 'kite', 'balloon'], low: ['tree', 'bench', 'ball', 'dog', 'flower', 'duck', 'bush', 'slide', 'mushroom', 'cat'], bg: ['#e3f3fb', '#d6eec0'] },
     table: { name: 'a kitchen table', top: ['clock', 'frame', 'lamp', 'window'], low: ['apple', 'banana', 'pear', 'cup', 'bowl', 'cake', 'carrot', 'grapes', 'teapot', 'flower'], bg: ['#f6ead2', '#e9c08f'] }
   };
+  if (PH) THEMES = PH.THEMES;
   /** Parts in a scene and changes in the second picture, for levels 1 to 6. */
   var SPOT_PARTS = [5, 6, 7, 8, 9, 10], SPOT_DIFFS = [1, 2, 3, 3, 4, 5];
   var ROWS = ['Top', 'Middle', 'Bottom'];
@@ -110,14 +113,14 @@
   /** One part drawn in its place. */
   function partArt(p) {
     var xy = slotXY(p.slot), s = sizeScale(p.size);
-    return '<g transform="translate(' + f1(xy[0] - 32 * s) + ' ' + f1(xy[1] - 32 * s) + ') scale(' + s + ')">' + KINDS[p.kind].draw(COLORS[p.color]) + '</g>';
+    return '<g transform="translate(' + f1(xy[0] - 32 * s) + ' ' + f1(xy[1] - 32 * s) + ') scale(' + s + ')">' + KINDS[p.kind].draw(COLORS[p.color], p.color) + '</g>';
   }
   /** What a place in a picture shows ('' when it is empty): tests compare the two pictures place by place with this. */
   function slotArt(parts, s) { var p = parts.filter(function (x) { return x.slot === s; })[0]; return p ? partArt(p) : ''; }
-  function partWords(p) { return 'a ' + p.size + ' ' + p.color + ' ' + kindName(p.kind); }
+  function partWords(p) { return 'a ' + p.size + ' ' + (p.color ? p.color + ' ' : '') + kindName(p.kind); }
   function sceneSvg(theme, parts) {
     var t = THEMES[theme];
-    var out = '<rect width="400" height="80" fill="' + t.bg[0] + '"/><rect y="80" width="400" height="160" fill="' + t.bg[1] + '"/>';
+    var out = PH ? PH.scene(theme) : '<rect width="400" height="80" fill="' + t.bg[0] + '"/><rect y="80" width="400" height="160" fill="' + t.bg[1] + '"/>';
     if (theme === 'table') out += '<path d="M0 80h400" stroke="#b07a45" stroke-width="4"/>';
     parts.slice().sort(function (a, b) { return a.slot - b.slot; }).forEach(function (p) { out += partArt(p); });
     return out + '<g class="rings"></g>';
@@ -132,7 +135,7 @@
       No two changes touch the same part or the same place, so nothing else differs. */
   function makeSpot(lv, theme) {
     lv = Math.max(1, Math.min(MAX, lv));
-    theme = theme || Object.keys(THEMES)[rnd(3)];
+    theme = theme || Object.keys(THEMES)[rnd(Object.keys(THEMES).length)];
     var t = THEMES[theme], n = SPOT_PARTS[lv - 1], want = SPOT_DIFFS[lv - 1];
     var nTop = between(1, Math.min(3, t.top.length - 1)), nLow = n - nTop;
     var kinds = shuffle(t.top).slice(0, nTop).concat(shuffle(t.low).slice(0, nLow));
@@ -150,7 +153,7 @@
       color: function () {
         var p = untouched().filter(function (x) { return KINDS[x.kind].colors.length > 1; })[0];
         if (!p) return null;
-        var from = p.color; p.color = otherColor(from, KINDS[p.kind].colors);
+        var from = p.color; p.color = PH ? PH.changeColor(p.kind, from) : otherColor(from, KINDS[p.kind].colors);
         return { type: 'color', kind: p.kind, slots: [p.slot], text: 'The ' + kindName(p.kind) + ' is ' + p.color + ' here, and ' + from + ' in the first picture.' };
       },
       size: function () {
@@ -271,6 +274,7 @@
   var ODD_N = [3, 4, 5, 6, 8, 9];
   var ODD_TYPES = [['color', 'shape'], ['color', 'shape', 'size'], ['size', 'facing', 'pattern'], ['facing', 'pattern', 'part'], ['pattern', 'part', 'count'], ['part', 'count']];
   function oddArt(f) {
+    if (PH) return PH.oddArt(f);
     var a = SUBJECTS[f.kind].art(f);
     return f.size === 'small' ? '<g transform="translate(32 32) scale(.62) translate(-32 -32)">' + a + '</g>' : a;
   }
@@ -278,6 +282,7 @@
   function patWords(p) { return p === 'plain' ? 'no pattern' : p; }
   /** Words for one drawing, with every feature that can change, so a screen reader can compare them too. */
   function oddWords(f) {
+    if (PH) return PH.oddWords(f);
     var s = 'a ' + f.size + ' ' + f.color + ' ' + f.kind, bits = [];
     if (f.kind === 'fish') { s += ' facing ' + dir(f); bits.push(f.stripes ? plural(f.stripes, 'stripe', 'stripes') : 'no stripes', f.fin ? 'a fin' : 'no fin'); }
     if (f.kind === 'bird') { s += ' facing ' + dir(f); bits.push(f.wing ? 'a wing' : 'no wing'); }
@@ -296,6 +301,7 @@
   function makeOdd(lv, n, mode) {
     lv = Math.max(1, Math.min(MAX, lv));
     n = n || ODD_N[lv - 1];
+    if (PH) return PH.makeOdd(lv, n, mode);
     var types = ODD_TYPES[lv - 1];
     mode = mode || types[rnd(types.length)];
     var names = Object.keys(SUBJECTS).filter(function (k) {
@@ -514,6 +520,15 @@
           label: 'A kitchen table with an apple, a cup and a clock. A dashed outline appears around one place, as a clue.' };
       } }
   ];
+
+  if (PH) LEARN = LEARN.map(function (part, i) {
+    var x = PH.LEARN[i];
+    return { title: part.title, text: x.text || part.text, movie: function () {
+      if (x.spot) return spotMovie(x.spot);
+      if (x.odd) return oddMovie(x.odd);
+      return { svg: '<svg x="80" y="0" width="160" height="96" viewBox="0 0 400 240">' + sceneSvg(x.clue.theme, x.clue.parts) + '<rect x="166" y="6" width="68" height="68" rx="10" fill="none" stroke="#9a4a00" stroke-width="5" stroke-dasharray="10 7"' + at(1.2) + '/></svg>', vb: '0 0 320 96', label: x.clue.label };
+    } };
+  });
 
   /* ---------- how the games fit the age ---------- */
   function $(id) { return document.getElementById(id); }

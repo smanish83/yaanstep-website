@@ -27,7 +27,7 @@
     });
     var pa = document.querySelector('.parent p:nth-of-type(2)'); if (PAGE === 'phonograms' && pa && window.YS_PHON) pa.textContent = 'Each word is said slowly by a free computer voice, and each letter box lights up while its own sound is heard. Tap a box to hear that sound again. A computer voice is not perfect, so say the sounds yourself too.';
     var v = document.querySelector('main .ys-version');
-    if (v && !document.getElementById('ys-foot')) v.insertAdjacentHTML('beforebegin', '<p id="ys-foot">Made by Yaanstep\'s AI team. <a href="sprouts.html#about">About these games</a></p>');
+    if (v && !document.getElementById('ys-foot')) v.insertAdjacentHTML('beforebegin', '<p id="ys-foot">Made by Yaanstep\'s AI team. Most photo-style pictures were made with AI, and the people in those are not real. <a href="sprouts.html#about">About these games</a></p>');
   }
   function go() {
     var st = el('style'); st.textContent = '#ys-motion{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;background:#FFF1D6;border:1px solid #F0D49A;border-radius:16px;padding:12px 16px;margin:10px 0}#ys-motion p{margin:0;flex:1 1 260px}' +

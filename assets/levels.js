@@ -11,7 +11,7 @@
   var ask = (/[?&]next=([01])\b/.exec(window.location.search) || [])[1];
   try { if (ask === '1') window.localStorage.setItem('sprouts-next', 'on'); if (ask === '0') window.localStorage.removeItem('sprouts-next'); } catch (e) { /* this page only */ }
   var on = false; try { on = window.localStorage.getItem('sprouts-next') === 'on'; } catch (e) { on = ask === '1'; }
-  var PREVIEW = '0.3.4';
+  var PREVIEW = '0.3.5';
   var kept = {}, cur = null, box = null;
   function $(id) { return document.getElementById(id); }
   function age() { try { var p = JSON.parse(window.localStorage.getItem('ys-profile') || 'null'), a = p && +p.age; return a >= 3 && a <= 12 ? a : 0; } catch (e) { return 0; } }

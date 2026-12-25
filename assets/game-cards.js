@@ -135,7 +135,11 @@
     'compare:play-number': function () { return numberPick(7, 12); },
 
     'find-difference:play-odd': function () { return SCENES['brain:play-odd'](); },
-    'find-difference:play-spot': function () { function h(x, d) { return r(x, 16, 84, 92, '#DDEFF9', 10, GREY) + r(x + 2, 82, 80, 24, '#9ccf8c', 6) + sun(x + 66, 34, 7) + r(x + 20, 56, 40, 34, '#f5e2bd', 2, INK) + p('M' + (x + 14) + ' 58l26-22 26 22z', RED, INK, 2.5) + r(x + 35, 70, 11, 20, d ? BLUE : '#8a5a2b', 2); } return h(10) + h(106, 1) + on(c(146.500, 80, 16, 'none', GREEN), .5) + tick(166, 62, .54) + hand([[.12, 90, 118], [.46, 147, 84, 1], [.72, 164, 110]]); },
+    'find-difference:play-spot': function () {
+      function im(n, x, y, w) { return '<image href="assets/find-photos/' + n + '.webp" x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" preserveAspectRatio="xMidYMax meet"/>'; }
+      function h(x, d) { return '<svg x="' + x + '" y="18" width="86" height="88" viewBox="0 0 86 88"><image href="assets/find-photos/bg-field.webp" width="150" height="90" x="-32" y="-1"/>' + im('tree', -2, 12, 44) + im('dog', 6, 48, 34) + im('umbrella' + (d ? '-blue' : ''), 40, 38, 42) + im('butterfly', 50, 6, 22) + '</svg>' + r(x, 18, 86, 88, 'none', 8, GREY); }
+      return h(9) + h(105, 1) + on(c(166, 77, 23, 'none', '#fff') + c(166, 77, 21, 'none', RED), .5) + tick(182, 54, .54) + hand([[.12, 90, 118], [.46, 167, 82, 1], [.72, 178, 112]]);
+    },
 
     'first-steps:play-shapes': function () { return quiz(at(p('M0-24a24 24 0 1 1-.1 0z', null, TEAL, 5), 100, 40) + on(c(100, 40, 22, '#bfe3d9'), .56), [function (x, y) { return tri(x, y - 2, 12, ORANGE); }, function (x, y) { return r(x - 12, y - 12, 24, 24, BLUE, 3); }, function (x, y) { return c(x, y, 13, TEAL); }], 2); },
     'first-steps:play-colors': function () { return drag(c(0, 0, 34, '#ffd23f'), .16, 48, 62, .46, 82, 62) + '<g style="mix-blend-mode:multiply">' + drag(c(0, 0, 34, '#4aa3e8'), .16, 152, 62, .46, 118, 62) + '</g>' + on(star(100, 62, 11, '#fff'), .56); },
